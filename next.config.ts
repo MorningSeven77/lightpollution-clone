@@ -9,6 +9,21 @@ const nextConfig: NextConfig = {
   // @google/earthengine reliably when both resolve through the same,
   // single, real module instance instead of being bundled per-route.
   serverExternalPackages: ["@google/earthengine", "xmlhttprequest"],
+  async rewrites() {
+    return {
+      // Relative internal rewrites. Middleware used to do this with
+      // NextResponse.rewrite(), which Next.js 16.2 can turn into a
+      // self-redirect when the bind host is not "localhost".
+      beforeFiles: [
+        { source: "/", destination: "/en" },
+        {
+          source:
+            "/:path((?!en$|en/|zh$|zh/|api$|api/|_next$|_next/|_vercel$|_vercel/|maplibre$|maplibre/)(?!.*\\.).*)",
+          destination: "/en/:path*",
+        },
+      ],
+    };
+  },
 };
 
 export default withNextIntl(nextConfig);
