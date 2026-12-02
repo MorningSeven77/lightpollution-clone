@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/JsonLd";
+import ClientMessages from "@/i18n/ClientMessages";
 import { pageMetadata } from "@/lib/pageMetadata";
 import { breadcrumb, faqPage, localizedUrl, webPage, type QAItem } from "@/lib/structuredData";
 
@@ -53,7 +54,7 @@ export default async function BortleScaleMapLayout({
         data={breadcrumb({ locale, url, homeName: tHeader("title"), pageName: t("navLabel") })}
       />
       <JsonLd data={faqPage({ locale, url, qa })} />
-      {children}
+      <ClientMessages spec="bortleScaleMap">{children}</ClientMessages>
     </>
   );
 }

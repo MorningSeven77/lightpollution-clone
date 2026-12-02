@@ -1,23 +1,51 @@
 "use client";
 
-import { useRef, useState } from "react";
+import dynamic from "next/dynamic";
+import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import Map, { MapHandle, SelectedLocation } from "@/components/Map";
+import type { MapHandle, SelectedLocation } from "@/components/Map";
 import SearchBar, { GeocodeResult } from "@/components/SearchBar";
-import LocationDetailPanel from "@/components/LocationDetailPanel";
-import DarkSkyPlacePanel from "@/components/DarkSkyPlacePanel";
+import LocationDetailPanel from "@/components/LazyLocationDetailPanel";
 import { BasemapId, DEFAULT_BASEMAP } from "@/lib/basemapStyles";
 import { ColorStyleId, DEFAULT_COLOR_STYLE } from "@/lib/colorStyles";
-import { DarkSkyPlace } from "@/lib/darkSkyPlaces";
+import type { DarkSkyPlace } from "@/lib/darkSkyPlaces";
 import { DEFAULT_WEATHER_OVERLAY } from "@/lib/weatherOverlay";
 import type { RankedSpot } from "@/lib/bestSpots";
 import type { MapView } from "@/lib/urlState";
+
+const InteractiveMap = dynamic(() => import("@/components/Map"), {
+  ssr: false,
+  loading: () => <div className="absolute inset-0 bg-zinc-950" aria-hidden />,
+});
+
+const DarkSkyPlacePanel = dynamic(() => import("@/components/DarkSkyPlacePanel"), { ssr: false });
+
+function MapPlaceholder({ onActivate }: { onActivate: () => void }) {
+  const t = useTranslations("guides");
+  return (
+    <div className="absolute inset-0 flex items-center justify-center bg-zinc-950 px-4">
+      <div className="w-full max-w-sm rounded-lg border border-white/10 bg-zinc-900 px-4 py-5 text-center">
+        <p className="text-sm font-medium text-zinc-100">{t("mapPlaceholderTitle")}</p>
+        <p className="mt-1 text-xs leading-relaxed text-zinc-400">{t("mapPlaceholderBody")}</p>
+        <button
+          type="button"
+          onClick={onActivate}
+          className="mt-3 rounded-md border border-white/10 bg-zinc-800 px-3 py-2 text-xs text-zinc-100 hover:bg-zinc-700"
+        >
+          {t("mapPlaceholderAction")}
+        </button>
+      </div>
+    </div>
+  );
+}
 
 export default function EmbeddedRegionMap({ initialView }: { initialView: MapView }) {
   const t = useTranslations("locationSearch");
   const tGuides = useTranslations("guides");
   const mapRef = useRef<MapHandle>(null);
+  const frameRef = useRef<HTMLDivElement>(null);
+  const [mapActive, setMapActive] = useState(false);
   const [basemap] = useState<BasemapId>(DEFAULT_BASEMAP);
   const [colorStyle] = useState<ColorStyleId>(DEFAULT_COLOR_STYLE);
   const [selectedLocation, setSelectedLocation] = useState<SelectedLocation | null>(null);
@@ -26,6 +54,20 @@ export default function EmbeddedRegionMap({ initialView }: { initialView: MapVie
   const [view, setView] = useState<MapView>(initialView);
   const [locating, setLocating] = useState(false);
   const [geoError, setGeoError] = useState(false);
+
+  useEffect(() => {
+    if (mapActive) return;
+    const node = frameRef.current;
+    if (!node || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) setMapActive(true);
+      },
+      { rootMargin: "200px 0px", threshold: 0.01 },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [mapActive]);
 
   const flyTo = (next: MapView) => {
     setView(next);
@@ -65,55 +107,66 @@ export default function EmbeddedRegionMap({ initialView }: { initialView: MapVie
 
   return (
     <div>
-      <div className="relative h-[55vh] min-h-[320px] overflow-hidden rounded-lg border border-white/10 md:h-[70vh]">
-        <Map
-          ref={mapRef}
-          initialView={initialView}
-          basemap={basemap}
-          colorStyle={colorStyle}
-          opacity={75}
-          visible
-          selectedLocation={selectedLocation}
-          onMapClick={(lat, lng) => {
-            setSelectedPlace(null);
-            setSelectedLocation({ lat, lng });
-          }}
-          showDarkSkyPlaces
-          onDarkSkyPlaceClick={(place) => {
-            setSelectedLocation(null);
-            setSelectedPlace(place);
-          }}
-          showAurora={false}
-          showTerminator={false}
-          weatherOverlay={DEFAULT_WEATHER_OVERLAY}
-          bestSpots={bestSpots}
-          onBestSpotClick={(spot) => {
-            setSelectedPlace(null);
-            setSelectedLocation({ lat: spot.lat, lng: spot.lng });
-          }}
-        />
-        <SearchBar onSelect={handleSelect} />
-        <button
-          type="button"
-          onClick={locate}
-          className="absolute bottom-4 left-4 z-10 rounded-md border border-white/10 bg-zinc-900/90 px-3 py-2 text-xs text-zinc-100 shadow-lg backdrop-blur hover:bg-zinc-800"
-        >
-          {locating ? t("locatingLabel") : t("useMyLocation")}
-        </button>
-        {geoError && (
-          <p className="absolute bottom-14 left-4 z-10 max-w-xs rounded-md bg-zinc-900/90 px-2 py-1 text-xs text-red-300">
-            {t("geolocationError")}
-          </p>
-        )}
-        {selectedPlace ? (
-          <DarkSkyPlacePanel place={selectedPlace} onClose={() => setSelectedPlace(null)} />
+      <div
+        ref={frameRef}
+        className="relative h-[55vh] min-h-[320px] overflow-hidden rounded-lg border border-white/10 md:h-[70vh]"
+      >
+        {mapActive ? (
+          <>
+            <InteractiveMap
+              ref={mapRef}
+              initialView={initialView}
+              basemap={basemap}
+              colorStyle={colorStyle}
+              opacity={75}
+              visible
+              selectedLocation={selectedLocation}
+              onMapClick={(lat, lng) => {
+                setSelectedPlace(null);
+                setSelectedLocation({ lat, lng });
+              }}
+              showDarkSkyPlaces
+              onDarkSkyPlaceClick={(place) => {
+                setSelectedLocation(null);
+                setSelectedPlace(place);
+              }}
+              showAurora={false}
+              showTerminator={false}
+              weatherOverlay={DEFAULT_WEATHER_OVERLAY}
+              bestSpots={bestSpots}
+              onBestSpotClick={(spot) => {
+                setSelectedPlace(null);
+                setSelectedLocation({ lat: spot.lat, lng: spot.lng });
+              }}
+            />
+            <SearchBar onSelect={handleSelect} />
+            <button
+              type="button"
+              onClick={locate}
+              className="absolute bottom-4 left-4 z-10 rounded-md border border-white/10 bg-zinc-900/90 px-3 py-2 text-xs text-zinc-100 shadow-lg backdrop-blur hover:bg-zinc-800"
+            >
+              {locating ? t("locatingLabel") : t("useMyLocation")}
+            </button>
+            {geoError && (
+              <p className="absolute bottom-14 left-4 z-10 max-w-xs rounded-md bg-zinc-900/90 px-2 py-1 text-xs text-red-300">
+                {t("geolocationError")}
+              </p>
+            )}
+            {selectedPlace ? (
+              <DarkSkyPlacePanel place={selectedPlace} onClose={() => setSelectedPlace(null)} />
+            ) : (
+              selectedLocation && (
+                <LocationDetailPanel
+                  location={selectedLocation}
+                  onClose={() => setSelectedLocation(null)}
+                  onBestSpotsFound={setBestSpots}
+                  className="max-h-[calc(100%-6.5rem)]"
+                />
+              )
+            )}
+          </>
         ) : (
-          <LocationDetailPanel
-            location={selectedLocation}
-            onClose={() => setSelectedLocation(null)}
-            onBestSpotsFound={setBestSpots}
-            className="max-h-[calc(100%-6.5rem)]"
-          />
+          <MapPlaceholder onActivate={() => setMapActive(true)} />
         )}
       </div>
       <p className="mt-2 text-xs leading-relaxed text-zinc-500">{tGuides("mapCaption")}</p>
