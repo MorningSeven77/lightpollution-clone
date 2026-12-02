@@ -5,7 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { STAR_COUNT_ESTIMATES, radianceToBortleEstimate } from "@/lib/bortle";
 import { estimateRadianceForYear } from "@/lib/trendEstimate";
-import { SelectedLocation } from "@/components/Map";
+import type { SelectedLocation } from "@/components/Map";
 import TrendChart from "@/components/TrendChart";
 import { TrendPoint } from "@/app/api/trend/route";
 import { WeatherDay } from "@/app/api/weather/route";

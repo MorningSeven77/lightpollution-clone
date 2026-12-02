@@ -1,11 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Map, { MapHandle, SelectedLocation } from "@/components/Map";
+import Map, { MapHandle, type SelectedLocation } from "@/components/Map";
 import SearchBar, { GeocodeResult } from "@/components/SearchBar";
 import Legend from "@/components/Legend";
 import InfoPanel from "@/components/InfoPanel";
-import LocationDetailPanel from "@/components/LocationDetailPanel";
+import LocationDetailPanel from "@/components/LazyLocationDetailPanel";
 import DarkSkyPlacePanel from "@/components/DarkSkyPlacePanel";
 import IconToolbar from "@/components/IconToolbar";
 import BestSpotsResults from "@/components/BestSpotsResults";
@@ -13,7 +13,7 @@ import DirectoryBadges from "@/components/DirectoryBadges";
 import SiteHeader, { type MapFamilyPageId } from "@/components/SiteHeader";
 import { BasemapId, DEFAULT_BASEMAP } from "@/lib/basemapStyles";
 import { ColorStyleId, DEFAULT_COLOR_STYLE } from "@/lib/colorStyles";
-import { DarkSkyPlace } from "@/lib/darkSkyPlaces";
+import type { DarkSkyPlace } from "@/lib/darkSkyPlaces";
 import { WeatherOverlayId, DEFAULT_WEATHER_OVERLAY } from "@/lib/weatherOverlay";
 import type { RankedSpot } from "@/lib/bestSpots";
 import { readViewFromUrl } from "@/lib/urlState";
@@ -189,11 +189,13 @@ export default function HomeMapExperience({
       {selectedDarkSkyPlace ? (
         <DarkSkyPlacePanel place={selectedDarkSkyPlace} onClose={() => setSelectedDarkSkyPlace(null)} />
       ) : (
-        <LocationDetailPanel
-          location={selectedLocation}
-          onClose={() => setSelectedLocation(null)}
-          onBestSpotsFound={setBestSpots}
-        />
+        selectedLocation && (
+          <LocationDetailPanel
+            location={selectedLocation}
+            onClose={() => setSelectedLocation(null)}
+            onBestSpotsFound={setBestSpots}
+          />
+        )
       )}
       {bestSpots && bestSpots.length > 0 && (
         <BestSpotsResults

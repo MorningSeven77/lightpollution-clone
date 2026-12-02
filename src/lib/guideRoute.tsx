@@ -6,6 +6,7 @@ import { getGuide, pathForGuide } from "@/content/guides/catalog";
 import { isStateSlug, regionView } from "@/content/guides/regions";
 import { STATE_PLACE_IDS, US_PLACE_IDS } from "@/content/guides/placeIndex";
 import { routing } from "@/i18n/routing";
+import ClientMessages from "@/i18n/ClientMessages";
 import { pageMetadata } from "@/lib/pageMetadata";
 import { localizedUrl } from "@/lib/structuredData";
 
@@ -42,22 +43,25 @@ export async function GuideRoute({
   const t = await getTranslations({ locale, namespace: "guides" });
   const placeIds =
     resolved === "us" ? US_PLACE_IDS : isStateSlug(resolved) ? STATE_PLACE_IDS[resolved] : undefined;
+  const map = viewFor(resolved);
 
   return (
-    <GuideArticle
-      locale={locale}
-      path={pathForGuide(resolved)}
-      copy={copy}
-      map={viewFor(resolved)}
-      placeIds={placeIds}
-      directory={resolved === "parks" ? "all" : placeIds ? "listed" : "none"}
-      parent={
-        isStateSlug(resolved)
-          ? { name: t("navUs"), url: localizedUrl(locale, "/us-light-pollution-map") }
-          : undefined
-      }
-      stats={resolved === "us" ? <UsStats locale={locale} /> : undefined}
-    />
+    <ClientMessages spec={map ? "guideMap" : "guideText"}>
+      <GuideArticle
+        locale={locale}
+        path={pathForGuide(resolved)}
+        copy={copy}
+        map={map}
+        placeIds={placeIds}
+        directory={resolved === "parks" ? "all" : placeIds ? "listed" : "none"}
+        parent={
+          isStateSlug(resolved)
+            ? { name: t("navUs"), url: localizedUrl(locale, "/us-light-pollution-map") }
+            : undefined
+        }
+        stats={resolved === "us" ? <UsStats locale={locale} /> : undefined}
+      />
+    </ClientMessages>
   );
 }
 

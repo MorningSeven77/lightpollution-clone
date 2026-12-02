@@ -6,6 +6,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import { MapView, readViewFromUrl, writeViewToUrl } from "@/lib/urlState";
 import { BasemapId, BASEMAP_STYLES } from "@/lib/basemapStyles";
 import { ColorStyleId } from "@/lib/colorStyles";
+import { staticTileBaseUrl, staticTileTemplate, VIIRS_STATIC_TILE_MAX_ZOOM } from "@/lib/staticTiles";
 import { DarkSkyPlace, DARK_SKY_PLACES, DARK_SKY_CATEGORY_META } from "@/lib/darkSkyPlaces";
 import type { AuroraFeatureCollection } from "@/app/api/aurora/route";
 import { computeTerminatorPolygon } from "@/lib/terminator";
@@ -145,7 +146,10 @@ export type MapProps = {
 // Adds the VIIRS layer if it doesn't exist yet (e.g. first load, or right
 // after a basemap switch wiped it), or swaps its tile URL in place if it
 // does. Tile URLs are cached per color style so switching back to one
-// already viewed this session doesn't re-hit Earth Engine.
+// already viewed this session doesn't re-hit Earth Engine. When
+// NEXT_PUBLIC_STATIC_TILE_BASE_URL is set, the template is local and this
+// never calls /api/tile-layer. Point queries and the trend chart are separate
+// routes and stay on Earth Engine.
 async function ensureViirsLayer(
   map: MaplibreMap,
   colorStyle: ColorStyleId,
@@ -156,10 +160,15 @@ async function ensureViirsLayer(
   try {
     let urlFormat = tileUrlCache[colorStyle];
     if (!urlFormat) {
-      const res = await fetch(`/api/tile-layer?style=${colorStyle}`);
-      if (!res.ok) throw new Error("tile-layer request failed");
-      const data = (await res.json()) as { urlFormat: string };
-      urlFormat = data.urlFormat;
+      const staticTemplate = staticTileTemplate(colorStyle);
+      if (staticTemplate) {
+        urlFormat = staticTemplate;
+      } else {
+        const res = await fetch(`/api/tile-layer?style=${colorStyle}`);
+        if (!res.ok) throw new Error("tile-layer request failed");
+        const data = (await res.json()) as { urlFormat: string };
+        urlFormat = data.urlFormat;
+      }
       tileUrlCache[colorStyle] = urlFormat;
     }
 
@@ -173,6 +182,9 @@ async function ensureViirsLayer(
       type: "raster",
       tiles: [urlFormat],
       tileSize: 256,
+      // Static pyramids are only cut through z6. Omit maxzoom on the Earth
+      // Engine path so those tiles can still be requested at the map zoom.
+      ...(staticTileBaseUrl() ? { maxzoom: VIIRS_STATIC_TILE_MAX_ZOOM } : {}),
     });
     // Insert below the basemap's label layers (addLayer defaults to placing
     // new layers on top of everything, which would bury place names under
@@ -213,23 +225,56 @@ function ensureDarkSkyPlacesLayer(map: MaplibreMap, visible: boolean) {
   });
 }
 
+type AuroraCache = {
+  current: AuroraFeatureCollection | null;
+  inflight: Promise<AuroraFeatureCollection> | null;
+};
+
+function loadAuroraData(cache: AuroraCache): Promise<AuroraFeatureCollection> {
+  if (cache.current) return Promise.resolve(cache.current);
+  if (!cache.inflight) {
+    cache.inflight = fetch("/api/aurora")
+      .then(async (res) => {
+        if (!res.ok) throw new Error("aurora request failed");
+        const data = (await res.json()) as AuroraFeatureCollection;
+        cache.current = data;
+        return data;
+      })
+      .finally(() => {
+        cache.inflight = null;
+      });
+  }
+  return cache.inflight;
+}
+
 // Adds the aurora-probability source/layer if it doesn't exist yet, fetching
 // NOAA's OVATION forecast once and reusing it across re-entries (basemap
-// switches wipe the layer but not this cache) — unlike the VIIRS layer, there's
-// only ever one aurora dataset, not one per color style.
-async function ensureAuroraLayer(map: MaplibreMap, cache: { current: AuroraFeatureCollection | null }, visible: boolean) {
-  if (map.getSource(AURORA_SOURCE_ID)) return;
-  try {
-    let data = cache.current;
-    if (!data) {
-      const res = await fetch("/api/aurora");
-      if (!res.ok) throw new Error("aurora request failed");
-      data = (await res.json()) as AuroraFeatureCollection;
-      cache.current = data;
+// switches wipe the layer but not this cache). Hidden aurora does not fetch:
+// the forecast is only requested the first time the layer is actually shown.
+async function ensureAuroraLayer(map: MaplibreMap, cache: AuroraCache, isVisible: () => boolean) {
+  if (!isVisible()) {
+    if (map.getLayer(AURORA_LAYER_ID)) {
+      map.setLayoutProperty(AURORA_LAYER_ID, "visibility", "none");
     }
-    // The fetch above is async — a basemap switch or second mount could have
-    // already re-added the source while this call was awaiting the response.
-    if (map.getSource(AURORA_SOURCE_ID)) return;
+    return;
+  }
+  if (map.getSource(AURORA_SOURCE_ID)) {
+    if (map.getLayer(AURORA_LAYER_ID)) {
+      map.setLayoutProperty(AURORA_LAYER_ID, "visibility", "visible");
+    }
+    return;
+  }
+  try {
+    const data = await loadAuroraData(cache);
+    if (!map.getStyle()) return;
+    // The fetch above is async — a basemap switch or a second caller could
+    // have already re-added the source while this call was awaiting.
+    if (map.getSource(AURORA_SOURCE_ID)) {
+      if (map.getLayer(AURORA_LAYER_ID)) {
+        map.setLayoutProperty(AURORA_LAYER_ID, "visibility", isVisible() ? "visible" : "none");
+      }
+      return;
+    }
 
     map.addSource(AURORA_SOURCE_ID, { type: "geojson", data });
     map.addLayer({
@@ -237,7 +282,7 @@ async function ensureAuroraLayer(map: MaplibreMap, cache: { current: AuroraFeatu
       type: "heatmap",
       source: AURORA_SOURCE_ID,
       paint: AURORA_HEATMAP_PAINT,
-      layout: { visibility: visible ? "visible" : "none" },
+      layout: { visibility: isVisible() ? "visible" : "none" },
     });
   } catch (err) {
     console.error("Failed to load aurora layer:", err);
@@ -390,7 +435,7 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
   const mapRef = useRef<MaplibreMap | null>(null);
   const markerRef = useRef<Marker | null>(null);
   const tileUrlCacheRef = useRef<Partial<Record<ColorStyleId, string>>>({});
-  const auroraCacheRef = useRef<AuroraFeatureCollection | null>(null);
+  const auroraCacheRef = useRef<AuroraCache>({ current: null, inflight: null });
 
   // Latest-value refs so async callbacks (fetch resolution, style.load, the
   // click handler registered once at mount) never close over stale props.
@@ -453,7 +498,7 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
     map.on("load", () => {
       ensureViirsLayer(map, colorStyleRef.current, tileUrlCacheRef.current, opacityRef.current, visibleRef.current);
       ensureDarkSkyPlacesLayer(map, showDarkSkyPlacesRef.current);
-      ensureAuroraLayer(map, auroraCacheRef, showAuroraRef.current);
+      ensureAuroraLayer(map, auroraCacheRef.current, () => showAuroraRef.current);
       ensureTerminatorLayer(map, showTerminatorRef.current);
       ensureWeatherTilesLayer(map, weatherOverlayRef.current);
       if (bestSpotsRef.current) ensureBestSpotsLayer(map, bestSpotsRef.current);
@@ -561,7 +606,7 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
     map.once("style.load", () => {
       ensureViirsLayer(map, colorStyleRef.current, tileUrlCacheRef.current, opacityRef.current, visibleRef.current);
       ensureDarkSkyPlacesLayer(map, showDarkSkyPlacesRef.current);
-      ensureAuroraLayer(map, auroraCacheRef, showAuroraRef.current);
+      ensureAuroraLayer(map, auroraCacheRef.current, () => showAuroraRef.current);
       ensureTerminatorLayer(map, showTerminatorRef.current);
       ensureWeatherTilesLayer(map, weatherOverlayRef.current);
       if (bestSpotsRef.current) ensureBestSpotsLayer(map, bestSpotsRef.current);
@@ -619,9 +664,21 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
       isFirstAuroraRender.current = false;
       return;
     }
-    if (mapRef.current?.getLayer(AURORA_LAYER_ID)) {
-      mapRef.current.setLayoutProperty(AURORA_LAYER_ID, "visibility", showAurora ? "visible" : "none");
+    const map = mapRef.current;
+    if (!map) return;
+    const apply = () => {
+      const current = mapRef.current;
+      if (!current) return;
+      void ensureAuroraLayer(current, auroraCacheRef.current, () => showAuroraRef.current);
+    };
+    if (map.isStyleLoaded()) {
+      apply();
+      return;
     }
+    // `load` is the first style. A later basemap swap fires `style.load`
+    // instead, and `load` does not fire again.
+    map.once("load", apply);
+    map.once("style.load", apply);
   }, [showAurora]);
 
   const isFirstDarkSkyPlacesRender = useRef(true);

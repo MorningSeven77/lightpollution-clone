@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import HomeMapExperience from "@/components/HomeMapExperience";
+import ClientMessages from "@/i18n/ClientMessages";
 import { JsonLd } from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/pageMetadata";
 import { faqPage, localizedUrl, webApplication, type QAItem } from "@/lib/structuredData";
@@ -35,7 +36,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const homeUrl = localizedUrl(locale, "");
 
   return (
-    <>
+    <ClientMessages spec="home">
       <JsonLd
         data={webApplication({
           locale,
@@ -45,6 +46,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       />
       <JsonLd data={faqPage({ locale, url: homeUrl, qa })} />
       <HomeMapExperience />
-    </>
+    </ClientMessages>
   );
 }

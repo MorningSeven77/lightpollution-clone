@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/JsonLd";
+import ClientMessages from "@/i18n/ClientMessages";
 import { pageMetadata } from "@/lib/pageMetadata";
 import { breadcrumb, localizedUrl, webPage } from "@/lib/structuredData";
 
@@ -47,7 +48,7 @@ export default async function StarMapLayout({
       <JsonLd
         data={breadcrumb({ locale, url, homeName: tHeader("title"), pageName: t("navLabel") })}
       />
-      {children}
+      <ClientMessages spec="starMap">{children}</ClientMessages>
     </>
   );
 }

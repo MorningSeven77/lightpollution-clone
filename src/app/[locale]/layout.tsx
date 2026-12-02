@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
-import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
@@ -99,7 +99,9 @@ export default async function LocaleLayout({
             description: tHeader("subtitle"),
           })}
         />
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        {/* Per-route ClientMessages picks the namespaces that page's client
+            tree uses. A provider here would serialize the full catalog. */}
+        {children}
         {/* Privacy-friendly analytics by Plausible */}
         <Script src="https://plausible.lumenfeng.com/js/pa-fLteL5i6UPhNafhIpnWqJ.js" strategy="afterInteractive" />
         <Script id="plausible-init" strategy="afterInteractive">
