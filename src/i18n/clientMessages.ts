@@ -6,9 +6,11 @@ export type MessageSpec = Record<string, true | readonly string[]>;
 
 const HEADER_NAV: MessageSpec = {
   siteHeader: true,
-  guides: ["navUs", "navParks", "navWhat"],
+  guides: ["navUs", "navParks", "navWhat", "navMilkyWay", "navNightSky"],
   rankings: ["navLabel"],
   aboutData: ["navLabel"],
+  goldenHour: ["navLabel"],
+  clearSkyMap: ["navLabel"],
 };
 
 // Only the pages that render "Other maps" touch these, and only for navLabel,

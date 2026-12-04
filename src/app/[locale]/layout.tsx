@@ -6,6 +6,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { JsonLd } from "@/components/JsonLd";
+import SiteFooter from "@/components/SiteFooter";
+import { socialMetadata } from "@/lib/pageMetadata";
 import { siteGraph } from "@/lib/structuredData";
 import "../globals.css";
 
@@ -44,12 +46,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const copy = locale === "zh" ? SITE_COPY.zh : SITE_COPY.en;
+  const social = socialMetadata(copy);
   // "as-needed" localePrefix: the default locale (en) lives at the bare
   // path, every other locale gets a /<locale> prefix.
   return {
     metadataBase: new URL(SITE_URL),
     title: copy.title,
     description: copy.description,
+    openGraph: social.openGraph,
+    twitter: social.twitter,
     // Canonical and og:url are set per page. Setting them here made every
     // inner page inherit the homepage address.
     // Preview deployments should not be indexed. Production builds leave
@@ -102,6 +107,10 @@ export default async function LocaleLayout({
         {/* Per-route ClientMessages picks the namespaces that page's client
             tree uses. A provider here would serialize the full catalog. */}
         {children}
+        {/* On full-screen map pages this stays in the HTML but is clipped
+            out of the layout (see globals.css) so the map still fills the
+            viewport. Content pages show it in normal flow. */}
+        <SiteFooter locale={locale} />
         {/* Privacy-friendly analytics by Plausible */}
         <Script src="https://plausible.lumenfeng.com/js/pa-fLteL5i6UPhNafhIpnWqJ.js" strategy="afterInteractive" />
         <Script id="plausible-init" strategy="afterInteractive">
