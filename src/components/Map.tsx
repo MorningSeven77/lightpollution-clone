@@ -6,7 +6,12 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import { MapView, readViewFromUrl, writeViewToUrl } from "@/lib/urlState";
 import { BasemapId, BASEMAP_STYLES } from "@/lib/basemapStyles";
 import { ColorStyleId } from "@/lib/colorStyles";
-import { staticTileBaseUrl, staticTileTemplate, VIIRS_STATIC_TILE_MAX_ZOOM } from "@/lib/staticTiles";
+import {
+  staticTileBaseUrl,
+  staticTileTemplate,
+  VIIRS_STATIC_TILE_MAX_ZOOM,
+  VIIRS_STATIC_TILE_SIZE,
+} from "@/lib/staticTiles";
 import { DarkSkyPlace, DARK_SKY_PLACES, DARK_SKY_CATEGORY_META } from "@/lib/darkSkyPlaces";
 import type { AuroraFeatureCollection } from "@/app/api/aurora/route";
 import { computeTerminatorPolygon } from "@/lib/terminator";
@@ -178,13 +183,15 @@ async function ensureViirsLayer(
       return;
     }
 
+    // Same switch as the URL above: static pyramids are 1024px through z6.
+    // Earth Engine tiles stay 256, and maxzoom stays unset so that path can
+    // still request a tile at the current map zoom.
+    const staticTiles = staticTileBaseUrl() != null;
     map.addSource(VIIRS_SOURCE_ID, {
       type: "raster",
       tiles: [urlFormat],
-      tileSize: 256,
-      // Static pyramids are only cut through z6. Omit maxzoom on the Earth
-      // Engine path so those tiles can still be requested at the map zoom.
-      ...(staticTileBaseUrl() ? { maxzoom: VIIRS_STATIC_TILE_MAX_ZOOM } : {}),
+      tileSize: staticTiles ? VIIRS_STATIC_TILE_SIZE : 256,
+      ...(staticTiles ? { maxzoom: VIIRS_STATIC_TILE_MAX_ZOOM } : {}),
     });
     // Insert below the basemap's label layers (addLayer defaults to placing
     // new layers on top of everything, which would bury place names under
