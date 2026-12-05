@@ -173,7 +173,7 @@
       },
       {
         "question": "Do you have light pollution maps for specific US states or cities?",
-        "answer": "Yes. The US light pollution map links to Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, and Washington. Search still flies the world map to a city such as New York or Las Vegas. There is no separate city page."
+        "answer": "Yes. The US light pollution map links to Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, Washington, Nebraska, Nevada, Tennessee, Kentucky, and Massachusetts. Search still flies the world map to a city such as New York or Las Vegas. There is no separate city page."
       }
     ],
     "feedbackTitle": "Feedback",
@@ -747,7 +747,7 @@
     "toolEntryBody": "Search a place and the world light pollution map opens there. This page does not draw its own brightness layer.",
     "placesTitle": "Designated places",
     "placesBody": "Each row is a DarkSky International place kept with this site: the name, category, year, and a link to that place page. A missing year was not in the record. A community or urban listing is a lighting policy, not a sky measurement.",
-    "noPlaces": "No designated place in this list falls inside the state. The map still shows night lights. Nearby states are linked below.",
+    "noPlaces": "No designated place in this list falls inside the state. The map still shows night lights. Related pages are linked below.",
     "yearLabel": "Designated in {year}",
     "yearMissing": "Year not in the record",
     "unitedStates": "United States",
@@ -778,7 +778,12 @@
       "minnesota": "Minnesota",
       "wisconsin": "Wisconsin",
       "ohio": "Ohio",
-      "washington": "Washington"
+      "washington": "Washington",
+      "nebraska": "Nebraska",
+      "nevada": "Nevada",
+      "tennessee": "Tennessee",
+      "kentucky": "Kentucky",
+      "massachusetts": "Massachusetts"
     }
   }
 }
