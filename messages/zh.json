@@ -121,6 +121,7 @@
     "contactEmailLabel": "邮箱"
   },
   "clearSkyMap": {
+    "navLabel": "晴夜气候地图",
     "pageTitle": "晴夜气候地图：历史晴夜，不是今晚预报",
     "pageSubtitle": "按月份统计历史晴夜比例。这是气候记录，不是今晚的天气预报。",
     "backToMap": "← 返回地图",
@@ -139,7 +140,35 @@
     "moreMenuLabel": "更多",
     "moreMenuAria": "打开更多页面菜单",
     "otherMapsMenuLabel": "其他地图",
-    "otherMapsMenuAria": "打开其他地图菜单"
+    "otherMapsMenuAria": "打开其他地图菜单",
+    "primaryNavAria": "页面",
+    "logoAlt": "光污染地图标志"
+  },
+  "siteFooter": {
+    "mapsHeading": "地图",
+    "mapsAria": "地图",
+    "guidesHeading": "说明与工具",
+    "guidesAria": "说明与工具",
+    "statesHeading": "美国",
+    "statesAria": "美国各州光污染地图",
+    "aboutHeading": "关于",
+    "contactHeading": "联系",
+    "emailLabel": "邮箱",
+    "tagline": "由卫星夜间灯光换算的近似波特尔等级和天空亮度。",
+    "homeLabel": "光污染地图",
+    "bortleLabel": "波特尔等级地图",
+    "darkSkyLabel": "暗夜地图",
+    "bestPlacesLabel": "最佳观星地点",
+    "starMapLabel": "星空图",
+    "goldenHourLabel": "黄金时刻",
+    "clearSkyLabel": "晴夜气候地图",
+    "milkyWayLabel": "哪里能看到银河",
+    "nightSkyLabel": "没有光污染的夜空",
+    "whatLabel": "什么是光污染",
+    "parksLabel": "暗空公园",
+    "rankingsLabel": "排行榜",
+    "usLabel": "美国光污染地图",
+    "aboutLabel": "关于本站与数据来源"
   },
   "infoPanel": {
     "openAria": "打开光污染地图常见问题",
@@ -208,6 +237,26 @@
       {
         "href": "/dark-sky-parks",
         "label": "暗空公园"
+      },
+      {
+        "href": "/where-to-see-the-milky-way",
+        "label": "哪里能看到银河"
+      },
+      {
+        "href": "/night-sky-without-light-pollution",
+        "label": "没有光污染的夜空"
+      },
+      {
+        "href": "/golden-hour",
+        "label": "黄金时刻"
+      },
+      {
+        "href": "/clear-sky-map",
+        "label": "晴夜气候地图"
+      },
+      {
+        "href": "/rankings",
+        "label": "排行榜"
       }
     ]
   },
@@ -764,6 +813,8 @@
     "navUs": "美国光污染地图",
     "navParks": "暗空公园",
     "navWhat": "什么是光污染",
+    "navMilkyWay": "哪里能看到银河",
+    "navNightSky": "没有光污染的夜空",
     "usStatsTitle": "关于全国平均值",
     "usStatsBody": "这一页不以一个全国数字开头。美国大部分土地是乡村，按面积加权的平均值描述的是空地，而不是一座城市或一处营地。排行榜对每个国家把 NOAA VIIRS 夜间灯光做了简化换算再取平均。关于本站与数据来源页说明了这个换算。它不是天空质量计的实测读数。",
     "stateNames": {

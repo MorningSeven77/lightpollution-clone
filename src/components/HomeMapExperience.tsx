@@ -130,7 +130,7 @@ export default function HomeMapExperience({
   };
 
   return (
-    <main className="flex h-screen w-screen flex-col overflow-hidden">
+    <main data-map-shell="" className="flex h-screen w-screen flex-col overflow-hidden">
       <SiteHeader title={heroTitle} subtitle={heroSubtitle} showOtherMapsMenu currentMapPage={currentMapPage} />
       <div className="relative flex-1">
       <Map

@@ -121,6 +121,7 @@
     "contactEmailLabel": "Email"
   },
   "clearSkyMap": {
+    "navLabel": "Clear-night climate",
     "pageTitle": "Clear Sky Map: Historical Clear Nights",
     "pageSubtitle": "A climate record of clear nights by month. Not a forecast for tonight.",
     "backToMap": "← Back to map",
@@ -139,7 +140,35 @@
     "moreMenuLabel": "More",
     "moreMenuAria": "Open more pages menu",
     "otherMapsMenuLabel": "Other Maps",
-    "otherMapsMenuAria": "Open other maps menu"
+    "otherMapsMenuAria": "Open other maps menu",
+    "primaryNavAria": "Pages",
+    "logoAlt": "Light Pollution Map logo"
+  },
+  "siteFooter": {
+    "mapsHeading": "Maps",
+    "mapsAria": "Maps",
+    "guidesHeading": "Guides",
+    "guidesAria": "Guides and tools",
+    "statesHeading": "United States",
+    "statesAria": "US state light pollution maps",
+    "aboutHeading": "About",
+    "contactHeading": "Contact",
+    "emailLabel": "Email",
+    "tagline": "Approximate Bortle class and sky brightness from satellite night lights.",
+    "homeLabel": "Light Pollution Map",
+    "bortleLabel": "Bortle Scale Map",
+    "darkSkyLabel": "Dark Sky Map",
+    "bestPlacesLabel": "Best Places to Stargaze",
+    "starMapLabel": "Star Map",
+    "goldenHourLabel": "Golden Hour",
+    "clearSkyLabel": "Clear-night climate",
+    "milkyWayLabel": "Where to see the Milky Way",
+    "nightSkyLabel": "Night sky without light pollution",
+    "whatLabel": "What is light pollution",
+    "parksLabel": "Dark sky parks",
+    "rankingsLabel": "Rankings",
+    "usLabel": "US light pollution map",
+    "aboutLabel": "About & Data"
   },
   "infoPanel": {
     "openAria": "Open Light Pollution Map FAQ",
@@ -208,6 +237,26 @@
       {
         "href": "/dark-sky-parks",
         "label": "Dark sky parks"
+      },
+      {
+        "href": "/where-to-see-the-milky-way",
+        "label": "Where to see the Milky Way"
+      },
+      {
+        "href": "/night-sky-without-light-pollution",
+        "label": "Night sky without light pollution"
+      },
+      {
+        "href": "/golden-hour",
+        "label": "Golden Hour"
+      },
+      {
+        "href": "/clear-sky-map",
+        "label": "Clear-night climate"
+      },
+      {
+        "href": "/rankings",
+        "label": "Rankings"
       }
     ]
   },
@@ -764,6 +813,8 @@
     "navUs": "US light pollution map",
     "navParks": "Dark sky parks",
     "navWhat": "What is light pollution",
+    "navMilkyWay": "Where to see the Milky Way",
+    "navNightSky": "Night sky without light pollution",
     "usStatsTitle": "About a national average",
     "usStatsBody": "This page does not lead with one national number. Most US land is rural, so an area-weighted average would describe empty land more than a city or a campground. The rankings page averages a simplified conversion of NOAA VIIRS night lights for each country. The About and Data page explains that conversion. It is not a sky-quality meter reading.",
     "stateNames": {
