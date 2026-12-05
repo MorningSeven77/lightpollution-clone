@@ -4,6 +4,12 @@ import "server-only";
 import { getUndiciClient } from "./earthEngineTransport";
 import ee from "@google/earthengine";
 import { createSign } from "crypto";
+import {
+  TOKEN_REFRESH_MARGIN_MS,
+  createTokenRefresher,
+  tokenFreshUntilMs,
+  type GoogleAccessToken,
+} from "./earthEngineAuth";
 
 const EE_AUTH_SCOPES = [
   "https://www.googleapis.com/auth/earthengine",
@@ -12,7 +18,6 @@ const EE_AUTH_SCOPES = [
 ];
 
 type ServiceAccountKey = { client_email: string; private_key: string };
-type GoogleAccessToken = { access_token: string; token_type: string; expires_in: number };
 
 // @google/earthengine normally authenticates via googleapis's
 // `google.auth.JWT`, which sends its token request through gaxios. gaxios
@@ -64,61 +69,133 @@ const LATEST_YEAR_START = "2025-01-01";
 const LATEST_YEAR_END = "2026-01-01";
 
 let initPromise: Promise<typeof ee> | null = null;
+let serviceAccountKey: ServiceAccountKey | null = null;
+let refreshPromise: Promise<void> | null = null;
+// 0 means "no token yet". Compared with Date.now() before every EE call.
+let tokenFreshUntil = 0;
 
-// ee.initialize() is a one-time, process-wide setup (the library keeps its
-// state in module-level globals), so every request reuses this same promise
-// instead of re-authenticating.
-export function getEarthEngine(): Promise<typeof ee> {
-  if (!initPromise) {
-    initPromise = new Promise((resolve, reject) => {
-      // Stored base64-encoded (see .env.local) so the JSON's quotes/newlines
-      // never have to survive .env-file parsing or a hosting provider's env
-      // var UI intact.
-      const encodedKey = process.env.EARTH_ENGINE_SERVICE_ACCOUNT_KEY_B64;
-      if (!encodedKey) {
-        reject(new Error("EARTH_ENGINE_SERVICE_ACCOUNT_KEY_B64 is not set"));
-        return;
-      }
+function readServiceAccountKey(): ServiceAccountKey {
+  // Stored base64-encoded (see .env.local) so the JSON's quotes/newlines
+  // never have to survive .env-file parsing or a hosting provider's env
+  // var UI intact.
+  const encodedKey = process.env.EARTH_ENGINE_SERVICE_ACCOUNT_KEY_B64;
+  if (!encodedKey) {
+    throw new Error("EARTH_ENGINE_SERVICE_ACCOUNT_KEY_B64 is not set");
+  }
+  try {
+    return JSON.parse(Buffer.from(encodedKey, "base64").toString("utf8")) as ServiceAccountKey;
+  } catch {
+    throw new Error("EARTH_ENGINE_SERVICE_ACCOUNT_KEY_B64 did not decode to valid JSON");
+  }
+}
 
-      let key: ServiceAccountKey;
-      try {
-        key = JSON.parse(Buffer.from(encodedKey, "base64").toString("utf8"));
-      } catch {
-        reject(new Error("EARTH_ENGINE_SERVICE_ACCOUNT_KEY_B64 did not decode to valid JSON"));
-        return;
-      }
-
-      getGoogleAccessToken(key).then(
-        (token) => {
-          ee.data.setAuthToken(
-            key.client_email,
-            token.token_type,
-            token.access_token,
-            token.expires_in,
-            [],
-            () => {
-              ee.initialize(
-                null,
-                null,
-                () => resolve(ee),
-                (err: unknown) => reject(err instanceof Error ? err : new Error(String(err))),
-              );
-            },
-            false,
-          );
+function applyAuthToken(key: ServiceAccountKey, token: GoogleAccessToken): Promise<void> {
+  return new Promise((resolve, reject) => {
+    try {
+      // updateAuthLibrary=false: there is no browser GIS client in this
+      // process. The Node refresher installed below is what rotates tokens.
+      ee.data.setAuthToken(
+        key.client_email,
+        token.token_type,
+        token.access_token,
+        token.expires_in,
+        [],
+        () => {
+          tokenFreshUntil = tokenFreshUntilMs(Date.now(), token.expires_in);
+          resolve();
         },
-        (err: unknown) => reject(err instanceof Error ? err : new Error(String(err))),
+        false,
       );
-    });
+    } catch (error) {
+      reject(error instanceof Error ? error : new Error(String(error)));
+    }
+  });
+}
 
+// ee.initialize() is one-time, process-wide state, but the access token is
+// not. The SDK drops it at 90% of expires_in (~54 min for a 1h Google token)
+// and the timer it schedules only works when setAuthTokenRefresher is
+// installed. Without that, getAuthToken() clears the header and later
+// getInfo calls go out unauthenticated, while this cached init promise
+// still looks successful — a warm Vercel isolate then 502s until it is
+// recycled. authenticateViaPrivateKey would install a refresher, but it
+// uses googleapis JWT (gaxios), which cannot honor our proxy. Same token
+// exchange as getGoogleAccessToken, hooked into the SDK's own callback.
+async function initializeEarthEngine(): Promise<typeof ee> {
+  const key = readServiceAccountKey();
+  serviceAccountKey = key;
+  ee.data.setAuthTokenRefresher(
+    createTokenRefresher(
+      () => getGoogleAccessToken(key),
+      (token) => {
+        tokenFreshUntil = tokenFreshUntilMs(Date.now(), token.expires_in);
+      },
+    ),
+  );
+  const token = await getGoogleAccessToken(key);
+  await applyAuthToken(key, token);
+  await new Promise<void>((resolve, reject) => {
+    ee.initialize(
+      null,
+      null,
+      () => resolve(),
+      (err: unknown) => reject(err instanceof Error ? err : new Error(String(err))),
+    );
+  });
+  return ee;
+}
+
+function ensureInitialized(): Promise<typeof ee> {
+  if (!initPromise) {
+    initPromise = initializeEarthEngine();
     // On failure, forget the cached promise so the next request can retry
     // instead of being stuck with a permanently-rejected singleton.
     initPromise.catch(() => {
       initPromise = null;
     });
   }
-
   return initPromise;
+}
+
+async function refreshAccessToken(): Promise<void> {
+  const key = serviceAccountKey;
+  if (!key) throw new Error("Earth Engine is not initialized");
+  if (!refreshPromise) {
+    refreshPromise = (async () => {
+      const token = await getGoogleAccessToken(key);
+      await applyAuthToken(key, token);
+    })().finally(() => {
+      refreshPromise = null;
+    });
+  }
+  await refreshPromise;
+}
+
+async function ensureTokenFresh(): Promise<void> {
+  if (Date.now() < tokenFreshUntil) return;
+  // The SDK still accepts the current token for TOKEN_REFRESH_MARGIN_MS
+  // after tokenFreshUntil. If Google's token endpoint blips in that
+  // window, keep serving with the token we already have.
+  const acceptedUntil = tokenFreshUntil + TOKEN_REFRESH_MARGIN_MS;
+  try {
+    await refreshAccessToken();
+  } catch (error) {
+    if (tokenFreshUntil > 0 && Date.now() < acceptedUntil) return;
+    throw error;
+  }
+}
+
+export async function getEarthEngine(): Promise<typeof ee> {
+  const earthEngine = await ensureInitialized();
+  await ensureTokenFresh();
+  return earthEngine;
+}
+
+// Used when a compute call was rejected as unauthenticated even though our
+// clock still said the token was fresh (revoked token, clock skew).
+export async function refreshEarthEngineAccessToken(): Promise<void> {
+  await ensureInitialized();
+  await refreshAccessToken();
 }
 
 export function getViirsImage() {
