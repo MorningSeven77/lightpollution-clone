@@ -95,6 +95,11 @@ const expected = [
   "wisconsin",
   "ohio",
   "washington",
+  "nebraska",
+  "nevada",
+  "tennessee",
+  "kentucky",
+  "massachusetts",
   "parks",
   "milky-way",
   "night-sky",
@@ -122,6 +127,132 @@ for (const slug of expected) {
   if (slug === "washington" && STATE_PLACE_IDS.washington.length !== 0) {
     fail("washington place list is not empty");
   }
+  if (slug === "massachusetts" && STATE_PLACE_IDS.massachusetts.length !== 0) {
+    fail("massachusetts place list is not empty");
+  }
+}
+
+const batch5Meta = {
+  nebraska: {
+    metaTitle: "Nebraska Dark Sky Map & Nebraska Light Pollution Map",
+    metaDescription:
+      "Open a Nebraska dark sky map for approximate Bortle class. Merritt Reservoir sits in the Sandhills west of the brighter Platte River cities.",
+    h1: "Nebraska dark sky map",
+    ids: [19580],
+  },
+  nevada: {
+    metaTitle: "Nevada Dark Sky Map & Nevada Light Pollution Map",
+    metaDescription:
+      "Open a Nevada dark sky map for approximate Bortle class. Las Vegas and Reno are the bright metros; Great Basin and Massacre Rim are the pins here.",
+    h1: "Nevada dark sky map",
+    ids: [5360, 11681],
+  },
+  tennessee: {
+    metaTitle: "Tennessee Dark Sky Map & Tennessee Light Pollution Map",
+    metaDescription:
+      "Open a Tennessee dark sky map for approximate Bortle class. Nashville and Memphis are brighter; Pickett and Obed sit on the Cumberland Plateau.",
+    h1: "Tennessee dark sky map",
+    ids: [1182, 8498],
+  },
+  kentucky: {
+    metaTitle: "Kentucky Dark Sky Map & Kentucky Light Pollution Map",
+    metaDescription:
+      "Open a Kentucky dark sky map for approximate Bortle class. Louisville and Lexington are brighter; Mammoth Cave National Park is the pin stored here.",
+    h1: "Kentucky dark sky map",
+    ids: [17811],
+  },
+  massachusetts: {
+    metaTitle: "Massachusetts Light Pollution Map & Dark Sky Map",
+    metaDescription:
+      "Open a Massachusetts light pollution map for approximate Bortle class. Boston and the coast are brighter; the west runs darker. No designated pins here.",
+    h1: "Massachusetts light pollution map",
+    ids: [],
+  },
+};
+
+for (const [slug, spec] of Object.entries(batch5Meta)) {
+  const copy = en[slug];
+  if (!copy) {
+    fail(`missing en guide ${slug}`);
+    continue;
+  }
+  for (const key of ["metaTitle", "metaDescription", "h1"]) {
+    if (copy[key] !== spec[key]) fail(`${slug} ${key} drifted: ${copy[key]}`);
+  }
+  if (copy.sections.length > 4) fail(`${slug} has ${copy.sections.length} sections`);
+  if (copy.faq.length > 8) fail(`${slug} has ${copy.faq.length} faqs`);
+  const count = words(copy, "en");
+  if (count < 600) fail(`${slug} en words ${count} under 600`);
+  if (JSON.stringify([...STATE_PLACE_IDS[slug]]) !== JSON.stringify(spec.ids)) {
+    fail(`${slug} place ids ${[...STATE_PLACE_IDS[slug]]}`);
+  }
+}
+
+for (const id of [1182, 8498]) {
+  if ([...STATE_PLACE_IDS.kentucky].includes(id)) fail(`kentucky includes tennessee id ${id}`);
+}
+
+const usHrefs = new Set(en.us.related.map((item) => item.href));
+for (const slug of Object.keys(STATE_PLACE_IDS)) {
+  const href = `/light-pollution-map/${slug}`;
+  if (!usHrefs.has(href)) fail(`US related links missing ${href}`);
+}
+
+const homeEn = messages.en.infoPanel.qa.find((item) => item.question.includes("specific US states"));
+const homeZh = messages.zh.infoPanel.qa.find((item) => item.question.includes("具体城市"));
+const enStateNames = [
+  "Texas",
+  "California",
+  "Colorado",
+  "Florida",
+  "Utah",
+  "Oregon",
+  "Michigan",
+  "Arizona",
+  "Minnesota",
+  "Wisconsin",
+  "Ohio",
+  "Washington",
+  "Nebraska",
+  "Nevada",
+  "Tennessee",
+  "Kentucky",
+  "Massachusetts",
+];
+const zhStateNames = [
+  "得克萨斯",
+  "加利福尼亚",
+  "科罗拉多",
+  "佛罗里达",
+  "犹他",
+  "俄勒冈",
+  "密歇根",
+  "亚利桑那",
+  "明尼苏达",
+  "威斯康星",
+  "俄亥俄",
+  "华盛顿",
+  "内布拉斯加",
+  "内华达",
+  "田纳西",
+  "肯塔基",
+  "马萨诸塞",
+];
+if (!homeEn) fail("homepage en state FAQ missing");
+if (!homeZh) fail("homepage zh state FAQ missing");
+for (const name of enStateNames) {
+  if (!homeEn?.answer.includes(name)) fail(`homepage en FAQ missing ${name}`);
+}
+for (const name of zhStateNames) {
+  if (!homeZh?.answer.includes(name)) fail(`homepage zh FAQ missing ${name}`);
+}
+const bannedNeighborPages = ["/light-pollution-map/virginia", "/light-pollution-map/idaho", "/light-pollution-map/pennsylvania", "/light-pollution-map/west-virginia"];
+const guideCorpus = [
+  readFileSync(path.join(root, "src/content/guides/en.ts"), "utf8"),
+  readFileSync(path.join(root, "src/content/guides/zh.ts"), "utf8"),
+].join("\n");
+for (const href of bannedNeighborPages) {
+  if (guideCorpus.includes(href)) fail(`unmerged neighbor linked: ${href}`);
 }
 
 for (const id of [...US_PLACE_IDS, ...Object.values(STATE_PLACE_IDS).flat()]) {
