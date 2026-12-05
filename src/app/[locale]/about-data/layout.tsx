@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/JsonLd";
 import ClientMessages from "@/i18n/ClientMessages";
 import { pageMetadata } from "@/lib/pageMetadata";
-import { breadcrumb, localizedUrl, webPage } from "@/lib/structuredData";
+import { breadcrumb, faqPage, localizedUrl, webPage, type QAItem } from "@/lib/structuredData";
 
 const PAGE_COPY = {
   en: {
@@ -41,6 +41,7 @@ export default async function AboutDataLayout({
   const t = await getTranslations({ locale, namespace: "aboutData" });
   const tHeader = await getTranslations({ locale, namespace: "siteHeader" });
   const url = localizedUrl(locale, PATH);
+  const qa = t.raw("faq") as QAItem[];
 
   return (
     <>
@@ -56,6 +57,7 @@ export default async function AboutDataLayout({
       <JsonLd
         data={breadcrumb({ locale, url, homeName: tHeader("title"), pageName: t("navLabel") })}
       />
+      <JsonLd data={faqPage({ locale, url, qa })} />
       <ClientMessages spec="aboutData">{children}</ClientMessages>
     </>
   );

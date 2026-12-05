@@ -118,7 +118,18 @@
     "sourceAstronomyEngine": "Astronomy Engine (MIT) — the library computing Sun/Moon/planet positions and sidereal time on the star map page.",
     "contactTitle": "Feedback and contact",
     "contactBody": "Questions, corrections, or feedback are welcome by email.",
-    "contactEmailLabel": "Email"
+    "contactEmailLabel": "Email",
+    "faqTitle": "Questions",
+    "faq": [
+      {
+        "question": "Is the SQM on this map a sky quality meter reading?",
+        "answer": "No. A physical sky quality meter is an instrument pointed at the sky overhead. It reports brightness in magnitudes per square arcsecond for that moment, including clouds, the Moon, and temporary lights. The SQM-like number on this map is a simplified conversion of an annual satellite night-light composite, using the logarithmic shortcut described above. It compares places. It is not a meter reading, and this page does not sell or recommend an instrument."
+      },
+      {
+        "question": "Why can a meter and this map disagree?",
+        "answer": "They are different observations. The meter sees the sky above one person at one time. This map starts from upward radiance in a year-long composite and does not run a full atmospheric model. A darker or brighter night than the map does not mean the other number was wrong."
+      }
+    ]
   },
   "clearSkyMap": {
     "pageTitle": "Clear Sky Map: Historical Clear Nights",
@@ -173,7 +184,7 @@
       },
       {
         "question": "Do you have light pollution maps for specific US states or cities?",
-        "answer": "Yes. The US light pollution map links to Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, and Washington. Search still flies the world map to a city such as New York or Las Vegas. There is no separate city page."
+        "answer": "Yes. The US light pollution map links to Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, Washington, Pennsylvania, Illinois, Indiana, Georgia, and North Carolina. Search still flies the world map to a city such as New York or Las Vegas. There is no separate city page."
       }
     ],
     "feedbackTitle": "Feedback",
@@ -778,7 +789,12 @@
       "minnesota": "Minnesota",
       "wisconsin": "Wisconsin",
       "ohio": "Ohio",
-      "washington": "Washington"
+      "washington": "Washington",
+      "pennsylvania": "Pennsylvania",
+      "illinois": "Illinois",
+      "indiana": "Indiana",
+      "georgia": "Georgia",
+      "north-carolina": "North Carolina"
     }
   }
 }

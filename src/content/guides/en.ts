@@ -51,7 +51,7 @@ export const enGuides: Record<string, GuideCopy> = {
       {
         question: "Which states have their own pages?",
         answer:
-          "Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, and Washington. Other states are still on this map; they do not have a separate page in this set.",
+          "Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, Washington, Pennsylvania, Illinois, Indiana, Georgia, and North Carolina. Other states are still on this map; they do not have a separate page in this set.",
       },
     ],
     related: withLinks(en, [
@@ -67,6 +67,11 @@ export const enGuides: Record<string, GuideCopy> = {
       { href: "/light-pollution-map/wisconsin", label: "Wisconsin light pollution map" },
       { href: "/light-pollution-map/ohio", label: "Ohio light pollution map" },
       { href: "/light-pollution-map/washington", label: "Washington light pollution map" },
+      { href: "/light-pollution-map/pennsylvania", label: "Pennsylvania light pollution map" },
+      { href: "/light-pollution-map/illinois", label: "Illinois light pollution map" },
+      { href: "/light-pollution-map/indiana", label: "Indiana light pollution map" },
+      { href: "/light-pollution-map/georgia", label: "Georgia light pollution map" },
+      { href: "/light-pollution-map/north-carolina", label: "North Carolina light pollution map" },
     ]),
   },
   texas: {
@@ -277,7 +282,9 @@ export const enGuides: Record<string, GuideCopy> = {
           "City light covers a large share of a small peninsula. Zoom in before you judge a point.",
       },
     ],
-    related: withLinks(en),
+    related: withLinks(en, [
+      { href: "/light-pollution-map/georgia", label: "Georgia light pollution map" },
+    ]),
   },
   utah: {
     metaTitle: "Utah Dark Sky Map & Light Pollution Map",
@@ -439,6 +446,7 @@ export const enGuides: Record<string, GuideCopy> = {
     related: withLinks(en, [
       { href: "/light-pollution-map/wisconsin", label: "Wisconsin light pollution map" },
       { href: "/light-pollution-map/ohio", label: "Ohio light pollution map" },
+      { href: "/light-pollution-map/indiana", label: "Indiana light pollution map" },
     ]),
   },
   arizona: {
@@ -593,6 +601,7 @@ export const enGuides: Record<string, GuideCopy> = {
     related: withLinks(en, [
       { href: "/light-pollution-map/michigan", label: "Michigan light pollution map" },
       { href: "/light-pollution-map/minnesota", label: "Minnesota light pollution map" },
+      { href: "/light-pollution-map/illinois", label: "Illinois light pollution map" },
     ]),
   },
   ohio: {
@@ -641,6 +650,8 @@ export const enGuides: Record<string, GuideCopy> = {
     ],
     related: withLinks(en, [
       { href: "/light-pollution-map/michigan", label: "Michigan light pollution map" },
+      { href: "/light-pollution-map/pennsylvania", label: "Pennsylvania light pollution map" },
+      { href: "/light-pollution-map/indiana", label: "Indiana light pollution map" },
     ]),
   },
   washington: {
@@ -692,6 +703,360 @@ export const enGuides: Record<string, GuideCopy> = {
     ],
     related: withLinks(en, [
       { href: "/light-pollution-map/oregon", label: "Oregon light pollution map" },
+    ]),
+  },
+  pennsylvania: {
+    metaTitle: "Pennsylvania Light Pollution Map & Dark Sky Map",
+    metaDescription:
+      "Open a Pennsylvania light pollution map for approximate Bortle class, then browse designated dark-sky places stored for this state.",
+    h1: "Pennsylvania light pollution map",
+    eyebrow: "PENNSYLVANIA",
+    lede: [
+      "This Pennsylvania light pollution map is the annual satellite night-light layer opened on Pennsylvania. A light pollution map Pennsylvania search, a Pennsylvania dark sky map, a dark sky map Pennsylvania search, and a dark sky Pennsylvania map are the same page. Color tracks modeled upward light. It is not a legal dark-sky boundary, and it is not a sky measured with a meter.",
+      "Philadelphia and Pittsburgh are the bright ends of the state. Cherry Springs State Park is the one designated place stored for Pennsylvania, in the north-central interior rather than in either metro. Click the point you will use for an approximate Bortle class and an SQM-like estimate. Neither number is a forecast for tonight.",
+    ],
+    sections: [
+      {
+        id: "pattern",
+        heading: "Bright metros and the quieter interior",
+        paragraphs: [
+          "On a statewide view the bright areas follow the cities. The southeast is Philadelphia and its suburbs. The southwest is Pittsburgh. Harrisburg, the Lehigh Valley around Allentown and Bethlehem, and the Scranton and Wilkes-Barre area keep their own pools of light along the highways between those ends. Pennsylvania is a populated state. The layer is mottled, not a clean split between one wild half and one urban half.",
+          "The north-central interior is the less bright part of that same view. Less bright is not a Bortle class assigned to a county, and it is not a promise that a ridge pullout matches a park pin. Small towns, highway services, and main streets still show up. A reading in Philadelphia or downtown Pittsburgh describes that basin. It does not travel to Cherry Springs, and it does not describe the ridges in between.",
+          "This page does not publish a Pennsylvania average SQM and does not rank towns from darkest to brightest. Most of the land is not a downtown, so one state number would describe empty land more than a neighborhood or a campground. The country table on the rankings page is a different calculation, explained on the US page and on About and Data. Use the map for the point you mean.",
+        ],
+      },
+      {
+        id: "places",
+        heading: "The designated place stored for this state",
+        paragraphs: [
+          "Cherry Springs State Park is stored as a Dark Sky Park with designation year 2008. It is the only Pennsylvania row whose coordinate falls inside the state in this copy. The pin is in north-central Pennsylvania, in Potter County, far from Philadelphia and Pittsburgh. The stored area is about 4.3 square kilometers. That is the park record, not the whole northern tier. The link on the row opens the DarkSky International place page.",
+          "A dark sky park label is a designation. It does not record a measured Bortle class, and it does not mean the sky is Bortle 1. People look up Cherry Springs because of that park record. The record is in this snapshot. The sky you get still depends on where you stand, on clouds, and on the Moon. Clouds and the Moon are not this layer.",
+          "No other Pennsylvania observatory, state park, or town is added to fill the list. If a designation was saved after this copy, it is missing here. Use the linked organization for anything newer. Absence is not proof that a forest has no dark sky. It means this page will not call that forest designated.",
+        ],
+      },
+      {
+        id: "reading",
+        heading: "How to read a pin",
+        paragraphs: [
+          "The map on this page opens centered on Pennsylvania. Click the park pin, or click the overlook you will actually use. The panel shows an approximate Bortle class and an SQM-like value made from annual satellite night lights by the simplified logarithmic shortcut documented on the About and Data page. It is not a handheld sky quality meter pointed at the zenith, and it is not a full atmospheric model.",
+          "Park rules, seasonal road closures, and fees live on the land manager site and on the linked place page. This page does not invent them. A designation in Ohio or New York does not describe a Pennsylvania point. Ohio has its own light pollution map if you are comparing the western border. Neighbors without a state page are still on the US map.",
+          "The clear-night climate page is a historical monthly cloud record for a point you choose. It is not a weekend forecast and not a promise that the Milky Way will be up. Short-range cloud and Moon notes on the full map, after you click, are still not a guarantee.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is the Pennsylvania dark sky map a different page?",
+        answer:
+          "No. Pennsylvania dark sky map, dark sky map Pennsylvania, and the Pennsylvania light pollution map are this page. The color is satellite light. The dot is the designated place.",
+      },
+      {
+        question: "Is Cherry Springs listed as Bortle 1?",
+        answer:
+          "No. The snapshot stores a Dark Sky Park with year 2008. It does not store a measured class. Click the pin for an approximate class, and treat that number as a model.",
+      },
+      {
+        question: "Does a Philadelphia reading describe the north-central interior?",
+        answer:
+          "No. City basins and Cherry Springs are different clicks. Distance inside one state still matters.",
+      },
+      {
+        question: "Is there a Pennsylvania average or a darkest-town ranking?",
+        answer:
+          "No. This page does not compute either one. The map is the lookup.",
+      },
+      {
+        question: "Can this page say if tonight is clear at Cherry Springs?",
+        answer:
+          "No. Use a forecast before you travel. The clear-sky page is only the historical fraction of clear nights by month.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/ohio", label: "Ohio light pollution map" },
+    ]),
+  },
+  illinois: {
+    metaTitle: "Illinois Light Pollution Map & Illinois Dark Sky Map",
+    metaDescription:
+      "Open an Illinois light pollution map for approximate Bortle class, then browse designated dark-sky places stored for this state.",
+    h1: "Illinois light pollution map",
+    eyebrow: "ILLINOIS",
+    lede: [
+      "This Illinois light pollution map is the annual satellite night-light layer opened on Illinois. An Illinois dark sky map, a dark sky map Illinois search, a dark sky Illinois map search, and a dark sky park Illinois map search land here too. There is no second URL for the park row. Color is modeled upward light from the annual composite, not a meter reading and not a certification boundary.",
+      "Chicago and its collar counties are the bright mass in the northeast. Four designated places are stored for this state. Three of them sit in that Chicago region. One park row sits farther south. Click the point you mean. An approximate Bortle class at Homer Glen does not describe the rest of Illinois, and a community label does not mean the sky is dark.",
+    ],
+    sections: [
+      {
+        id: "pattern",
+        heading: "Chicago, the other cities, and the rest of the state",
+        paragraphs: [
+          "A statewide view is dominated by the Chicago region: the city, the north suburbs, the western suburbs, and the south and southwest suburbs form one bright area. A second bright patch sits on the Illinois side of the St. Louis area. Rockford, Peoria, Bloomington, Springfield, Champaign-Urbana, and the cities of southern Illinois are smaller pools of light, not empty counties.",
+          "Rural Illinois between those cities is often less bright than Chicago on the same layer. Less bright is a reason to click, not a class this page assigns to a county and not a ranking of towns. Southern Illinois is not automatically a dark-sky park because it is far from Chicago. Northern Illinois is not automatically bright at every pixel just because Chicago is in the state. The pixel you click is the reading.",
+          "This page does not publish an Illinois average SQM. An average would be pulled around by the size of the Chicago region and by the amount of rural land, and it would still not tell you the sky at a preserve gate. The rankings page explains country-scale averages. They are not a substitute for a click in Illinois.",
+        ],
+      },
+      {
+        id: "places",
+        heading: "Designated places stored for this state",
+        paragraphs: [
+          "Four rows fall inside Illinois. Homer Glen is a Dark Sky Community, year 2011, in the southwest suburbs. Hawthorn Woods is a Dark Sky Community, year 2020, in the north suburbs. Palos Preserves is an Urban Night Sky Place, year 2021, on the southwest side of the Chicago area. Middle Fork River Forest Preserve is a Dark Sky Park, year 2018, in east-central Illinois, well south of the collar counties and near the Indiana line.",
+          "The two communities and the urban place are lighting-policy records inside or beside a major metro. An urban night sky place can be a serious lighting project and still sit under city skyglow. Do not read Palos, Homer Glen, or Hawthorn Woods as remote dark sites. Middle Fork is the park row, and it is a different part of the state. Its park category is still a designation, not a measured Bortle class and not Bortle 1.",
+          "That is the whole Illinois set in this snapshot. We do not add other forest preserves, college observatories, or towns that are absent from the copy. A dark sky park Illinois map is this page, filtered by the one park row plus the three other records, not a separate product.",
+        ],
+      },
+      {
+        id: "reading",
+        heading: "How to read a pin",
+        paragraphs: [
+          "Open the embedded map, then click the pin or the trailhead you will use. The class and the SQM-like value come from annual satellite night lights through the simplified shortcut on the About and Data page. They compare places. They do not replace a sky quality meter held overhead, and they do not include tonight's clouds or the Moon.",
+          "Homer Glen and Middle Fork share a state and almost nothing else about the sky. Read each pin on its own. The stored areas are local: these are town and preserve records, not a designation draped over northern Illinois. Access rules and hours are on the land manager site and the linked place page.",
+          "Wisconsin and Indiana have their own pages if you are crossing a border. A place listed there is not an Illinois place. The clear-night climate page is monthly history. It will not tell you whether Saturday is clear.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Are the Chicago-area listings dark sites?",
+        answer:
+          "No. Homer Glen and Hawthorn Woods are community records. Palos Preserves is an urban night sky place. All three sit in the Chicago region. Read them as designations, then click the map.",
+      },
+      {
+        question: "Where is the dark sky park in Illinois?",
+        answer:
+          "Middle Fork River Forest Preserve is the park row, year 2018, in east-central Illinois. It is listed on this page. There is no separate park map.",
+      },
+      {
+        question: "How many Illinois places are in this snapshot?",
+        answer:
+          "Four: Homer Glen, Hawthorn Woods, Palos Preserves, and Middle Fork River Forest Preserve.",
+      },
+      {
+        question: "Does this page rank Illinois cities by darkness?",
+        answer:
+          "No. There is no city score and no state average SQM. Click the point you mean.",
+      },
+      {
+        question: "Will the map tell me if the sky is clear tonight?",
+        answer:
+          "No. The layer is an annual night-light composite. Weather is a different question, and this page does not forecast it.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/wisconsin", label: "Wisconsin light pollution map" },
+      { href: "/light-pollution-map/indiana", label: "Indiana light pollution map" },
+    ]),
+  },
+  indiana: {
+    metaTitle: "Indiana Light Pollution Map & Indiana Dark Sky Map",
+    metaDescription:
+      "Open an Indiana light pollution map for approximate Bortle class, then browse designated dark-sky places stored for this state.",
+    h1: "Indiana light pollution map",
+    eyebrow: "INDIANA",
+    lede: [
+      "This Indiana light pollution map is the annual satellite night-light layer opened on Indiana. An Indiana dark sky map and a dark sky map Indiana search are the same page. The color is modeled night light. A dark sky Indiana search that expects a ranked list of towns will not find one here.",
+      "Indianapolis is the bright center. The northwest shore is bright for a different reason: it sits against the Chicago region. Beverly Shores is the only designated place stored for this state, and it is on that shore. Click it for an approximate Bortle class. The community label is not a measurement, and it is not Bortle 1.",
+    ],
+    sections: [
+      {
+        id: "pattern",
+        heading: "Indianapolis, the northwest shore, and the rest",
+        paragraphs: [
+          "Indianapolis and its suburbs dominate the middle of a statewide view. The northwest, around Gary and Hammond and along Lake Michigan, is a second bright area because it is part of the larger Chicago shore, not because it is a separate small town. Fort Wayne, South Bend, Lafayette, Bloomington, and Evansville are smaller bright spots. Highways and county seats keep light spread between them.",
+          "Southern and some rural parts of Indiana often look less bright than Indianapolis on the same layer. That is a pattern, not a scoreboard. This page does not name a darkest town and does not publish an Indiana average SQM. A less bright county still has a courthouse square and a highway. Click the place you will stand.",
+          "An Indianapolis click describes Indianapolis. It does not describe the lake shore, and it does not describe a forest two hours south. Indiana is small enough that city light reaches a long way on a satellite product, and large enough that the corners are not the same pixel.",
+        ],
+      },
+      {
+        id: "places",
+        heading: "The designated place stored for this state",
+        paragraphs: [
+          "Beverly Shores is stored as a Dark Sky Community, year 2014. The coordinate falls on the Lake Michigan shore in northwest Indiana. The stored area is about 15 square kilometers. It is a town record for a lighting policy. It is the only Indiana row in this snapshot.",
+          "People sometimes expect the Indiana Dunes to appear as a dark sky park beside Beverly Shores. That park is not in this copy, so this page does not list it and does not borrow a designation for it. Beverly Shores remains a community next to a bright industrial shore. A community can care about lighting and still look bright from a satellite. Both facts can be true.",
+          "We do not add other Indiana observatories or state parks to make the list look longer. If a designation is newer than this snapshot, it is missing until the copy is updated. The linked organization is the place to check. The map still shows night lights either way.",
+        ],
+      },
+      {
+        id: "reading",
+        heading: "How to read a pin",
+        paragraphs: [
+          "Click Beverly Shores if that is the place you mean, and read the approximate Bortle class and SQM-like value as a model of annual satellite night lights. The shortcut is the one on the About and Data page. It is not a sky quality meter reading taken on the beach, and it does not turn the community designation into a darkness grade.",
+          "The northwest shore is a poor place to assume darkness from a label. Chicago's light and the industrial cities are in the same view. If you want a different part of Indiana, click that part. Do not carry the Beverly Shores row across the state.",
+          "Illinois, Ohio, and Michigan each have a state page if your trip crosses a border. Their pins are not Indiana pins. Access, local ordinances, and beach rules are on the town and land manager sites. This page does not restate them, and it does not forecast clouds.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Why is the Indiana list only Beverly Shores?",
+        answer:
+          "Because that is the only coordinate in this snapshot that falls inside Indiana. A short list is the honest list.",
+      },
+      {
+        question: "Is Beverly Shores a measured dark sky?",
+        answer:
+          "No. It is a Dark Sky Community, year 2014, which records a lighting policy. Click the pin for an approximate class. The class is a model.",
+      },
+      {
+        question: "Is Indiana Dunes listed as a dark sky park?",
+        answer:
+          "Not in this copy. We do not add it to sit beside Beverly Shores. Use the map if you want the light pattern there anyway.",
+      },
+      {
+        question: "Does Indianapolis count as the Indiana dark sky map?",
+        answer:
+          "The map includes Indianapolis, and Indianapolis is bright. The dark sky wording is the same page, not a second map that hides the cities.",
+      },
+      {
+        question: "Is there a state average or a tonight forecast?",
+        answer:
+          "Neither. There is no Indiana average SQM here, and the annual layer is not a weather forecast.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/illinois", label: "Illinois light pollution map" },
+      { href: "/light-pollution-map/ohio", label: "Ohio light pollution map" },
+      { href: "/light-pollution-map/michigan", label: "Michigan light pollution map" },
+    ]),
+  },
+  georgia: {
+    metaTitle: "Georgia Light Pollution Map & Georgia Dark Sky Map",
+    metaDescription:
+      "Open a Georgia light pollution map for approximate Bortle class, then browse designated dark-sky places stored for this state.",
+    h1: "Georgia light pollution map",
+    eyebrow: "GEORGIA",
+    lede: [
+      "This Georgia light pollution map is the annual satellite night-light layer opened on Georgia. A Georgia dark sky map and a dark sky map Georgia search are this same page. Atlanta is the bright core. Stephen C. Foster State Park is the one designated place stored for the state, and it is in the far southeast, not in the metro.",
+      "Click the point you will use. An approximate Bortle class and an SQM-like estimate come from annual satellite night lights. They are not a meter reading, not a town ranking, and not a forecast for tonight. A park designation is not Bortle 1.",
+    ],
+    sections: [
+      {
+        id: "pattern",
+        heading: "Atlanta and the rest of Georgia",
+        paragraphs: [
+          "The Atlanta region is the dominant bright area: the city and the suburbs spread across the north-central part of the state. Savannah on the coast, Augusta, Macon, Columbus, and Athens are smaller bright areas. Interstates keep light strung between them. A statewide view that looks dark in the south is still a screening picture. It is not a class for a county.",
+          "Southeastern Georgia, including the Okefenokee country, is far from Atlanta on this layer. Far is not the same as empty, and it is not the same as designated. Towns, highways, and the coast have their own lights. A click in midtown Atlanta describes midtown Atlanta. It does not describe a swamp boardwalk, and a click on the boardwalk does not describe Savannah.",
+          "This page does not publish a Georgia average SQM and does not rank cities or counties. The country rankings elsewhere on the site are area-weighted national figures. They are the wrong tool for a campsite. Use the map.",
+        ],
+      },
+      {
+        id: "places",
+        heading: "The designated place stored for this state",
+        paragraphs: [
+          "Stephen C. Foster State Park is stored as a Dark Sky Park, year 2016. The coordinate falls in southeastern Georgia, in the Okefenokee, near the Florida line. The Florida page says the same thing: this park is not a Florida row. The stored area is about 0.32 square kilometers. That is a small park record. It is not a designation stretched across the whole swamp or the wildlife refuge around it.",
+          "The category is park and the year is 2016. Neither field is a measured SQM, and neither one means Bortle 1. The link opens the DarkSky International place page. Gate hours, boat access, and fire rules are the park's to publish. We do not copy them here and we do not invent them.",
+          "No other Georgia place is in this snapshot. We do not add Atlanta-area parks, north Georgia mountains, or coastal islands to look more complete. If you need a place that is not listed, the map still shows the light pattern. It will not call that place designated.",
+        ],
+      },
+      {
+        id: "reading",
+        heading: "How to read a pin",
+        paragraphs: [
+          "Center the map on Georgia, then click Stephen C. Foster if that is the visit, or click the town you are actually sleeping in. The panel's Bortle class is a simplified bin of an SQM-like value. Both come from the annual night-light composite through the shortcut documented on About and Data. A physical sky quality meter would be looking at the sky overhead on one night. This map is not that instrument.",
+          "Do not treat the Okefenokee as one pixel. The stored pin is the park record. Land a few kilometers away can differ, and the refuge is larger than 0.32 square kilometers. Click the spot you mean. The park label does not paint the swamp a single class.",
+          "Florida is the neighboring page, and North Carolina is the page to the north. Their designated places stay on those pages. The clear-night climate tool is historical cloud cover by month. It is not a forecast for this weekend.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is Stephen C. Foster in Georgia or Florida?",
+        answer:
+          "In this coordinate test it falls in Georgia. It is listed here and not on the Florida page.",
+      },
+      {
+        question: "Does the designation cover the whole Okefenokee?",
+        answer:
+          "No. The stored area is about 0.32 square kilometers, and the category is a park row for Stephen C. Foster State Park. We do not expand it to the surrounding refuge.",
+      },
+      {
+        question: "Is the park a measured Bortle 1 site?",
+        answer:
+          "No. Year 2016 is the designation year in the snapshot. Click the pin for an approximate class, and keep the word approximate.",
+      },
+      {
+        question: "Why is there only one Georgia place?",
+        answer:
+          "Because only one stored coordinate falls inside the state. Other landscapes can still be darker or brighter on the map without a designation.",
+      },
+      {
+        question: "Does this page include a Georgia average or a city ranking?",
+        answer:
+          "No. Atlanta is described as the bright core because that is what the statewide pattern shows. It is not a ranked score, and there is no state average SQM.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/florida", label: "Florida light pollution map" },
+      { href: "/light-pollution-map/north-carolina", label: "North Carolina light pollution map" },
+    ]),
+  },
+  "north-carolina": {
+    metaTitle: "North Carolina Light Pollution Map & Dark Sky Map",
+    metaDescription:
+      "Open a North Carolina light pollution map for approximate Bortle class, then browse designated dark-sky places stored for this state.",
+    h1: "North Carolina light pollution map",
+    eyebrow: "NORTH CAROLINA",
+    lede: [
+      "This North Carolina light pollution map is the annual satellite night-light layer opened on North Carolina. A light pollution map North Carolina search and a dark sky map North Carolina search are the same page. The Piedmont cities are the bright side. The mountains and the Outer Banks are different clicks, and they are not the same as each other.",
+      "Three designated places are stored for this state: two small park rows in the western mountains, and Cape Lookout National Seashore on the coast. A designation is not a measured Bortle class and not Bortle 1. Click the point for an approximate class and an SQM-like estimate from annual satellite night lights. This page does not forecast tonight.",
+    ],
+    sections: [
+      {
+        id: "pattern",
+        heading: "The Piedmont crescent, the mountains, and the coast",
+        paragraphs: [
+          "Charlotte, the Raleigh and Durham area, Greensboro, and Winston-Salem form the bright crescent through the Piedmont, with the interstate corridor tying them together. That is the bright side of a statewide view. Wilmington and the beach towns are a separate bright edge on the coast. The layer does not go blank just because a point is east of Raleigh or west of Charlotte.",
+          "The western mountains are often the less bright part of the same view, and Asheville is still a city inside those mountains. Less bright is not a Bortle class for the Blue Ridge, and it is not a ranking of counties. A cove, a ski town, and a trailhead can disagree. Click the one you will use.",
+          "There is no North Carolina average SQM on this page and no darkest-town list. A state number would mix Charlotte with a mountain hollow and call the mix an answer. It is not. The map is the lookup. Country averages, if you need that different question, are explained on the rankings page.",
+        ],
+      },
+      {
+        id: "places",
+        heading: "Designated places stored for this state",
+        paragraphs: [
+          "Mayland Earth to Sky Park and Bare Dark Sky Observatory is stored as a Dark Sky Park, year 2014. The pin is in the western mountains. The stored area is about 0.02 square kilometers, so this is a small site, not a designation of the surrounding range. Pisgah Astronomical Research Institute is a separate Dark Sky Park, year 2020, also in the western mountains and on a different pin farther south. Its stored area is about 0.81 square kilometers. Two park rows in one mountain region are still two places.",
+          "Cape Lookout National Seashore is stored as a Dark Sky Park, year 2021, with a stored area of about 117 square kilometers. The pin sits on the Outer Banks. On the coastline used for this state test, that coordinate falls in the water, so the usual rule would have dropped it. It is kept because the seashore is in North Carolina and the miss is the shoreline, not a different state. It is not a mountain park and not a stand-in for the other two rows.",
+          "No other North Carolina community, park, or observatory is added. The Blue Ridge Parkway, the national forests, and the rest of the coast are not given designations they do not have in this snapshot. You can still click them. The click is light, not a certificate.",
+        ],
+      },
+      {
+        id: "reading",
+        heading: "How to read a pin",
+        paragraphs: [
+          "Use the map on this page and click the pin you mean. Mayland does not describe Pisgah, and neither mountain pin describes Cape Lookout. The approximate Bortle class and the SQM-like value are the simplified reading of annual satellite night lights documented on About and Data. They are not a sky quality meter at the observatory, and they are not a limiting magnitude.",
+          "Cape Lookout is a seashore. Getting there is not the same as pulling off a mountain road. Ferry, season, and closure rules belong to the National Park Service and the linked place page. This site does not invent them. The mountain sites are small. A designation on a fraction of a square kilometer does not paint the county.",
+          "Georgia is the neighboring state page to the south. Other neighbors do not have state pages in this set; they remain on the US map. The clear-night climate page is monthly history, not a coastal forecast and not a mountain forecast.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is the North Carolina dark sky map a separate URL?",
+        answer:
+          "No. Dark sky map North Carolina and the North Carolina light pollution map are this page.",
+      },
+      {
+        question: "Why is Cape Lookout listed if the pin falls in the water?",
+        answer:
+          "The state test uses a coastline that puts this Outer Banks coordinate in the water. The seashore is in North Carolina, so the row is kept instead of dropped. The gap is the shoreline geometry.",
+      },
+      {
+        question: "Do the two mountain parks mean the mountains are one dark region?",
+        answer:
+          "No. They are two small park records, years 2014 and 2020. Click each pin. Asheville and the towns between them are still on the map.",
+      },
+      {
+        question: "Is any of these places measured as Bortle 1?",
+        answer:
+          "No. The snapshot stores park categories and designation years. It does not store a measured class. The map's class is an approximation.",
+      },
+      {
+        question: "Is there a North Carolina average or a clear-tonight flag?",
+        answer:
+          "No average SQM is published here, and this page does not say whether tonight is clear. Check a forecast before you travel.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/georgia", label: "Georgia light pollution map" },
     ]),
   },
   parks: {
@@ -755,6 +1120,9 @@ export const enGuides: Record<string, GuideCopy> = {
       { href: "/light-pollution-map/colorado", label: "Dark sky parks in Colorado" },
       { href: "/light-pollution-map/florida", label: "Kissimmee Prairie and other Florida records" },
       { href: "/light-pollution-map/arizona", label: "Flagstaff and other Arizona records" },
+      { href: "/light-pollution-map/pennsylvania", label: "Cherry Springs in Pennsylvania" },
+      { href: "/light-pollution-map/georgia", label: "Stephen C. Foster in Georgia" },
+      { href: "/light-pollution-map/north-carolina", label: "North Carolina park records" },
     ]),
   },
   "milky-way": {
@@ -924,7 +1292,8 @@ export const enGuides: Record<string, GuideCopy> = {
         heading: "Reduction is local and specific",
         paragraphs: [
           "How to decrease light pollution, in the advice dark-sky programs repeat, means aiming light down, using less of it, and choosing warmer lamps where a white lamp is not required. Dark sky lighting and dark sky compliant fixtures are policy and product phrases. This website does not certify a lamp, a town ordinance, or a “compliant” label.",
-          "How to stop light pollution entirely is not a switch this map can throw. Solutions that work are municipal and household decisions. Our job is to show the satellite pattern and to keep the wording shorter than the claim.",
+          "How to stop light pollution entirely is not a switch this map can throw. A light pollution solution that holds up in practice is local: shield the lamp so the light falls on the ground, use less of it, and switch off what the task does not need. Light pollution reduction is the sum of those choices on a porch, a street, and a town rule. Reduce light pollution does not mean recoloring this map. Solutions that work are municipal and household decisions. Our job is to show the annual satellite pattern and to keep the wording shorter than the claim.",
+          "The map can show where that pattern is already bright, so a street or a town can see the lights it is trying to change. It cannot install a shield, pass a lighting rule, or turn a city off. A lamp changed tonight will not recolor the composite. The layer changes only when a later annual satellite composite replaces it, and only a change large enough to appear in that composite will show. This site does not sell lamps and does not certify that a product is compliant.",
         ],
       },
     ],
@@ -948,6 +1317,21 @@ export const enGuides: Record<string, GuideCopy> = {
         question: "How do I see the scale?",
         answer:
           "Open the Bortle scale map. The class guide and the interactive map are the same URL.",
+      },
+      {
+        question: "What counts as a light pollution solution?",
+        answer:
+          "Aim the light at the ground, use less of it, and turn it off when the task is done. Those are the practical steps. This site does not sell fixtures and does not certify a product or an ordinance.",
+      },
+      {
+        question: "How do you stop light pollution?",
+        answer:
+          "Not from this map. Household and local lighting decisions are what reduce it. The map shows the pattern those lights already make in the annual satellite layer.",
+      },
+      {
+        question: "Does reducing light pollution show up here?",
+        answer:
+          "Only if a later annual night-light composite records a change large enough to see. A shield installed tonight will not recolor the map.",
       },
     ],
     related: withLinks(en),

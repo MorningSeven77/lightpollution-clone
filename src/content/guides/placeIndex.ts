@@ -3,8 +3,8 @@
 // falls in that state. Coastal pins that land in water under this coastline
 // are omitted rather than guessed. Cape Lookout National Seashore (18147) is
 // the exception: its pin is on the North Carolina Outer Banks and falls in
-// the water on this coastline, so it is inserted by hand. Do not treat a
-// missing pin as proof that a place is not designated.
+// the water on this coastline, so it is inserted by hand under north-carolina.
+// Do not treat a missing pin as proof that a place is not designated.
 export const US_PLACE_IDS: readonly number[] = [507,541,623,624,625,626,627,628,870,872,996,1003,1042,1073,1084,1093,1097,1106,1124,1134,1162,1177,1182,1186,1360,2893,3471,3613,4233,4363,4758,4791,4963,5347,5360,5427,5465,5603,5696,5788,6021,6075,6760,6853,7080,7128,7203,7639,7675,8459,8498,8524,8942,9024,9031,9094,9163,9538,9701,9896,9937,9944,10946,11170,11284,11415,11603,11681,11866,11921,11963,12241,12297,12442,12543,12784,12959,13026,13153,13446,13458,13891,14264,14495,14558,14601,14609,14666,14691,14706,15350,15546,15734,15751,15822,16002,16007,16065,16139,16231,16238,16327,16381,16408,16436,16739,16833,16878,16899,17239,17312,17368,17645,17795,17811,17818,17923,18009,18061,18147,18491,18662,19033,19580,20239,24578,24587,26328,27239,29740,29757,30064,30170,30486,30599,30802,31334,31354,31366,31952,31985,32131,32162,32191,32202,32395,33285,33484,33920,34125,34865,35587,35817,35830,35898,36305,36449,37259,37288];
 
 export const STATE_PLACE_IDS = {
@@ -142,7 +142,27 @@ export const STATE_PLACE_IDS = {
     1360,
     17795
   ],
-  "washington": []
+  "washington": [],
+  "pennsylvania": [
+    1084
+  ],
+  "illinois": [
+    624,
+    10946,
+    14495,
+    17368
+  ],
+  "indiana": [
+    628
+  ],
+  "georgia": [
+    6075
+  ],
+  "north-carolina": [
+    1003,
+    14691,
+    18147
+  ]
 } as const;
 
 export type StateSlug = keyof typeof STATE_PLACE_IDS;
