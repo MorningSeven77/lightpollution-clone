@@ -56,6 +56,25 @@ const GUIDE_MAP_DETAIL: MessageSpec = {
   dataLabels: true,
 };
 
+// Guide maps render their article on the server. The client only needs the
+// strings the embedded map, place directory, and header actually call.
+// Leaving `guides: true` shipped every guide string, including the source
+// line that names a compute product, into pages that do not display it.
+const GUIDE_MAP_GUIDES = [
+  "navUs",
+  "navParks",
+  "navWhat",
+  "mapPlaceholderTitle",
+  "mapPlaceholderBody",
+  "mapPlaceholderAction",
+  "mapCaption",
+  "openFullMap",
+  "directoryFilter",
+  "directoryAll",
+  "directoryEmpty",
+  "officialLink",
+] as const;
+
 export const CLIENT_MESSAGE_SPECS = {
   home: { ...HEADER_NAV, ...OTHER_MAP_NAV, ...MAP_SHELL, legend: true, infoPanel: true },
   bortleScaleMap: { ...HEADER_NAV, ...OTHER_MAP_NAV, ...MAP_SHELL, bortleScaleMap: true },
@@ -66,7 +85,7 @@ export const CLIENT_MESSAGE_SPECS = {
   aboutData: { ...HEADER_NAV, aboutData: true },
   goldenHour: { ...HEADER_NAV, goldenHour: true, locationSearch: true },
   clearSkyMap: { ...HEADER_NAV, clearSkyMap: true, locationSearch: true },
-  guideMap: { ...HEADER_NAV, guides: true, ...GUIDE_MAP_DETAIL },
+  guideMap: { ...HEADER_NAV, guides: GUIDE_MAP_GUIDES, ...GUIDE_MAP_DETAIL },
   guideText: { ...HEADER_NAV, guides: true, locationSearch: true },
 } satisfies Record<string, MessageSpec>;
 

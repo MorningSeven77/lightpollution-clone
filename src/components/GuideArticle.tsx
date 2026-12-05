@@ -38,6 +38,8 @@ export default async function GuideArticle({
   directory = "listed",
   parent,
   stats,
+  satelliteSource = "catalog",
+  includeItemList = true,
 }: {
   locale: string;
   path: string;
@@ -47,6 +49,10 @@ export default async function GuideArticle({
   directory?: "listed" | "all" | "none";
   parent?: { name: string; url: string };
   stats?: ReactNode;
+  /** "plain" avoids naming a compute product in the visible source line. */
+  satelliteSource?: "catalog" | "plain";
+  /** Alphabetical designation lists are not darkness ranks, so some pages omit ItemList positions. */
+  includeItemList?: boolean;
 }) {
   const [t, tHeader, tCat] = await Promise.all([
     getTranslations({ locale, namespace: "guides" }),
@@ -80,7 +86,7 @@ export default async function GuideArticle({
       <JsonLd data={webPage({ locale, url, name: copy.h1, description: copy.metaDescription })} />
       <JsonLd data={breadcrumb({ locale, url, homeName: tHeader("title"), pageName: copy.h1, parent })} />
       <JsonLd data={faqPage({ locale, url, qa: copy.faq })} />
-      {rows.length > 0 && (
+      {rows.length > 0 && includeItemList && (
         <JsonLd
           data={{
             "@context": "https://schema.org",
@@ -184,9 +190,13 @@ export default async function GuideArticle({
           <h2 className="mb-2 text-base font-medium text-zinc-100">{t("sourcesTitle")}</h2>
           <ul className="space-y-2 text-xs leading-relaxed text-zinc-400">
             <li>
-              <a href={VIIRS_URL} className="text-blue-400 hover:text-blue-300">
-                {t("sourceViirs")}
-              </a>
+              {satelliteSource === "plain" ? (
+                t("sourceViirsPlain")
+              ) : (
+                <a href={VIIRS_URL} className="text-blue-400 hover:text-blue-300">
+                  {t("sourceViirs")}
+                </a>
+              )}
             </li>
             <li>
               <Link href="/about-data" className="text-blue-400 hover:text-blue-300">

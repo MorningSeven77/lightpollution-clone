@@ -8,6 +8,7 @@ const PATHS: Record<string, string> = {
   parks: "/dark-sky-parks",
   "milky-way": "/where-to-see-the-milky-way",
   "night-sky": "/night-sky-without-light-pollution",
+  "darkest-places": "/darkest-places",
   "what-is": "/what-is-light-pollution",
 };
 

@@ -32,6 +32,7 @@ const PAGES = [
   "/dark-sky-parks",
   "/where-to-see-the-milky-way",
   "/night-sky-without-light-pollution",
+  "/darkest-places",
   "/what-is-light-pollution",
 ];
 

@@ -69,6 +69,8 @@
     "countLabel": "{count} countries/regions",
     "methodologyTitle": "How this is calculated",
     "methodologyBody": "Avg SQM is the average of a simplified per-pixel SQM estimate (same formula this site's map and location detail panel use) over each country/region's land area, from the annual VIIRS night-light composite — not the same atmospheric propagation model or exact boundary dataset a professional light-pollution atlas would use, so treat differences of a few hundredths as noise. Ratio is the sky-background brightness multiple versus the darkest country/region in this list (10^((darkest − this)/2.5), the standard astronomical magnitude relationship). \"Bortle ≤ 4\" is the share of that area at Bortle class 4 or darker.",
+    "darkestPlacesNote": "A row in this table is a country or region average. It is not the darkest town, and it is not the darkest place on Earth. Very small regions can sit near the dark end on only a handful of pixels, and differences of a few hundredths are noise.",
+    "darkestPlacesLinkLabel": "How to look for darker places",
     "expandTrendAria": "Show annual trend for {country}",
     "collapseTrendAria": "Hide annual trend for {country}"
   },
@@ -297,6 +299,10 @@
         {
           "href": "/night-sky-without-light-pollution",
           "label": "Night sky without light pollution"
+        },
+        {
+          "href": "/darkest-places",
+          "label": "Darkest places on Earth and in the US"
         }
       ]
     }
@@ -759,6 +765,7 @@
     "relatedTitle": "Related pages",
     "sourcesTitle": "Sources",
     "sourceViirs": "NOAA VIIRS annual night lights (V22) on Google Earth Engine",
+    "sourceViirsPlain": "Annual satellite night lights, the same composite this map uses",
     "sourceAbout": "How this site turns radiance into an approximate SQM and Bortle class",
     "sourceDarkSky": "Each place link opens the DarkSky International record stored with that place. This site does not add silver or gold tiers, and it does not invent access rules.",
     "navUs": "US light pollution map",

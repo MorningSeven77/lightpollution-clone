@@ -98,6 +98,7 @@ const expected = [
   "parks",
   "milky-way",
   "night-sky",
+  "darkest-places",
   "what-is",
 ];
 
@@ -139,6 +140,7 @@ const requiredPaths = [
   "/dark-sky-parks",
   "/where-to-see-the-milky-way",
   "/night-sky-without-light-pollution",
+  "/darkest-places",
   "/what-is-light-pollution",
   ...Object.keys(STATE_PLACE_IDS).map((slug) => `/light-pollution-map/${slug}`),
 ];
