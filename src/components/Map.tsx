@@ -1,12 +1,14 @@
 "use client";
 
 import { forwardRef, useEffect, useImperativeHandle, useRef } from "react";
-import { Map as MaplibreMap, Marker, NavigationControl, RasterTileSource, setWorkerUrl } from "maplibre-gl";
+import { Map as MaplibreMap, Marker, NavigationControl, RasterTileSource, setWorkerUrl, type StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { MapView, readViewFromUrl, writeViewToUrl } from "@/lib/urlState";
 import { BasemapId, BASEMAP_STYLES } from "@/lib/basemapStyles";
 import { ColorStyleId } from "@/lib/colorStyles";
 import {
+  skyglowTileBaseUrl,
+  skyglowTileTemplate,
   staticTileBaseUrl,
   staticTileTemplate,
   VIIRS_STATIC_TILE_MAX_ZOOM,
@@ -148,13 +150,26 @@ export type MapProps = {
   onBestSpotClick: (spot: RankedSpot) => void;
 };
 
+// Black sheet plus colored tiles. plus-lighter adds the tile color onto the
+// basemap and leaves pure black unchanged, which is how the reference map
+// keeps ocean black while the glow blooms over land. MapLibre draws every
+// layer into one canvas, so this style lives on a second, non-interactive
+// map stacked on the basemap. Only used when NEXT_PUBLIC_SKYGLOW_TILE_BASE_URL
+// is set; the static/Earth Engine path stays on the main map.
+const SKYGLOW_MAP_STYLE: StyleSpecification = {
+  version: 8,
+  sources: {},
+  layers: [{ id: "background", type: "background", paint: { "background-color": "#000000" } }],
+};
+
 // Adds the VIIRS layer if it doesn't exist yet (e.g. first load, or right
 // after a basemap switch wiped it), or swaps its tile URL in place if it
 // does. Tile URLs are cached per color style so switching back to one
 // already viewed this session doesn't re-hit Earth Engine. When
 // NEXT_PUBLIC_STATIC_TILE_BASE_URL is set, the template is local and this
-// never calls /api/tile-layer. Point queries and the trend chart are separate
-// routes and stay on Earth Engine.
+// never calls /api/tile-layer. Skipped entirely when the skyglow base URL is
+// set (that sheet is a separate map). Point queries and the trend chart are
+// separate routes and stay on Earth Engine.
 async function ensureViirsLayer(
   map: MaplibreMap,
   colorStyle: ColorStyleId,
@@ -210,6 +225,32 @@ async function ensureViirsLayer(
   } catch (err) {
     console.error("Failed to load light-pollution layer:", err);
   }
+}
+
+// 1024px XYZ through z6. Opacity is CSS on the blend wrapper (raster-opacity
+// here would fight plus-lighter), so the source stays fully opaque.
+function ensureSkyglowLayer(map: MaplibreMap, colorStyle: ColorStyleId) {
+  const template = skyglowTileTemplate(colorStyle);
+  if (!template || !map.getStyle()) return;
+
+  const existingSource = map.getSource(VIIRS_SOURCE_ID) as RasterTileSource | undefined;
+  if (existingSource) {
+    existingSource.setTiles([template]);
+    return;
+  }
+
+  map.addSource(VIIRS_SOURCE_ID, {
+    type: "raster",
+    tiles: [template],
+    tileSize: VIIRS_STATIC_TILE_SIZE,
+    maxzoom: VIIRS_STATIC_TILE_MAX_ZOOM,
+  });
+  map.addLayer({
+    id: VIIRS_LAYER_ID,
+    type: "raster",
+    source: VIIRS_SOURCE_ID,
+    paint: { "raster-opacity": 1, "raster-resampling": "linear", "raster-fade-duration": 0 },
+  });
 }
 
 // Adds the certified dark-sky-places source/layer if it doesn't exist yet
@@ -438,8 +479,10 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
   ref,
 ) {
   const containerRef = useRef<HTMLDivElement | null>(null);
+  const glowContainerRef = useRef<HTMLDivElement | null>(null);
   const initialViewRef = useRef(initialView);
   const mapRef = useRef<MaplibreMap | null>(null);
+  const glowMapRef = useRef<MaplibreMap | null>(null);
   const markerRef = useRef<Marker | null>(null);
   const tileUrlCacheRef = useRef<Partial<Record<ColorStyleId, string>>>({});
   const auroraCacheRef = useRef<AuroraCache>({ current: null, inflight: null });
@@ -502,8 +545,42 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
       writeViewToUrl({ lat: center.lat, lng: center.lng, zoom: map.getZoom() });
     });
 
+    let glowDisposed = false;
+    let glowMap: MaplibreMap | null = null;
+    if (skyglowTileBaseUrl() && glowContainerRef.current) {
+      glowMap = new MaplibreMap({
+        container: glowContainerRef.current,
+        style: SKYGLOW_MAP_STYLE,
+        center: [initialView.lng, initialView.lat],
+        zoom: initialView.zoom,
+        interactive: false,
+        attributionControl: false,
+        maplibreLogo: false,
+        fadeDuration: 0,
+        canvasContextAttributes: { alpha: true, antialias: false },
+      });
+      const syncGlow = () => {
+        if (glowDisposed || !glowMap) return;
+        glowMap.jumpTo({
+          center: map.getCenter(),
+          zoom: map.getZoom(),
+          bearing: map.getBearing(),
+          pitch: map.getPitch(),
+        });
+      };
+      map.on("move", syncGlow);
+      glowMap.on("load", () => {
+        if (glowDisposed || !glowMap) return;
+        ensureSkyglowLayer(glowMap, colorStyleRef.current);
+        syncGlow();
+      });
+      glowMapRef.current = glowMap;
+    }
+
     map.on("load", () => {
-      ensureViirsLayer(map, colorStyleRef.current, tileUrlCacheRef.current, opacityRef.current, visibleRef.current);
+      if (!skyglowTileBaseUrl()) {
+        ensureViirsLayer(map, colorStyleRef.current, tileUrlCacheRef.current, opacityRef.current, visibleRef.current);
+      }
       ensureDarkSkyPlacesLayer(map, showDarkSkyPlacesRef.current);
       ensureAuroraLayer(map, auroraCacheRef.current, () => showAuroraRef.current);
       ensureTerminatorLayer(map, showTerminatorRef.current);
@@ -552,11 +629,24 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
 
     // Container size can settle after CSS/layout finishes applying, so keep
     // the map's canvas in sync instead of relying only on the initial measurement.
-    const resizeObserver = new ResizeObserver(() => map.resize());
+    const resizeObserver = new ResizeObserver(() => {
+      map.resize();
+      if (!glowMap || glowDisposed) return;
+      glowMap.resize();
+      glowMap.jumpTo({
+        center: map.getCenter(),
+        zoom: map.getZoom(),
+        bearing: map.getBearing(),
+        pitch: map.getPitch(),
+      });
+    });
     resizeObserver.observe(containerRef.current);
 
     return () => {
+      glowDisposed = true;
       resizeObserver.disconnect();
+      glowMap?.remove();
+      glowMapRef.current = null;
       map.remove();
       mapRef.current = null;
     };
@@ -569,6 +659,11 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
   useEffect(() => {
     if (isFirstColorStyleRender.current) {
       isFirstColorStyleRender.current = false;
+      return;
+    }
+    if (skyglowTileBaseUrl()) {
+      const glow = glowMapRef.current;
+      if (glow?.isStyleLoaded()) ensureSkyglowLayer(glow, colorStyle);
       return;
     }
     const map = mapRef.current;
@@ -611,7 +706,9 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
     const map = mapRef.current;
     if (!map) return;
     map.once("style.load", () => {
-      ensureViirsLayer(map, colorStyleRef.current, tileUrlCacheRef.current, opacityRef.current, visibleRef.current);
+      if (!skyglowTileBaseUrl()) {
+        ensureViirsLayer(map, colorStyleRef.current, tileUrlCacheRef.current, opacityRef.current, visibleRef.current);
+      }
       ensureDarkSkyPlacesLayer(map, showDarkSkyPlacesRef.current);
       ensureAuroraLayer(map, auroraCacheRef.current, () => showAuroraRef.current);
       ensureTerminatorLayer(map, showTerminatorRef.current);
@@ -722,9 +819,20 @@ const Map = forwardRef<MapHandle, MapProps>(function Map(
     }
   }, [selectedLocation]);
 
+  const skyglow = skyglowTileBaseUrl() != null;
+
   return (
     <div className="absolute inset-0">
       <div ref={containerRef} className="h-full w-full" />
+      {skyglow && (
+        <div
+          className="pointer-events-none absolute inset-0"
+          style={{ mixBlendMode: "plus-lighter", visibility: visible ? "visible" : "hidden" }}
+          aria-hidden
+        >
+          <div ref={glowContainerRef} className="h-full w-full" style={{ opacity: opacity / 100 }} />
+        </div>
+      )}
     </div>
   );
 });
