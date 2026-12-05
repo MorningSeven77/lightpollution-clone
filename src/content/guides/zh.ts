@@ -7,7 +7,7 @@ export const zhGuides: Record<string, GuideCopy> = {
   us: {
     metaTitle: "美国光污染地图 – 美国夜间灯光与暗夜",
     metaDescription:
-      "打开对准美国的光污染地图。城市走廊和乡村看到的是不同的天空。州页面包括得克萨斯、加利福尼亚、科罗拉多和其他九个州。",
+      "打开对准美国的光污染地图。城市走廊和乡村看到的是不同的天空。各州页面见本页链接。",
     h1: "美国光污染地图",
     eyebrow: "美国",
     lede: [
@@ -47,7 +47,7 @@ export const zhGuides: Record<string, GuideCopy> = {
       },
       {
         question: "哪些州有单独页面？",
-        answer: "得克萨斯、加利福尼亚、科罗拉多、佛罗里达、犹他、俄勒冈、密歇根、亚利桑那、明尼苏达、威斯康星、俄亥俄和华盛顿。其他州仍可在这张地图上查看，只是这一批没有单独页面。",
+        answer: "看本页链接列出的州页面。其他州仍可在这张地图上查看，只是没有单独页面。",
       },
     ],
     related: withLinks(zh, [
@@ -63,6 +63,11 @@ export const zhGuides: Record<string, GuideCopy> = {
       { href: "/light-pollution-map/wisconsin", label: "威斯康星州光污染地图" },
       { href: "/light-pollution-map/ohio", label: "俄亥俄州光污染地图" },
       { href: "/light-pollution-map/washington", label: "华盛顿州光污染地图" },
+      { href: "/light-pollution-map/missouri", label: "密苏里州光污染地图" },
+      { href: "/light-pollution-map/arkansas", label: "阿肯色州暗夜地图" },
+      { href: "/light-pollution-map/montana", label: "蒙大拿州暗夜地图" },
+      { href: "/light-pollution-map/wyoming", label: "怀俄明州暗夜地图" },
+      { href: "/light-pollution-map/west-virginia", label: "西弗吉尼亚州暗夜地图" },
     ]),
   },
   texas: {
@@ -111,7 +116,9 @@ export const zhGuides: Record<string, GuideCopy> = {
         answer: "不能。晴夜页面是历史月份气候。点击地点后的短时云量和月相也仍然不是保证。",
       },
     ],
-    related: withLinks(zh),
+    related: withLinks(zh, [
+      { href: "/light-pollution-map/arkansas", label: "阿肯色州暗夜地图" },
+    ]),
   },
   california: {
     metaTitle: "加利福尼亚州光污染地图与暗夜地图",
@@ -210,6 +217,7 @@ export const zhGuides: Record<string, GuideCopy> = {
     ],
     related: withLinks(zh, [
       { href: "/light-pollution-map/utah", label: "犹他州暗夜地图" },
+      { href: "/light-pollution-map/wyoming", label: "怀俄明州暗夜地图" },
       { href: "/best-places-to-stargaze", label: "观星地点搜索（含科罗拉多与丹佛）" },
     ]),
   },
@@ -307,6 +315,7 @@ export const zhGuides: Record<string, GuideCopy> = {
     related: withLinks(zh, [
       { href: "/light-pollution-map/arizona", label: "亚利桑那州暗夜地图" },
       { href: "/light-pollution-map/colorado", label: "科罗拉多州光污染地图" },
+      { href: "/light-pollution-map/wyoming", label: "怀俄明州暗夜地图" },
     ]),
   },
   oregon: {
@@ -597,7 +606,10 @@ export const zhGuides: Record<string, GuideCopy> = {
         answer: "不是。2011 是这一行保存的认证年份。",
       },
     ],
-    related: withLinks(zh, [{ href: "/light-pollution-map/michigan", label: "密歇根州光污染地图" }]),
+    related: withLinks(zh, [
+      { href: "/light-pollution-map/michigan", label: "密歇根州光污染地图" },
+      { href: "/light-pollution-map/west-virginia", label: "西弗吉尼亚州暗夜地图" },
+    ]),
   },
   washington: {
     metaTitle: "华盛顿州光污染地图",
@@ -645,6 +657,339 @@ export const zhGuides: Record<string, GuideCopy> = {
       },
     ],
     related: withLinks(zh, [{ href: "/light-pollution-map/oregon", label: "俄勒冈州光污染地图" }]),
+  },
+  missouri: {
+    metaTitle: "密苏里州光污染地图与暗夜地图",
+    metaDescription:
+      "打开密苏里州光污染地图，查看近似波特尔等级。圣路易斯是明亮的都市；Thousand Hills 和 Stacy Park 是这里保存的两个点。",
+    h1: "密苏里州光污染地图",
+    eyebrow: "密苏里",
+    lede: [
+      "这张密苏里州光污染地图把年度卫星夜间灯光图层打开在密苏里，点击后给出近似的波特尔等级。圣路易斯在密西西比河一侧，是明亮的都市。堪萨斯城在州的西缘、密苏里河一带，是另一片大的亮区。密苏里暗夜地图指的是同一张州地图，不是公园名录，也不是预报。",
+      "这里保存的两个点是 Thousand Hills State Park 和 Stacy Park。两条都是城市类认证。它们不是偏远荒野公园，这一页也不把它们当成实测的波特尔 1 级。",
+    ],
+    sections: [
+      {
+        id: "metros",
+        heading: "圣路易斯和堪萨斯城承担了主要亮光",
+        paragraphs: [
+          "圣路易斯和河对岸的灯光构成东部核心。堪萨斯城在西边扮演同样的角色。中间的 70 号州际和密苏里河沿岸城镇是较小的亮斑。哥伦比亚是其中一块，斯普林菲尔德在西南部、欧扎克高地开始的地方。这一页不给这些城市排名，也不公布密苏里州平均 SQM。",
+          "密苏里河以北多是农田和县城。44 号州际以南进入欧扎克丘陵：森林、泉和沿河小镇，而不是连成一片的城市。全州尺度上南部高地往往比两个都市暗一些。更暗不是认证，也不说明某条路开着、月亮是否升起、或某个晚上是否有云。",
+        ],
+      },
+      {
+        id: "urban-pins",
+        heading: "两个城市类地点，不是荒野公园",
+        paragraphs: [
+          "快照里密苏里有两行，类别都是城市夜空地点。Stacy Park 的认证年份是 2021，针落在圣路易斯都市区、市中心河岸以西。Thousand Hills State Park 的认证年份是 2024，针在密苏里东北部、柯克斯维尔附近，远离欧扎克。名字里的“州立公园”说的是土地，不改变这一行保存的类别。",
+          "城市类是建成环境里的照明认证。它可以对一座城镇的天空有意义，仍然不能代替偏远的暗空。我们不公布这两个点的实测 SQM，也不为了让名单看起来更荒野，把快照里没有的欧扎克公有土地加进来。没有出现，不等于那里一定很亮，只是这份副本不会称它为已认证。开门时间和费用属于土地管理机构。",
+        ],
+      },
+      {
+        id: "read",
+        heading: "怎么读这张地图上的针",
+        paragraphs: [
+          "圆点和颜色回答的是不同问题。圆点表示地点在 DarkSky International 快照里，并带有我们保存的类别和年份。颜色是该像素的年度夜间灯光，换成近似波特尔等级和 SQM 风格的数字。城市类针下面的深色也不会把它变成荒野公园。",
+          "先看地图。要都市就搜圣路易斯，要欧扎克就搜南部沿河小镇，要 Thousand Hills 周围就搜柯克斯维尔。这两个名字就是这份副本里密苏里认证名单的全部。不绑定认证的附近搜索在最佳观星地点页，用的是同一套夜间灯光模型。那个搜索不预订营地，也不说明今晚是否晴朗。",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Thousand Hills 和 Stacy Park 是波特尔 1 级吗？",
+        answer: "不是。两行都是城市类认证。这一页不给他们指定实测等级。点击针，才能看到年度卫星图层上的近似值。",
+      },
+      {
+        question: "Thousand Hills 的名字是州立公园，为什么类别是城市？",
+        answer: "因为快照里保存的类别就是城市。公园名是土地，类别是认证类型。我们不会把它改标成偏远暗空公园。",
+      },
+      {
+        question: "密苏里哪里最亮？",
+        answer: "东边的圣路易斯是明亮都市，西边的堪萨斯城是另一片大亮区。这是对图层的描述，不是排名，也不是州平均。",
+      },
+      {
+        question: "有密苏里州平均 SQM 吗？",
+        answer: "没有。我们没有计算。你能得到的数字来自点击。",
+      },
+      {
+        question: "欧扎克的每个公园都列出了吗？",
+        answer: "没有。这份快照里落在密苏里境内的只有 Stacy Park 和 Thousand Hills State Park。其他公有土地仍可点击，但不是这里的认证行。",
+      },
+      {
+        question: "能告诉我今晚密苏里晴不晴吗？",
+        answer: "不能。云和月亮与年度夜间灯光图层是分开的。晴夜页面是历史月份气候，不是预报。",
+      },
+    ],
+    related: withLinks(zh, [
+      { href: "/light-pollution-map/arkansas", label: "阿肯色州暗夜地图" },
+    ]),
+  },
+  arkansas: {
+    metaTitle: "阿肯色州暗夜地图与光污染地图",
+    metaDescription:
+      "打开阿肯色州暗夜地图，查看近似波特尔等级。欧扎克山地里有 Buffalo National River，这是这里保存的唯一一个阿肯色认证点。",
+    h1: "阿肯色州暗夜地图",
+    eyebrow: "阿肯色",
+    lede: [
+      "阿肯色州暗夜地图就是阿肯色的光污染地图：年度卫星夜间灯光打开在这个州，点击给出近似波特尔等级。地图本身是这个页面的工具。Buffalo National River 是上面的一行认证，不能代替看全州。它在北部欧扎克，多边形检验里没有第二个认证点落在阿肯色境内。",
+      "小石城是中部都市。西北部的费耶特维尔和本顿维尔一带是另一片亮区，靠着波士顿山。东边的密西西比平原是另一种地貌，有自己的城镇，不是欧扎克。这些句子不是城镇排名，也不是州平均 SQM。",
+    ],
+    sections: [
+      {
+        id: "ozarks",
+        heading: "欧扎克、河谷，以及两片亮区",
+        paragraphs: [
+          "欧扎克高地覆盖北部。阿肯色河河谷横过中部，小石城在河谷上。瓦希托高地在河谷以南和以西。高地以东的三角洲更低、更湿，是农镇而不是一座山里的公园。全州视图上最显眼的两片灯光是小石城和西北部城市。它们之间和以北的欧扎克往往更安静。更安静是合成图上的格局，不是我们赋给一整片地区的等级。",
+          "小石城市中心的读数描述那个盆地。西北部的读数描述那些城市和周围的灯。Buffalo 上的读数描述你在欧扎克点到的那个像素。从一处开车到另一处，天空会变。同在一个州并不等于同一片天空。这一页不说哪个镇“最好”，也不编造一个阿肯色平均值来代替点击。",
+        ],
+      },
+      {
+        id: "buffalo",
+        heading: "Buffalo National River 是唯一保存的针",
+        paragraphs: [
+          "Buffalo National River 被存为公园，认证年份 2019。坐标落在阿肯色北部的欧扎克。我们把这份 DarkSky International 副本里的每个地点坐标都对过州界多边形。落在阿肯色境内的只有这一个。我们不借密苏里、俄克拉荷马或田纳西的行来把名单写长，也不把快照里没有的欧扎克或瓦希托公有土地加进来。",
+          "公园认证不是实测波特尔等级，也不是波特尔 1 级证书。河流很长。一个针不是沿河每一处砾石滩、观景台或营地。要模型等级，就点击你真正会用的那个入口。开放规则、水位和露营属于土地管理机构。这张地图不保存营地库存。",
+        ],
+      },
+      {
+        id: "read",
+        heading: "怎么读阿肯色地图",
+        paragraphs: [
+          "打开嵌入的地图再点击。颜色是年度卫星夜间灯光换成的近似波特尔等级和 SQM 风格数字。如果你点在河流的针上，圆点是认证：名称、公园类别、年份，以及地点页链接。圆点不会把颜色重画一遍。认证河流旁边的亮像素仍然是亮的。没有圆点的暗像素也只是那个像素的模型。",
+          "用小石城或西北部城市当亮的参照，用 Buffalo 或欧扎克上的另一次点击当要比较的地方。最佳观星地点可以围绕你输入的城镇搜索。它是同一套夜间灯光模型，不是预订工具，也不是今晚的云预报。晴夜页面如果打开，是历史月份气候。",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Buffalo National River 是这里唯一的阿肯色认证吗？",
+        answer: "在这份快照里是。它的针是唯一落在阿肯色境内的认证坐标。其他公有土地仍可点击。不在副本里的，我们不会称它为已认证。",
+      },
+      {
+        question: "这一行公园是实测的波特尔 1 级吗？",
+        answer: "不是。这一行是 2019 年的公园认证。地图只在你点击的点给出近似等级。我们不公布这条河的实测 SQM。",
+      },
+      {
+        question: "欧扎克是重点，为什么西北部还是亮的？",
+        answer: "因为费耶特维尔、本顿维尔和周围城市在卫星图层上是真实的都市。欧扎克是这片城市周围和北面的高地，不是把城市灯光关掉的开关。",
+      },
+      {
+        question: "这一页给阿肯色城镇排名吗？",
+        answer: "不排名。没有城市分数，也没有州平均 SQM。比较靠地图。",
+      },
+      {
+        question: "能把这一页当成 Buffalo 的营地名单吗？",
+        answer: "不能。针是州地图上的一条认证。营位、许可和封闭以土地管理机构的记录为准。",
+      },
+      {
+        question: "能告诉我今晚欧扎克晴不晴吗？",
+        answer: "不能。云和月亮与年度夜间灯光图层分开。历史晴夜气候是另一页，而且不是预报。",
+      },
+    ],
+    related: withLinks(zh, [
+      { href: "/light-pollution-map/missouri", label: "密苏里州光污染地图" },
+      { href: "/light-pollution-map/texas", label: "得克萨斯州光污染地图" },
+    ]),
+  },
+  montana: {
+    metaTitle: "蒙大拿州暗夜地图与光污染地图",
+    metaDescription:
+      "打开蒙大拿州暗夜地图，查看近似波特尔等级。Medicine Rocks 在东部平原；Lost Trail National Wildlife Refuge 在西北部。",
+    h1: "蒙大拿州暗夜地图",
+    eyebrow: "蒙大拿",
+    lede: [
+      "蒙大拿州暗夜地图就是蒙大拿的光污染地图：年度卫星夜间灯光打开在这个州，点击给出近似波特尔等级。地图是工具。下面两个认证点是短名单，不能代替图层。Medicine Rocks State Park 在东部平原。Lost Trail National Wildlife Refuge 在西北部。两个坐标都落在蒙大拿。Lost Trail 的针不在爱达荷。",
+      "西边三分之一是山地和谷地，东边是平原。比灵斯在黄石河上、平原与山麓相接的地方，密苏拉和博兹曼这样的西部谷地城市，是图层上能看到人的地方。这是灯光在哪里的描述，不是排名，也不是蒙大拿平均 SQM。",
+    ],
+    sections: [
+      {
+        id: "plains",
+        heading: "东部平原和西北部不是同一次点击",
+        paragraphs: [
+          "Medicine Rocks 保存在东部平原，远在落基山前缘以东。全州视图上，那片平原常常是一大片灯光稀疏的地方，中间断开的是小镇，以及比灵斯和州际公路较亮的一条。西北部朝弗拉特黑德是山地，有自己的谷地和城镇灯光。大瀑布城、海伦娜和其他地区城市是另外的亮斑。我们没有给它们算分数。",
+          "不要把比灵斯的点击带到平原深处，也不要把密苏拉的点击带进西北部的保护区。蒙大拿大到没有“一个蒙大拿天空”。嵌入地图对准全州，就是为了看见这个差别，再放大到你真正要去的点。合成图上的暗是向上灯光的模型，不是证书，也不是天气预报。",
+        ],
+      },
+      {
+        id: "sanctuaries",
+        heading: "两个保护区类别的针，都在蒙大拿",
+        paragraphs: [
+          "Medicine Rocks State Park 被存为 sanctuary，认证年份 2020，针在东部平原。Lost Trail National Wildlife Refuge 也被存为 sanctuary，认证年份 2022，针在蒙大拿西北部、卡利斯佩尔以西，落在这个州的多边形里。它不是比特鲁特分水岭上名字相近的那个山口，也不是爱达荷的条目。我们不把这个保护区放到爱达荷页面上。",
+          "sanctuary 认证不是实测的波特尔 1 级天空。我们不公布这两处的仪器读数。冰川和其他著名的蒙大拿公有土地不在这份快照的行里，所以这一页不称它们为已认证。你仍然可以在地图上点击，读那个像素的模型等级。名单上没有，不等于土地很亮；有一个针，也不等于那里没有光。",
+        ],
+      },
+      {
+        id: "read",
+        heading: "怎么读蒙大拿的针",
+        paragraphs: [
+          "圆点是快照：名称、sanctuary 类别、年份，以及地点页链接。下面的颜色是年度卫星夜间灯光，换成近似波特尔等级和 SQM 风格的数字。两个都要看。sanctuary 标签不会把平原或西北部的森林重新涂色。如果 Medicine Rocks 下面的像素和 Lost Trail 下面的像素不同，点两次的意义就在这里。",
+          "从地图开始，不要指望两个名字能覆盖全州。搜索你要的平原城镇，或搜索弗拉特黑德的城镇，再点那个位置。最佳观星地点可以围绕一个点搜索。它不盘点营地，也不接受预订。云和月亮不在这一层里。",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Lost Trail 在爱达荷吗？",
+        answer: "这个针不在。Lost Trail National Wildlife Refuge 是 2022 年的 sanctuary 行，落在蒙大拿西北部。它不是爱达荷条目。",
+      },
+      {
+        question: "Medicine Rocks 在哪里？",
+        answer: "在东部平原，远在落基山前缘以东。它是 2020 年的 sanctuary 认证，不是整片平原的实测波特尔等级。",
+      },
+      {
+        question: "这两个 sanctuary 是波特尔 1 级吗？",
+        answer: "不是。sanctuary 是保存的类别。这一页不公布任一针的实测 SQM。点击才能看到卫星图层上的近似等级。",
+      },
+      {
+        question: "冰川国家公园是这一页的认证针吗？",
+        answer: "不是。它不在这份快照的行里。地图仍可在那里点击。结果是模型化的夜间灯光，不是我们编出来的认证。",
+      },
+      {
+        question: "平原看起来暗，是不是整个东部都是一个等级？",
+        answer: "不是。城镇、公路和比灵斯一带会打断平原。请点击你要站的地方。",
+      },
+      {
+        question: "这一页能预报蒙大拿的晴夜吗？",
+        answer: "不能。图层是年度合成。今晚的云不在上面。晴夜页面是历史气候，不是预报。",
+      },
+    ],
+    related: withLinks(zh, [
+      { href: "/light-pollution-map/wyoming", label: "怀俄明州暗夜地图" },
+    ]),
+  },
+  wyoming: {
+    metaTitle: "怀俄明州暗夜地图与光污染地图",
+    metaDescription:
+      "打开怀俄明州暗夜地图，查看近似波特尔等级。Sinks Canyon 是公园针；Teton County 和 Jackson Hole Airport 两行是照明认证。",
+    h1: "怀俄明州暗夜地图",
+    eyebrow: "怀俄明",
+    lede: [
+      "怀俄明州暗夜地图是怀俄明的光污染地图。打开它，点击一个点，从年度卫星夜间灯光读出近似波特尔等级。地图覆盖盆地、山脉和城镇。下面的认证名单很短，而且不全是公园。Sinks Canyon State Park 是公园针。Teton County 和 Jackson Hole Airport 是照明认证，不是公园针。",
+      "夏延在东南部，卡斯珀在北普拉特河上，都是图层上清楚的平原城市。杰克逊在西北部山区的山谷里，有自己的灯。山脉之间看起来暗的盆地不会自动变成认证地点。Teton County 的社区标签也不是“山谷很荒野”的测量。这一页没有怀俄明平均 SQM。",
+    ],
+    sections: [
+      {
+        id: "mountains",
+        heading: "山脉、盆地，以及真正发亮的城镇",
+        paragraphs: [
+          "怀俄明的夜间灯光跟着人走，而不是跟着著名公园走。东南部的夏延、中部盆地的卡斯珀，以及较小的城市，是全州视图上的亮点。大片盆地和山脉看起来暗，是因为灯少。那是卫星合成图，不是县的排名，也不是在你点击之前就许诺红沙漠上的一条土路或风河岭的一个停车点属于某个等级。",
+          "西北部又是另一次点击。蒂顿山和山脚下的山谷有一座镇、一座机场，以及大量并不是那座镇的土地。黄石和大蒂顿不在这份快照的认证行里。这一页不会假装它们在。你可以点击它们看模型读数。不要把 Jackson Hole 的照明行读成那些公园。",
+        ],
+      },
+      {
+        id: "designations",
+        heading: "一个公园针，和两条照明认证",
+        paragraphs: [
+          "Sinks Canyon State Park 被存为公园，认证年份 2023。针在兰德附近、风河岭东侧，不在 Jackson Hole。这是公园行。Teton County 被存为社区，认证年份 2025。Jackson Hole Airport 被存为城市夜空地点，认证年份 2025。社区是一处地方的照明政策认证。城市夜空地点也是照明认证。两者都不是公园针，也都不是实测的波特尔 1 级天空。",
+          "我们对过州界多边形。三条都落在怀俄明，这份副本里没有别的针落在这里。我们不加蒂顿山另一侧的爱达荷行，也不因为周围的山有名，就把机场或县升级成荒野公园。组织自己的措辞看链接的地点页。像素看地图。",
+        ],
+      },
+      {
+        id: "read",
+        heading: "怎么在地图上读这些行",
+        paragraphs: [
+          "要兰德附近峡谷针上的模型等级，就点 Sinks Canyon。要山谷，就点杰克逊一带，然后记住：Teton County 和机场的圆点是落在那个山谷里的照明认证。每个圆点下面的颜色都是年度夜间灯光，换算方式和本站其他点击一样。名录里的类别不是第二套秘密的天空测量。",
+          "从夏延出发、到西北部结束的一趟行程是好几片天空，不是一个怀俄明天空。用州地图比较它们。如果要围绕你选的城镇找模型里更暗的点，用最佳观星地点。那个工具不列出营地，也不接受预订。今晚的云不属于这一层。",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "怀俄明哪一行才是公园针？",
+        answer: "Sinks Canyon State Park，存为公园，认证年份 2023，在兰德附近。Teton County 和 Jackson Hole Airport 不是公园针。",
+      },
+      {
+        question: "Teton County 和机场那两行是什么？",
+        answer: "Teton County 是 2025 年的社区认证。Jackson Hole Airport 是 2025 年的城市夜空地点。两者都是照明认证，不是实测的波特尔 1 级。",
+      },
+      {
+        question: "Jackson Hole 和 Sinks Canyon 是同一片天空吗？",
+        answer: "不是。Sinks Canyon 在风河一侧、兰德附近。Jackson Hole 在西北部。请分别点击，不要把一处的读数抄到另一处。",
+      },
+      {
+        question: "黄石和大蒂顿列出了吗？",
+        answer: "这份快照里没有作为认证行。地图仍可在那里点击。我们不会编一条认证来填空。",
+      },
+      {
+        question: "有怀俄明州平均值吗？",
+        answer: "没有。我们没有计算州平均 SQM。读数来自点击。",
+      },
+      {
+        question: "能从这张地图预订营地吗？",
+        answer: "不能。这一页是光污染地图，加上我们保存的认证。露营规则和空位以土地管理机构为准。",
+      },
+    ],
+    related: withLinks(zh, [
+      { href: "/light-pollution-map/montana", label: "蒙大拿州暗夜地图" },
+      { href: "/light-pollution-map/colorado", label: "科罗拉多州光污染地图" },
+      { href: "/light-pollution-map/utah", label: "犹他州暗夜地图" },
+    ]),
+  },
+  "west-virginia": {
+    metaTitle: "西弗吉尼亚州暗夜地图与光污染地图",
+    metaDescription:
+      "打开西弗吉尼亚州暗夜地图，查看近似波特尔等级。Watoga State Park 是这里的阿勒格尼地点，它不在弗吉尼亚州页面上。",
+    h1: "西弗吉尼亚州暗夜地图",
+    eyebrow: "西弗吉尼亚",
+    lede: [
+      "西弗吉尼亚州暗夜地图是这个州的光污染地图：年度卫星夜间灯光、点击处的近似波特尔等级，以及一个认证针。Watoga State Park 就是那个针。坐标落在西弗吉尼亚的阿勒格尼高地。它不是弗吉尼亚的地点，这一批州页面里也没有弗吉尼亚页面可以把它放上去。",
+      "西部的沿河城市是亮的一侧。查尔斯顿和亨廷顿沿着卡诺瓦河和俄亥俄河，主导那一部分图层。东部高地是另一次点击。西弗吉尼亚的暗夜地图仍然是一张模型灯光的州地图，不是公园名录，也不是说阿勒格尼是同一个实测等级。",
+    ],
+    sections: [
+      {
+        id: "allegheny",
+        heading: "西部是沿河城市，东部是阿勒格尼",
+        paragraphs: [
+          "查尔斯顿和亨廷顿是中西部河谷里的明亮都市。北部狭长地带和摩根敦在州的上部又形成一团城镇灯光。这些城市以东，阿勒格尼高原升成更高、更褶皱的山地。全州视图上，东部往往比卡诺瓦河谷更不亮。更不亮是年度合成图上的视觉格局，不是波卡洪塔斯县的波特尔等级，也不是预报。",
+          "西弗吉尼亚又窄又多山脊。河谷小镇和高山山脊上的两次点击，开车可能不远，仍然是不同的像素。请在你要去的山脊或城镇上使用地图。不要把“西弗吉尼亚”当成一片天空，也不要用俄亥俄河城市来描述 Watoga。",
+        ],
+      },
+      {
+        id: "watoga",
+        heading: "Watoga 是唯一的针，而且在西弗吉尼亚",
+        paragraphs: [
+          "Watoga State Park 被存为公园，认证年份 2021。针落在西弗吉尼亚的阿勒格尼高地。我们把全部地点名单对过州界多边形。Watoga 是这个州里唯一的认证坐标。快照里属于弗吉尼亚的地点留在弗吉尼亚。它们的编号不列在这一页，Watoga 的编号也不会放到另一边。",
+          "公园认证不是实测的波特尔 1 级天空，也不是天空质量计读数。我们不公布 Watoga 的 SQM。公园是一大片高地里的一个单元。点击这个针，或点击你真正会去的那一段高地，读那个像素。露营、大门和季节是土地管理机构的事实。这一页不保存营地库存。",
+        ],
+      },
+      {
+        id: "not-virginia",
+        heading: "这不是弗吉尼亚地图",
+        paragraphs: [
+          "州界很近，所以这个针必须核对。Watoga 的坐标在西弗吉尼亚一侧。本站目前这一批州页面没有弗吉尼亚页，因此站内没有另一个地方列出 Watoga。如果你是从弗吉尼亚的搜索进来的，州选错了：回到地图，点击你要的那个弗吉尼亚点，或打开美国地图按名字搜索。",
+          "河对岸的俄亥俄州有自己的州页面，也有它自己的两条记录。那些记录不是西弗吉尼亚的公园。俄亥俄用俄亥俄页。这一页用于西弗吉尼亚图层和 Watoga。两页的颜色是同一套年度夜间灯光模型。边界是州界多边形，不是一句共用的口号。",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Watoga 在弗吉尼亚页面上吗？",
+        answer: "不在。Watoga State Park 的针落在西弗吉尼亚。这一批没有弗吉尼亚州页面，弗吉尼亚地点的编号也不列在这里。",
+      },
+      {
+        question: "Watoga 是实测的波特尔 1 级公园吗？",
+        answer: "不是。它是 2021 年的公园认证。地图只在你点击的地方返回近似等级。我们不公布该公园的实测 SQM。",
+      },
+      {
+        question: "西弗吉尼亚还列出了什么？",
+        answer: "这份快照里没有别的。Watoga 是唯一坐标落在州内的认证针。其他土地仍可点击。",
+      },
+      {
+        question: "州里亮的部分在哪？",
+        answer: "查尔斯顿和亨廷顿是西部明亮的沿河都市。东边的阿勒格尼高地是另一次点击。这不是排名，也不是州平均。",
+      },
+      {
+        question: "高地的一个暗像素是不是整片阿勒格尼天空都暗？",
+        answer: "不是。山脊、山谷和小镇并不一样。请点击你要使用的点。一个公园针不会把整条山脉涂满。",
+      },
+      {
+        question: "能告诉我今晚 Watoga 晴不晴吗？",
+        answer: "不能。图层是年度夜间灯光。云和月亮是分开的，晴夜页面是历史气候，不是预报。",
+      },
+    ],
+    related: withLinks(zh, [
+      { href: "/light-pollution-map/ohio", label: "俄亥俄州光污染地图" },
+    ]),
   },
   parks: {
     metaTitle: "暗空公园、保护区、庇护地与社区",
@@ -702,6 +1047,11 @@ export const zhGuides: Record<string, GuideCopy> = {
       { href: "/light-pollution-map/colorado", label: "科罗拉多州的暗空公园" },
       { href: "/light-pollution-map/florida", label: "基西米草原及其他佛罗里达记录" },
       { href: "/light-pollution-map/arizona", label: "旗杆镇及其他亚利桑那记录" },
+      { href: "/light-pollution-map/missouri", label: "密苏里州光污染地图" },
+      { href: "/light-pollution-map/arkansas", label: "阿肯色州暗夜地图" },
+      { href: "/light-pollution-map/montana", label: "蒙大拿州暗夜地图" },
+      { href: "/light-pollution-map/wyoming", label: "怀俄明州暗夜地图" },
+      { href: "/light-pollution-map/west-virginia", label: "西弗吉尼亚州暗夜地图" },
     ]),
   },
   "milky-way": {

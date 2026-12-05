@@ -7,7 +7,7 @@ export const enGuides: Record<string, GuideCopy> = {
   us: {
     metaTitle: "US Light Pollution Map – United States Night Lights",
     metaDescription:
-      "Open the light pollution map on the United States. City corridors and rural land show different skies. State pages cover Texas, California, Colorado, and nine other states.",
+      "Open the light pollution map on the United States. City corridors and rural land show different skies. State pages are linked on this page.",
     h1: "US light pollution map",
     eyebrow: "UNITED STATES",
     lede: [
@@ -51,7 +51,7 @@ export const enGuides: Record<string, GuideCopy> = {
       {
         question: "Which states have their own pages?",
         answer:
-          "Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, and Washington. Other states are still on this map; they do not have a separate page in this set.",
+          "Use the state pages linked on this page. Other states are still on this map; they do not have a separate page in this set.",
       },
     ],
     related: withLinks(en, [
@@ -67,6 +67,11 @@ export const enGuides: Record<string, GuideCopy> = {
       { href: "/light-pollution-map/wisconsin", label: "Wisconsin light pollution map" },
       { href: "/light-pollution-map/ohio", label: "Ohio light pollution map" },
       { href: "/light-pollution-map/washington", label: "Washington light pollution map" },
+      { href: "/light-pollution-map/missouri", label: "Missouri light pollution map" },
+      { href: "/light-pollution-map/arkansas", label: "Arkansas dark sky map" },
+      { href: "/light-pollution-map/montana", label: "Montana dark sky map" },
+      { href: "/light-pollution-map/wyoming", label: "Wyoming dark sky map" },
+      { href: "/light-pollution-map/west-virginia", label: "West Virginia dark sky map" },
     ]),
   },
   texas: {
@@ -119,7 +124,9 @@ export const enGuides: Record<string, GuideCopy> = {
           "No. The clear-sky page is a historical monthly climate. Short-range cloud and Moon information is in the location panel after you click a point, and it is still not a guarantee.",
       },
     ],
-    related: withLinks(en),
+    related: withLinks(en, [
+      { href: "/light-pollution-map/arkansas", label: "Arkansas dark sky map" },
+    ]),
   },
   california: {
     metaTitle: "California Light Pollution Map & Dark Sky Map",
@@ -226,6 +233,7 @@ export const enGuides: Record<string, GuideCopy> = {
     ],
     related: withLinks(en, [
       { href: "/light-pollution-map/utah", label: "Utah dark sky map" },
+      { href: "/light-pollution-map/wyoming", label: "Wyoming dark sky map" },
       { href: "/best-places-to-stargaze", label: "Stargazing spots, including Colorado and Denver" },
     ]),
   },
@@ -331,6 +339,7 @@ export const enGuides: Record<string, GuideCopy> = {
     related: withLinks(en, [
       { href: "/light-pollution-map/arizona", label: "Arizona dark sky map" },
       { href: "/light-pollution-map/colorado", label: "Colorado light pollution map" },
+      { href: "/light-pollution-map/wyoming", label: "Wyoming dark sky map" },
     ]),
   },
   oregon: {
@@ -641,6 +650,7 @@ export const enGuides: Record<string, GuideCopy> = {
     ],
     related: withLinks(en, [
       { href: "/light-pollution-map/michigan", label: "Michigan light pollution map" },
+      { href: "/light-pollution-map/west-virginia", label: "West Virginia dark sky map" },
     ]),
   },
   washington: {
@@ -692,6 +702,366 @@ export const enGuides: Record<string, GuideCopy> = {
     ],
     related: withLinks(en, [
       { href: "/light-pollution-map/oregon", label: "Oregon light pollution map" },
+    ]),
+  },
+  missouri: {
+    metaTitle: "Missouri Light Pollution Map & Missouri Dark Sky Map",
+    metaDescription:
+      "Open a Missouri light pollution map for approximate Bortle class. St. Louis is the bright metro; Thousand Hills and Stacy Park are the pins stored here.",
+    h1: "Missouri light pollution map",
+    eyebrow: "MISSOURI",
+    lede: [
+      "This Missouri light pollution map opens the annual satellite night-light layer on Missouri and returns an approximate Bortle class at the point you click. St. Louis, on the Mississippi, is the bright metro. Kansas City, at the western edge along the Missouri River, is the other large bright area. A Missouri dark sky map search is this same state view. It is a map of modeled night lights, not a parks catalog and not a forecast.",
+      "The two pins stored for Missouri are Thousand Hills State Park and Stacy Park. Both are urban-category designations. Neither row is a remote wilderness park, and this page does not treat either one as a measured Bortle 1 site. A click in downtown St. Louis does not describe the Ozark hills, and a click near Kirksville does not describe Kansas City.",
+    ],
+    sections: [
+      {
+        id: "metros",
+        heading: "St. Louis and Kansas City carry the bright light",
+        paragraphs: [
+          "St. Louis and the lights across the Mississippi form the eastern core. Kansas City does the same job on the west. Between them, Interstate 70 and the Missouri River towns show as smaller bright patches. Columbia is one of those patches. Springfield, in the southwest, is another, where the Ozark uplands begin. This page does not rank those cities and does not publish a Missouri average SQM. Brighter and dimmer, on this layer, are things you see by clicking.",
+          "North of the Missouri River the country is mostly farmland and county seats. South of the Interstate 44 corridor the Ozark hills take over: forest, springs, and small river towns rather than one continuous city. On a statewide view that southern highland often looks less bright than the two metros. Less bright is still not a designation. It does not tell you whether a gravel road is open, whether the Moon is up, or whether clouds will cover a given night in the Current River country.",
+        ],
+      },
+      {
+        id: "urban-pins",
+        heading: "Two urban-category pins, not wilderness parks",
+        paragraphs: [
+          "The snapshot has two Missouri rows, and the stored category on both is urban night sky place. Stacy Park, designation year 2021, sits in the St. Louis metro, west of the downtown riverfront. It is a city-edge lighting designation. Thousand Hills State Park, designation year 2024, sits in northeast Missouri near Kirksville, far north of the Ozarks. The words “state park” in that name describe the land. They do not change the category stored with the row.",
+          "Urban means a lighting designation in a developed setting. A project like that can matter for a town sky and still be a poor stand-in for a remote dark site. We do not publish a measured SQM for either pin, and we do not add Ozark public lands that are absent from the snapshot in order to make Missouri look wilder. Absence is not proof that a river camp is bright. It means this copy will not call that camp designated. Gates, hours, and fees belong to the land manager, not to this map.",
+        ],
+      },
+      {
+        id: "read",
+        heading: "How to read a pin on this map",
+        paragraphs: [
+          "The dot and the color answer different questions. The dot says the place is in our DarkSky International snapshot, with the category and year we stored. The color is the annual night-light composite at that pixel, expressed as an approximate Bortle class and an SQM-style number. A dark color under an urban pin would not turn the row into a wilderness park. A bright color on a rural click is still only that pixel. Neither number is a handheld meter reading.",
+          "Start with the map. Search St. Louis if you want the metro. Search a southern river town if you want the Ozarks. Search Kirksville if you want the country around Thousand Hills. The two stored names are the whole Missouri designated list in this copy. A near-you search that is not tied to a designation lives on the best-places page, which uses the same night-light model around a point you choose. That search still does not book a campsite and still does not say whether tonight is clear.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Are Thousand Hills and Stacy Park Bortle 1?",
+        answer:
+          "No. Both rows are urban-category designations. This page does not assign them a measured class. Click the pin for an approximate value from the annual satellite layer.",
+      },
+      {
+        question: "Why is Thousand Hills urban if the name says state park?",
+        answer:
+          "Because urban is the category stored with the row. The park name is the land. The category is the designation type in this snapshot. We do not relabel it as a remote dark-sky park.",
+      },
+      {
+        question: "Where is the bright light in Missouri?",
+        answer:
+          "St. Louis is the bright metro on the east. Kansas City is the other large bright area on the west. That describes the layer. It is not a ranking and not a state average.",
+      },
+      {
+        question: "Does this page include a Missouri average SQM?",
+        answer: "No. We did not compute one. A click is the number this site will give you.",
+      },
+      {
+        question: "Is every Ozark park listed?",
+        answer:
+          "No. Only Stacy Park and Thousand Hills State Park fall inside Missouri in this snapshot. Other public land can still be clicked. It is not a designated row here.",
+      },
+      {
+        question: "Can this tell me if tonight is clear in Missouri?",
+        answer:
+          "No. Clouds and the Moon are separate from the annual night-light layer. The clear-night page is historical monthly climate, not a forecast.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/arkansas", label: "Arkansas dark sky map" },
+    ]),
+  },
+  arkansas: {
+    metaTitle: "Arkansas Dark Sky Map & Arkansas Light Pollution Map",
+    metaDescription:
+      "Open an Arkansas dark sky map for approximate Bortle class. The Ozarks hold Buffalo National River, the only Arkansas designated pin stored here.",
+    h1: "Arkansas dark sky map",
+    eyebrow: "ARKANSAS",
+    lede: [
+      "This Arkansas dark sky map is the state light pollution map for Arkansas: the annual satellite night-light layer, opened on Arkansas, with an approximate Bortle class when you click. The product is that map. Buffalo National River is one designated row on it, not a substitute for looking at the state. The Ozarks in the north hold that river, and the polygon check on our snapshot puts no other designated pin inside Arkansas.",
+      "Little Rock is the central metro. Northwest Arkansas, around Fayetteville and Bentonville, is the other bright cluster, up against the Boston Mountains. The Mississippi plain to the east is a different landscape, with its own towns, and it is not the Ozarks. None of those sentences is a town ranking or a state-average SQM. Click the point you mean.",
+    ],
+    sections: [
+      {
+        id: "ozarks",
+        heading: "Ozarks, river valley, and the two bright clusters",
+        paragraphs: [
+          "The Ozark highlands cover the north. The Arkansas River valley cuts across the middle, with Little Rock on it. The Ouachita highlands sit south and west of that valley. East of the highlands, the Delta is lower, wetter, and dotted with farm towns rather than one mountain park. On the night-light layer the two clusters that dominate a statewide view are Little Rock and the northwest cities. The Ozarks between and north of them often look quieter. Quieter is a pattern on the composite, not a class we assign to a whole region.",
+          "A reading in downtown Little Rock describes that basin. A reading in the northwest describes those cities and the lights around them. A reading along the Buffalo describes the pixel you clicked in the Ozarks. Driving from one to another changes the sky. Sharing a state does not. This page will not tell you which town is “best,” and it will not invent an Arkansas average to stand in for the click.",
+        ],
+      },
+      {
+        id: "buffalo",
+        heading: "Buffalo National River is the only stored pin",
+        paragraphs: [
+          "Buffalo National River is stored as a park, designation year 2019. Its coordinate falls in the Ozarks of northern Arkansas. We tested every place coordinate in this DarkSky International copy against state polygons. This is the only one that lands in Arkansas. We do not borrow a Missouri, Oklahoma, or Tennessee row to lengthen the list, and we do not add Ozark or Ouachita public lands that are absent from the snapshot.",
+          "A park designation is not a measured Bortle class and not a Bortle 1 certificate. The river corridor is long. One pin is not every gravel bar, overlook, or camp along it. Click the access you will actually use if you want the modeled class at that pixel. Access rules, water levels, and camping stay with the land manager. This map does not keep a campsite inventory.",
+        ],
+      },
+      {
+        id: "read",
+        heading: "How to read the Arkansas map",
+        paragraphs: [
+          "Open the embedded map, then click. The color is annual satellite night lights turned into an approximate Bortle class and an SQM-style number. The dot, if you are on the river pin, is the designation: name, park category, year, and a link to the place page. The dot does not repaint the color. A bright pixel next to a designated river is still bright. A dark pixel with no dot is still only a model of that pixel.",
+          "Use Little Rock or a northwest city as the bright reference, and use a Buffalo click, or any other Ozark click, as the comparison you came for. The best-places search can look around a town you type. It is the same night-light model, not a booking tool and not tonight’s cloud forecast. The clear-night page, if you open it, is historical monthly climate.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is Buffalo National River the only Arkansas designation here?",
+        answer:
+          "Yes, in this snapshot. Its pin is the only designated coordinate that falls inside Arkansas. Other public land can still be clicked. We will not call it designated unless it is in the copy.",
+      },
+      {
+        question: "Is that park row a measured Bortle 1 site?",
+        answer:
+          "No. The row is a park designation from 2019. The map gives an approximate class only at the point you click. We do not publish a measured SQM for the river.",
+      },
+      {
+        question: "Why is northwest Arkansas bright if the Ozarks are the story?",
+        answer:
+          "Because Fayetteville, Bentonville, and the cities around them are a real metro on the satellite layer. The Ozarks are the highland around and north of that cluster, not a light switch that turns the cities off.",
+      },
+      {
+        question: "Does this page rank Arkansas towns?",
+        answer: "No. There is no city score and no state-average SQM. The map is the comparison.",
+      },
+      {
+        question: "Can I use this as a campground list for the Buffalo?",
+        answer:
+          "No. The pin is a designation on the state map. Campsites, permits, and closures are the land manager’s records, not this page.",
+      },
+      {
+        question: "Will this tell me if the Ozarks are clear tonight?",
+        answer:
+          "No. Clouds and the Moon are separate from the annual night-light layer. Historical clear-night climate is a different page, and it is not a forecast.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/missouri", label: "Missouri light pollution map" },
+      { href: "/light-pollution-map/texas", label: "Texas light pollution map" },
+    ]),
+  },
+  montana: {
+    metaTitle: "Montana Dark Sky Map & Montana Light Pollution Map",
+    metaDescription:
+      "Open a Montana dark sky map for approximate Bortle class. Medicine Rocks sits on the eastern plains; Lost Trail National Wildlife Refuge is in the northwest.",
+    h1: "Montana dark sky map",
+    eyebrow: "MONTANA",
+    lede: [
+      "This Montana dark sky map is the Montana light pollution map: annual satellite night lights opened on the state, with an approximate Bortle class at the click. The map is the tool. The two designated pins are a short list under it, not a directory that replaces the layer. Medicine Rocks State Park sits on the eastern plains. Lost Trail National Wildlife Refuge sits in the northwest. Both coordinates fall in Montana. Lost Trail’s pin is not in Idaho.",
+      "The western third is mountains and valleys. The east is plains. Billings, on the Yellowstone where the plains meet the foothills, and the western valley cities such as Missoula and Bozeman, are where the layer shows people. That is a description of where lights are, not a ranking and not a Montana average SQM.",
+    ],
+    sections: [
+      {
+        id: "plains",
+        heading: "Eastern plains and the northwest are not the same click",
+        paragraphs: [
+          "Medicine Rocks is stored on the eastern plains, far east of the Rocky Mountain front. A statewide view often shows that plains country as a wide, lightly lit expanse broken by small towns and the brighter thread of Billings and the interstate. The northwest, toward the Flathead, is mountain country with its own valleys and its own town lights. Great Falls, Helena, and the other regional cities are additional bright patches. None of them is a score we computed.",
+          "Do not carry a Billings click out to the plains, and do not carry a Missoula click into the northwest refuge country. Montana is large enough that “the Montana sky” is not one sky. The embedded map is centered on the state so you can see that split, then zoom to the point you will actually use. Darkness on the composite is still a model of upward light, not a certificate and not a weather report.",
+        ],
+      },
+      {
+        id: "sanctuaries",
+        heading: "Two sanctuary pins, both in Montana",
+        paragraphs: [
+          "Medicine Rocks State Park is stored as a sanctuary, designation year 2020. Its pin is on the eastern plains. Lost Trail National Wildlife Refuge is stored as a sanctuary, designation year 2022. Its pin is in northwest Montana, west of Kalispell, inside this state’s polygon. It is not the pass of a similar name on the Bitterroot divide, and it is not an Idaho listing. We do not put this refuge on an Idaho page.",
+          "A sanctuary designation is not a measured Bortle 1 sky. We do not publish a meter reading for either place. Glacier and the other famous public lands of Montana are not rows in this snapshot, so this page does not call them designated. You can still click them on the map and read the modeled class at that pixel. Absence from the pin list is not a claim that the land is bright, and a pin is not a claim that the land is pristine.",
+        ],
+      },
+      {
+        id: "read",
+        heading: "How to read a Montana pin",
+        paragraphs: [
+          "The dot is the snapshot: name, sanctuary category, year, and a link to the place page. The color underneath is annual satellite night lights, converted to an approximate Bortle class and an SQM-style number. Read both. A sanctuary label does not repaint the plains or the northwest forest. If the pixel under Medicine Rocks and the pixel under Lost Trail differ, that difference is the point of clicking twice.",
+          "Start from the map, not from a hope that two names cover the state. Search the plains town you mean, or search the Flathead town you mean, and click the spot. The best-places page can search around a point. It does not inventory campgrounds and it does not book sites. Clouds and the Moon stay outside this layer.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is Lost Trail in Idaho?",
+        answer:
+          "Not this pin. Lost Trail National Wildlife Refuge, the 2022 sanctuary row, falls inside Montana, in the northwest. It is not listed as an Idaho place.",
+      },
+      {
+        question: "Where is Medicine Rocks?",
+        answer:
+          "On the eastern plains, well east of the Rocky Mountain front. It is a sanctuary designation from 2020, not a measured Bortle class for the whole plains.",
+      },
+      {
+        question: "Are the two sanctuaries Bortle 1?",
+        answer:
+          "No. Sanctuary is the stored category. This page does not publish a measured SQM for either pin. Click for an approximate class from the satellite layer.",
+      },
+      {
+        question: "Is Glacier a designated pin on this page?",
+        answer:
+          "No. It is not a row in this snapshot. You can still click the map there. The result is modeled night light, not a designation we invented.",
+      },
+      {
+        question: "Does a dark-looking plain mean the whole east is one class?",
+        answer:
+          "No. Towns, highways, and the Billings area interrupt the plains. Click the place you will stand.",
+      },
+      {
+        question: "Can this page forecast a clear Montana night?",
+        answer:
+          "No. The layer is an annual composite. Tonight’s clouds are not on it. The clear-night page is historical climate, not a forecast.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/wyoming", label: "Wyoming dark sky map" },
+    ]),
+  },
+  wyoming: {
+    metaTitle: "Wyoming Dark Sky Map & Wyoming Light Pollution Map",
+    metaDescription:
+      "Open a Wyoming dark sky map for approximate Bortle class. Sinks Canyon is the park pin; Teton County and Jackson Hole Airport rows are lighting designations.",
+    h1: "Wyoming dark sky map",
+    eyebrow: "WYOMING",
+    lede: [
+      "This Wyoming dark sky map is the state light pollution map for Wyoming. Open it, click a point, and read an approximate Bortle class from the annual satellite night-light layer. The map covers the basins, the ranges, and the towns. The designated list under it is short, and it is not all parks. Sinks Canyon State Park is the park pin. Teton County and Jackson Hole Airport are lighting designations, not park pins.",
+      "Cheyenne, in the southeast, and Casper, on the North Platte, are plains cities the layer shows clearly. Jackson sits in the northwest mountains, in a valley with its own lights. A dark basin between ranges is not automatically a designated place, and a community label in Teton County is not a measurement that the valley is wild. There is no Wyoming average SQM on this page.",
+    ],
+    sections: [
+      {
+        id: "mountains",
+        heading: "Ranges, basins, and the towns that actually shine",
+        paragraphs: [
+          "Wyoming’s night-light pattern follows people more than it follows the famous parks. The southeast around Cheyenne, the central basin around Casper, and the smaller cities are the bright marks on a statewide view. Large stretches of basin and range look dark because few lights are there. That appearance is the satellite composite. It is not a rank of counties and not a promise that a two-track on the Red Desert, or a pullout in the Wind River Range, has a particular class until you click it.",
+          "The northwest is a different click again. The Tetons and the valley at their foot have a town, an airport, and a lot of surrounding land that is not the town. Yellowstone and Grand Teton are not designated rows in this snapshot. This page will not pretend they are. You can click them for a modeled reading. You should not read a Jackson Hole lighting row as if it were those parks.",
+        ],
+      },
+      {
+        id: "designations",
+        heading: "One park pin, and two lighting designations",
+        paragraphs: [
+          "Sinks Canyon State Park is stored as a park, designation year 2023. Its pin is near Lander, on the east side of the Wind River Range. It is not in Jackson Hole. That is the park row. Teton County is stored as a community, designation year 2025. Jackson Hole Airport is stored as an urban night sky place, designation year 2025. A community is a lighting-policy designation for a place. An urban night sky place is a lighting designation too. Neither one is a park pin, and neither one is a measured Bortle 1 sky.",
+          "We checked the coordinates against state polygons. All three fall in Wyoming, and no other pin in this copy does. We do not add Idaho rows from the other side of the Tetons, and we do not upgrade the airport or the county into wilderness parks because the mountains around them are famous. Read the linked place page for the organization’s wording. Read the map for the pixel.",
+        ],
+      },
+      {
+        id: "read",
+        heading: "How to read these rows on the map",
+        paragraphs: [
+          "Click Sinks Canyon if you want the modeled class at the canyon pin near Lander. Click the Jackson area if you want the valley, and then remember that the Teton County and airport dots are about lighting designations sitting in that valley. The color under each dot is annual night lights, converted the same way as every other click on this site. The category in the directory is not a second, secret sky measurement.",
+          "A trip that starts in Cheyenne and ends in the northwest is several skies, not one Wyoming sky. Use the state map to compare them. Use the best-places search if you want darker modeled points around a town you choose. That tool does not list campgrounds and does not take reservations. Tonight’s clouds are not part of this layer.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Which Wyoming row is actually a park pin?",
+        answer:
+          "Sinks Canyon State Park, stored as a park with designation year 2023, near Lander. Teton County and Jackson Hole Airport are not park pins.",
+      },
+      {
+        question: "What are the Teton County and airport rows?",
+        answer:
+          "Teton County is a community designation from 2025. Jackson Hole Airport is an urban night sky place from 2025. Both are lighting designations. They are not measured Bortle 1 sites.",
+      },
+      {
+        question: "Is Jackson Hole the same sky as Sinks Canyon?",
+        answer:
+          "No. Sinks Canyon is on the Wind River side, near Lander. Jackson Hole is in the northwest. Click each place. Do not copy one reading onto the other.",
+      },
+      {
+        question: "Are Yellowstone and Grand Teton listed?",
+        answer:
+          "Not as designated rows in this snapshot. The map can still be clicked there. We will not invent a designation to fill the gap.",
+      },
+      {
+        question: "Does this page give a Wyoming average?",
+        answer: "No. We did not compute a state-average SQM. The click is the reading.",
+      },
+      {
+        question: "Can I book a campsite from this map?",
+        answer:
+          "No. The page is a light pollution map plus the designations we store. Camping rules and availability stay with the land manager.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/montana", label: "Montana dark sky map" },
+      { href: "/light-pollution-map/colorado", label: "Colorado light pollution map" },
+      { href: "/light-pollution-map/utah", label: "Utah dark sky map" },
+    ]),
+  },
+  "west-virginia": {
+    metaTitle: "West Virginia Dark Sky Map & WV Light Pollution Map",
+    metaDescription:
+      "Open a West Virginia dark sky map for approximate Bortle class. Watoga State Park is the Allegheny pin here—and it is not on the Virginia state page.",
+    h1: "West Virginia dark sky map",
+    eyebrow: "WEST VIRGINIA",
+    lede: [
+      "This West Virginia dark sky map is the light pollution map for the state: annual satellite night lights, an approximate Bortle class at the point you click, and one designated pin. Watoga State Park is that pin. Its coordinate falls in the Allegheny highlands of West Virginia. It is not a Virginia place, and this set does not publish a Virginia state page to put it on.",
+      "The western river cities are the bright side. Charleston and Huntington, along the Kanawha and the Ohio, dominate that part of the layer. The eastern highlands are a different click. A dark-sky map of West Virginia is still a state map of modeled light, not a parks directory and not a claim that the Alleghenies are a single measured class.",
+    ],
+    sections: [
+      {
+        id: "allegheny",
+        heading: "River cities in the west, Alleghenies in the east",
+        paragraphs: [
+          "Charleston and Huntington are the bright metros of the west-central valleys. The northern panhandle and Morgantown add another cluster of town light along the upper part of the state. Between and east of those cities the Allegheny plateau rises into higher, more folded country. On a statewide view the east often looks less bright than the Kanawha valley. Less bright is a visual pattern in the annual composite. It is not a Bortle class for Pocahontas County, and it is not a forecast.",
+          "West Virginia is a narrow, ridged state. A click in a valley town and a click on a highland ridge can sit a short drive apart and still be different pixels. Use the map at the ridge or the town you mean. Do not treat “WV” as one sky, and do not treat the Ohio River cities as a description of Watoga.",
+        ],
+      },
+      {
+        id: "watoga",
+        heading: "Watoga is the only pin, and it is in West Virginia",
+        paragraphs: [
+          "Watoga State Park is stored as a park, designation year 2021. The pin falls in West Virginia, in the Allegheny highlands. We tested the full place list against state polygons. Watoga is the only designated coordinate inside this state. Virginia’s own places in the snapshot stay in Virginia. Their ids are not listed on this page, and Watoga’s id is not sent the other way.",
+          "A park designation is not a measured Bortle 1 sky and not a sky-quality meter reading. We do not publish an SQM for Watoga. The park is one unit in a large highland. Click the pin, or click the part of the highland you will actually visit, and read that pixel. Camping, gates, and seasons are the land manager’s facts. This page does not keep a campground inventory.",
+        ],
+      },
+      {
+        id: "not-virginia",
+        heading: "This is not the Virginia map",
+        paragraphs: [
+          "The state line is close. That is why the pin had to be checked. Watoga’s coordinate is on the West Virginia side. This site’s current set of state pages does not include a Virginia page, so there is nowhere else on this site that lists Watoga. If you came here from a Virginia search, you are on the wrong state: go back to the map and click the Virginia point you mean, or open the US map and search that place by name.",
+          "Ohio, across the river, does have a state page, and it has its own two records. Those records are not West Virginia parks. Use the Ohio page for Ohio. Use this page for the West Virginia layer and for Watoga. The color on both pages is the same annual night-light model. The boundary is the state polygon, not a shared slogan.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is Watoga on the Virginia page?",
+        answer:
+          "No. Watoga State Park’s pin falls in West Virginia. This set does not publish a Virginia state page, and Virginia place ids are not listed here.",
+      },
+      {
+        question: "Is Watoga a measured Bortle 1 park?",
+        answer:
+          "No. It is a park designation from 2021. The map returns an approximate class only where you click. We do not publish a measured SQM for the park.",
+      },
+      {
+        question: "What else is listed in West Virginia?",
+        answer:
+          "Nothing else in this snapshot. Watoga is the only designated pin whose coordinate falls inside the state. Other land can still be clicked.",
+      },
+      {
+        question: "Where is the bright part of the state?",
+        answer:
+          "Charleston and Huntington are the bright river metros in the west. The Allegheny highlands to the east are a different click. That is not a ranking and not a state average.",
+      },
+      {
+        question: "Does a dark highland pixel mean the whole Allegheny sky is dark?",
+        answer:
+          "No. Ridges, valleys, and small towns differ. Click the point you will use. One park pin does not paint the range.",
+      },
+      {
+        question: "Can this tell me if Watoga is clear tonight?",
+        answer:
+          "No. The layer is annual night lights. Clouds and the Moon are separate, and the clear-night page is historical climate rather than a forecast.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/ohio", label: "Ohio light pollution map" },
     ]),
   },
   parks: {
@@ -755,6 +1125,11 @@ export const enGuides: Record<string, GuideCopy> = {
       { href: "/light-pollution-map/colorado", label: "Dark sky parks in Colorado" },
       { href: "/light-pollution-map/florida", label: "Kissimmee Prairie and other Florida records" },
       { href: "/light-pollution-map/arizona", label: "Flagstaff and other Arizona records" },
+      { href: "/light-pollution-map/missouri", label: "Missouri light pollution map" },
+      { href: "/light-pollution-map/arkansas", label: "Arkansas dark sky map" },
+      { href: "/light-pollution-map/montana", label: "Montana dark sky map" },
+      { href: "/light-pollution-map/wyoming", label: "Wyoming dark sky map" },
+      { href: "/light-pollution-map/west-virginia", label: "West Virginia dark sky map" },
     ]),
   },
   "milky-way": {

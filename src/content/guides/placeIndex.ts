@@ -142,7 +142,26 @@ export const STATE_PLACE_IDS = {
     1360,
     17795
   ],
-  "washington": []
+  "washington": [],
+  "missouri": [
+    17645,
+    32131
+  ],
+  "arkansas": [
+    11866
+  ],
+  "montana": [
+    15546,
+    20239
+  ],
+  "wyoming": [
+    29757,
+    33285,
+    33484
+  ],
+  "west-virginia": [
+    17818
+  ]
 } as const;
 
 export type StateSlug = keyof typeof STATE_PLACE_IDS;
