@@ -7,7 +7,7 @@ export const enGuides: Record<string, GuideCopy> = {
   us: {
     metaTitle: "US Light Pollution Map – United States Night Lights",
     metaDescription:
-      "Open the light pollution map on the United States. City corridors and rural land show different skies. State pages cover Texas, California, Colorado, and nine other states.",
+      "Open the light pollution map on the United States. City corridors and rural land show different skies. State pages are linked on this page.",
     h1: "US light pollution map",
     eyebrow: "UNITED STATES",
     lede: [
@@ -51,7 +51,7 @@ export const enGuides: Record<string, GuideCopy> = {
       {
         question: "Which states have their own pages?",
         answer:
-          "Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, and Washington. Other states are still on this map; they do not have a separate page in this set.",
+          "State pages are linked on this page. Other states are still on this map; they do not have a separate page in this set.",
       },
     ],
     related: withLinks(en, [
@@ -67,6 +67,10 @@ export const enGuides: Record<string, GuideCopy> = {
       { href: "/light-pollution-map/wisconsin", label: "Wisconsin light pollution map" },
       { href: "/light-pollution-map/ohio", label: "Ohio light pollution map" },
       { href: "/light-pollution-map/washington", label: "Washington light pollution map" },
+      { href: "/light-pollution-map/maryland", label: "Maryland light pollution map" },
+      { href: "/light-pollution-map/new-jersey", label: "New Jersey light pollution map" },
+      { href: "/light-pollution-map/iowa", label: "Iowa dark sky map" },
+      { href: "/light-pollution-map/alabama", label: "Alabama dark sky map" },
     ]),
   },
   texas: {
@@ -692,6 +696,271 @@ export const enGuides: Record<string, GuideCopy> = {
     ],
     related: withLinks(en, [
       { href: "/light-pollution-map/oregon", label: "Oregon light pollution map" },
+    ]),
+  },
+  maryland: {
+    metaTitle: "Maryland Light Pollution Map & Maryland Dark Sky Map",
+    metaDescription:
+      "Open a Maryland light pollution map for approximate Bortle class. Baltimore and I-95 are brighter; western Maryland runs darker. No designated pins here.",
+    h1: "Maryland light pollution map",
+    eyebrow: "MARYLAND",
+    lede: [
+      "This Maryland light pollution map is the night-light layer opened on Maryland. A Maryland dark sky map is the same tool, not a second product. The color is the annual satellite night lights. A click returns a modeled Bortle class and a modeled SQM-style value. The class is a model of upward light. It is not a meter held at that spot, and it is not a forecast for any night.",
+      "Baltimore and the I-95 corridor are the brighter side. The suburbs toward the District of Columbia, and the city of Baltimore itself, carry most of the radiance a statewide view shows. Western Maryland runs darker on the same layer. This DarkSky International place snapshot has no designated place stored for Maryland. There are no designated pins on this page, and none have been borrowed from another state.",
+    ],
+    sections: [
+      {
+        id: "corridor",
+        heading: "Baltimore and the I-95 corridor",
+        paragraphs: [
+          "Baltimore is the bright core. The harbor, the downtown grid, and the suburbs along the beltway read as one bright area on the annual composite, not as a ring of dark pockets. I-95 runs through the city. South of Baltimore it ties the corridor to Montgomery and Prince George's counties, the Maryland suburbs of the District. Northeast of the city it continues through the towns toward the head of the Chesapeake. A click in downtown Baltimore does not describe a ridge in Garrett County. A click in Bethesda or Silver Spring does not describe the inner harbor. They are all on the bright side of this state, and they are still different pixels.",
+          "Annapolis is the capital, on a smaller river and a smaller footprint than Baltimore. It is bright for its size, and it is not the same reading as the harbor. Frederick sits inland, west of Baltimore and still a city: brighter than the hills around it, and not the western counties people mean when they say the mountains. Hagerstown, in Washington County, Maryland, is another city before the high ridges. The Eastern Shore is a different landmass, across the bay. Much of it is less bright than Baltimore, and Ocean City is a bright shore town on that side. Salisbury is a city on the Shore, not a ridge in the west. None of these places is a designated pin. This page does not publish a Maryland average, and it does not rank counties. Brighter and darker are comparisons on the annual satellite night lights, not a table of winners.",
+        ],
+      },
+      {
+        id: "west",
+        heading: "Western Maryland on the map",
+        paragraphs: [
+          "Farther west, the layer generally shows less upward light than Baltimore and I-95. Allegany County and Garrett County are the western end of the state, in the Appalachian ridges. Cumberland is still a city on that side. A forested ridge between Cumberland and the country around Deep Creek Lake is not the same pixel as a downtown block in either place. The phrase “western Maryland runs darker” means darker than the I-95 metro on this composite. It does not mean a Bortle class for Garrett County, and it does not mean a wilderness designation.",
+          "Use the map to compare a Baltimore click with a western click you can actually reach. The difference is visible without any pin. That is why a state with an empty designation list still has a map page. The color is the information. The absence of dots is also information: this page will not invent a directory of parks, forests, or lake towns to decorate the western ridges. Deep Creek, the Catoctin ridges, and the Eastern Shore are real landscapes. They are not rows in this copy. Frederick and Hagerstown remain brighter cities before you reach the high ridges. Do not let “west” erase them. The District of Columbia is not Maryland. A reading inside the District is not a reading for this page, and this page is not the Washington state map.",
+        ],
+      },
+      {
+        id: "empty",
+        heading: "Why this page has no place directory",
+        paragraphs: [
+          "We tested the coordinates in our DarkSky International place snapshot against state polygons. None fall in Maryland. The designated-place list on this page is empty on purpose. An empty list is not a claim that western Maryland is bright, and it is not a claim that an unnamed ridge has no dark sky. It is a claim about this snapshot: no stored pin lands in this state. The sentence under the place heading says the same thing as the description: no designated pins here. There are no rows to filter.",
+          "We do not fill the gap with records whose coordinates fall outside Maryland. A park on the far side of a state line stays on that side of the line. We do not relabel it as a Maryland place, and we do not describe the Appalachian west or the Eastern Shore as designated places just because they look darker than Baltimore. If you want a named designation somewhere else, use the dark sky parks directory and read the place page for that row. If a Maryland designation was added after this copy was saved, it will be missing here. The map of night lights remains usable either way. Click Baltimore, click the I-95 corridor, or click a western town, and read that pixel.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Are there designated pins in Maryland?",
+        answer:
+          "No. This snapshot has no DarkSky International place whose coordinate falls in the state. The directory on this page is empty. We did not borrow pins from any other state.",
+      },
+      {
+        question: "Why publish a Maryland map with no places?",
+        answer:
+          "Because Baltimore and I-95 are brighter than western Maryland, and the map shows that pattern. An empty designation list is not a reason to invent entries.",
+      },
+      {
+        question: "Is western Maryland a measured dark class?",
+        answer:
+          "No. We do not assign a class to Garrett County or to any region. Click the point you mean for a modeled Bortle class and a modeled SQM-style value. A darker color is not a certification.",
+      },
+      {
+        question: "Is the Eastern Shore the same as Baltimore?",
+        answer:
+          "No. Baltimore and I-95 are the brighter core. The Eastern Shore still needs its own click. Ocean City is a bright town on that shore, and none of it is a designated pin.",
+      },
+      {
+        question: "Will you add a city page for Baltimore?",
+        answer:
+          "Not in this set. Search Baltimore on the map and read the point. There is no separate city page, and this state page does not pretend to be one.",
+      },
+    ],
+    related: withLinks(en),
+  },
+  "new-jersey": {
+    metaTitle: "New Jersey Light Pollution Map & New Jersey Dark Sky Map",
+    metaDescription:
+      "Open a New Jersey light pollution map for approximate Bortle class. The NY–Philly corridor is bright; the Pine Barrens run darker. No designated pins here.",
+    h1: "New Jersey light pollution map",
+    eyebrow: "NEW JERSEY",
+    lede: [
+      "This New Jersey light pollution map is the night-light layer opened on New Jersey. A New Jersey dark sky map is the same tool. The color is the annual satellite night lights. A click returns a modeled Bortle class and a modeled SQM-style value. The class is a model of upward light. It is not a meter reading, and it is not a forecast.",
+      "The NY–Philly corridor is the brighter side. The Hudson waterfront, Newark, and the towns that continue toward Philadelphia carry most of the radiance a statewide view shows. The Pine Barrens run darker on the same layer. This DarkSky International place snapshot has no designated place stored for New Jersey. There are no designated pins on this page, and none have been borrowed from another state.",
+    ],
+    sections: [
+      {
+        id: "corridor",
+        heading: "The NY–Philly corridor",
+        paragraphs: [
+          "The bright core is the northeast. Jersey City and Hoboken sit on the Hudson. Newark and Elizabeth sit inland of the port. The suburbs along the Turnpike are continuous, so a statewide view shows a band rather than a single downtown dot. The glow on the far bank of the Hudson is a different state. A click on the New Jersey bank does not describe that far bank, and a click on the far bank is not a New Jersey reading. South and west, the same corridor runs through New Brunswick and Trenton and reaches Camden, opposite Philadelphia. I-95 and the Turnpike are the spine of that brightness. A click in Newark does not describe pine woods in the southern interior. A click in Camden does not describe the shore.",
+          "The Atlantic shore is a different line of towns. Atlantic City is a bright coastal city. Smaller shore towns are brighter than the woods behind them and still are not the Newark core. Cape May is the southern tip, a shore reading, not a corridor reading. The northwest, toward High Point and the Delaware Water Gap, is hill country. It is often less bright than the corridor, and it is not the Pine Barrens. Treat each of these as its own click. This page does not publish a New Jersey average, and it does not rank towns. Brighter and darker are comparisons on the annual satellite night lights.",
+        ],
+      },
+      {
+        id: "pines",
+        heading: "The Pine Barrens and the south",
+        paragraphs: [
+          "South of the corridor, the Pine Barrens are the large, less built interior of southern New Jersey. On this composite they run darker than Newark, Jersey City, and the Camden side of the corridor. That is a pattern of fewer lights, not a designation, and not a class assigned to the woods. The pine country is a real landscape. It is not a row in this snapshot. A sandy track in the interior is not the same pixel as a boardwalk town on the edge of the region.",
+          "The south is not uniformly dark. Atlantic City and the other shore towns sit beside that interior and stay bright. Towns along the southern routes are brighter than the woods between them. Use the map to compare a corridor click with a Pine Barrens click you can actually reach. The difference is visible without any pin. That is why a state with an empty designation list still has a map page. The color is the information. This page will not invent a directory of forests, campgrounds, or shore towns to fill the south. A darker color is still a model of upward light. It does not promise a clear night, a low Moon, or a view of the Milky Way.",
+        ],
+      },
+      {
+        id: "empty",
+        heading: "Why this page has no place directory",
+        paragraphs: [
+          "We tested the coordinates in our DarkSky International place snapshot against state polygons. None fall in New Jersey. The designated-place list on this page is empty on purpose. An empty list is not a claim that the Pine Barrens are bright, and it is not a claim that an unnamed woods has no dark sky. It is a claim about this snapshot: no stored pin lands in this state. The sentence under the place heading says the same thing as the description: no designated pins here. There are no rows to filter.",
+          "We do not fill the gap with records whose coordinates fall outside New Jersey. A place across the Hudson, across the Delaware, or anywhere else stays where its coordinate falls. We do not relabel it as a New Jersey place, and we do not describe the Pine Barrens, the Highlands, or the shore as designated places just because some of them look darker than Newark. If you want a named designation somewhere else, use the dark sky parks directory and read the place page for that row. If a New Jersey designation was added after this copy was saved, it will be missing here. The map of night lights remains usable either way. Click the corridor, click the pines, or click a shore town, and read that pixel.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Are there designated pins in New Jersey?",
+        answer:
+          "No. This snapshot has no DarkSky International place whose coordinate falls in the state. The directory on this page is empty. We did not borrow pins from any other state.",
+      },
+      {
+        question: "Why publish a New Jersey map with no places?",
+        answer:
+          "Because the NY–Philly corridor is brighter than the Pine Barrens, and the map shows that pattern. An empty designation list is not a reason to invent entries.",
+      },
+      {
+        question: "Are the Pine Barrens a measured dark class?",
+        answer:
+          "No. We do not assign a class to the pines or to any region. Click the point you mean for a modeled Bortle class and a modeled SQM-style value. A darker color is not a certification.",
+      },
+      {
+        question: "Is Atlantic City the same as the Pine Barrens?",
+        answer:
+          "No. Atlantic City is a bright shore city. The interior woods are a different click, and neither one is a designated pin.",
+      },
+      {
+        question: "Will you add a city page for Newark?",
+        answer:
+          "Not in this set. Search Newark on the map and read the point. There is no separate city page, and this state page does not pretend to be one.",
+      },
+    ],
+    related: withLinks(en),
+  },
+  iowa: {
+    metaTitle: "Iowa Dark Sky Map & Iowa Light Pollution Map Guide",
+    metaDescription:
+      "Open an Iowa dark sky map for approximate Bortle class. Des Moines and river cities are brighter; northwest farm country is darker. No designated pins here.",
+    h1: "Iowa dark sky map",
+    eyebrow: "IOWA",
+    lede: [
+      "This Iowa dark sky map is the night-light layer opened on Iowa. An Iowa light pollution map is the same tool. The color is the annual satellite night lights. A click returns a modeled Bortle class and a modeled SQM-style value. The class is a model of upward light. It is not a meter reading, and it is not a forecast.",
+      "Des Moines and the river cities are the brighter side. The capital metro sits near the middle of the state, and the cities on the Mississippi and Missouri banks add bright knots along the edges. Northwest farm country is darker on the same layer. This DarkSky International place snapshot has no designated place stored for Iowa. There are no designated pins on this page, and none have been borrowed from another state.",
+    ],
+    sections: [
+      {
+        id: "cities",
+        heading: "Des Moines and the river cities",
+        paragraphs: [
+          "Des Moines is the bright center. The downtown, the western suburbs, and the towns that have grown into the metro read brighter than the farmland a short drive away. Cedar Rapids, Iowa City, Ames, and the Waterloo area are other inland cities. Each is brighter than the fields around it, and none of them is a substitute reading for Des Moines. A click in the capital does not describe a farm in the northwest, and a click in Iowa City does not describe the river.",
+          "The river cities are the other bright pattern. On the Mississippi bank, Davenport and Bettendorf are the Iowa side of a larger cluster; Dubuque, Clinton, Muscatine, and Burlington are separate cities farther up or down the same river. On the Missouri bank, Council Bluffs sits beside a larger metro across the water, and Sioux City is a bright city at the northwest edge of that river. The lights on the far bank are another state. This page reads the Iowa bank. It does not publish an Iowa average, and it does not rank cities. Brighter and darker are comparisons on the annual satellite night lights.",
+        ],
+      },
+      {
+        id: "northwest",
+        heading: "Northwest farm country",
+        paragraphs: [
+          "North and west of the Des Moines metro, the layer generally shows less upward light. The farm counties toward the northwest corner are the darker comparison this page is making: open country, small county seats, and long stretches with few lights. Spirit Lake and the other lake towns are real places in that region. They are small relative to Des Moines, and they are not designated pins. Spencer is a city in that same broad northwest, brighter than a section road and still not a metro reading.",
+          "Use the map to compare a Des Moines click with a northwest click you can actually reach. The difference is visible without any pin. That is why a state with an empty designation list still has a map page. The color is the information. The Loess Hills along the western edge are a landscape, not a row in this copy. A darker field is still a model of upward light. It does not promise clear weather, and it does not make a county seat into wilderness. Minnesota and Wisconsin have their own map pages in this set. A click in those states is not an Iowa reading.",
+        ],
+      },
+      {
+        id: "empty",
+        heading: "Why this page has no place directory",
+        paragraphs: [
+          "We tested the coordinates in our DarkSky International place snapshot against state polygons. None fall in Iowa. The designated-place list on this page is empty on purpose. An empty list is not a claim that northwest Iowa is bright, and it is not a claim that an unnamed farm has no dark sky. It is a claim about this snapshot: no stored pin lands in this state. The sentence under the place heading says the same thing as the description: no designated pins here. There are no rows to filter.",
+          "We do not fill the gap with records whose coordinates fall outside Iowa. A park south of the state line, or a place across either river, stays where its coordinate falls. We do not relabel it as an Iowa place, and we do not describe the farm counties, the lakes, or the river bluffs as designated places just because some of them look darker than Des Moines. If you want a named designation somewhere else, use the dark sky parks directory and read the place page for that row. If an Iowa designation was added after this copy was saved, it will be missing here. The map of night lights remains usable either way. Click Des Moines, click a river city, or click a northwest field, and read that pixel.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Are there designated pins in Iowa?",
+        answer:
+          "No. This snapshot has no DarkSky International place whose coordinate falls in the state. The directory on this page is empty. We did not borrow pins from any other state.",
+      },
+      {
+        question: "Why publish an Iowa map with no places?",
+        answer:
+          "Because Des Moines and the river cities are brighter than the northwest farm country, and the map shows that pattern. An empty designation list is not a reason to invent entries.",
+      },
+      {
+        question: "Is northwest Iowa a measured dark class?",
+        answer:
+          "No. We do not assign a class to the farm counties or to any region. Click the point you mean for a modeled Bortle class and a modeled SQM-style value. A darker color is not a certification.",
+      },
+      {
+        question: "Does a river-city click describe the whole border?",
+        answer:
+          "No. Davenport, Dubuque, Council Bluffs, and Sioux City are separate clicks. The far bank of either river is not an Iowa pixel.",
+      },
+      {
+        question: "Will you add a city page for Des Moines?",
+        answer:
+          "Not in this set. Search Des Moines on the map and read the point. There is no separate city page, and this state page does not pretend to be one.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/minnesota", label: "Minnesota light pollution map" },
+      { href: "/light-pollution-map/wisconsin", label: "Wisconsin light pollution map" },
+    ]),
+  },
+  alabama: {
+    metaTitle: "Alabama Dark Sky Map & Alabama Light Pollution Map",
+    metaDescription:
+      "Open an Alabama dark sky map for approximate Bortle class. Birmingham and Gulf-coast cities are brighter; rural counties run darker. No designated pins here.",
+    h1: "Alabama dark sky map",
+    eyebrow: "ALABAMA",
+    lede: [
+      "This Alabama dark sky map is the night-light layer opened on Alabama. An Alabama light pollution map is the same tool. The color is the annual satellite night lights. A click returns a modeled Bortle class and a modeled SQM-style value. The class is a model of upward light. It is not a meter reading, and it is not a forecast.",
+      "Birmingham and the Gulf-coast cities are the brighter side a statewide view makes obvious. Rural counties run darker on the same layer. Other cities are bright too, and they still need their own clicks. This DarkSky International place snapshot has no designated place stored for Alabama. There are no designated pins on this page, and none have been borrowed from another state.",
+    ],
+    sections: [
+      {
+        id: "cities",
+        heading: "Birmingham and the Gulf-coast cities",
+        paragraphs: [
+          "Birmingham is the large inland core. The downtown, the suburbs along the interstates, and the continuous towns around the city read as one bright area, not as a dark valley with a single lit block. Montgomery, the capital, sits farther south and is its own bright city. Huntsville, in the north, is another bright city, separate from Birmingham and brighter than the rural counties around it. Tuscaloosa is a city west of Birmingham. A click in one of these cities does not describe the others, and none of them describes a rural county.",
+          "On the Gulf, Mobile is the port city. Gulf Shores and Orange Beach are beach towns to the east, in a different county and on a different kind of coast. They are brighter than the rural interior, and they are not the same pixel as downtown Mobile or downtown Birmingham. The phrase “Gulf-coast cities” means those coastal settlements, not a single reading for the whole shoreline. This page does not publish an Alabama average, and it does not rank cities. Brighter and darker are comparisons on the annual satellite night lights. The Florida map is a separate page in this set. A click on that side of the line is not a Mobile reading.",
+        ],
+      },
+      {
+        id: "rural",
+        heading: "Rural counties on the map",
+        paragraphs: [
+          "Away from Birmingham, Montgomery, Huntsville, and the Gulf cities, the layer generally shows less upward light. The Black Belt counties and much of the rural interior are the darker comparison this page is making. A county seat is still a town. A crossroads is not the same pixel as that seat, and neither one is Birmingham. “Rural counties run darker” means darker than those cities on this composite. It does not mean a Bortle class for a region, and it does not mean a wilderness designation.",
+          "Use the map to compare a Birmingham click, a Gulf click, and a rural click you can actually reach. The difference is visible without any pin. That is why a state with an empty designation list still has a map page. The color is the information. Bankhead’s forests, the Black Belt, and the dunes behind the beach towns are real landscapes. They are not rows in this copy. This page will not invent a directory of parks, beaches, or wildlife areas to decorate the darker counties. A darker color is still a model of upward light. It does not promise a clear night.",
+        ],
+      },
+      {
+        id: "empty",
+        heading: "Why this page has no place directory",
+        paragraphs: [
+          "We tested the coordinates in our DarkSky International place snapshot against state polygons. None fall in Alabama. The designated-place list on this page is empty on purpose. An empty list is not a claim that rural Alabama is bright, and it is not a claim that an unnamed county has no dark sky. It is a claim about this snapshot: no stored pin lands in this state. The sentence under the place heading says the same thing as the description: no designated pins here. There are no rows to filter.",
+          "We do not fill the gap with records whose coordinates fall outside Alabama. A place across a state line stays where its coordinate falls. We do not relabel it as an Alabama place, and we do not describe the forests, the Black Belt, or the Gulf dunes as designated places just because some of them look darker than Birmingham. If you want a named designation somewhere else, use the dark sky parks directory and read the place page for that row. If an Alabama designation was added after this copy was saved, it will be missing here. The map of night lights remains usable either way. Click Birmingham, click the Gulf, or click a rural county, and read that pixel.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Are there designated pins in Alabama?",
+        answer:
+          "No. This snapshot has no DarkSky International place whose coordinate falls in the state. The directory on this page is empty. We did not borrow pins from any other state.",
+      },
+      {
+        question: "Why publish an Alabama map with no places?",
+        answer:
+          "Because Birmingham and the Gulf-coast cities are brighter than the rural counties, and the map shows that pattern. An empty designation list is not a reason to invent entries.",
+      },
+      {
+        question: "Are the rural counties a measured dark class?",
+        answer:
+          "No. We do not assign a class to the Black Belt or to any region. Click the point you mean for a modeled Bortle class and a modeled SQM-style value. A darker color is not a certification.",
+      },
+      {
+        question: "Is Mobile the same as Birmingham?",
+        answer:
+          "No. Birmingham is the inland core. Mobile and the beach towns are Gulf readings. Huntsville and Montgomery are other cities. Each needs its own click, and none of them is a designated pin.",
+      },
+      {
+        question: "Will you add a city page for Birmingham?",
+        answer:
+          "Not in this set. Search Birmingham on the map and read the point. There is no separate city page, and this state page does not pretend to be one.",
+      },
+    ],
+    related: withLinks(en, [
+      { href: "/light-pollution-map/florida", label: "Florida light pollution map" },
     ]),
   },
   parks: {

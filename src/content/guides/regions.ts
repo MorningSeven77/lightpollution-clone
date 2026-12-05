@@ -19,6 +19,10 @@ const VIEWS = {
   wisconsin: { lat: 44.6, lng: -89.7, zoom: 6.1 },
   ohio: { lat: 40.3, lng: -82.7, zoom: 6.3 },
   washington: { lat: 47.4, lng: -120.5, zoom: 6.1 },
+  maryland: { lat: 39.0, lng: -76.7, zoom: 7.0 },
+  "new-jersey": { lat: 40.1, lng: -74.6, zoom: 7.0 },
+  iowa: { lat: 42.0, lng: -93.5, zoom: 6.0 },
+  alabama: { lat: 32.7, lng: -86.7, zoom: 6.0 },
   parks: { lat: 22, lng: -20, zoom: 1.5 },
 } as const satisfies Record<string, MapView>;
 
