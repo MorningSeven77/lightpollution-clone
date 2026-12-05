@@ -69,6 +69,8 @@
     "countLabel": "{count} 个国家/地区",
     "methodologyTitle": "数据是怎么算出来的",
     "methodologyBody": "平均 SQM 是对每个国家/地区陆地范围内、逐像素的简化 SQM 估算值（跟本站地图和位置详情面板用的是同一套公式）取平均，数据来自 VIIRS 年度夜光合成影像——不是专业光污染图集用的真实大气传播模型，也不一定是同一套国界数据，所以几个百分点以内的差异不用太当真。倍数是相对于列表里最暗的国家/地区的天光亮度倍数（10^((最暗−本地)/2.5)，标准的星等换算关系）。「Bortle ≤ 4」是该地区面积里波特尔 4 级或更暗区域所占的比例。",
+    "darkestPlacesNote": "表里的一行是国家或地区的面积平均，不是最暗的镇，也不是地球上最暗的地点。很小的地区可能只靠很少的像素排在较暗的一端，百分之几的差别也只是噪声。",
+    "darkestPlacesLinkLabel": "怎样寻找更暗的地点",
     "expandTrendAria": "展开 {country} 的年度趋势",
     "collapseTrendAria": "收起 {country} 的年度趋势"
   },
@@ -297,6 +299,10 @@
         {
           "href": "/night-sky-without-light-pollution",
           "label": "没有光污染的夜空"
+        },
+        {
+          "href": "/darkest-places",
+          "label": "地球与美国的更暗地点"
         }
       ]
     }
@@ -759,6 +765,7 @@
     "relatedTitle": "相关页面",
     "sourcesTitle": "来源",
     "sourceViirs": "Google Earth Engine 上的 NOAA VIIRS 年度夜间灯光（V22）",
+    "sourceViirsPlain": "年度卫星夜间灯光，与这张地图使用的是同一层合成",
     "sourceAbout": "本站如何把辐射值换成近似 SQM 和波特尔等级",
     "sourceDarkSky": "每个地点链接打开该地点已保存的 DarkSky International 记录。本站不添加银级或金级，也不编造开放规则。",
     "navUs": "美国光污染地图",

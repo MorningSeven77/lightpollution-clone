@@ -212,6 +212,12 @@ export default function RankingsPage() {
           <div className="mt-6 rounded-lg border border-white/10 bg-zinc-900/50 p-4 text-xs leading-relaxed text-zinc-400">
             <p className="mb-1 font-medium text-zinc-300">{t("methodologyTitle")}</p>
             <p>{t("methodologyBody")}</p>
+            <p className="mt-2">
+              {t("darkestPlacesNote")}{" "}
+              <Link href="/darkest-places" className="text-blue-400 hover:text-blue-300">
+                {t("darkestPlacesLinkLabel")}
+              </Link>
+            </p>
           </div>
         </div>
       </main>

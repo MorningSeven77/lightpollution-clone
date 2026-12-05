@@ -53,7 +53,9 @@ export async function GuideRoute({
         copy={copy}
         map={map}
         placeIds={placeIds}
-        directory={resolved === "parks" ? "all" : placeIds ? "listed" : "none"}
+        directory={resolved === "parks" || resolved === "darkest-places" ? "all" : placeIds ? "listed" : "none"}
+        satelliteSource={resolved === "darkest-places" ? "plain" : "catalog"}
+        includeItemList={resolved !== "darkest-places"}
         parent={
           isStateSlug(resolved)
             ? { name: t("navUs"), url: localizedUrl(locale, "/us-light-pollution-map") }
@@ -66,6 +68,8 @@ export async function GuideRoute({
 }
 
 function viewFor(slug: string) {
+  // Same world framing as the parks directory: designated-place dots on the light map.
+  if (slug === "darkest-places") return regionView("parks");
   if (slug === "us" || slug === "parks" || isStateSlug(slug)) return regionView(slug);
   return undefined;
 }

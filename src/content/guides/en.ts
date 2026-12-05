@@ -719,7 +719,7 @@ export const enGuides: Record<string, GuideCopy> = {
         paragraphs: [
           "We do not store a silver tier, gold tier, or any other tier. A search for an international dark sky park silver tier has to be answered on the organization’s own page. We also do not have a row named International Dark Sky Discovery Center, so we do not describe one.",
           "“Near me” is not a pre-ranked radius. Use your location on the map, or search a town. The list below is alphabetical within the filter, not sorted by your house. IDA still appears in older writing; the place links we store are on darksky.org.",
-          "Best dark sky parks in the United States are not ranked here. A long US list is not an ordering. Click the park and read the modeled light, then check access. National park in a name means the source used that name. We do not audit land status.",
+          "Best dark sky parks in the United States are not ranked here. A long US list is not an ordering. The darkest place on Earth is not selected from this directory either. The darkest-places guide answers that search without naming a winner. Click the park and read the modeled light, then check access. National park in a name means the source used that name. We do not audit land status.",
         ],
       },
     ],
@@ -788,8 +788,9 @@ export const enGuides: Record<string, GuideCopy> = {
         id: "photo",
         heading: "Photographs are a different problem",
         paragraphs: [
-          "How to view the Milky Way by eye is mostly the list above. How to photo the Milky Way adds a camera, a tripod, and exposure. The location panel on the map includes a simplified exposure calculator. It is calibrated against one published example and labeled as an estimate. It will not tell you the only correct shutter speed, and this page will not invent one.",
-          "A viewpoint is the place you clicked, plus a horizon that is not blocked by trees or a stadium. We do not keep a list of scenic pullouts.",
+          "How to view the Milky Way by eye is mostly the list above. Taking night sky photos is a different problem: a camera, a tripod, and an exposure, on top of the same dark sky, low Moon, clear air, and a galaxy that is actually up. Starscape photography starts from that same list. The location panel on the light pollution map includes a simplified exposure calculator. It uses the modeled SQM at the point you clicked as a stand-in for the sky background, and the panel labels the result as a simplified estimate for reference only, not precise exposure guidance. It is calibrated against one published example. It will not tell you the only correct shutter speed, and this page will not invent one.",
+          "Smooth black sky astrophotography is a goal for the finished frame: a background that looks dark and even, rather than gray, blotchy, or filled with skyglow. A darker place on this map gives that goal more room, because the modeled sky background is lower. The map does not produce the photograph. Moonlight, thin cloud, haze, lights just outside the frame, tracking, and how the file is stretched still decide whether the sky looks smooth and black. The calculator has no smooth-black-sky setting. Keep its footnote: the figure is an estimate from the modeled SQM, for reference only.",
+          "A viewpoint is the place you clicked, plus a horizon that is not blocked by trees or a stadium. We do not keep a list of scenic pullouts, and we do not rank a best spot on Earth for night-sky photos. Search a place you can reach, compare its modeled darkness with home, and treat that darkness as the only photographic input this site will give.",
         ],
       },
     ],
@@ -813,6 +814,21 @@ export const enGuides: Record<string, GuideCopy> = {
         question: "Do you show a milky way visibility map?",
         answer:
           "No dedicated layer. Darkness is the light pollution map. Position in the sky is the star map. Together they are still not a yes for tonight.",
+      },
+      {
+        question: "Where do I start with starscape photography?",
+        answer:
+          "Search the light pollution map for a place you can reach that models darker than home. That modeled darkness is the input this site will give you. The exposure calculator on the location panel is a simplified estimate from that SQM, for reference only. It is not a finished exposure plan, and it is not a promise of a smooth black sky.",
+      },
+      {
+        question: "What does smooth black sky astrophotography depend on here?",
+        answer:
+          "On this site it depends on the modeled darkness of the place you click. A darker class means less modeled sky background, which leaves more room for a dark, even background. Moon, cloud, haze, nearby lights, tracking, and processing still decide the frame. We do not certify that a photo will look smooth and black.",
+      },
+      {
+        question: "How do I take night sky photos with this map?",
+        answer:
+          "Use the map for the place, then treat the labeled exposure estimate as a reference from the modeled SQM. Shutter speed, ISO, stacking, and processing are outside this page. This page will not invent those numbers.",
       },
     ],
     related: withLinks(en),
@@ -849,7 +865,7 @@ export const enGuides: Record<string, GuideCopy> = {
         heading: "“No light pollution” and “zero” are easy to overclaim",
         paragraphs: [
           "Places with no light pollution, areas with no light pollution, and a zero light pollution sky are phrases people use for the darkest parks. True zero is not what this dataset can certify. Even a dark park can see a distant dome of skyglow. “Little” and “the least” are comparative. Use the map to compare, and use a designated-place page only for the designation.",
-          "Low light pollution near me is the same task as the stargazing search: start from where you are, then move. The darkest night sky on Earth is a different question, and this site does not rank it.",
+          "Low light pollution near me is the same task as the stargazing search: start from where you are, then move. The darkest night sky on Earth is a different question. This site still does not crown a winner. The darkest-places guide is where that question is answered: use this same light pollution map, the designated-place dots, and the country averages, and do not turn any of them into a single darkest place.",
         ],
       },
       {
@@ -891,6 +907,98 @@ export const enGuides: Record<string, GuideCopy> = {
       labels: ["1", "2", "3", "4", "5", "6", "7", "8", "9"],
     },
     toolEntry: true,
+  },
+  "darkest-places": {
+    metaTitle: "Darkest Places on Earth & in the US | Light Map",
+    metaDescription:
+      "Use this map to explore darker places on Earth and in the US: modeled Bortle class, certified dark-sky parks, and country averages—without a fake town ranking.",
+    h1: "Darkest places on Earth and in the US",
+    eyebrow: "GUIDE",
+    lede: [
+      "This light pollution map will not name a darkest town, a darkest place on Earth, or a darkest place in the United States. “Darkest” here means a lower modeled brightness than some other place you can compare: an approximate Bortle class and an SQM-style value from annual satellite night lights. Click a point you could actually reach. Read the class. Then check the Moon, the clouds, and the horizon.",
+      "Certified dark-sky places are designations. Country averages are area statistics. This page is how to use the same light pollution map, the designated-place dots, and the rankings table together. None of the three is a winner.",
+    ],
+    sections: [
+      {
+        id: "meaning",
+        heading: "What “darkest” means on this map",
+        paragraphs: [
+          "The homepage is the world light pollution map. The map on this page is that same map, opened so you can compare places. Darker colors mean less modeled upward light in the annual satellite composite. A click runs the simplified conversion documented on the About and Data page, then bins the result into a Bortle class from 1 toward 9. Class 1 is the darkest bin of that model. It is a reading of satellite light. It is not a sky-quality meter held at that spot, and it is not a certificate that the sky is pristine tonight. Clouds, moonlight, haze, and the horizon in front of you are all outside the annual composite.",
+          "Compare two clicks. A rural click that reads darker than a downtown click is a useful planning difference. A difference of a few hundredths in a country average is noise, which the rankings methodology already says in those words. The same caution applies to one pixel that falls in the darkest bin. Satellite class is not a field Bortle 1 awarded from orbit. Do not quote the map as if someone had certified that class on the ground.",
+          "People ask where the darkest place on Earth is because they want somewhere to go. The answer this site can support is a method. Search a region on the light pollution map, move toward land that models darker than where you live, and click the point you could stand on. When two points look alike in the model, they are alike in the model. There is no further tie-break that turns one of them into the darkest place on Earth.",
+        ],
+      },
+      {
+        id: "us",
+        heading: "Darkest places in the US",
+        paragraphs: [
+          "The darkest places in the US are not a ranked list of towns. The US light pollution map is the same layer, opened on the country. At that scale the bright areas follow people: the Northeast corridor, the Great Lakes cities, Florida, the Texas metro band, and the Pacific coast. The interior West and the northern plains look darker because fewer lights are there. That is a screening picture of the United States at night. It does not name the darkest town in America, the darkest state, or a national winner.",
+          "When you already know the state, open that state’s page. Texas, California, Colorado, Utah, Arizona, Oregon, and the other state pages on this site show the light pattern and the designated places whose coordinates this site actually stores. A long list inside one state is still not an ordering. Alaska is easy to miss when a view sits on the lower 48. The rankings table keeps Alaska as its own row, and that row is still an area average, not a trailhead.",
+          "A search for the darkest place near you starts from a point, not from a prewritten town. Search the town on the map above, then look outward for land you can reach that the model reads darker. The full US page is the same layer if you want the country framed first. Neither page will assign you a darkest American town in advance.",
+        ],
+      },
+      {
+        id: "designated",
+        heading: "Certified dark-sky places vs measured darkness",
+        paragraphs: [
+          "The dots on this map, and the directory below, are the DarkSky International place snapshot also listed on the dark sky parks page: parks, reserves, sanctuaries, communities, and urban night sky places. Each row keeps the stored category, the year when the snapshot has one, and a link to that place’s own page. The list is alphabetical. It is not sorted by modeled Bortle class or by SQM.",
+          "A designation recognizes a place and, for many communities, a lighting policy. It does not measure the sky as Bortle 1. A dark sky community can sit inside a bright metro. An urban night sky place is a smaller designation in a lit area. A park, reserve, or sanctuary is a better candidate for a dark visit, and you still click it. The color under the dot is the satellite layer. Read the modeled class at that dot, then read the organization’s page for access and for what the designation covers. This site does not store silver or gold tiers, and it does not promote a designation into a certified Bortle class.",
+          "If a famous park is missing, it is missing from this snapshot. Newer designations can be absent. Absence is not a finding that the sky is bright. Presence is not a finding that the sky is the darkest on Earth or the darkest in the US.",
+        ],
+      },
+      {
+        id: "averages",
+        heading: "Country averages are not a place ranking",
+        paragraphs: [
+          "The rankings page averages the same simplified per-pixel estimate over each country or region’s land. A higher average SQM means that land, taken together, modeled darker. The ratio column compares that average with the darkest row in the table. The methodology says to treat differences of a few hundredths as noise. The figures are not a sky-quality meter survey.",
+          "That table cannot answer where the darkest place on Earth is. The dark end includes very small regions. Some published rows are only a handful of pixels, and some are a single pixel. A single pixel is not a town, a park, or a place the table has shown you how to visit. A large country can hold a bright capital and a dark interior in the same average, so the average describes neither one. Read the pixel count as a warning about the average. Then return to the map and click inside the country if you want a place.",
+          "The United States row is the same kind of average. It will not match a click in a dark western interior or a click in a bright downtown. Those clicks are the place-level reading. The row is the country-level reading. Keep them apart, and do not sell the darkest row on the table as the darkest place on Earth.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Where is the darkest place on Earth?",
+        answer:
+          "This site does not name one. Use the light pollution map to compare modeled Bortle class and SQM-style brightness at points you can actually reach. The darkest bin of the model is not a field certificate, and the rankings table is not a list of towns.",
+      },
+      {
+        question: "What is the darkest place in the United States?",
+        answer:
+          "There is no single US winner on this site. Open the US light pollution map or a state page, click a point you can reach, and compare it with home. Designated places in that view are designations, not an ordered list of the darkest towns.",
+      },
+      {
+        question: "Can satellite night lights certify Bortle 1?",
+        answer:
+          "No. Class 1 on this map is the darkest step of a simplified reading of annual satellite night lights. A certified Bortle 1 would be a visual or meter observation. This site does not perform that observation, so the map class is not that certificate.",
+      },
+      {
+        question: "Are certified dark-sky parks the darkest places?",
+        answer:
+          "They are places worth opening, not an automatic darkness rank. Click the dot. Communities and urban night sky places are often lighting-policy designations and can be bright. The parks page is the directory. This page is how to avoid misreading it as a darkest-place list.",
+      },
+      {
+        question: "How do I find a darker place without a fake town ranking?",
+        answer:
+          "Search a region on the light pollution map, move toward darker land you can visit, and compare clicks. Check the Moon, the clouds, and whether the horizon is open. The map does not rank towns.",
+      },
+      {
+        question: "Why do small countries look so dark on the rankings page?",
+        answer:
+          "The number is an area average. A tiny region with very few pixels can average darker than a large country that contains cities. Differences of a few hundredths are noise. A one-pixel row is not the darkest place on Earth.",
+      },
+      {
+        question: "Does a darker class mean I will see the Milky Way?",
+        answer:
+          "A darker class means the modeled sky is darker, which is one condition. You also need the galaxy up, a low Moon, and a clear enough night. The Milky Way page explains that combination. This page only refuses to invent the darkest pin.",
+      },
+      {
+        question: "Is the place list on this page a ranking?",
+        answer:
+          "No. It is the DarkSky International place snapshot, in alphabetical order, with a link out to each record. Position in that list is the alphabet, not darkness, and a row is not a measured Bortle 1.",
+      },
+    ],
+    related: withLinks(en, [{ href: "/rankings", label: "Country and region averages" }]),
   },
   "what-is": {
     metaTitle: "What Is Light Pollution?",

@@ -12,6 +12,7 @@ export function withLinks(locale: "en" | "zh", extra: GuideLink[] = []): GuideLi
           { href: "/what-is-light-pollution", label: "什么是光污染" },
           { href: "/where-to-see-the-milky-way", label: "哪里能看到银河" },
           { href: "/night-sky-without-light-pollution", label: "没有光污染的夜空" },
+          { href: "/darkest-places", label: "地球与美国的更暗地点" },
           { href: "/clear-sky-map", label: "晴夜气候地图" },
           { href: "/star-map", label: "实时星空图" },
         ]
@@ -24,6 +25,7 @@ export function withLinks(locale: "en" | "zh", extra: GuideLink[] = []): GuideLi
           { href: "/what-is-light-pollution", label: "What is light pollution" },
           { href: "/where-to-see-the-milky-way", label: "Where to see the Milky Way" },
           { href: "/night-sky-without-light-pollution", label: "Night sky without light pollution" },
+          { href: "/darkest-places", label: "Darkest places on Earth and in the US" },
           { href: "/clear-sky-map", label: "Clear-night climate" },
           { href: "/star-map", label: "Live star map" },
         ];
