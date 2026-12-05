@@ -19,9 +19,11 @@ export function guideMetadata(slug: string) {
     if (!resolved || !hasLocale(routing.locales, locale)) return {};
     if (slug === "state" && !isStateSlug(resolved)) return {};
     const copy = getGuide(locale, resolved);
+    const tHeader = await getTranslations({ locale, namespace: "siteHeader" });
     return pageMetadata(locale, pathForGuide(resolved), {
       title: copy.metaTitle,
       description: copy.metaDescription,
+      siteName: tHeader("title"),
     });
   };
 }

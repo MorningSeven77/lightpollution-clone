@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "Usa la mia posizione",
+    "locatingLabel": "Localizzazione…",
+    "geolocationError": "Impossibile ottenere la tua posizione",
+    "locationPlaceholder": "Cerca un luogo…",
+    "searching": "Ricerca…",
+    "noResults": "Nessun risultato"
+  },
+  "goldenHour": {
+    "navLabel": "Ora d'oro",
+    "closeAria": "Chiudi il calcolatore dell'ora d'oro",
+    "pageTitle": "Quando è l'ora d'oro?",
+    "pageSubtitle": "Alba, tramonto, ora d'oro e ora blu, e da che parte arriva la luce.",
+    "backToMap": "← Torna alla mappa",
+    "dateLabel": "Data",
+    "coordsApprox": "{lat}, {lng} · UTC{offset} circa",
+    "coordsLocal": "{lat}, {lng} · ora locale del dispositivo",
+    "sunrise": "Alba",
+    "sunset": "Tramonto",
+    "morningBlueHour": "Ora blu del mattino",
+    "morningGoldenHour": "Ora d'oro del mattino",
+    "eveningGoldenHour": "Ora d'oro della sera",
+    "eveningBlueHour": "Ora blu della sera",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "a {azimuth}°",
+    "notApplicable": "Non si verifica in questo luogo in questa data",
+    "definitionTitle": "Che cosa sono l'ora d'oro e l'ora blu?",
+    "definitionBody": "L'ora d'oro è quando il Sole sta tra -4° e +6° sull'orizzonte: luce calda, bassa e direzionale. L'ora blu è il crepuscolo più profondo, da -6° a -4°, quando il cielo diventa cobalto. (Definizione: NOAA / U.S. Naval Observatory.)",
+    "timezoneNote": "Con la tua posizione gli orari usano l'ora locale del dispositivo; per un luogo cercato sono approssimati dalla longitudine, non dal fuso reale, e possono sbagliare fino a un'ora vicino ai confini di fuso o all'ora legale.",
+    "compassNorth": "N",
+    "compassEast": "E",
+    "compassSouth": "S",
+    "compassWest": "O"
+  },
+  "bestSpots": {
+    "triggerLabel": "Cerca i migliori posti per osservare le stelle nelle vicinanze",
+    "modalTitle": "Cerca i migliori posti per osservare le stelle",
+    "closeAria": "Chiudi le impostazioni di ricerca",
+    "radiusLabel": "Raggio di ricerca",
+    "maxResultsLabel": "Risultati massimi",
+    "minDistanceLabel": "Distanza minima tra i punti",
+    "cancel": "Annulla",
+    "startSearch": "Avvia la ricerca",
+    "searching": "Ricerca…",
+    "searchError": "Ricerca non riuscita — riprova",
+    "resultsTitle": "Risultati ({count})",
+    "closeResultsAria": "Chiudi i risultati",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "Punteggio {score}"
+  },
+  "rankings": {
+    "navLabel": "Classifica",
+    "pageTitle": "Classifica mondiale dell'inquinamento luminoso",
+    "pageSubtitle": "SQM media e rapporto di inquinamento luminoso per paese o regione, dai dati satellitari VIIRS.",
+    "backToMap": "← Torna alla mappa",
+    "searchPlaceholder": "Cerca paese o regione…",
+    "columnRank": "Posizione",
+    "columnCountry": "Paese/regione",
+    "columnCode": "Codice",
+    "columnAvgSqm": "SQM media",
+    "columnRatio": "Rapporto",
+    "columnBortleLe4": "Bortle ≤ 4",
+    "columnPixels": "Pixel",
+    "columnTrend": "Andamento",
+    "trendButtonLabel": "Andamento",
+    "collapseButtonLabel": "Comprimi",
+    "noResults": "Nessuna corrispondenza",
+    "countLabel": "{count} paesi/regioni",
+    "methodologyTitle": "Come viene calcolato",
+    "methodologyBody": "La SQM media è la media di una stima SQM semplificata pixel per pixel (la stessa formula usata dalla mappa di questo sito e dal pannello del luogo) sull'area terrestre di ogni paese o regione, dal composito annuale delle luci notturne VIIRS. Non è lo stesso modello di propagazione atmosferica né lo stesso dataset di confini che userebbe un atlante professionale dell'inquinamento luminoso: differenze di pochi centesimi vanno trattate come rumore. Il rapporto è il multiplo di luminosità del fondo cielo rispetto al paese o alla regione più buia di questo elenco (10^((più buio − questo)/2.5), la relazione standard delle magnitudini astronomiche). «Bortle ≤ 4» è la quota di quell'area in classe di Bortle 4 o più scura.",
+    "expandTrendAria": "Mostra l''andamento annuale di {country}",
+    "collapseTrendAria": "Nascondi l''andamento annuale di {country}"
+  },
+  "countryTrend": {
+    "loading": "Caricamento dell'andamento annuale…",
+    "error": "Impossibile caricare l'andamento annuale di questo paese — riprova più tardi.",
+    "latestYearLabel": "Anno più recente",
+    "latestSqmLabel": "SQM media più recente",
+    "latestRatioLabel": "Rapporto più recente",
+    "bortleLe4Label": "Bortle ≤ 4",
+    "yearSpanLabel": "Intervallo di anni",
+    "latestPixelsLabel": "Pixel più recenti",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "Andamento SQM, {startYear}–{endYear}",
+    "chartAriaLabel": "Grafico a linee della SQM media per anno",
+    "distributionTitle": "Distribuzione Bortle 1–9 (pesata per area, {year})",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "Calcolato su richiesta solo per questo paese (a differenza della tabella sopra, precalcolata per tutti): i paesi piccoli sono campionati quasi a piena risoluzione, quelli molto grandi (Russia, Canada, ...) usano una griglia più grossolana per restare veloci. Tratta questi numeri come un accompagnamento meno preciso delle colonne SQM/Bortle sopra, non come una fonte più autorevole."
+  },
+  "aboutData": {
+    "navLabel": "Informazioni e dati",
+    "eyebrow": "TRASPARENZA E DATI",
+    "pageTitle": "Informazioni su questa mappa e sui dati",
+    "pageSubtitle": "Come è costruita la mappa dell'inquinamento luminoso, che cosa significano i numeri e da dove arrivano i dati.",
+    "backToMap": "← Torna alla mappa",
+    "dataStatusTitle": "Stato attuale dei dati",
+    "dataStatusBadge": "LIVELLO SATELLITARE ANNUALE",
+    "dataStatusBody": "Il composito annuale NOAA VIIRS completo più recente disponibile tramite Google Earth Engine al momento in cui questa mappa è stata costruita. Passare a un anno più nuovo richiede una modifica del codice sorgente: questa mappa non si aggiorna in automatico.",
+    "producedTitle": "Come viene prodotta la mappa",
+    "producedStep1Title": "01 · Input satellitare",
+    "producedStep1Body": "Il composito annuale della banda Day/Night di NOAA VIIRS fornisce la radianza grezza della luce artificiale per ogni punto della mappa.",
+    "producedStep2Title": "02 · Modello di luminosità del cielo",
+    "producedStep2Body": "Una formula logaritmica semplificata converte quella radianza in un valore di luminosità simile alla SQM. È un'approssimazione volutamente semplificata, non il vero modello di trasferimento radiativo atmosferico usato dagli atlanti professionali dell'inquinamento luminoso (per esempio l'Atlante mondiale di Falchi e Cinzano).",
+    "producedStep3Title": "03 · Lettura per il pubblico",
+    "producedStep3Body": "La SQM è il valore di confronto più preciso. La classe di Bortle è un riferimento semplificato, spesso citato, ricavato da quella luminosità modellizzata: non è un'osservazione diretta sul campo.",
+    "limitsTitle": "Limiti importanti",
+    "limitsBody": "Le condizioni reali di osservazione dipendono anche da nuvole, aerosol, neve, luce lunare, illuminazione temporanea, terreno e ostacoli locali. Un valore modellizzato non va trattato come una misura sul campo in tempo reale né come garanzia di visibilità. Per pianificare un viaggio, combina questa mappa con gli strumenti integrati di meteo, fase lunare e notti serene e, quando possibile, con un controllo sul posto.",
+    "otherFeaturesTitle": "Altre stime su questa mappa",
+    "otherFeaturesBody": "Il punteggio del meteo notturno, il calcolatore di esposizione, la statistica climatica delle notti serene e il grafico della luminosità direzionale del cielo sono stime semplificate, indicate come tali, costruite da dati pubblici gratuiti (Open-Meteo, NOAA): non sono previsioni né misure precise. Ognuno spiega la propria approssimazione nel punto in cui è mostrato.",
+    "sourcesTitle": "Fonti e riferimenti",
+    "sourceViirs": "Composito annuale delle luci notturne NOAA VIIRS — input principale dell'inquinamento luminoso.",
+    "sourceBortle": "La scala del cielo buio di Bortle — riferimento pubblico per la classificazione mostrata sulla mappa.",
+    "sourceOpenMeteo": "Open-Meteo — API gratuita di previsioni meteo e archivio storico: alimenta il meteo notturno e le notti serene.",
+    "sourceNoaaSwpc": "NOAA Space Weather Prediction Center — modello di aurora OVATION, alimenta il livello di probabilità dell'aurora.",
+    "sourceHyg": "Database stellare HYG (Hipparcos/Yale/Gliese-Jahreiss, CC BY-SA 4.0) — posizione e magnitudine delle circa 8.900 stelle a occhio nudo nella pagina della mappa del cielo.",
+    "sourceD3Celestial": "d3-celestial (Olaf Frohn, BSD-3-Clause) — figure delle linee delle costellazioni e nomi bilingue nella pagina della mappa del cielo.",
+    "sourceAstronomyEngine": "Astronomy Engine (MIT) — la libreria che calcola le posizioni di Sole, Luna e pianeti e il tempo siderale nella pagina della mappa del cielo.",
+    "contactTitle": "Feedback e contatti",
+    "contactBody": "Domande, correzioni o commenti sono benvenuti via email.",
+    "contactEmailLabel": "Email"
+  },
+  "clearSkyMap": {
+    "pageTitle": "Mappa delle notti serene: clima storico",
+    "pageSubtitle": "Un archivio climatico delle notti serene mese per mese. Non è una previsione per stanotte.",
+    "backToMap": "← Torna alla mappa",
+    "loadingMonths": "Caricamento dei dati climatici mensili…",
+    "bestMonthLabel": "Mese più sereno",
+    "worstMonthLabel": "Mese più nuvoloso",
+    "monthStat": "{month} · {percent}%",
+    "chartCaption": "Quota di notti con cielo in gran parte sereno (copertura nuvolosa media notturna ≤30%) per ogni mese del calendario, sugli ultimi 5 anni dell'archivio storico Open-Meteo: una stima climatica, non una previsione per una notte specifica.",
+    "definitionTitle": "Come viene calcolato",
+    "definitionBody": "Questa pagina è un clima storico delle notti serene, non una previsione per stanotte e non una mappa oraria delle nuvole. Per ogni mese del calendario fa la media della copertura nuvolosa notturna sugli ultimi 5 anni completi in questo luogo e riporta la quota di notti con copertura media pari o inferiore al 30%. Serve a leggere gli schemi stagionali. Non promette una notte particolare."
+  },
+  "siteHeader": {
+    "title": "Mappa dell'inquinamento luminoso",
+    "subtitle": "Mappa mondiale dell'inquinamento luminoso: fai clic ovunque per una classe di Bortle approssimativa.",
+    "languageSwitcherAria": "Cambia lingua",
+    "moreMenuLabel": "Altro",
+    "moreMenuAria": "Apri il menu delle altre pagine",
+    "otherMapsMenuLabel": "Altre mappe",
+    "otherMapsMenuAria": "Apri il menu delle altre mappe"
+  },
+  "infoPanel": {
+    "openAria": "Apri le FAQ della mappa dell'inquinamento luminoso",
+    "closeAria": "Chiudi le FAQ",
+    "title": "FAQ della mappa dell'inquinamento luminoso",
+    "intro": "Questa è la mappa mondiale dell'inquinamento luminoso. Fai clic su un luogo per una classe di Bortle approssimativa. La mappa del cielo buio, la guida alla classe di Bortle e le mappe degli Stati USA sono pagine separate.",
+    "qa": [
+      {
+        "question": "Che cos'è questa mappa dell'inquinamento luminoso e come funziona?",
+        "answer": "Questa è la mappa mondiale dell'inquinamento luminoso, quella che si cerca anche come mappa dell'inquinamento luminoso o come mappa globale delle luci notturne. Usa le luci notturne annuali NOAA VIIRS. Fai clic su un punto per una lettura approssimativa della luminosità. Una ricerca che indica un anno del calendario apre comunque questo strumento. Il livello è il composito annuale delle luci notturne descritto nella pagina Informazioni e dati, e non viene rinominato per combaciare con l'anno della ricerca. La pagina separata della mappa del cielo buio è la vista mondiale dell'oscurità, e la mappa dell'inquinamento luminoso degli USA è la vista del paese."
+      },
+      {
+        "question": "Che cos'è la scala di Bortle e come si misura la luminosità del cielo (SQM)?",
+        "answer": "La scala di Bortle (detta anche classe di Bortle o valutazione Bortle) è una scala a 9 livelli, da Bortle 1 (il cielo più buio possibile, con la Via Lattea ben visibile) a Bortle 9 (cieli del centro città, dove si vedono solo le stelle più luminose). Si appoggia alle letture SQM (Sky Quality Meter), una misura più precisa della qualità del cielo in magnitudini per secondo d'arco quadrato. Fai clic in un punto della mappa per vedere subito in quale classe di Bortle ti trovi, senza un misuratore fisico dell'oscurità."
+      },
+      {
+        "question": "Come trovo un cielo buio o luoghi a inquinamento luminoso zero vicino a me?",
+        "answer": "I colori più scuri indicano una radianza modellizzata più bassa, non segnaposto di parchi certificati. Per posti dove osservare le stelle vicino a te, apri Migliori posti per osservare le stelle, la ricerca di questo sito. I luoghi certificati sono elencati nella pagina dei parchi del cielo buio e si possono mostrare come punti. Lo zero vero di luce non è qualcosa che questa mappa certifica."
+      },
+      {
+        "question": "Che aspetto ha il cielo senza inquinamento luminoso, e come si misura, si causa e si riduce l'inquinamento luminoso?",
+        "answer": "L'aspetto di un cielo notturno senza inquinamento luminoso, e che cosa significa l'inquinamento luminoso, sono spiegati in pagine dedicate. Questa mappa stima la luminosità dalle luci notturne satellitari. Non misura la magnitudine limite e non ospita fotografie di confronto."
+      },
+      {
+        "question": "Come posso usare questa mappa per osservare le stelle, vedere la Via Lattea e fare astrofotografia?",
+        "answer": "Usa questa mappa per confrontare quanto sono luminosi i luoghi. Vedere la Via Lattea dipende anche dalla Luna, dalle nuvole e dalla stagione, come spiega la guida sulla Via Lattea. Il calcolatore di esposizione nel pannello del luogo è una stima semplificata, non un unico tempo di posa corretto."
+      },
+      {
+        "question": "Posso controllare su questa mappa la visibilità di uno sciame meteorico o dell'aurora?",
+        "answer": "Questo sito non pubblica una previsione degli sciami meteorici. Il controllo dell'aurora è un livello di probabilità NOAA, non una garanzia di vedere l'aurora boreale. Una mappa dedicata all'aurora non fa parte di questo sito."
+      },
+      {
+        "question": "Avete mappe dell'inquinamento luminoso per singoli Stati o città degli USA?",
+        "answer": "Sì. La mappa dell'inquinamento luminoso degli USA collega Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio e Washington. La ricerca sposta comunque la mappa mondiale su una città come New York o Las Vegas. Non c'è una pagina separata per le città."
+      }
+    ],
+    "feedbackTitle": "Commenti",
+    "feedbackAboutLink": "Informazioni e dati",
+    "feedbackEmailLabel": "Email",
+    "relatedTitle": "Pagine correlate",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "Mappa dell'inquinamento luminoso degli USA"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "Mappa della scala di Bortle"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "Mappa del cielo buio"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "Migliori posti per osservare le stelle"
+      },
+      {
+        "href": "/star-map",
+        "label": "Mappa del cielo"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "Che cos'è l'inquinamento luminoso"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "Parchi del cielo buio"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "Mappa della scala di Bortle",
+    "subtitle": "Mappa della scala di Bortle e guida alle classi. Fai clic per stimare in quale classe di Bortle ti trovi.",
+    "navLabel": "Mappa della scala di Bortle",
+    "legend": {
+      "title": "Mappa della scala di Bortle (dati satellitari VIIRS · {styleLabel})",
+      "hint": "Fai clic sulla mappa per vedere la classe di Bortle e il valore SQM approssimativo di quel punto"
+    },
+    "infoPanel": {
+      "openAria": "Apri le FAQ della mappa della scala di Bortle",
+      "closeAria": "Chiudi le FAQ",
+      "title": "FAQ della mappa della scala di Bortle",
+      "intro": "Sei nuovo alla mappa della scala di Bortle? Ecco che cosa serve sapere.",
+      "modules": [
+        {
+          "title": "Che cos'è",
+          "qa": [
+            {
+              "question": "Che cos'è la scala di Bortle?",
+              "answer": "La scala di Bortle (in forma completa, scala del cielo buio di Bortle) è una scala a 9 livelli creata dall'astronomo John Bortle nel 2001 per valutare quanto è buio o inquinato dalla luce il cielo notturno in un luogo, dalla classe 1 (incontaminato) alla classe 9 (centro città)."
+            },
+            {
+              "question": "Che cosa significa ogni classe di Bortle?",
+              "answer": "Bortle 1 è il gradino più buio di questa scala, e Bortle 2 è il gradino subito sotto un cielo incontaminato. Bortle 4 è il margine luminoso di un cielo rurale o di periferia esterna, dove la Via Lattea è indebolita ma non sparita. Le classi 5 e 6 sono suburbane. Le classi 7–9 sono cieli di città. Queste sono le descrizioni visive originali. La classe mostrata da questa mappa è una lettura semplificata della luce satellitare, non un'osservazione di magnitudine limite."
+            }
+          ]
+        },
+        {
+          "title": "Come funziona",
+          "qa": [
+            {
+              "question": "In quale classe di Bortle mi trovo?",
+              "answer": "Cerca la tua città o fai clic sulla mappa. Il pannello mostra una classe di Bortle approssimativa per quel punto. Risponde alla domanda pratica, e resta un modello, non la lettura di un misuratore ai tuoi piedi."
+            },
+            {
+              "question": "Come funziona davvero questa mappa della scala di Bortle?",
+              "answer": "La mappa parte dai dati satellitari VIIRS della NOAA, che misurano la radianza della luce artificiale dallo spazio. Una formula logaritmica semplificata converte quella radianza in un valore di luminosità simile alla SQM, e la classe di Bortle mostrata è un riferimento semplificato ricavato da quel valore modellizzato: non è una misura sul campo in tempo reale né un modello atmosferico completo come l'Atlante mondiale professionale."
+            },
+            {
+              "question": "Questa mappa di Bortle è accurata?",
+              "answer": "È una stima modellizzata, non una misura scientifica precisa: le condizioni reali del cielo dipendono anche da nuvole, luce lunare e terreno locale. La SQM è il valore di confronto più preciso, e la classe di Bortle qui va usata come riferimento rapido e facile da leggere per pianificare, non come garanzia di ciò che vedrai."
+            },
+            {
+              "question": "Qual è la differenza tra la scala di Bortle e la SQM?",
+              "answer": "La SQM (Sky Quality Meter) dà una lettura modellizzata della luminosità in mag/arcsec², mentre la scala del cielo buio di Bortle raggruppa quel valore in 9 categorie semplici. Questa mappa converte il valore SQM modellizzato in una classe di Bortle, per leggerlo più in fretta."
+            }
+          ]
+        },
+        {
+          "title": "A chi serve",
+          "qa": [
+            {
+              "question": "Quale classe di Bortle serve per osservare le stelle o per l'astrofotografia?",
+              "answer": "Le classi 1–4 sono ideali per gli oggetti deboli del cielo profondo e per la Via Lattea; le classi 5–6 vanno ancora bene per i pianeti, la Luna e i bersagli luminosi dell'astrofotografia."
+            },
+            {
+              "question": "Chi usa questa mappa?",
+              "answer": "Astrofili che pianificano un'uscita osservativa, astrofotografi che cercano luoghi di cielo buio, e viaggiatori o campeggiatori che vogliono sapere se vedranno la Via Lattea a destinazione usano questa mappa di Bortle prima di partire."
+            },
+            {
+              "question": "Dove trovo luoghi di cielo buio vicino a me?",
+              "answer": "Usa la mappa di Bortle per guardare fuori dalla tua posizione verso le aree vicine con classe di Bortle bassa (cielo buio): parchi e zone rurali di solito offrono il miglioramento più grande."
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "Commenti",
+      "feedbackAboutLink": "Informazioni e dati",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Pagine correlate",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Mappa mondiale dell'inquinamento luminoso"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "Mappa del cielo buio"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "Che cos'è l'inquinamento luminoso"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "Cielo notturno senza inquinamento luminoso"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "Mappa del cielo buio",
+    "subtitle": "Confronta l'oscurità del cielo notturno nel mondo. Le definizioni delle classi sono sulla mappa della scala di Bortle.",
+    "navLabel": "Mappa del cielo buio",
+    "legend": {
+      "title": "Scala del cielo buio (dati satellitari VIIRS · {styleLabel})",
+      "hint": "Fai clic sulla mappa per vedere la classe di Bortle e il valore SQM approssimativo di quel punto"
+    },
+    "infoPanel": {
+      "openAria": "Apri le FAQ della mappa del cielo buio",
+      "closeAria": "Chiudi le FAQ",
+      "title": "FAQ della mappa del cielo buio",
+      "intro": "Ecco che cosa mostra questa mappa del cielo buio e come leggerla.",
+      "qa": [
+        {
+          "question": "Che cosa mostra questa mappa del cielo buio?",
+          "answer": "Mostra l'oscurità modellizzata del cielo notturno nel mondo. I colori più scuri indicano una radianza satellitare più bassa. La mappa degli Stati Uniti e la guida alle classi di Bortle sono pagine separate. Questa non è una mappa meteo."
+        },
+        {
+          "question": "Che cos'è la scala del cielo buio?",
+          "answer": "I colori seguono la stessa idea a nove gradini della scala di Bortle. La spiegazione classe per classe, compreso in quale Bortle ti trovi, è sulla mappa della scala di Bortle. Questa pagina è il confronto mondiale."
+        },
+        {
+          "question": "Come viene calcolata la valutazione della scala del cielo buio?",
+          "answer": "I dati satellitari che misurano la radianza della luce artificiale vengono convertiti in un valore stimato di luminosità del cielo, poi riportati sulla scala del cielo buio. È un modello semplificato, non una misura precisa sul campo: le condizioni reali variano con nuvole, luce lunare e terreno."
+        },
+        {
+          "question": "Che cosa significano i diversi colori sulla mappa del cielo buio?",
+          "answer": "Ogni fascia di colore corrisponde a un intervallo della scala del cielo buio: dal nero/verde (classi 1–2, cieli più bui) attraverso giallo e arancione (classi 5–6, suburbano) fino al rosso/bianco (classi 8–9, aree urbane molto illuminate)."
+        },
+        {
+          "question": "Quale valutazione della scala del cielo buio è considerata buona per osservare le stelle?",
+          "answer": "Le classi 1–4 sono l'estremo più buio della scala e le classi 5–6 sono più luminose. È un indizio per pianificare, non una promessa di vedere la Via Lattea."
+        },
+        {
+          "question": "Quanto è accurata questa mappa del cielo buio?",
+          "answer": "Le valutazioni sono una stima modellizzata, non una misura sul posto: utili per confrontare i luoghi e pianificare, ma i fattori locali di una notte qualunque possono cambiare la visibilità reale."
+        },
+        {
+          "question": "Questa mappa del cielo buio è limitata ad alcuni paesi?",
+          "answer": "No: la mappa del cielo buio copre luoghi in tutto il mondo, quindi puoi controllare la valutazione della scala del cielo buio per qualsiasi città, parco o coordinata sulla Terra."
+        }
+      ],
+      "feedbackTitle": "Commenti",
+      "feedbackAboutLink": "Informazioni e dati",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Pagine correlate",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Mappa mondiale dell'inquinamento luminoso"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "Mappa della scala di Bortle"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Mappa dell'inquinamento luminoso degli USA"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Parchi del cielo buio"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "Migliori posti per osservare le stelle",
+    "subtitle": "Cerca posti più bui per osservare le stelle intorno a una città o a un punto che scegli.",
+    "navLabel": "Migliori posti per osservare le stelle",
+    "legend": {
+      "title": "Migliori posti per osservare le stelle (dati satellitari VIIRS · {styleLabel})",
+      "hint": "I segnaposto viola numerati sono punti consigliati dall'algoritmo; i punti colorati sono luoghi certificati del cielo buio. Fai clic su un segnaposto, o sulla mappa stessa, per i dettagli."
+    },
+    "infoPanel": {
+      "openAria": "Apri le FAQ dei migliori posti per osservare le stelle",
+      "closeAria": "Chiudi le FAQ",
+      "title": "FAQ dei migliori posti per osservare le stelle",
+      "intro": "Ecco come trovare i migliori posti per osservare le stelle vicino a te.",
+      "qa": [
+        {
+          "question": "Che cosa rende un luogo buono per osservare le stelle?",
+          "answer": "I migliori posti per osservare le stelle hanno un inquinamento luminoso minimo, di solito classi 1–4 sulla scala del cielo buio, insieme a un orizzonte libero e a un meteo stabile: parchi nazionali, deserti e zone rurali lontane dalle città di solito ottengono i punteggi più alti."
+        },
+        {
+          "question": "Come trovo posti per osservare le stelle vicino a me?",
+          "answer": "Cerca la tua zona sulla mappa per vedere i luoghi vicini ordinati per oscurità del cielo: anche un breve spostamento in auto fuori città può portarti in un posto nettamente migliore per osservare le stelle vicino a te."
+        },
+        {
+          "question": "Dove si può vedere la Via Lattea?",
+          "answer": "I luoghi più bui aiutano, e le città di solito la nascondono, ma l'oscurità da sola non garantisce la vista. La guida sulla Via Lattea tratta stagione e Luna. Questa ricerca non promette un avvistamento."
+        },
+        {
+          "question": "Qual è la differenza tra un posto discreto e uno ottimo per osservare le stelle?",
+          "answer": "Un posto discreto ha solo bisogno di poco inquinamento luminoso e di cielo aperto; uno ottimo ha anche poca luce lunare, bel tempo e un po' di quota, che riduce la foschia atmosferica."
+        },
+        {
+          "question": "E l'osservazione delle stelle in Colorado o intorno a Denver?",
+          "answer": "Denver sta sulla Front Range luminosa. Per lo schema dello Stato e i luoghi del nostro archivio, apri la mappa dell'inquinamento luminoso del Colorado. Questa pagina può comunque cercare intorno a un punto che scegli, Denver inclusa, ma il risultato è un modello, non una garanzia per stanotte."
+        },
+        {
+          "question": "È un cercatore di siti bui?",
+          "answer": "Cerca una città o un punto sulla mappa: i risultati sono posti più bui intorno a quel punto, ordinati dal modello delle luci notturne. La ricerca vive su questo sito."
+        },
+        {
+          "question": "Mi dice se stanotte è sereno, e vale solo per l'emisfero nord?",
+          "answer": "No. Le nuvole di stanotte non sono questa pagina. La mappa delle notti serene è un clima storico delle notti serene, non una previsione. La ricerca funziona in entrambi gli emisferi; l'emisfero nord non è una modalità speciale."
+        }
+      ],
+      "feedbackTitle": "Commenti",
+      "feedbackAboutLink": "Informazioni e dati",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Pagine correlate",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Mappa dell'inquinamento luminoso degli USA"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "Mappa dell'inquinamento luminoso del Colorado"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Parchi del cielo buio"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "Dove vedere la Via Lattea"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "Clima delle notti serene"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "Cerca un luogo…",
+    "searching": "Ricerca…",
+    "noResults": "Nessun risultato"
+  },
+  "legend": {
+    "title": "Intensità dell''inquinamento luminoso (dati satellitari VIIRS · {styleLabel})",
+    "hint": "Fai clic sulla mappa per vedere la classe di Bortle e il valore SQM approssimativo di quel punto"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "Apri l'analizzatore di luminosità da foto del cielo",
+    "closeAria": "Chiudi l'analizzatore di luminosità da foto del cielo",
+    "title": "Analizza una foto del cielo",
+    "tipZenith": "Punta la fotocamera dritta verso lo zenit",
+    "tipClearSky": "Scatta la foto di notte con cielo sereno",
+    "tipAutoMode": "Usa la modalità predefinita o automatica (niente lunga esposizione manuale)",
+    "takePhoto": "Scatta una foto",
+    "choosePhoto": "Scegli una foto",
+    "analyzing": "Analisi della foto…",
+    "error": "Impossibile leggere quella foto — provane un'altra.",
+    "estimatedBortleLabel": "Classe di Bortle stimata",
+    "referenceSqmLabel": "SQM di riferimento",
+    "avgBrightnessLabel": "Luminosità media",
+    "visibleStarsLabel": "Stelle visibili stimate",
+    "reanalyze": "Analizza di nuovo",
+    "disclaimer": "Solo una stima grossolana: legge la luminosità media dei pixel della foto sul tuo dispositivo, senza calibrazione su un riferimento reale (niente EXIF, niente stella di riferimento nota, niente fotometria professionale). L'esposizione automatica varia molto tra i telefoni, quindi trattala come un'illustrazione, non come una misura. I valori Bortle/SQM della mappa, dai dati satellitari reali, sono molto più affidabili.",
+    "severity": {
+      "excellent": "Eccellente",
+      "good": "Buono",
+      "moderate": "Moderato",
+      "high": "Alto",
+      "veryHigh": "Molto alto"
+    }
+  },
+  "moonPhase": {
+    "openAria": "Apri il pannello della fase lunare",
+    "closeAria": "Chiudi il pannello della fase lunare",
+    "title": "Fase lunare",
+    "ageDays": "Età {n} giorni",
+    "illumination": "Illuminazione: {n}%",
+    "nextPhases": "Prossime fasi chiave",
+    "phaseLabels": {
+      "new-moon": "Luna nuova",
+      "waxing-crescent": "Luna crescente",
+      "first-quarter": "Primo quarto",
+      "waxing-gibbous": "Gibbosa crescente",
+      "full-moon": "Luna piena",
+      "waning-gibbous": "Gibbosa calante",
+      "last-quarter": "Ultimo quarto",
+      "waning-crescent": "Luna calante"
+    }
+  },
+  "locationHistory": {
+    "openAria": "Apri il pannello della cronologia dei luoghi",
+    "closeAria": "Chiudi il pannello della cronologia dei luoghi",
+    "title": "Cronologia dei luoghi",
+    "clear": "Cancella",
+    "empty": "Ancora nessuna cronologia — fai clic su un punto della mappa per iniziare",
+    "addToCompareAria": "Aggiungi al confronto",
+    "compareTitle": "Confronto (dal più buio al più luminoso)",
+    "darkestBadge": "Il più buio",
+    "ratioNote": "Il rapporto di fondo cielo è un confronto fisico di luminosità, non una previsione di tempo di esposizione o di rapporto segnale/rumore.",
+    "relativeTime": {
+      "justNow": "Proprio ora",
+      "minutesAgo": "{n} min fa",
+      "hoursAgo": "{n} h fa",
+      "daysAgo": "{n} g fa"
+    }
+  },
+  "mapControls": {
+    "openAria": "Apri i controlli della mappa",
+    "closeAria": "Chiudi i controlli della mappa",
+    "title": "Controlli della mappa",
+    "basemapLabel": "Mappa di base",
+    "lightPollutionLayerLabel": "Livello di inquinamento luminoso (VIIRS 2025)",
+    "weatherOverlayLabel": "Sovrapposizione meteo",
+    "darkSkyPlacesLabel": "Luoghi certificati del cielo buio",
+    "auroraLabel": "Probabilità di aurora (previsione NOAA)",
+    "terminatorLabel": "Terminatore giorno/notte",
+    "colorStyleLabel": "Stile colore",
+    "opacityLabel": "Opacità"
+  },
+  "locationDetail": {
+    "title": "Dettagli del luogo",
+    "closeAria": "Chiudi i dettagli del luogo",
+    "loadingPlaceName": "Ricerca del nome…",
+    "unknownPlace": "Luogo sconosciuto",
+    "loading": "Caricamento…",
+    "errorText": "Caricamento non riuscito — riprova",
+    "retry": "Riprova",
+    "bortleUnitLabel": "Classe di Bortle · {desc} (approssimativa)",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "Stelle visibili a occhio nudo stimate: ~{min}-{max} (stima grossolana)",
+    "trendLoading": "Caricamento del grafico di andamento…",
+    "weatherLoading": "Caricamento del meteo…",
+    "clearNightsLoading": "Caricamento del clima delle notti serene…",
+    "clearNightsLabel": "Notti serene ({month})",
+    "clearNightsValue": "{percent}%",
+    "clearNightsCaption": "Quota di notti di {month} con cielo in gran parte sereno, sugli ultimi {years} anni di dati meteo storici: una stima climatica, non una previsione.",
+    "viewInStarMap": "Vedi questo luogo nella mappa del cielo"
+  },
+  "darkSkyPlace": {
+    "title": "Luogo certificato del cielo buio",
+    "closeAria": "Chiudi i dettagli del luogo del cielo buio",
+    "yearLabel": "Designazione: {year}",
+    "areaLabel": "Superficie: {area}",
+    "linkText": "Vedi su DarkSky.org ↗"
+  },
+  "trendChart": {
+    "title": "Andamento dell''inquinamento luminoso ({startYear}-{endYear}, SQM più alto = più buio)",
+    "ariaLabel": "Grafico a barre dell'andamento annuale della SQM",
+    "tooltip": "{year}: SQM ≈ {sqm}, Bortle {bortleClass}",
+    "estimatedTooltip": "{year} (stimato): SQM ≈ {sqm}, Bortle {bortleClass} — proiezione di tendenza, non dati satellitari",
+    "estimatedYearLabel": "{year} (stima)",
+    "estimatedCaption": "{year} è una proiezione di tendenza dagli anni recenti: il composito satellitare del {year} non è ancora pubblicato."
+  },
+  "directionalSkyBrightness": {
+    "title": "Luminosità direzionale del cielo",
+    "loading": "Caricamento della luminosità direzionale del cielo…",
+    "darkestLabel": "Cielo più buio",
+    "brightestLabel": "Bagliore più luminoso",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "Bagliore del cielo stimato per direzione della bussola, in base alle sorgenti luminose vicine: un modello semplificato, non una simulazione precisa della propagazione atmosferica."
+  },
+  "weatherSection": {
+    "title": "Meteo notturno",
+    "bestNightLabel": "Migliore notte di osservazione",
+    "scoreUnit": "pt",
+    "cloudLabel": "Nuvole {n}%",
+    "moonLabel": "Luna {n}%",
+    "bestBadge": "Migliore {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n}km",
+    "footer": "Dati meteo da Open-Meteo",
+    "yesterday": "Ieri",
+    "today": "Oggi",
+    "weekdays": [
+      "Dom",
+      "Lun",
+      "Mar",
+      "Mer",
+      "Gio",
+      "Ven",
+      "Sab"
+    ],
+    "constraintCloud": "Fattore limitante principale: copertura nuvolosa",
+    "constraintMoon": "Fattore limitante principale: luce lunare",
+    "constraintLightPollution": "Fattore limitante principale: inquinamento luminoso",
+    "constraintNone": "Le condizioni sembrano buone",
+    "tiers": {
+      "poor": "Scarso",
+      "marginal": "Marginale",
+      "fair": "Discreto",
+      "good": "Buono"
+    }
+  },
+  "exposureCalculator": {
+    "title": "Calcolatore di esposizione (stima semplificata)",
+    "cameraTypeLabel": "Tipo di fotocamera",
+    "focalRatioLabel": "Rapporto focale f/",
+    "recommendedLabel": "Sottoesposizione consigliata",
+    "cappedNote": "Limitato al massimo di {maxSeconds} s di esposizione singola: con un cielo buio il bilancio di rumore potrebbe consentire tempi più lunghi, ma la precisione di inseguimento, le scie satellitari e simili lo rendono poco pratico",
+    "footnote": "Segnale di fondo del cielo stimato da SQM {sqm}, con obiettivo del {pct}% di contributo del rumore di lettura: una stima semplificata solo come riferimento, non una guida precisa di esposizione.",
+    "cameraPresets": {
+      "cooled-cmos": "CMOS raffreddato",
+      "uncooled-cmos": "CMOS non raffreddato",
+      "dslr": "DSLR/mirrorless"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "Cielo buio eccellente",
+      "2": "Cielo buio tipico",
+      "3": "Cielo rurale",
+      "4": "Transizione rurale/suburbana",
+      "5": "Cielo suburbano",
+      "6": "Cielo suburbano luminoso",
+      "7": "Transizione suburbana/urbana",
+      "8": "Cielo di città",
+      "9": "Cielo del centro città"
+    },
+    "weatherCodes": {
+      "0": "Sereno",
+      "1": "Prevalentemente sereno",
+      "2": "Parzialmente nuvoloso",
+      "3": "Coperto",
+      "45": "Nebbia",
+      "48": "Nebbia",
+      "51": "Pioviggine",
+      "53": "Pioviggine",
+      "55": "Pioviggine",
+      "56": "Pioggia gelata",
+      "57": "Pioggia gelata",
+      "61": "Pioggia",
+      "63": "Pioggia",
+      "65": "Pioggia forte",
+      "66": "Pioggia gelata",
+      "67": "Pioggia gelata",
+      "71": "Neve",
+      "73": "Neve",
+      "75": "Neve forte",
+      "77": "Granuli di neve",
+      "80": "Rovesci",
+      "81": "Rovesci",
+      "82": "Rovesci forti",
+      "85": "Rovesci di neve",
+      "86": "Rovesci di neve forti",
+      "95": "Temporale",
+      "96": "Temporale con grandine",
+      "99": "Temporale con grandine"
+    },
+    "unknownWeather": "Meteo sconosciuto",
+    "darkSkyCategories": {
+      "park": "Parco del cielo buio",
+      "community": "Comunità del cielo buio",
+      "sanctuary": "Santuario del cielo buio",
+      "reserve": "Riserva del cielo buio",
+      "urban": "Luogo di cielo notturno urbano"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "Classico",
+        "description": "Zone nitide"
+      },
+      "soft": {
+        "label": "Luminoso",
+        "description": "Intensità uniforme"
+      },
+      "vivid": {
+        "label": "Bagliore",
+        "description": "Diffusione del bagliore"
+      },
+      "amber": {
+        "label": "Scientifico",
+        "description": "Scala SQM fissa"
+      }
+    },
+    "basemaps": {
+      "street": "Strade",
+      "dark": "Scuro",
+      "satellite": "Satellite"
+    },
+    "weatherOverlays": {
+      "none": "Nessuno",
+      "clouds": "Nuvole",
+      "rain": "Precipitazioni"
+    }
+  },
+  "starMap": {
+    "navLabel": "Mappa del cielo",
+    "pageTitle": "Mappa del cielo",
+    "pageSubtitle": "Una mappa del cielo notturno dal vivo: stelle, pianeti, la Luna e il Sole per qualsiasi ora e luogo.",
+    "loadingCanvas": "Caricamento del cielo notturno…",
+    "dateTimeSectionLabel": "Ora di osservazione",
+    "locationSectionLabel": "Luogo di osservazione",
+    "dateLabel": "Data",
+    "timeLabel": "Ora",
+    "nowButton": "Salta all'ora attuale",
+    "liveIndicator": "● Dal vivo",
+    "frozenIndicator": "In pausa sull'ora scelta",
+    "dragHint": "Trascina o scorri per guardarti intorno",
+    "contextLostMessage": "Rendering in pausa (il browser ha recuperato le risorse grafiche di questa pagina, di solito perché la scheda è in secondo piano o non è visibile) -- di solito riprende da solo quando la scheda torna visibile; ricarica la pagina se non succede.",
+    "speedLabel": "Velocità",
+    "speedLive": "Dal vivo",
+    "speedPaused": "In pausa",
+    "speedForwardMinute": "1 min/s",
+    "speedForwardHour": "1 ora/s",
+    "speedForwardDay": "1 giorno/s",
+    "speedReverseMinute": "Indietro 1 min/s",
+    "speedReverseHour": "Indietro 1 ora/s",
+    "speedReverseDay": "Indietro 1 giorno/s",
+    "searchPlaceholder": "Cerca oggetti nel cielo (pianeti/stelle/M31…)",
+    "searchNoResults": "Nessun oggetto corrispondente",
+    "searchAria": "Cerca oggetti nel cielo",
+    "fovLabel": "FOV {fov}°",
+    "zoomInAria": "Ingrandisci",
+    "zoomOutAria": "Riduci",
+    "fullscreenEnterAria": "Entra a schermo intero",
+    "fullscreenExitAria": "Esci da schermo intero",
+    "fullscreenLabel": "Schermo intero",
+    "nightModeLabel": "Modalità notturna",
+    "atmosphereLabel": "Atmosfera",
+    "azimuthalGridLabel": "Griglia azimutale",
+    "equatorialGridLabel": "Griglia equatoriale",
+    "planetNames": {
+      "Sun": "Sole",
+      "Moon": "Luna",
+      "Mercury": "Mercurio",
+      "Venus": "Venere",
+      "Mars": "Marte",
+      "Jupiter": "Giove",
+      "Saturn": "Saturno",
+      "Uranus": "Urano",
+      "Neptune": "Nettuno"
+    }
+  },
+  "guides": {
+    "backToMap": "Torna alla mappa mondiale",
+    "openFullMap": "Apri questa vista sulla mappa completa",
+    "mapCaption": "La mappa incorporata usa le fasce di colore classiche e i punti dei luoghi designati. Stile, aurora, meteo e la linea giorno-notte sono sulla mappa completa.",
+    "mapPlaceholderTitle": "Mappa interattiva dell'inquinamento luminoso",
+    "mapPlaceholderBody": "La mappa si carica quando questa sezione entra in vista, oppure quando scegli di aprirla.",
+    "mapPlaceholderAction": "Carica la mappa",
+    "mapHeading": "Mappa",
+    "toolEntryTitle": "Apri un luogo sulla mappa",
+    "toolEntryBody": "Cerca un luogo e la mappa mondiale dell'inquinamento luminoso si apre lì. Questa pagina non disegna un proprio livello di luminosità.",
+    "placesTitle": "Luoghi designati",
+    "placesBody": "Ogni riga è un luogo DarkSky International conservato con questo sito: il nome, la categoria, l'anno e un link alla pagina di quel luogo. Un anno mancante non era nella scheda. Una voce di comunità o urbana è una politica di illuminazione, non una misura del cielo.",
+    "noPlaces": "Nessun luogo designato di questo elenco ricade nello Stato. La mappa mostra comunque le luci notturne. Gli Stati vicini sono collegati sotto.",
+    "yearLabel": "Designato nel {year}",
+    "yearMissing": "Anno assente dalla scheda",
+    "unitedStates": "Stati Uniti",
+    "officialLink": "Scheda DarkSky",
+    "directoryFilter": "Filtra per nome",
+    "directoryAll": "Tutte le categorie",
+    "directoryEmpty": "Nessun luogo corrisponde a questo filtro.",
+    "faqTitle": "Domande",
+    "relatedTitle": "Pagine correlate",
+    "sourcesTitle": "Fonti",
+    "sourceViirs": "Luci notturne annuali NOAA VIIRS (V22) su Google Earth Engine",
+    "sourceAbout": "Come questo sito trasforma la radianza in una SQM e in una classe di Bortle approssimative",
+    "sourceDarkSky": "Ogni link di un luogo apre la scheda DarkSky International salvata con quel luogo. Questo sito non aggiunge livelli silver o gold e non inventa regole di accesso.",
+    "navUs": "Mappa dell'inquinamento luminoso degli USA",
+    "navParks": "Parchi del cielo buio",
+    "navWhat": "Che cos'è l'inquinamento luminoso",
+    "usStatsTitle": "Su una media nazionale",
+    "usStatsBody": "Questa pagina non apre con un unico numero nazionale. La maggior parte del territorio USA è rurale, quindi una media pesata per area descriverebbe la terra vuota più che una città o un campeggio. La pagina della classifica fa la media di una conversione semplificata delle luci notturne NOAA VIIRS per ogni paese. La pagina Informazioni e dati spiega quella conversione. Non è la lettura di un misuratore della qualità del cielo.",
+    "stateNames": {
+      "texas": "Texas",
+      "california": "California",
+      "colorado": "Colorado",
+      "florida": "Florida",
+      "utah": "Utah",
+      "oregon": "Oregon",
+      "michigan": "Michigan",
+      "arizona": "Arizona",
+      "minnesota": "Minnesota",
+      "wisconsin": "Wisconsin",
+      "ohio": "Ohio",
+      "washington": "Washington"
+    }
+  }
+}

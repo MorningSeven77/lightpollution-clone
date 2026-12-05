@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "Peta polusi cahaya Amerika Serikat – lampu malam di AS",
+    "metaDescription": "Buka peta polusi cahaya di Amerika Serikat. Koridor kota dan lahan pedesaan menunjukkan langit yang berbeda. Halaman negara bagian mencakup Texas, California, Colorado, dan sembilan negara bagian lain.",
+    "h1": "Peta polusi cahaya Amerika Serikat",
+    "eyebrow": "AMERIKA SERIKAT",
+    "lede": [
+      "Ini peta polusi cahaya Amerika Serikat: lapisan lampu malam dunia yang sama, dibuka pada Amerika Serikat, bukan pada seluruh planet. Pencarian peta polusi cahaya AS, peta Amerika Serikat pada malam hari, atau peta langit gelap AS memang mengarah ke sini. Beranda tetap peta polusi cahaya dunia.",
+      "Warna yang gelap berarti cahaya ke atas yang dimodelkan lebih sedikit pada komposit tahunan NOAA VIIRS. Satu klik memberi kelas Bortle perkiraan dan nilai bergaya SQM. Kedua angka itu bukan pembacaan alat ukur yang diangkat di tempat itu, dan keduanya bukan prakiraan untuk malam ini."
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "Apa yang sebenarnya ditampilkan peta malam Amerika Serikat",
+        "paragraphs": [
+          "Daerah yang terang mengikuti orang. Koridor timur laut, kota-kota Great Lakes, Florida, jalur Houston–Dallas–Austin–San Antonio di Texas, dan kawasan metro pantai Pasifik menyumbang sebagian besar radiasi. Pedalaman barat dan dataran utara terlihat lebih gelap pada lapisan yang sama karena lampunya lebih sedikit, bukan karena sebuah penetapan taman mengatakan demikian.",
+          "Peta malam Amerika Serikat pada skala nasional hanya gambaran awal. Gambaran itu tidak akan memberi tahu langit di pangkal jalur. Perbesar, atau buka halaman negara bagian, lalu klik titik tempat Anda benar-benar akan berdiri. Alaska mudah terlewat ketika tampilan dipusatkan pada 48 negara bagian di daratan utama; tabel peringkat tetap menyimpannya sebagai baris sendiri."
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "Mengapa rata-rata nasional buruk untuk menggambarkan satu kunjungan",
+        "paragraphs": [
+          "Sebagian besar luas daratan Amerika Serikat bukan pusat kota. Rata-rata berbobot luas akan tertarik ke lahan pedesaan, jadi halaman ini tidak membuka dengan satu angka nasional. Halaman peringkat dan halaman Tentang dan data menjelaskan konversi sederhana dari lampu malam NOAA VIIRS. Konversi itu bukan pembacaan alat ukur kualitas langit.",
+          "Jika Anda ingin tempat untuk berdiri, pakai peta negara bagian atau direktori taman langit gelap. Halaman itu mencantumkan tempat DarkSky International yang koordinatnya kami miliki, dengan tautan ke tiap halaman tempat."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apakah ini berbeda dari peta polusi cahaya dunia?",
+        "answer": "Ya. Beranda adalah peta lampu malam global. Halaman ini terbuka pada Amerika Serikat dan menautkan ke halaman negara bagian. Keduanya memakai lapisan satelit yang sama."
+      },
+      {
+        "question": "Apakah peta langit gelap AS menampilkan taman tersertifikasi?",
+        "answer": "Lapisan berwarna adalah radiasi satelit. Tempat tersertifikasi adalah lapisan titik yang terpisah, dari cuplikan data kami. Halaman direktori menjelaskan kategori dan kekosongannya."
+      },
+      {
+        "question": "Bisakah ini dipakai sebagai peta cahaya Amerika Serikat untuk perjalanan besok?",
+        "answer": "Pakai untuk membandingkan tempat. Periksa awan dan Bulan di panel lokasi pada peta penuh, dan pakai halaman langit cerah hanya sebagai iklim bulanan historis, bukan sebagai prakiraan malam ini."
+      },
+      {
+        "question": "Negara bagian mana yang punya halaman sendiri?",
+        "answer": "Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, dan Washington. Negara bagian lain tetap ada di peta ini; mereka tidak punya halaman terpisah dalam kumpulan ini."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Peta polusi cahaya Texas" },
+      { "href": "/light-pollution-map/california", "label": "Peta polusi cahaya California" },
+      { "href": "/light-pollution-map/colorado", "label": "Peta polusi cahaya Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Peta polusi cahaya Florida" },
+      { "href": "/light-pollution-map/utah", "label": "Peta langit gelap Utah" },
+      { "href": "/light-pollution-map/oregon", "label": "Peta polusi cahaya Oregon" },
+      { "href": "/light-pollution-map/michigan", "label": "Peta polusi cahaya Michigan" },
+      { "href": "/light-pollution-map/arizona", "label": "Peta langit gelap Arizona" },
+      { "href": "/light-pollution-map/minnesota", "label": "Peta polusi cahaya Minnesota" },
+      { "href": "/light-pollution-map/wisconsin", "label": "Peta polusi cahaya Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Peta polusi cahaya Ohio" },
+      { "href": "/light-pollution-map/washington", "label": "Peta polusi cahaya Washington" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "Peta polusi cahaya Texas & peta langit gelap Texas",
+    "metaDescription": "Buka peta polusi cahaya Texas. Houston, Dallas, Austin, dan San Antonio membentuk jalur terang. Tempat di Big Bend dan Hill Country tercantum beserta tautan ke halaman DarkSky mereka.",
+    "h1": "Peta polusi cahaya Texas",
+    "eyebrow": "TEXAS",
+    "lede": [
+      "Peta polusi cahaya Texas ini adalah lapisan lampu malam yang dibuka pada Texas. Peta polusi cahaya Texas, peta langit gelap Texas, dan pencarian yang sama mengarah ke halaman ini. Langit gelap Texas di sini berarti tempat lapisan satelitnya lebih gelap, bukan penetapan hukum.",
+      "Langit malam Texas yang Anda dapat di kota bukan langit di Big Bend. Klik titik yang benar-benar akan Anda pakai."
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "Jalur terang, dan langit malam Austin, Texas",
+        "paragraphs": [
+          "Houston, Dallas–Fort Worth, Austin, dan San Antonio adalah gugus terang di peta ini. Langit malam di atas kota Austin, Texas, adalah langit kawasan metro besar. Cuplikan kami juga mencantumkan komunitas Hill Country — Bee Cave, Dripping Springs, Wimberley Valley, Blanco, Fredericksburg, Horseshoe Bay, Jonestown, dan Liberty Hill — sebagai Komunitas Langit Gelap. Itu mencatat kebijakan pencahayaan. Itu tidak mencatat pembacaan alat ukur kualitas langit, dan tidak membuat pusat kota Austin menjadi lokasi gelap.",
+          "Lakewood Village juga ada dalam cuplikan, di sisi utara kawasan Dallas. Perlakukan dengan cara yang sama: buka halaman tempat, lalu klik peta pada penandanya."
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "Texas barat dan daftar di dataran",
+        "paragraphs": [
+          "Lebih ke barat, lapisannya umumnya lebih gelap. Dalam cuplikan ini Big Bend National Park adalah taman dengan tahun penetapan 2012, bersama Big Bend Ranch State Park, Black Gap Wildlife Management Area, Devils River State Natural Area — Del Norte Unit, dan Greater Big Bend International Dark Sky Reserve. Nama cagar itu menyebut internasional; koordinat yang kami simpan jatuh di Texas. Batasnya ada di halaman tempat, bukan di kalimat ini.",
+          "Caprock Canyons State Park dan Copper Breaks State Park adalah daftar di dataran, bukan Big Bend. Enchanted Rock, South Llano River, Milton Reimers Ranch, UBarU, dan Lyndon B. Johnson National Historical Park berada di Hill Country, lebih dekat ke lampu Austin daripada ke Big Bend. Jarak lebih penting daripada berada di negara bagian yang sama."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Di mana saya harus mengklik untuk bacaan langit gelap Texas?",
+        "answer": "Klik pangkal jalur atau penanda taman, bukan kota terdekat. Bacaan di Austin tidak menggambarkan Big Bend, dan penetapan komunitas tidak menggambarkan langit."
+      },
+      {
+        "question": "Apakah Big Bend tersertifikasi dalam cuplikan ini?",
+        "answer": "Big Bend National Park tersimpan sebagai taman dengan tahun 2012, dan tautannya menuju halaman tempat DarkSky International. Konfirmasi status dan akses terkini di sana dan di National Park Service. Kami tidak memublikasikan SQM terukur untuk taman itu."
+      },
+      {
+        "question": "Apakah halaman ini memeringkat kota di Texas?",
+        "answer": "Tidak. Tidak ada halaman kota dan tidak ada skor kota yang dikarang. Petanya adalah tempat mencari."
+      },
+      {
+        "question": "Bisakah ini memberi tahu apakah malam ini cerah di Texas?",
+        "answer": "Tidak. Halaman langit cerah adalah iklim bulanan historis. Informasi awan dan Bulan jangka pendek ada di panel lokasi setelah Anda mengklik sebuah titik, dan itu tetap bukan jaminan."
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "Peta polusi cahaya California & peta langit gelap",
+    "metaDescription": "Buka peta polusi cahaya California. Kota pantai dari San Diego sampai Bay Area adalah sisi yang terang. Death Valley, Joshua Tree, dan Anza-Borrego tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta polusi cahaya California",
+    "eyebrow": "CALIFORNIA",
+    "lede": [
+      "Peta polusi cahaya California ini terbuka pada California. Peta langit gelap California adalah tampilan yang sama. Kawasan metro pantai Pasifik adalah bagian terang negara bagian ini. Taman gurun adalah klik yang berbeda."
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "Metro pantai dibanding gurun di pedalaman",
+        "paragraphs": [
+          "Los Angeles, Bay Area, San Diego, dan kota-kota Central Valley menyumbang sebagian besar radiasi yang terlihat pada tampilan seluruh negara bagian. Bacaan gelap tidak muncul hanya dengan menggeser peta melintasi cekungan itu. Anda harus meninggalkannya.",
+          "Dalam cuplikan ini, penanda taman dan komunitas California adalah Anza-Borrego Desert State Park (tahun penetapan tidak tersimpan), Borrego Springs (komunitas, 2009), Death Valley National Park (taman, 2013), Joshua Tree National Park (taman, 2017), dan Julian (komunitas, 2021). Great Basin National Park tidak ada dalam daftar ini; koordinatnya jatuh di Nevada."
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "Cara membaca sebuah penanda",
+        "paragraphs": [
+          "Borrego Springs dan Julian adalah penetapan komunitas di samping taman gurun. Catatan komunitas adalah kebijakan pencahayaan. Death Valley dan Joshua Tree tersimpan sebagai taman. Anza-Borrego punya kategori taman dan tahun kosong dalam salinan kami, jadi halaman ini tidak mengarang tahun.",
+          "Klik penanda untuk kelas perkiraan. Aturan taman, penutupan jalan, dan biaya ada di situs pengelola lahan, bukan di sini. Halaman negara bagian tidak mengklaim SQM rata-rata California."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mengapa peta langit gelap California begitu terang di sepanjang pantai?",
+        "answer": "Karena satelit melihat kota-kota pantai. Kegelapan di peta ini ada di pedalaman dan di gurun, dan hanya klik pada titik yang sebenarnya yang menjadi bacaan."
+      },
+      {
+        "question": "Apakah setiap taman gurun tercantum?",
+        "answer": "Hanya tempat yang ada dalam cuplikan DarkSky International kami. Ketiadaan bukan bukti bahwa sebuah taman tidak punya langit gelap. Artinya kami tidak akan menyebutnya ditetapkan."
+      },
+      {
+        "question": "Apakah Julian atau Borrego Springs menjamin langit gelap?",
+        "answer": "Tidak. Keduanya adalah catatan komunitas. Pakai peta pada penanda dan halaman tempat yang ditautkan."
+      },
+      {
+        "question": "Di mana peta dunia?",
+        "answer": "Beranda adalah peta dunia. Halaman ini hanya bingkai California."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Peta polusi cahaya Oregon" },
+      { "href": "/light-pollution-map/arizona", "label": "Peta langit gelap Arizona" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "Peta polusi cahaya Colorado & langit malam Colorado",
+    "metaDescription": "Buka peta polusi cahaya Colorado untuk langit malam negara bagian itu. Front Range, termasuk Denver, adalah koridor terang. Taman dan kota di barat tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta polusi cahaya Colorado",
+    "eyebrow": "COLORADO",
+    "lede": [
+      "Halaman ini adalah peta polusi cahaya Colorado, untuk pencarian langit Colorado atau langit malam Colorado yang sebenarnya tentang lampu luar ruang. Langit gelap Colorado dan peta langit gelap Colorado juga mendarat di sini. Ini bukan halaman cuaca dan bukan peta bintang."
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "Front Range adalah bagian terang langit Colorado",
+        "paragraphs": [
+          "Denver, Boulder, dan Colorado Springs berada di Front Range, dan koridor itu adalah tulang punggung terang negara bagian ini pada lapisan ini. Langit malam di Colorado yang Anda inginkan untuk Bima Sakti biasanya bukan langit di atas pusat kota Denver. Orang yang mencari tempat melihat bintang di sekitar Denver sebaiknya memperlakukan kota itu sebagai titik awal, lalu mengklik tujuan di sebelah barat atau di dataran, kemudian membaca titik itu.",
+          "Kota dalam cuplikan tetap bisa menjadi komunitas di dalam atau di dekat daerah yang terang. Breckenridge dan Old Snowmass adalah catatan komunitas. Tahun penetapan bukan pengukuran langit."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Daftar yang jauh dari Front Range",
+        "paragraphs": [
+          "Cuplikan ini mencakup Black Canyon of the Gunnison, Curecanti, Great Sand Dunes, Mesa Verde, Florissant Fossil Beds, Browns Canyon, Chimney Rock, Gunnison Gorge, dan Dinosaur National Monument, ditambah komunitas seperti Westcliffe dan Silver Cliff, Crestone, Norwood, Nucla and Naturita, Ridgway, serta Paonia. Penanda Dinosaur National Monument yang tersimpan jatuh di Colorado; monumen itu sendiri juga masuk ke Utah, jadi pakai halaman tempat untuk mengetahui sisi mana yang Anda kunjungi.",
+          "Jackson Lake State Park berada di sisi dataran Front Range, lebih dekat ke koridor daripada daftar di barat. Jangan perlakukan setiap penanda Colorado sebagai sama gelapnya. Klik masing-masing."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apa yang dikatakan halaman ini tentang langit malam di Colorado?",
+        "answer": "Halaman ini menampilkan cahaya luar ruang hasil model, bukan foto langit Colorado. Front Range terang. Banyak penanda taman yang tersimpan ada di pegunungan dan di selatan."
+      },
+      {
+        "question": "Apakah Denver kota langit gelap dalam kumpulan data ini?",
+        "answer": "Tidak. Denver bukan tempat yang ditetapkan dalam cuplikan kami. Denver adalah kawasan metro yang terang pada lapisan satelit."
+      },
+      {
+        "question": "Apakah Westcliffe dan Silver Cliff sama dengan taman belantara?",
+        "answer": "Keduanya tersimpan sebagai komunitas, tahun 2015. Itu catatan kebijakan pencahayaan. Baca halaman tempat sebelum merencanakan malam di sana."
+      },
+      {
+        "question": "Ke mana pencarian tempat melihat bintang di Colorado diarahkan?",
+        "answer": "Halaman tempat terbaik adalah pencarian di dekat Anda, termasuk pencarian Colorado dan Denver. Halaman ini adalah peta negara bagian yang bisa dibuka sesudahnya."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Peta langit gelap Utah" },
+      { "href": "/best-places-to-stargaze", "label": "Tempat melihat bintang, termasuk Colorado dan Denver" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "Peta polusi cahaya Florida & langit gelap Florida",
+    "metaDescription": "Buka peta polusi cahaya Florida. Miami, Tampa, Orlando, dan Jacksonville menampung sebagian besar lampunya. Kissimmee Prairie dan Big Cypress tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta polusi cahaya Florida",
+    "eyebrow": "FLORIDA",
+    "lede": [
+      "Peta polusi cahaya Florida ini adalah tampilan langit gelap Florida dari lapisan satelit yang sama. Semenanjung ini terang karena kotanya membentang di kedua pantai dan lewat koridor pedalaman. Langit gelap di Florida, pada peta ini, adalah klik tertentu di pedalaman atau di kawasan lindung, bukan kondisi seluruh negara bagian."
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "Di mana semenanjung ini terang",
+        "paragraphs": [
+          "Miami–Fort Lauderdale, Tampa Bay, Orlando, dan Jacksonville adalah daerah terang yang besar. Pulau penghalang di pantai yang terlihat sepi pada siang hari tetap bisa berada dalam pendar kota. Jangan membaca tampilan seluruh negara bagian seolah Florida hanya gelap atau tidak."
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie dan catatan Florida yang lain",
+        "paragraphs": [
+          "Cuplikan kami punya tiga tempat di Florida. Kissimmee Prairie Preserve State Park adalah taman, tahun 2016. Big Cypress National Preserve adalah taman, tahun 2016. Groveland adalah komunitas, tahun 2023, dan letaknya di dekat sisi Orlando, jadi label komunitas di sana bukan klaim belantara.",
+          "Kissimmee Prairie adalah tempat yang orang maksud dengan nama langit gelap kawasan lindung itu. Kami menyimpan kategori dan tahun, lalu menautkan ke halaman DarkSky International. Kami tidak menyimpan jam gerbang, penutupan karena pembakaran, atau SQM terukur. Stephen C. Foster State Park berada di Georgia pada uji koordinat ini, jadi tidak dicantumkan sebagai Florida."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apakah Florida negara bagian langit gelap?",
+        "answer": "Peta mengatakan tidak untuk kawasan metro besar, dan tidak mengatakan apa pun secara otomatis tentang sebuah kawasan lindung. Buka Kissimmee Prairie atau Big Cypress, lalu klik."
+      },
+      {
+        "question": "Apa yang tercantum untuk langit gelap Florida?",
+        "answer": "Kissimmee Prairie Preserve State Park, Big Cypress National Preserve, dan komunitas Groveland. Itu seluruh kumpulan Florida dalam cuplikan ini."
+      },
+      {
+        "question": "Apakah padang itu akan cerah akhir pekan ini?",
+        "answer": "Halaman ini tidak bisa mengatakannya. Pakai prakiraan sebelum bepergian. Halaman langit cerah kami hanya bagian historis malam cerah menurut bulan."
+      },
+      {
+        "question": "Mengapa peta begitu terang saat seluruh negara bagian terlihat sekaligus?",
+        "answer": "Cahaya kota menutupi bagian besar dari semenanjung yang kecil. Perbesar sebelum menilai sebuah titik."
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "Peta langit gelap Utah & peta polusi cahaya",
+    "metaDescription": "Buka peta langit gelap Utah. Wasatch Front adalah jalur terang. Taman ngarai, termasuk Natural Bridges, tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta langit gelap Utah",
+    "eyebrow": "UTAH",
+    "lede": [
+      "Peta langit gelap Utah ini juga peta polusi cahaya Utah. Kedua frasa itu adalah satu alat. Utah utara di sepanjang Wasatch Front adalah tempat lampunya menumpuk. Negeri ngarai di selatan dan timur adalah tempat sebagian besar penanda taman dalam cuplikan kami berada."
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "Wasatch Front dibanding Colorado Plateau",
+        "paragraphs": [
+          "Salt Lake City, komunitas di utara dan selatannya, serta Utah Valley adalah jalur terang. Antelope Island, East Canyon, Jordanelle, Rockport, Steinaker, dan Timpanogos Cave tersimpan dalam cuplikan ini dan berada lebih dekat ke jalur itu daripada taman di selatan. Timpanogos Cave tersimpan sebagai tempat langit malam perkotaan, tahun 2020, bukan sebagai taman terpencil. Snow Canyon tersimpan sebagai perkotaan, tahun 2025.",
+          "Penanda di dekat metro adalah catatan penetapan. Klik dulu sebelum menganggap langitnya sama dengan taman ngarai."
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "Taman ngarai dalam cuplikan",
+        "paragraphs": [
+          "Natural Bridges National Monument adalah taman dengan tahun 2007, tahun taman paling awal yang tersimpan untuk Utah dalam salinan ini. Arches, Bryce Canyon, Canyonlands, Capitol Reef, dan Zion adalah taman dengan tahun yang lebih kemudian. Begitu pula Cedar Breaks, Dead Horse Point, Goblin Valley, Goosenecks, Hovenweep, Rainbow Bridge (suaka), dan Fremont Indian State Park. Penanda Hovenweep jatuh di Utah; monumen itu berada di garis Colorado, jadi periksa unit mana yang Anda kunjungi.",
+          "Moab, Bluff, Springdale, Torrey, Helper, dan Castle Valley adalah komunitas. Tahun komunitas Moab dalam cuplikan ini adalah 2024. Kota itu duduk di samping taman ngarai dan di samping lampunya sendiri. Labelnya bukan pengukuran langit."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apa tahun taman Utah paling awal dalam cuplikan ini?",
+        "answer": "Natural Bridges National Monument tersimpan sebagai 2007. Itu fakta tentang salinan direktori kami, bukan audit langsung."
+      },
+      {
+        "question": "Apakah daftar yang panjang berarti seluruh negara bagian gelap?",
+        "answer": "Tidak. Wasatch Front terang. Daftar itu adalah penetapan, dan beberapa di antaranya dekat kota."
+      },
+      {
+        "question": "Apakah tahun yang kosong sebuah kesalahan?",
+        "answer": "Antelope Island tidak punya tahun dalam cuplikan ini. Kami membiarkannya kosong, bukan mengisinya."
+      },
+      {
+        "question": "Di mana saya memeriksa akses?",
+        "answer": "Di halaman DarkSky International yang ditautkan dan di pengelola lahan. Peta ini tidak tahu apakah sebuah jalan terbuka."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "Peta langit gelap Arizona" },
+      { "href": "/light-pollution-map/colorado", "label": "Peta polusi cahaya Colorado" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "Peta polusi cahaya Oregon & langit gelap Oregon",
+    "metaDescription": "Buka peta polusi cahaya Oregon. Willamette Valley adalah koridor terang. Oregon Outback dan taman gurun tinggi tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta polusi cahaya Oregon",
+    "eyebrow": "OREGON",
+    "lede": [
+      "Peta polusi cahaya Oregon ini adalah halaman langit gelap Oregon. Portland dan Willamette Valley memegang jalur tercerah negara bagian ini. Di timur Cascades lapisannya umumnya lebih gelap, sebab itulah daftar gurun tinggi tidak bisa ditukar dengan bacaan di Portland."
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "Willamette Valley dan gurun tinggi",
+        "paragraphs": [
+          "Portland, Salem, dan Eugene membentuk lembah terang pada tampilan seluruh negara bagian. Pencarian langit gelap Oregon yang dimulai di Portland butuh tujuan, bukan warna saat peta dijauhkan.",
+          "Dalam cuplikan ini tempatnya adalah Antelope (komunitas, 2024), Cottonwood Canyon State Park (taman, 2024), Oregon Caves National Monument and Preserve (taman, 2024), Oregon Outback (suaka, 2024), Prineville Reservoir State Park (taman, 2021), dan Sisters (komunitas, 2025). Koordinat Cottonwood Canyon jatuh di Oregon, bukan di Washington."
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Apa arti catatan Oregon Outback",
+        "paragraphs": [
+          "Oregon Outback tersimpan sebagai suaka, bukan sebagai taman, dan bukan sebagai janji bahwa setiap hektare di timur Cascades sama gelapnya. Sisters adalah komunitas di sebelah barat penanda suaka itu, lebih dekat ke kawasan Bend pada peta. Klik tiap penanda secara terpisah.",
+          "Kami tidak memublikasikan SQM terukur untuk salah satu pun dari tempat ini, dan kami tidak menggambarkan kondisi jalan di Outback."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apakah peta langit gelap Oregon hanya Outback?",
+        "answer": "Petanya adalah seluruh negara bagian. Outback adalah satu catatan suaka. Lembah adalah bagian yang terang."
+      },
+      {
+        "question": "Mengapa beberapa tahunnya 2024?",
+        "answer": "Itu tahun penetapan yang tersimpan untuk baris-baris itu. Bukan tanggal pengamatan."
+      },
+      {
+        "question": "Apakah Sisters berarti kota itu punya langit belantara?",
+        "answer": "Tidak. Sisters adalah catatan komunitas. Baca halaman tempat dan klik peta."
+      },
+      {
+        "question": "Apakah ada taman Washington dalam daftar Oregon ini?",
+        "answer": "Tidak. Halaman Washington sendiri menjelaskan bahwa cuplikan ini tidak punya penanda di dalam negara bagian itu."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "Peta polusi cahaya Washington" },
+      { "href": "/light-pollution-map/california", "label": "Peta polusi cahaya California" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "Peta polusi cahaya Michigan & peta langit gelap Michigan",
+    "metaDescription": "Buka peta polusi cahaya Michigan. Detroit dan Lower Peninsula selatan adalah daerah terang. Headlands, Keweenaw, Beaver Island, dan Dr. T.K. Lawless County Park tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta polusi cahaya Michigan",
+    "eyebrow": "MICHIGAN",
+    "lede": [
+      "Peta polusi cahaya Michigan ini adalah peta langit gelap Michigan untuk lapisan yang sama. Lower Peninsula selatan, terutama di sekitar Detroit, adalah daerah terang. Upper Peninsula dan ujung barat laut Lower Peninsula adalah tempat Anda harus mencari klik yang lebih gelap."
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "Kota selatan bukan Upper Peninsula",
+        "paragraphs": [
+          "Detroit, Ann Arbor, Lansing, Grand Rapids, dan koridor jalan raya selatan mendominasi radiasi. Bacaan di sana tidak menggambarkan Keweenaw.",
+          "Tempat di kawasan Chicago seperti Palos Preserves jatuh di Illinois pada uji poligon, jadi bukan daftar Michigan meskipun dekat pada peta regional."
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "Empat catatan Michigan dalam cuplikan ini",
+        "paragraphs": [
+          "Headlands adalah taman, tahun 2011, di ujung barat laut Lower Peninsula. Dr. T.K. Lawless County Park adalah taman, tahun 2019, di selatan. Keweenaw Dark Sky Park adalah taman, tahun 2022, di Keweenaw Peninsula. Beaver Island State Wildlife Research Area adalah suaka, tahun 2024.",
+          "Empat catatan bukan rencana perjalanan. Aturan aksesnya berbeda, dan Beaver Island adalah pulau. Halaman ini tidak menggambarkan feri, musim, atau langit terukur."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Berapa banyak tempat Michigan dalam cuplikan?",
+        "answer": "Empat: Headlands, Dr. T.K. Lawless County Park, Keweenaw Dark Sky Park, dan Beaver Island State Wildlife Research Area."
+      },
+      {
+        "question": "Apakah Headlands jenis tempat yang sama dengan peraturan komunitas?",
+        "answer": "Headlands tersimpan sebagai taman. Kota metro selatan sama sekali tidak ada dalam daftar Michigan."
+      },
+      {
+        "question": "Apakah ini mencakup Door County?",
+        "answer": "Tidak. Penanda Newport State Park jatuh di Wisconsin. Tempat itu ada di halaman Wisconsin."
+      },
+      {
+        "question": "Bisakah peta memberi tahu apakah Upper Peninsula cerah?",
+        "answer": "Peta bisa menampilkan cahaya hasil model. Awan adalah kumpulan data yang berbeda, dan halaman malam cerah adalah riwayat iklim."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Peta polusi cahaya Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Peta polusi cahaya Ohio" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "Peta langit gelap Arizona & peta polusi cahaya",
+    "metaDescription": "Buka peta langit gelap Arizona. Phoenix dan Tucson adalah cekungan terang. Flagstaff serta taman ngarai dan gurun tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta langit gelap Arizona",
+    "eyebrow": "ARIZONA",
+    "lede": [
+      "Peta langit gelap Arizona ini adalah peta polusi cahaya untuk Arizona. Phoenix dan Tucson adalah cekungan terang. Colorado Plateau dan gurun selatan adalah klik yang berbeda. Flagstaff ada dalam cuplikan sebagai komunitas, bukan sebagai klaim bahwa seluruh kota sama dengan taman ngarai."
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "Catatan Flagstaff, dan apa yang bukan artinya",
+        "paragraphs": [
+          "Flagstaff, Arizona tersimpan sebagai Komunitas Langit Gelap dengan tahun penetapan 2001, tahun paling awal pada baris Arizona mana pun dalam salinan ini. Flagstaff Area National Monuments adalah baris taman yang terpisah, tahun 2016. Orang mencari Flagstaff sebagai kota langit gelap karena catatan komunitas itu. Catatannya adalah penetapan pencahayaan. Bukan SQM yang kami ukur di pusat kota, dan tidak menggambarkan Phoenix.",
+          "Sedona, Camp Verde, Cottonwood, Big Park / Village of Oak Creek, Fountain Hills, Bisbee, dan Tubac juga komunitas. Fountain Hills dan Apache Junction berada di cekungan Phoenix. Baris Apache Junction adalah tempat langit malam perkotaan, tahun 2026, untuk kompleks kota. Itu situs kecil, bukan daerah gelap."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Baris taman dalam cuplikan",
+        "paragraphs": [
+          "Grand Canyon National Park (2016), Grand Canyon-Parashant (2014), Petrified Forest (2018), Chiricahua (2021), Organ Pipe Cactus (2026), Oracle State Park (2014), Kartchner Caverns (2017), Pipe Spring (2021), dan Tumacácori (2018) adalah baris taman. Saguaro National Park tersimpan sebagai tempat langit malam perkotaan, tahun 2023, bukan sebagai kategori taman. Kami menampilkan kategori yang tersimpan, bukan mengoreksinya.",
+          "Tahun Organ Pipe adalah 2026 dalam salinan ini. Perlakukan setiap tahun sebagai kolom direktori, lalu konfirmasi di halaman yang ditautkan sebelum mengulanginya."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apakah Flagstaff tercantum sebagai kota langit gelap?",
+        "answer": "Cuplikan mencantumkan Flagstaff sebagai Komunitas Langit Gelap, tahun 2001. Kata kota dalam pencarian biasanya berarti kategori komunitas itu. Kami tidak menambahkan peringkat atau langit terukur."
+      },
+      {
+        "question": "Mengapa Saguaro tidak masuk kategori taman?",
+        "answer": "Karena cuplikan mengatakan perkotaan. Halaman tempat resmi adalah tempat untuk menyelesaikan rumusannya."
+      },
+      {
+        "question": "Apakah penanda Grand Canyon berarti seluruh taman satu kelas?",
+        "answer": "Tidak. Sebuah taman itu luas. Klik tempat pemandangan yang akan Anda pakai. Fasilitas South Rim dan titik terpencil di sisi utara bukan piksel yang sama."
+      },
+      {
+        "question": "Apakah daftar di Phoenix adalah lokasi gelap?",
+        "answer": "Fountain Hills dan Apache Junction adalah penetapan di dalam cekungan yang terang. Bacalah sebagai catatan kebijakan."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Peta langit gelap Utah" },
+      { "href": "/light-pollution-map/california", "label": "Peta polusi cahaya California" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "Peta polusi cahaya Minnesota",
+    "metaDescription": "Buka peta polusi cahaya Minnesota. Twin Cities adalah inti yang terang. Boundary Waters dan Voyageurs tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta polusi cahaya Minnesota",
+    "eyebrow": "MINNESOTA",
+    "lede": [
+      "Peta polusi cahaya Minnesota ini terbuka pada Minnesota. Twin Cities adalah inti yang terang; Duluth dan kota regional adalah titik terang yang lebih kecil. Utara adalah tempat dua catatan yang ditetapkan dalam cuplikan ini berada."
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "Dua catatan utara, dan satu taman Kanada yang bukan Minnesota",
+        "paragraphs": [
+          "Boundary Waters Canoe Area Wilderness tersimpan sebagai suaka, tahun 2020. Voyageurs National Park tersimpan sebagai taman, tahun 2020. Itu baris Minnesota.",
+          "Quetico Provincial Park ada dalam kumpulan data yang lebih luas, dan koordinatnya jatuh di Ontario. Itu bukan daftar Minnesota. Jika Anda menyeberang perbatasan, itu otoritas taman yang berbeda dan halaman yang berbeda di direktori."
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "Jangan membawa bacaan Twin Cities ke utara",
+        "paragraphs": [
+          "Klik di Minneapolis atau St. Paul menggambarkan cekungan itu. Klik itu tidak menggambarkan sebuah danau di Boundary Waters. Belantara itu juga bukan cahaya nol hanya karena label suaka. Klik daerah tempat Anda akan berkemah, dan ingat bahwa aurora, awan, serta Bulan terpisah dari lapisan ini."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Berapa banyak tempat Minnesota yang tercantum?",
+        "answer": "Dua: Boundary Waters Canoe Area Wilderness dan Voyageurs National Park."
+      },
+      {
+        "question": "Apakah Boundary Waters situs Bortle 1 terukur di halaman ini?",
+        "answer": "Tidak. Kami tidak memublikasikan kelas terukur untuk tempat itu. Peta akan memberi nilai perkiraan pada titik yang Anda klik."
+      },
+      {
+        "question": "Mengapa Quetico disebut?",
+        "answer": "Karena mudah dikelompokkan dengan Boundary Waters, padahal pada uji koordinat ini tempat itu tidak berada di Minnesota."
+      },
+      {
+        "question": "Apakah halaman ini memuat rata-rata Minnesota?",
+        "answer": "Tidak. Kami tidak menghitung rata-rata negara bagian. Tabel nasional berbobot luas dan dijelaskan di halaman Amerika Serikat."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Peta polusi cahaya Wisconsin" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "Peta polusi cahaya Wisconsin",
+    "metaDescription": "Buka peta polusi cahaya Wisconsin. Milwaukee dan Madison adalah metro yang terang. Newport State Park di Door County tercantum beserta halaman DarkSky-nya.",
+    "h1": "Peta polusi cahaya Wisconsin",
+    "eyebrow": "WISCONSIN",
+    "lede": [
+      "Peta polusi cahaya Wisconsin ini terbuka pada Wisconsin. Tenggara, di sekitar Milwaukee, dan kawasan Madison adalah sisi yang terang. Utara lebih gelap pada lapisan satelit, tetapi cuplikan ini hanya memuat satu tempat yang ditetapkan di negara bagian ini."
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park adalah satu-satunya catatan di dalam negara bagian",
+        "paragraphs": [
+          "Newport State Park tersimpan sebagai taman, tahun 2017. Koordinatnya jatuh di Door County, Wisconsin. Itu satu-satunya baris Wisconsin. Headlands dan Keweenaw ada di Michigan. Kami tidak meminjamnya agar halaman ini terlihat lebih penuh.",
+          "Door County bukan Milwaukee. Malam yang direncanakan untuk Newport harus dibaca di Newport. Aturan akses taman ada di situs pengelola lahan dan halaman tempat yang ditautkan."
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "Tenggara adalah langit metro",
+        "paragraphs": [
+          "Milwaukee, Racine, Kenosha, dan Madison adalah kota terang biasa pada lapisan ini. Kabupaten pedesaan di antara mereka dan Door County tidak otomatis ditetapkan dan tidak otomatis gelap. Klik kabupaten yang Anda maksud."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mengapa daftar Wisconsin begitu pendek?",
+        "answer": "Karena cuplikan punya satu koordinat Wisconsin. Daftar yang pendek adalah daftar yang jujur."
+      },
+      {
+        "question": "Apakah Door County gelap di mana-mana?",
+        "answer": "Tidak. Newport adalah satu taman. Sisa semenanjung tetap perlu diklik, dan lampu kota tetap dihitung."
+      },
+      {
+        "question": "Bisakah saya melihat Bima Sakti di sana?",
+        "answer": "Halaman ini tidak menjanjikan itu. Kegelapan, awan, dan Bulan harus bekerja sama. Panduan Bima Sakti menjelaskan bedanya."
+      },
+      {
+        "question": "Di mana daftar Michigan?",
+        "answer": "Di peta polusi cahaya Michigan, yang punya empat catatannya sendiri."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Peta polusi cahaya Michigan" },
+      { "href": "/light-pollution-map/minnesota", "label": "Peta polusi cahaya Minnesota" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "Peta polusi cahaya Ohio",
+    "metaDescription": "Buka peta polusi cahaya Ohio. Cleveland, Columbus, dan Cincinnati menutupi sebagian besar negara bagian dengan cahaya. Geauga Observatory Park dan Fry Family Park tercantum beserta halaman DarkSky mereka.",
+    "h1": "Peta polusi cahaya Ohio",
+    "eyebrow": "OHIO",
+    "lede": [
+      "Peta polusi cahaya Ohio ini terbuka pada negara bagian dengan tiga metro besar dan banyak kota di antaranya. Cleveland, Columbus, dan Cincinnati adalah jangkar yang terang. Pencarian langit gelap Ohio biasanya pencarian sebuah kantong, bukan negara bagian yang kosong."
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "Tiga metro dan lahan di antaranya",
+        "paragraphs": [
+          "Lapisan satelit di atas Ohio belang, bukan terbelah menjadi separuh liar dan separuh kota. Jalan raya dan ibu kota kabupaten membuat radiasi tersebar. Ohio tenggara sering menjadi bagian yang kurang terang pada tampilan seluruh negara bagian, dan kurang terang tetap sebuah klik, bukan kelas yang kami tetapkan untuk satu wilayah."
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "Dua catatan, kategori berbeda",
+        "paragraphs": [
+          "Geauga Observatory Park tersimpan sebagai taman, tahun 2011, di timur Cleveland. Fry Family Park tersimpan sebagai tempat langit malam perkotaan, tahun 2021. Tempat langit malam perkotaan bisa menjadi proyek pencahayaan yang baik di dalam kota. Itu bukan langit terpencil. Kami tidak menambahkan observatorium Ohio lain yang tidak ada dalam cuplikan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apakah Ohio terlalu terang untuk dibuka petanya?",
+        "answer": "Tidak. Beda antara pusat kota dan kabupaten pedesaan tetap terlihat. Bedanya hanya lebih kecil daripada di Utah atau Texas barat."
+      },
+      {
+        "question": "Tempat apa yang tercantum?",
+        "answer": "Geauga Observatory Park dan Fry Family Park. Itu seluruh kumpulan Ohio dalam salinan ini."
+      },
+      {
+        "question": "Apakah akan ada halaman kota untuk Cleveland atau Columbus?",
+        "answer": "Tidak dalam kumpulan ini. Cari kota itu di peta dan baca titiknya."
+      },
+      {
+        "question": "Apakah tahun Geauga sebuah pengukuran?",
+        "answer": "Tidak. 2011 adalah tahun penetapan yang tersimpan bersama baris itu."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Peta polusi cahaya Michigan" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "Peta polusi cahaya Washington",
+    "metaDescription": "Buka peta polusi cahaya Washington. Kota Puget Sound adalah sisi yang terang. Daftar ini tidak punya tempat DarkSky International yang penandanya jatuh di dalam negara bagian.",
+    "h1": "Peta polusi cahaya Washington",
+    "eyebrow": "WASHINGTON",
+    "lede": [
+      "Peta polusi cahaya Washington ini terbuka pada negara bagian Washington, bukan pada Washington, D.C. Seattle, Tacoma, dan sisa Puget Sound adalah sisi yang terang. Olympic Peninsula dan negeri di timur Cascades terlihat lebih gelap pada lapisan yang sama. Lebih gelap bukan sebuah penetapan."
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "Tidak ada penanda yang ditetapkan jatuh di dalam negara bagian dalam cuplikan ini",
+        "paragraphs": [
+          "Kami menguji setiap koordinat tempat dalam salinan DarkSky International kami terhadap poligon negara bagian. Tidak ada yang mendarat di Washington. Cottonwood Canyon State Park ada di Oregon. Kami tidak akan mengarang penetapan Olympic atau Mount Rainier untuk mengisi kekosongan.",
+          "Jika penetapan ditambahkan setelah salinan ini disimpan, penetapan itu tidak akan ada di sini. Pakai organisasi yang ditautkan untuk hal yang lebih baru, dan pakai peta untuk pola cahayanya bagaimanapun juga."
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "Cara memakai peta ini tetap",
+        "paragraphs": [
+          "Klik pangkal jalur atau pantai yang Anda maksud. Klik di Seattle menggambarkan Seattle. Klik di pantai Olympic bagian luar menggambarkan piksel itu, tetap sebagai model, tetap tanpa janji tentang awan. Halaman Oregon di sebelah punya Outback dan baris Oregon yang lain jika Anda membandingkan kawasan barat laut.",
+          "Cascades lebih memengaruhi cuaca daripada produk satelit ini. Halaman iklim malam cerah adalah alat awan historis. Itu bukan prakiraan akhir pekan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Benarkah tidak ada taman langit gelap di Washington?",
+        "answer": "Cuplikan ini tidak punya satu pun yang koordinatnya jatuh di negara bagian. Itu bukan klaim tentang masa depan, dan bukan klaim bahwa Washington pedesaan terang."
+      },
+      {
+        "question": "Mengapa negara bagian ini tetap punya halaman?",
+        "answer": "Karena pola cahayanya nyata dan peta bisa dipusatkan dengan benar. Daftar penetapan yang kosong adalah bagian dari halaman, bukan alasan untuk mengarang entri."
+      },
+      {
+        "question": "Apakah ini Washington, D.C.?",
+        "answer": "Bukan. Tampilannya adalah negara bagian di barat laut Pasifik."
+      },
+      {
+        "question": "Di mana tempat terdekat yang tercantum?",
+        "answer": "Di peta polusi cahaya Oregon. Jangan perlakukan tempat itu sebagai taman Washington."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Peta polusi cahaya Oregon" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "Taman langit gelap, cagar, suaka, dan komunitas",
+    "metaDescription": "Telusuri taman langit gelap, cagar, suaka, komunitas, dan tempat langit malam perkotaan pada peta dunia. Setiap nama menaut ke halaman DarkSky International-nya.",
+    "h1": "Taman langit gelap",
+    "eyebrow": "DIREKTORI",
+    "lede": [
+      "Ini direktori taman langit gelap dan jenis tempat lain dalam cuplikan kami atas daftar publik DarkSky International: taman, cagar, suaka, komunitas, dan tempat langit malam perkotaan. Taman langit gelap internasional dan taman langit gelap di Amerika Serikat keduanya ada dalam daftar jika koordinatnya ada dalam salinan.",
+      "Petanya adalah peta taman langit gelap. Titik-titiknya adalah cuplikan. Warna di bawahnya adalah cahaya satelit, bukan lapisan sertifikasi."
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "Apa arti kategori di sini",
+        "paragraphs": [
+          "Taman langit gelap, cagar langit gelap, dan suaka langit gelap adalah baris yang berbeda dalam daftar sumber. Kami mempertahankan kategori yang tersimpan. Komunitas langit gelap adalah tempat dengan kebijakan pencahayaan; tempat itu bisa berada di metro yang terang. Tempat langit malam perkotaan adalah penetapan yang lebih kecil di daerah yang terang. Ungkapan cagar langit gelap atau cadangan langit malam dalam percakapan biasa bukan kategori tambahan dalam kumpulan data ini. Jika sebuah baris mengatakan cagar, itu cagar. Jika tidak, kami tidak mengganti labelnya.",
+          "Pencarian kota langit gelap sering berarti komunitas. Flagstaff adalah contoh paling jelas dalam salinan ini: komunitas, tahun 2001. Kissimmee Prairie Preserve State Park adalah baris taman Florida, tahun 2016. Pertanyaan taman Texas dan Colorado milik halaman negara bagian itu sekaligus daftar ini."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "Apa yang ditolak untuk dikarang direktori ini",
+        "paragraphs": [
+          "Kami tidak menyimpan tingkat perak, tingkat emas, atau tingkat lain. Pencarian tingkat perak taman langit gelap internasional harus dijawab di halaman organisasi itu sendiri. Kami juga tidak punya baris bernama International Dark Sky Discovery Center, jadi kami tidak menggambarkannya.",
+          "Di dekat saya bukan radius yang sudah diperingkat. Pakai lokasi Anda di peta, atau cari sebuah kota. Daftar di bawah diurutkan alfabet di dalam saringan, bukan menurut rumah Anda. IDA masih muncul dalam tulisan yang lebih lama; tautan tempat yang kami simpan ada di darksky.org.",
+          "Taman langit gelap terbaik di Amerika Serikat tidak diperingkat di sini. Daftar Amerika Serikat yang panjang bukan urutan. Klik taman itu dan baca cahaya hasil model, lalu periksa akses. Kata taman nasional dalam sebuah nama berarti sumber memakai nama itu. Kami tidak mengaudit status lahan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apa itu komunitas langit gelap?",
+        "answer": "Dalam cuplikan ini, itu kategori untuk kota atau distrik yang diakui karena kebijakan pencahayaannya. Bukan pengukuran bahwa langit malam di sana masih asli. Baris Flagstaff adalah contoh yang biasanya orang maksud."
+      },
+      {
+        "question": "Apakah Anda menampilkan taman langit gelap internasional tingkat perak?",
+        "answer": "Tidak. Tingkat bukan kolom dalam salinan kami. Halaman tempat yang kami tautkan mungkin membahasnya. Kami tidak akan menebak."
+      },
+      {
+        "question": "Bagaimana cara menemukan taman langit gelap di dekat saya?",
+        "answer": "Pakai lokasi Anda atau cari di peta, lalu lihat titik di sekitar tampilan itu. Halaman ini tidak menghitung radius berkendara."
+      },
+      {
+        "question": "Apakah semua tempat langit gelap internasional tercakup?",
+        "answer": "Hanya yang ada dalam cuplikan luring ini. Penetapan yang lebih baru bisa tidak ada. Tautan pada tiap baris adalah sumber untuk baris itu."
+      },
+      {
+        "question": "Apakah zona langit gelap sama dengan taman?",
+        "answer": "Kami tidak memetakan produk zona yang terpisah. Titiknya adalah tempat. Warnanya adalah radiasi."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Taman langit gelap di Texas" },
+      { "href": "/light-pollution-map/colorado", "label": "Taman langit gelap di Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie dan catatan Florida lainnya" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff dan catatan Arizona lainnya" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "Di mana melihat Bima Sakti",
+    "metaDescription": "Pelajari kapan langit yang lebih gelap, Bulan yang rendah, cuaca cerah, dan musim sejajar untuk Bima Sakti, lalu buka peta polusi cahaya untuk sebuah tempat.",
+    "h1": "Di mana melihat Bima Sakti",
+    "eyebrow": "PANDUAN",
+    "lede": [
+      "Di mana Bima Sakti bisa dilihat? Dari tempat yang pendar langit, cahaya bulan, dan awannya cukup rendah, dan pada waktu dalam setahun ketika bagian terang galaksi berada di atas cakrawala Anda. Tidak ada satu penanda yang berlaku setiap malam.",
+      "Halaman ini adalah penjelasannya. Petanya adalah tempat mencari. Peta visibilitas Bima Sakti, dalam arti lapisan yang menjanjikan galaksi, bukan sesuatu yang digambar situs ini."
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "Apa yang harus benar pada saat yang sama",
+        "paragraphs": [
+          "Anda perlu langit yang cukup gelap, Bulan yang rendah, malam yang cukup cerah, dan galaksi yang memang sudah terbit. Kelas Bortle 1–3 adalah deskripsi yang biasa untuk Bima Sakti yang terperinci. Kelas di situs ini adalah konversi perkiraan dari cahaya satelit, jadi perlakukan kelas 4 pada satu klik sebagai petunjuk perencanaan. Itu bukan janji bahwa Anda akan melihat galaksi pada malam itu.",
+          "Tempat terbaik untuk melihat Bima Sakti di dekat kota mungkin hanya berarti kurang buruk daripada pusat kota. Langit pinggiran kota sering menampilkan bintang yang paling terang dan tetap kehilangan pita berdebu. Jika Anda ingin pita itu, rencanakan untuk pindah."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "Musim, untuk lintang utara menengah",
+        "paragraphs": [
+          "Dari sebagian besar Amerika Serikat dan Eropa, pusat terang di Sagittarius adalah objek malam musim panas. Malam musim dingin menempatkan bentangan Bima Sakti yang lebih redup di atas kepala, lewat kawasan Orion. Musim semi dan musim gugur berada di antaranya. Diagramnya skema untuk lintang utara menengah, bukan kalender untuk belahan bumi selatan, dan bukan janji untuk minggu yang berawan.",
+          "Peta bintang langsung di situs ini menunjukkan di mana pita itu berada untuk tanggal, waktu, dan tempat yang Anda pilih. Pakai untuk pertanyaan apakah pita itu sudah terbit. Pakai peta polusi cahaya untuk pertanyaan apakah tempat ini terang. Pakai prakiraan sungguhan untuk awan. Halaman langit cerah kami hanya mengatakan bulan mana yang secara historis punya lebih banyak malam cerah."
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "Foto adalah soal yang berbeda",
+        "paragraphs": [
+          "Cara melihat Bima Sakti dengan mata sebagian besar adalah daftar di atas. Cara memotret Bima Sakti menambah kamera, tripod, dan eksposur. Panel lokasi di peta memuat kalkulator eksposur yang disederhanakan. Kalkulator itu dikalibrasi terhadap satu contoh yang sudah diterbitkan dan diberi label sebagai perkiraan. Kalkulator itu tidak akan memberi satu-satunya kecepatan rana yang benar, dan halaman ini tidak akan mengarangnya.",
+          "Sudut pandang adalah tempat yang Anda klik, ditambah cakrawala yang tidak terhalang pohon atau stadion. Kami tidak menyimpan daftar tempat parkir pemandangan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Di mana Bima Sakti bisa dilihat di dekat saya?",
+        "answer": "Cari kota Anda di peta dan cari lahan yang lebih gelap yang benar-benar bisa Anda capai. Lalu periksa Bulan dan awan. Di dekat saya adalah pertanyaan perencanaan perjalanan, bukan koordinat yang bisa kami tetapkan lebih dulu."
+      },
+      {
+        "question": "Negara bagian mana yang menjadi titik awal di Amerika Serikat?",
+        "answer": "Halaman negara bagian untuk Utah, Arizona, Texas, Oregon, dan yang lain menampilkan pola cahaya serta tempat yang ditetapkan yang benar-benar kami miliki. Halaman itu tetap tidak menjamin galaksi."
+      },
+      {
+        "question": "Apakah taman langit gelap otomatis menjadi sudut pandang Bima Sakti?",
+        "answer": "Tidak. Penetapan bukan laporan cuaca, dan beberapa penetapan komunitas berada di daerah yang terang."
+      },
+      {
+        "question": "Apakah Anda menampilkan peta visibilitas Bima Sakti?",
+        "answer": "Tidak ada lapisan khusus. Kegelapan ada di peta polusi cahaya. Posisi di langit ada di peta bintang. Keduanya tetap bukan jawaban ya untuk malam ini."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "Kapan Bima Sakti yang terang paling tinggi, lintang utara menengah",
+      "caption": "Hanya skema. Tinggi batang mengisyaratkan seberapa mendukung pengamatan malam hari terhadap pusat galaksi yang terang. Ini bukan foto dan bukan prakiraan.",
+      "labels": ["Musim dingin", "Musim semi", "Musim panas", "Musim gugur"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "Seperti apa langit malam tanpa polusi cahaya",
+    "metaDescription": "Lihat bagaimana langit malam yang lebih gelap berbeda dari langit kota yang terang, lalu bandingkan tempat di peta polusi cahaya.",
+    "h1": "Langit malam tanpa polusi cahaya",
+    "eyebrow": "PANDUAN",
+    "lede": [
+      "Langit malam tanpa polusi cahaya adalah langit yang astronom maksud dengan lokasi gelap: Bima Sakti sebagai struktur, bukan sekadar bayangan, dan jauh lebih banyak bintang daripada yang ditampilkan kota. Langit tanpa polusi cahaya dalam arti yang ketat jarang. Peta satelit tetap melihat sedikit cahaya hampir di mana pun orang menetap.",
+      "Halaman ini menjelaskan perbedaan itu dengan kata-kata. Halaman ini tidak menampilkan foto sebelum-sesudah yang palsu."
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "Seperti apa langit saat cahaya bertambah",
+        "paragraphs": [
+          "Di bawah langit yang sangat gelap, Bima Sakti jelas pada malam tanpa bulan dan cakrawala tidak berpendar. Langit malam pinggiran kota biasanya mempertahankan bintang terang dan planet, lalu kehilangan pita yang redup. Langit kota mempertahankan Bulan, bintang yang paling terang, dan latar abu-abu atau jingga. Itu tangga visual skala Bortle, dari kelas 1 menuju kelas 9. Kelas di peta kami adalah bacaan sederhana dari cahaya satelit, jadi tidak akan cocok dengan perkiraan visual yang teliti setiap kali.",
+          "Seperti apa langit malam tanpa polusi cahaya dari kota Anda? Buka peta, klik bidang yang lebih gelap yang bisa Anda capai, lalu bandingkan kelas perkiraan dengan klik di rumah. Itu perbandingan model, bukan gambar salah satu langit."
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "Tanpa polusi cahaya dan nol mudah diklaim berlebihan",
+        "paragraphs": [
+          "Tempat tanpa polusi cahaya, daerah tanpa polusi cahaya, dan langit polusi cahaya nol adalah frasa yang orang pakai untuk taman tergelap. Nol yang sungguh-sungguh bukan sesuatu yang bisa disertifikasi kumpulan data ini. Taman yang gelap pun bisa melihat kubah pendar langit yang jauh. Sedikit dan yang paling sedikit bersifat komparatif. Pakai peta untuk membandingkan, dan pakai halaman tempat yang ditetapkan hanya untuk penetapannya.",
+          "Polusi cahaya rendah di dekat saya adalah tugas yang sama dengan pencarian tempat melihat bintang: mulai dari tempat Anda berada, lalu pindah. Langit malam tergelap di Bumi adalah pertanyaan yang berbeda, dan situs ini tidak memeringkatnya."
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "Tangga ini legenda, bukan foto",
+        "paragraphs": [
+          "Batangnya memakai jenis warna terpisah yang sama dengan gaya peta Klasik, dari kelas gelap menuju kelas terang. Batang itu bukan gambar polusi cahaya dan bukan foto langit yang masih asli. Jika Anda perlu definisi kelas, peta skala Bortle menyimpan skala tertulis dan peta interaktif pada satu URL."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Seperti apa langit tanpa polusi cahaya?",
+        "answer": "Pada malam tanpa bulan dan cerah di lokasi yang sangat gelap, Bima Sakti mudah dilihat dan medan bintangnya rapat. Sebagian besar pembaca tidak punya langit itu di rumah. Peta menunjukkan bagaimana kecerahan hasil model berubah dari satu tempat ke tempat lain."
+      },
+      {
+        "question": "Di mana tempat dengan polusi cahaya paling sedikit di dekat saya?",
+        "answer": "Pakai lokasi Anda di halaman melihat bintang atau di peta. Kami tidak akan menyebut kota terdekat tanpa titik itu."
+      },
+      {
+        "question": "Apakah ada peta tanpa polusi cahaya?",
+        "answer": "Peta polusi cahaya adalah alatnya. Warna yang lebih gelap adalah radiasi hasil model yang lebih sedikit. Tidak ada lapisan yang menandai nol tersertifikasi."
+      },
+      {
+        "question": "Bagaimana ini berbeda dari halaman Bortle?",
+        "answer": "Halaman Bortle adalah peta kelas per kelas. Halaman ini adalah deskripsi bahasa biasa tentang apa yang ingin dikatakan kelas-kelas itu mengenai pemandangan."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "Skema tangga Bortle dari lebih gelap ke lebih terang",
+      "caption": "Sebuah legenda, bukan foto langit mana pun. Angka adalah kelas Bortle 1 sampai 9. Kelas milik peta sendiri pada satu klik adalah perkiraan.",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "Apa itu polusi cahaya?",
+    "metaDescription": "Baca apa itu polusi cahaya, termasuk pendar langit, silau, dan cahaya yang tumpah ke tempat yang tidak diinginkan, lalu buka peta untuk membandingkan tempat.",
+    "h1": "Apa itu polusi cahaya?",
+    "eyebrow": "PANDUAN",
+    "lede": [
+      "Polusi cahaya adalah cahaya buatan pada malam hari yang terbuang. Cahaya itu membuat langit lebih terang, menyorot ke tempat yang tidak memintanya, dan membuat bintang lebih sulit dilihat. Polusi langit dan pencemaran cahaya adalah topik yang sama ketika pencariannya tentang langit malam, bukan tentang asap atau air.",
+      "Langit yang tercemar di atas kota adalah contoh sehari-hari. Langit malam di kota biasanya latar yang terang dan segelintir bintang. Itu pengalamannya. Peta adalah cara situs ini membandingkan tempat. Ini bukan album foto."
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "Contoh yang biasa",
+        "paragraphs": [
+          "Pendar langit adalah cahaya yang tersebar di udara, kubah di atas kota. Silau adalah cahaya yang begitu terang sampai memotong kemampuan Anda untuk melihat. Cahaya yang menerobos adalah cahaya yang masuk ke lahan atau ke jendela. Kerumunan adalah kumpulan papan terang. Itu contoh polusi cahaya yang dimaksud halaman ini. Gambarnya skema, bukan foto jalan sungguhan.",
+          "Kami tidak memublikasikan foto polusi cahaya, gambar, atau galeri. Peta satelit adalah produk pengukuran, bukan kamera yang diarahkan ke cakrawala. Jika Anda datang untuk gambar polusi cahaya, pakai peta untuk polanya dan perlakukan foto yang Anda lihat di tempat lain sebagai gambar berhak cipta milik orang lain."
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "Bagaimana polusi cahaya dibicarakan, dan apa yang benar-benar kami hitung",
+        "paragraphs": [
+          "Astronom kadang menggambarkan langit dengan magnitudo batas, bintang teredup yang bisa dilihat seseorang. Situs ini tidak mengubah modelnya menjadi magnitudo batas. Situs ini berangkat dari radiasi NOAA VIIRS dan menerapkan jalan pintas logaritma yang disederhanakan, yang didokumentasikan di halaman Tentang dan data, lalu mengelompokkannya menjadi kelas Bortle. Polusi cahaya yang diukur dengan magnitudo batas adalah pengamatan yang berbeda. Jangan mengutip kelas kami seolah-olah itu pengamatan itu.",
+          "Peta skala Bortle adalah tempat sembilan kelas ditulis. Beranda adalah peta dunia. Tahun yang tertulis dalam pencarian tetap membuka alat ini. Lapisan tahunan adalah komposit yang dijelaskan di halaman data. Kami tidak mengganti judulnya agar cocok dengan tahun di pencarian."
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "Pengurangan bersifat lokal dan spesifik",
+        "paragraphs": [
+          "Cara mengurangi polusi cahaya, dalam saran yang diulang program langit gelap, berarti mengarahkan cahaya ke bawah, memakai lebih sedikit, dan memilih lampu yang lebih hangat jika lampu putih tidak diperlukan. Pencahayaan langit gelap dan armatur yang disebut sesuai langit gelap adalah frasa kebijakan dan produk. Situs ini tidak mensertifikasi lampu, peraturan kota, atau label sesuai.",
+          "Cara menghentikan polusi cahaya sepenuhnya bukan sakelar yang bisa dilempar peta ini. Solusi yang bekerja adalah keputusan pemerintah kota dan rumah tangga. Tugas kami adalah menampilkan pola satelit dan menjaga rumusan lebih pendek daripada klaimnya."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Apa itu polusi cahaya dalam satu kalimat?",
+        "answer": "Cahaya buatan yang membuat langit malam lebih terang, atau yang tumpah melampaui tugas yang untuknya cahaya itu dipasang."
+      },
+      {
+        "question": "Apakah polusi langit sama dengan polusi udara?",
+        "answer": "Di situs ini, polusi langit berarti cahaya buatan di langit malam. Asap dan kabut juga memengaruhi apa yang Anda lihat, dan keduanya bukan peta ini."
+      },
+      {
+        "question": "Di mana gambarnya?",
+        "answer": "Kami tidak menampung foto perbandingan. Skema itu menamai jenisnya. Peta menampilkan pola satelit."
+      },
+      {
+        "question": "Bagaimana cara melihat skalanya?",
+        "answer": "Buka peta skala Bortle. Panduan kelas dan peta interaktif adalah URL yang sama."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "Tiga jenis cahaya yang terbuang",
+      "caption": "Diagram skema pendar langit, silau, dan cahaya yang menerobos. Bukan foto, dan bukan sebelum-sesudah tempat sungguhan.",
+      "labels": ["Pendar langit", "Silau", "Cahaya menerobos"]
+    },
+    "toolEntry": true
+  }
+}

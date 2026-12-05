@@ -1,7 +1,13 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { locales } from "./src/i18n/locales";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
+
+// Unprefixed English URLs are rewritten to /en internally. Every real locale
+// prefix, including zh-Hant and pt-BR, must be excluded or it would be
+// rewritten to /en/<locale>/...
+const localeGuard = locales.map((locale) => `${locale}$|${locale}/`).join("|");
 
 const nextConfig: NextConfig = {
   // Node's real require() cache (not webpack's) for these two — earthEngineTransport.ts
@@ -17,8 +23,7 @@ const nextConfig: NextConfig = {
       beforeFiles: [
         { source: "/", destination: "/en" },
         {
-          source:
-            "/:path((?!en$|en/|zh$|zh/|api$|api/|_next$|_next/|_vercel$|_vercel/|maplibre$|maplibre/)(?!.*\\.).*)",
+          source: `/:path((?!${localeGuard}|api$|api/|_next$|_next/|_vercel$|_vercel/|maplibre$|maplibre/)(?!.*\\.).*)`,
           destination: "/en/:path*",
         },
       ],

@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "Dùng vị trí của tôi",
+    "locatingLabel": "Đang định vị…",
+    "geolocationError": "Không lấy được vị trí của bạn",
+    "locationPlaceholder": "Tìm một địa điểm…",
+    "searching": "Đang tìm…",
+    "noResults": "Không thấy kết quả"
+  },
+  "goldenHour": {
+    "navLabel": "Giờ vàng",
+    "closeAria": "Đóng máy tính giờ vàng",
+    "pageTitle": "Giờ vàng là khi nào?",
+    "pageSubtitle": "Bình minh, hoàng hôn, giờ vàng và giờ xanh, cùng hướng ánh sáng chiếu tới.",
+    "backToMap": "← Về bản đồ",
+    "dateLabel": "Ngày",
+    "coordsApprox": "{lat}, {lng} · khoảng UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · giờ địa phương của bạn",
+    "sunrise": "Bình minh",
+    "sunset": "Hoàng hôn",
+    "morningBlueHour": "Giờ xanh buổi sáng",
+    "morningGoldenHour": "Giờ vàng buổi sáng",
+    "eveningGoldenHour": "Giờ vàng buổi tối",
+    "eveningBlueHour": "Giờ xanh buổi tối",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "ở {azimuth}°",
+    "notApplicable": "Không xảy ra tại địa điểm này vào ngày này",
+    "definitionTitle": "Giờ vàng và giờ xanh là gì?",
+    "definitionBody": "Giờ vàng là lúc Mặt Trời nằm trong khoảng -4° đến +6° so với đường chân trời: ánh sáng ấm, thấp và có hướng. Giờ xanh là chạng vạng sâu hơn, từ -6° đến -4°, khi bầu trời chuyển xanh coban. (Định nghĩa: NOAA / U.S. Naval Observatory.)",
+    "timezoneNote": "Khi dùng vị trí của bạn, giờ theo giờ địa phương của thiết bị. Với địa điểm được tìm, giờ chỉ ước lượng gần đúng từ kinh độ, không phải múi giờ thật — gần ranh giới múi giờ hoặc giờ mùa hè có thể lệch đến một giờ.",
+    "compassNorth": "B",
+    "compassEast": "Đ",
+    "compassSouth": "N",
+    "compassWest": "T"
+  },
+  "bestSpots": {
+    "triggerLabel": "Tìm nơi ngắm sao đẹp nhất gần đây",
+    "modalTitle": "Tìm nơi ngắm sao đẹp nhất",
+    "closeAria": "Đóng thiết lập tìm kiếm",
+    "radiusLabel": "Bán kính tìm",
+    "maxResultsLabel": "Số kết quả tối đa",
+    "minDistanceLabel": "Khoảng cách tối thiểu giữa các điểm",
+    "cancel": "Hủy",
+    "startSearch": "Bắt đầu tìm",
+    "searching": "Đang tìm…",
+    "searchError": "Tìm không được — hãy thử lại",
+    "resultsTitle": "Kết quả ({count})",
+    "closeResultsAria": "Đóng kết quả",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "Điểm {score}"
+  },
+  "rankings": {
+    "navLabel": "Xếp hạng",
+    "pageTitle": "Bảng xếp hạng ô nhiễm ánh sáng thế giới",
+    "pageSubtitle": "SQM trung bình và tỷ lệ ô nhiễm ánh sáng theo quốc gia/vùng, dựa trên dữ liệu vệ tinh VIIRS.",
+    "backToMap": "← Về bản đồ",
+    "searchPlaceholder": "Tìm quốc gia/vùng…",
+    "columnRank": "Hạng",
+    "columnCountry": "Quốc gia/vùng",
+    "columnCode": "Mã",
+    "columnAvgSqm": "SQM TB",
+    "columnRatio": "Tỷ lệ",
+    "columnBortleLe4": "Bortle ≤ 4",
+    "columnPixels": "Điểm ảnh",
+    "columnTrend": "Xu hướng",
+    "trendButtonLabel": "Xu hướng",
+    "collapseButtonLabel": "Thu gọn",
+    "noResults": "Không khớp",
+    "countLabel": "{count} quốc gia/vùng",
+    "methodologyTitle": "Cách tính",
+    "methodologyBody": "SQM trung bình là trung bình của ước tính SQM đơn giản hóa trên từng điểm ảnh (cùng công thức với bản đồ và bảng chi tiết địa điểm của trang này), lấy trên phần đất liền của mỗi quốc gia/vùng, từ bản tổng hợp đèn đêm năm của VIIRS — không phải mô hình lan truyền khí quyển hay bộ ranh giới chính xác mà một tập bản đồ ô nhiễm ánh sáng chuyên nghiệp sẽ dùng, nên hãy coi chênh lệch ở hàng phần trăm mag là nhiễu. Tỷ lệ là bội số độ sáng nền trời so với quốc gia/vùng tối nhất trong danh sách này (10^((tối nhất − giá trị này)/2.5), quan hệ cấp sao chuẩn trong thiên văn). “Bortle ≤ 4” là phần diện tích ở cấp Bortle 4 hoặc tối hơn.",
+    "expandTrendAria": "Hiện xu hướng năm của {country}",
+    "collapseTrendAria": "Ẩn xu hướng năm của {country}"
+  },
+  "countryTrend": {
+    "loading": "Đang tải xu hướng năm…",
+    "error": "Không tải được xu hướng năm của quốc gia này — hãy thử lại sau.",
+    "latestYearLabel": "Năm mới nhất",
+    "latestSqmLabel": "SQM trung bình mới nhất",
+    "latestRatioLabel": "Tỷ lệ mới nhất",
+    "bortleLe4Label": "Bortle ≤ 4",
+    "yearSpanLabel": "Khoảng năm",
+    "latestPixelsLabel": "Số điểm ảnh mới nhất",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "Xu hướng SQM, {startYear}–{endYear}",
+    "chartAriaLabel": "Biểu đồ đường SQM trung bình theo năm",
+    "distributionTitle": "Phân bố Bortle 1–9 (theo diện tích, {year})",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "Chỉ tính khi cần cho riêng quốc gia này (khác với bảng phía trên, vốn được tính sẵn cho tất cả) — nước nhỏ được lấy mẫu gần độ phân giải đầy đủ, nước rất lớn (Nga, Canada, …) dùng lưới thưa hơn cho nhanh, nên hãy xem các số này là phần kèm độ chính xác thấp hơn cho cột SQM/Bortle phía trên, không phải nguồn có thẩm quyền hơn."
+  },
+  "aboutData": {
+    "navLabel": "Giới thiệu và dữ liệu",
+    "eyebrow": "MINH BẠCH VÀ DỮ LIỆU",
+    "pageTitle": "Về bản đồ này và dữ liệu",
+    "pageSubtitle": "Bản đồ ô nhiễm ánh sáng được dựng thế nào, các con số nghĩa là gì, và dữ liệu lấy từ đâu.",
+    "backToMap": "← Về bản đồ",
+    "dataStatusTitle": "Tình trạng dữ liệu hiện tại",
+    "dataStatusBadge": "LỚP VỆ TINH NĂM",
+    "dataStatusBody": "Bản tổng hợp năm NOAA VIIRS đầy đủ mới nhất có trên Google Earth Engine vào lúc bản đồ này được dựng. Muốn sang năm mới hơn thì phải sửa mã nguồn — bản đồ này không tự làm mới theo lịch.",
+    "producedTitle": "Bản đồ được làm ra thế nào",
+    "producedStep1Title": "01 · Đầu vào vệ tinh",
+    "producedStep1Body": "Bản tổng hợp năm Day/Night Band của NOAA VIIRS cung cấp bức xạ ánh sáng nhân tạo thô cho mọi điểm trên bản đồ.",
+    "producedStep2Title": "02 · Mô hình độ sáng bầu trời",
+    "producedStep2Body": "Một công thức logarit đã rút gọn đổi bức xạ đó thành giá trị độ sáng kiểu SQM. Đây cố ý là phép gần đúng đơn giản hóa — không phải mô hình truyền bức xạ khí quyển thật mà các tập bản đồ ô nhiễm ánh sáng chuyên nghiệp (ví dụ Tập bản đồ thế giới của Falchi và Cinzano) dùng.",
+    "producedStep3Title": "03 · Cách đọc cho mọi người",
+    "producedStep3Body": "SQM là giá trị so sánh chính xác hơn. Cấp Bortle là mốc tham chiếu đơn giản, thường được nhắc tới, suy ra từ độ sáng đã mô hình hóa — không phải quan trắc thực địa trực tiếp.",
+    "limitsTitle": "Những giới hạn quan trọng",
+    "limitsBody": "Điều kiện quan sát thực tế còn phụ thuộc mây, sol khí, tuyết, ánh trăng, đèn tạm thời, địa hình và vật che gần đó. Một giá trị từ mô hình không nên bị coi là số đo thực địa tại chỗ hay lời bảo đảm nhìn thấy. Khi lên kế hoạch chuyến đi, hãy dùng kèm công cụ thời tiết, pha trăng và đêm quang đãng có sẵn trên bản đồ, và nếu được thì kiểm tra tại chỗ.",
+    "otherFeaturesTitle": "Các ước tính khác trên bản đồ này",
+    "otherFeaturesBody": "Điểm thời tiết ban đêm, máy tính phơi sáng, thống kê khí hậu đêm quang đãng và biểu đồ độ sáng bầu trời theo hướng đều là ước tính đơn giản hóa, được ghi rõ, dựng từ dữ liệu công khai miễn phí (Open-Meteo, NOAA) — không phải dự báo hay số đo chính xác. Mỗi mục giải thích phép gần đúng của nó ngay chỗ hiển thị.",
+    "sourcesTitle": "Nguồn và tài liệu",
+    "sourceViirs": "Bản tổng hợp đèn đêm năm của NOAA VIIRS — đầu vào ô nhiễm ánh sáng chính.",
+    "sourceBortle": "Thang bầu trời tối Bortle — tài liệu công khai cho cách phân cấp hiện trên bản đồ.",
+    "sourceOpenMeteo": "Open-Meteo — API dự báo thời tiết và kho lưu trữ lịch sử miễn phí, dùng cho thời tiết ban đêm và đêm quang đãng.",
+    "sourceNoaaSwpc": "Trung tâm Dự báo Thời tiết Vũ trụ NOAA — mô hình cực quang OVATION, dùng cho lớp xác suất cực quang.",
+    "sourceHyg": "Cơ sở dữ liệu sao HYG (Hipparcos/Yale/Gliese-Jahreiss, CC BY-SA 4.0) — vị trí và cấp sao của khoảng 8.900 sao mắt thường trên trang bản đồ sao.",
+    "sourceD3Celestial": "d3-celestial (Olaf Frohn, BSD-3-Clause) — nét chòm sao và tên song ngữ trên trang bản đồ sao.",
+    "sourceAstronomyEngine": "Astronomy Engine (MIT) — thư viện tính vị trí Mặt Trời, Mặt Trăng, hành tinh và thời gian sao trên trang bản đồ sao.",
+    "contactTitle": "Góp ý và liên hệ",
+    "contactBody": "Câu hỏi, đính chính hoặc góp ý xin gửi qua email.",
+    "contactEmailLabel": "Email"
+  },
+  "clearSkyMap": {
+    "pageTitle": "Bản đồ đêm quang đãng: khí hậu lịch sử",
+    "pageSubtitle": "Số liệu khí hậu về đêm quang đãng theo tháng. Không phải dự báo cho đêm nay.",
+    "backToMap": "← Về bản đồ",
+    "loadingMonths": "Đang tải dữ liệu khí hậu theo tháng…",
+    "bestMonthLabel": "Tháng quang nhất",
+    "worstMonthLabel": "Tháng nhiều mây nhất",
+    "monthStat": "{month} · {percent}%",
+    "chartCaption": "Tỷ lệ đêm có bầu trời gần như quang (mây trung bình ban đêm ≤30%) cho từng tháng trong năm, dựa trên 5 năm gần nhất trong kho lưu trữ lịch sử của Open-Meteo — ước tính khí hậu, không phải dự báo cho một đêm cụ thể.",
+    "definitionTitle": "Cách tính",
+    "definitionBody": "Trang này là khí hậu đêm quang đãng trong quá khứ, không phải dự báo cho đêm nay và không phải bản đồ mây theo giờ. Với mỗi tháng trong năm, trang lấy trung bình mây ban đêm của 5 năm trọn gần nhất tại địa điểm này, rồi báo tỷ lệ đêm có mây trung bình từ 30% trở xuống. Nó cho thấy quy luật theo mùa. Nó không hứa một đêm cụ thể nào."
+  },
+  "siteHeader": {
+    "title": "Bản đồ ô nhiễm ánh sáng",
+    "subtitle": "Bản đồ ô nhiễm ánh sáng thế giới — bấm bất kỳ đâu để xem cấp Bortle gần đúng.",
+    "languageSwitcherAria": "Đổi ngôn ngữ",
+    "moreMenuLabel": "Thêm",
+    "moreMenuAria": "Mở menu các trang khác",
+    "otherMapsMenuLabel": "Bản đồ khác",
+    "otherMapsMenuAria": "Mở menu bản đồ khác"
+  },
+  "infoPanel": {
+    "openAria": "Mở câu hỏi thường gặp về bản đồ ô nhiễm ánh sáng",
+    "closeAria": "Đóng câu hỏi thường gặp",
+    "title": "Câu hỏi thường gặp về bản đồ ô nhiễm ánh sáng",
+    "intro": "Đây là bản đồ ô nhiễm ánh sáng thế giới. Bấm một nơi bất kỳ để xem cấp Bortle gần đúng. Bản đồ bầu trời tối, hướng dẫn cấp trên thang Bortle và bản đồ các bang Hoa Kỳ là những trang riêng.",
+    "qa": [
+      {
+        "question": "Bản đồ ô nhiễm ánh sáng này là gì và hoạt động thế nào?",
+        "answer": "Đây là bản đồ ô nhiễm ánh sáng thế giới, cũng là điều người ta muốn nói khi tìm bản đồ ô nhiễm ánh sáng hoặc bản đồ đèn đêm toàn cầu. Bản đồ dùng đèn đêm năm của NOAA VIIRS. Bấm một điểm để có số đọc độ sáng gần đúng. Một tìm kiếm có ghi năm lịch vẫn mở công cụ này. Lớp dữ liệu là bản tổng hợp đèn đêm năm được mô tả ở trang Giới thiệu và dữ liệu, và không được đổi tên cho khớp năm trong ô tìm kiếm. Trang bản đồ bầu trời tối riêng là góc nhìn độ tối trên toàn thế giới, còn bản đồ ô nhiễm ánh sáng Hoa Kỳ là góc nhìn của quốc gia."
+      },
+      {
+        "question": "Thang Bortle là gì, và độ sáng bầu trời (SQM) được đo thế nào?",
+        "answer": "Thang Bortle (còn gọi là cấp Bortle) là thang 9 mức, từ Bortle 1 (bầu trời tối nhất có thể, dải Ngân Hà nhìn rõ) đến Bortle 9 (bầu trời nội đô, chỉ còn những sao sáng nhất). Thang này dựng trên số đọc SQM (Sky Quality Meter, máy đo chất lượng bầu trời) — phép đo chất lượng bầu trời chi tiết hơn, theo magnitud trên mỗi giây cung bình phương. Bấm bất kỳ đâu trên bản đồ để xem bạn đang ở cấp Bortle nào, không cần máy đo độ tối cầm tay. Cấp trên bản đồ là gần đúng từ mô hình."
+      },
+      {
+        "question": "Làm sao tìm bầu trời tối, hoặc nơi gần như không có ô nhiễm ánh sáng, gần tôi?",
+        "answer": "Màu tối hơn là bức xạ từ mô hình thấp hơn, không phải ghim của công viên đã chứng nhận. Để tìm nơi ngắm sao gần bạn, hãy mở Nơi ngắm sao đẹp nhất — đó là tìm kiếm của chính trang này. Địa điểm đã chứng nhận được liệt kê ở trang công viên bầu trời tối và có thể hiện thành các chấm. Ánh sáng bằng không thật sự không phải điều bản đồ này chứng nhận."
+      },
+      {
+        "question": "Bầu trời không ô nhiễm ánh sáng trông thế nào, và ô nhiễm ánh sáng được đo, gây ra rồi giảm ra sao?",
+        "answer": "Bầu trời đêm không ô nhiễm ánh sáng trông thế nào, và ô nhiễm ánh sáng nghĩa là gì, được giải thích trên các trang riêng. Bản đồ này ước tính độ sáng từ đèn đêm vệ tinh. Nó không đo magnitud giới hạn, và không lưu ảnh so sánh."
+      },
+      {
+        "question": "Dùng bản đồ này để ngắm sao, xem dải Ngân Hà và chụp ảnh thiên văn thế nào?",
+        "answer": "Dùng bản đồ này để so sánh các nơi sáng đến mức nào. Việc nhìn thấy dải Ngân Hà còn phụ thuộc Mặt Trăng, mây và mùa; phần hướng dẫn dải Ngân Hà nói rõ điều đó. Máy tính phơi sáng trong bảng địa điểm là ước tính đơn giản hóa, không phải một tốc độ màn trập đúng duy nhất."
+      },
+      {
+        "question": "Có xem được mưa sao băng hoặc cực quang trên bản đồ này không?",
+        "answer": "Trang này không đăng dự báo mưa sao băng. Nút cực quang là lớp xác suất của NOAA, không bảo đảm bạn sẽ thấy cực quang. Một bản đồ cực quang riêng không thuộc trang này."
+      },
+      {
+        "question": "Có bản đồ ô nhiễm ánh sáng cho từng bang hoặc thành phố Hoa Kỳ không?",
+        "answer": "Có. Bản đồ ô nhiễm ánh sáng Hoa Kỳ liên kết tới Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio và Washington. Ô tìm kiếm vẫn đưa bản đồ thế giới tới một thành phố như New York hoặc Las Vegas. Không có trang thành phố riêng."
+      }
+    ],
+    "feedbackTitle": "Góp ý",
+    "feedbackAboutLink": "Giới thiệu và dữ liệu",
+    "feedbackEmailLabel": "Email",
+    "relatedTitle": "Trang liên quan",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "Bản đồ ô nhiễm ánh sáng Hoa Kỳ"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "Bản đồ thang Bortle"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "Bản đồ bầu trời tối"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "Nơi ngắm sao đẹp nhất"
+      },
+      {
+        "href": "/star-map",
+        "label": "Bản đồ sao"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "Ô nhiễm ánh sáng là gì"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "Công viên bầu trời tối"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "Bản đồ thang Bortle",
+    "subtitle": "Bản đồ thang Bortle và phần giải thích từng cấp. Bấm để ước tính bạn đang ở cấp Bortle nào.",
+    "navLabel": "Bản đồ thang Bortle",
+    "legend": {
+      "title": "Bản đồ thang Bortle (dữ liệu vệ tinh VIIRS · {styleLabel})",
+      "hint": "Bấm bản đồ để xem cấp Bortle và giá trị SQM gần đúng tại điểm đó"
+    },
+    "infoPanel": {
+      "openAria": "Mở câu hỏi thường gặp về bản đồ thang Bortle",
+      "closeAria": "Đóng câu hỏi thường gặp",
+      "title": "Câu hỏi thường gặp về bản đồ thang Bortle",
+      "intro": "Mới dùng bản đồ thang Bortle? Đây là những điều cần biết.",
+      "modules": [
+        {
+          "title": "Đó là gì",
+          "qa": [
+            {
+              "question": "Thang Bortle là gì?",
+              "answer": "Thang Bortle (tên đầy đủ là thang bầu trời tối Bortle) là thang 9 mức do nhà thiên văn John Bortle lập năm 2001, để xếp bầu trời đêm ở một nơi tối hay bị ô nhiễm ánh sáng đến mức nào, từ cấp 1 (gần như nguyên sơ) đến cấp 9 (nội đô)."
+            },
+            {
+              "question": "Mỗi cấp Bortle nghĩa là gì?",
+              "answer": "Bortle 1 là bậc tối nhất trên thang này, Bortle 2 là bậc kế ngay dưới bầu trời nguyên sơ. Bortle 4 là mép sáng của bầu trời nông thôn hoặc ngoại ô ngoài, nơi dải Ngân Hà yếu đi nhưng chưa mất. Cấp 5 và 6 là bầu trời ngoại ô. Cấp 7–9 là bầu trời thành phố. Đó là những mô tả thị giác gốc. Cấp mà bản đồ này hiện là cách đọc đơn giản hóa từ ánh đèn vệ tinh, không phải quan trắc magnitud giới hạn."
+            }
+          ]
+        },
+        {
+          "title": "Cách hoạt động",
+          "qa": [
+            {
+              "question": "Tôi đang ở cấp Bortle nào?",
+              "answer": "Tìm tên thị trấn hoặc bấm bản đồ. Bảng hiện cấp Bortle gần đúng cho điểm đó. Nó trả lời câu hỏi thực tế, nhưng vẫn là mô hình, không phải số đo bằng máy đặt dưới chân bạn."
+            },
+            {
+              "question": "Bản đồ thang Bortle này thực sự hoạt động thế nào?",
+              "answer": "Bản đồ bắt đầu từ dữ liệu vệ tinh VIIRS của NOAA, đo bức xạ ánh sáng nhân tạo từ không gian. Một công thức logarit đã rút gọn đổi bức xạ đó thành độ sáng kiểu SQM, và cấp Bortle được hiện là mốc tham chiếu đơn giản hóa suy từ giá trị đã mô hình hóa — không phải số đo thực địa tại chỗ, cũng không phải mô hình khí quyển đầy đủ như Tập bản đồ thế giới chuyên nghiệp."
+            },
+            {
+              "question": "Bản đồ Bortle này có chính xác không?",
+              "answer": "Đây là ước tính từ mô hình, không phải số đo khoa học chính xác — bầu trời thật còn phụ thuộc mây, ánh trăng và địa hình tại chỗ. SQM là giá trị so sánh chính xác hơn, còn cấp Bortle ở đây nên dùng như mốc đọc nhanh khi lên kế hoạch, không phải lời bảo đảm bạn sẽ thấy gì."
+            },
+            {
+              "question": "Thang Bortle và SQM khác nhau thế nào?",
+              "answer": "SQM (Sky Quality Meter) cho số đọc độ sáng từ mô hình theo mag/arcsec², còn thang bầu trời tối Bortle gom giá trị đó vào 9 nhóm đơn giản — bản đồ này đổi SQM đã mô hình hóa thành cấp Bortle cho dễ đọc."
+            }
+          ]
+        },
+        {
+          "title": "Dành cho ai",
+          "qa": [
+            {
+              "question": "Ngắm sao hoặc chụp ảnh thiên văn cần cấp Bortle nào?",
+              "answer": "Cấp 1–4 thuận cho các thiên thể sâu mờ và dải Ngân Hà; cấp 5–6 vẫn dùng tốt cho hành tinh, Mặt Trăng và các mục tiêu chụp sáng."
+            },
+            {
+              "question": "Ai dùng bản đồ này?",
+              "answer": "Người chơi thiên văn nghiệp dư lên kế hoạch một đêm quan sát, người chụp ảnh thiên văn tìm nơi bầu trời tối, và khách du lịch hoặc người cắm trại muốn biết điểm đến có thấy dải Ngân Hà không, đều xem bản đồ Bortle này trước khi đi."
+            },
+            {
+              "question": "Tìm nơi bầu trời tối gần tôi ở đâu?",
+              "answer": "Dùng bản đồ Bortle để quét ra phía ngoài từ vị trí của bạn, tìm vùng cấp Bortle thấp (bầu trời tối) gần nhất — công viên và vùng nông thôn thường cải thiện rõ nhất."
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "Góp ý",
+      "feedbackAboutLink": "Giới thiệu và dữ liệu",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Trang liên quan",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Bản đồ ô nhiễm ánh sáng thế giới"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "Bản đồ bầu trời tối"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "Ô nhiễm ánh sáng là gì"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "Bầu trời đêm không ô nhiễm ánh sáng"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "Bản đồ bầu trời tối",
+    "subtitle": "So sánh độ tối của bầu trời đêm trên thế giới. Định nghĩa từng cấp nằm ở bản đồ thang Bortle.",
+    "navLabel": "Bản đồ bầu trời tối",
+    "legend": {
+      "title": "Thang bầu trời tối (dữ liệu vệ tinh VIIRS · {styleLabel})",
+      "hint": "Bấm bản đồ để xem cấp Bortle và giá trị SQM gần đúng tại điểm đó"
+    },
+    "infoPanel": {
+      "openAria": "Mở câu hỏi thường gặp về bản đồ bầu trời tối",
+      "closeAria": "Đóng câu hỏi thường gặp",
+      "title": "Câu hỏi thường gặp về bản đồ bầu trời tối",
+      "intro": "Bản đồ bầu trời tối này cho thấy gì, và đọc nó thế nào.",
+      "qa": [
+        {
+          "question": "Bản đồ bầu trời tối này cho thấy gì?",
+          "answer": "Nó cho thấy độ tối của bầu trời đêm trên thế giới, theo mô hình. Màu tối hơn nghĩa là bức xạ vệ tinh thấp hơn. Bản đồ Hoa Kỳ và phần giải thích từng cấp Bortle là những trang riêng. Đây không phải bản đồ thời tiết."
+        },
+        {
+          "question": "Thang bầu trời tối là gì?",
+          "answer": "Các màu đi theo cùng cách chia chín bậc như thang Bortle. Phần giải thích từng cấp, gồm bạn đang ở cấp Bortle nào, nằm ở bản đồ thang Bortle. Trang này là bản so sánh toàn thế giới."
+        },
+        {
+          "question": "Điểm trên thang bầu trời tối được tính thế nào?",
+          "answer": "Dữ liệu vệ tinh đo bức xạ ánh sáng nhân tạo được đổi thành độ sáng bầu trời ước tính, rồi ánh xạ lên thang bầu trời tối. Đây là mô hình đơn giản hóa, không phải số đo thực địa chính xác — điều kiện thật đổi theo mây, ánh trăng và địa hình."
+        },
+        {
+          "question": "Các màu trên bản đồ bầu trời tối nghĩa là gì?",
+          "answer": "Mỗi dải màu ứng với một khoảng trên thang bầu trời tối — từ đen/xanh lục (cấp 1–2, bầu trời tối nhất) qua vàng và cam (cấp 5–6, ngoại ô) đến đỏ/trắng (cấp 8–9, vùng đô thị sáng đèn)."
+        },
+        {
+          "question": "Điểm thang bầu trời tối nào được coi là tốt để ngắm sao?",
+          "answer": "Cấp 1–4 là phía tối hơn của thang, cấp 5–6 sáng hơn. Đó là gợi ý khi lên kế hoạch, không phải lời hứa bạn sẽ thấy dải Ngân Hà."
+        },
+        {
+          "question": "Bản đồ bầu trời tối này chính xác đến đâu?",
+          "answer": "Các điểm là ước tính từ mô hình, không phải số đo tại chỗ — hữu ích để so sánh địa điểm và lên kế hoạch trước, nhưng yếu tố địa phương trong một đêm cụ thể có thể đổi tầm nhìn thật."
+        },
+        {
+          "question": "Bản đồ bầu trời tối này chỉ giới hạn một số nước?",
+          "answer": "Không — bản đồ bầu trời tối phủ các địa điểm trên toàn cầu, nên bạn có thể xem điểm thang bầu trời tối của bất kỳ thành phố, công viên hay tọa độ nào trên Trái Đất."
+        }
+      ],
+      "feedbackTitle": "Góp ý",
+      "feedbackAboutLink": "Giới thiệu và dữ liệu",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Trang liên quan",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Bản đồ ô nhiễm ánh sáng thế giới"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "Bản đồ thang Bortle"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Bản đồ ô nhiễm ánh sáng Hoa Kỳ"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Công viên bầu trời tối"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "Nơi ngắm sao đẹp nhất",
+    "subtitle": "Tìm nơi tối hơn để ngắm sao quanh một thị trấn hoặc một điểm bạn chọn.",
+    "navLabel": "Nơi ngắm sao đẹp nhất",
+    "legend": {
+      "title": "Điểm ngắm sao (dữ liệu vệ tinh VIIRS · {styleLabel})",
+      "hint": "Mốc tím có số là điểm do thuật toán gợi ý; chấm màu là địa điểm bầu trời tối đã chứng nhận. Bấm một mốc, hoặc chính bản đồ, để xem chi tiết."
+    },
+    "infoPanel": {
+      "openAria": "Mở câu hỏi thường gặp về nơi ngắm sao đẹp nhất",
+      "closeAria": "Đóng câu hỏi thường gặp",
+      "title": "Câu hỏi thường gặp về nơi ngắm sao đẹp nhất",
+      "intro": "Cách tìm nơi ngắm sao đẹp nhất gần bạn.",
+      "qa": [
+        {
+          "question": "Điều gì làm một nơi hợp để ngắm sao?",
+          "answer": "Nơi ngắm sao đẹp nhất có ô nhiễm ánh sáng rất thấp, thường là cấp 1–4 trên thang bầu trời tối, cùng đường chân trời thoáng và thời tiết ổn định — vườn quốc gia, sa mạc và vùng nông thôn xa thành phố thường được điểm cao nhất."
+        },
+        {
+          "question": "Làm sao tìm điểm ngắm sao gần tôi?",
+          "answer": "Tìm khu vực của bạn trên bản đồ để xem các nơi gần đó được xếp theo độ tối của bầu trời — dù chỉ lái xe một đoạn ra khỏi thành phố cũng có thể tới chỗ ngắm sao rõ hơn hẳn."
+        },
+        {
+          "question": "Xem dải Ngân Hà ở đâu?",
+          "answer": "Nơi tối hơn thì dễ hơn, và thành phố thường che mất, nhưng chỉ tối thôi chưa bảo đảm nhìn thấy. Phần hướng dẫn dải Ngân Hà nói về mùa và Mặt Trăng. Lượt tìm này không hứa một lần nhìn thấy."
+        },
+        {
+          "question": "Điểm ngắm sao tạm được và điểm rất tốt khác nhau thế nào?",
+          "answer": "Một điểm tạm được chỉ cần ô nhiễm ánh sáng thấp và bầu trời thoáng; một điểm rất tốt còn ít ánh trăng, thời tiết tốt và có độ cao, giúp giảm bụi mù khí quyển."
+        },
+        {
+          "question": "Còn ngắm sao ở Colorado hoặc quanh Denver thì sao?",
+          "answer": "Denver nằm trên dải Front Range sáng đèn. Muốn xem bố cục của bang và các địa điểm trong bản dữ liệu của chúng tôi, hãy mở bản đồ ô nhiễm ánh sáng Colorado. Trang này vẫn tìm được quanh một điểm bạn chọn, kể cả Denver, nhưng kết quả là mô hình, không phải bảo đảm cho đêm nay."
+        },
+        {
+          "question": "Đây có phải công cụ tìm nơi trời tối không?",
+          "answer": "Hãy tìm một thị trấn hoặc một điểm trên bản đồ; kết quả là những nơi tối hơn quanh đó, xếp theo mô hình đèn đêm. Phần tìm nằm trên chính trang này."
+        },
+        {
+          "question": "Trang này có cho biết đêm nay quang không, và chỉ dành cho bán cầu Bắc?",
+          "answer": "Không. Mây đêm nay không thuộc trang này. Bản đồ đêm quang đãng là khí hậu đêm quang đãng trong quá khứ, không phải dự báo. Phần tìm chạy ở cả hai bán cầu; bán cầu Bắc không phải một chế độ riêng."
+        }
+      ],
+      "feedbackTitle": "Góp ý",
+      "feedbackAboutLink": "Giới thiệu và dữ liệu",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Trang liên quan",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Bản đồ ô nhiễm ánh sáng Hoa Kỳ"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "Bản đồ ô nhiễm ánh sáng Colorado"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Công viên bầu trời tối"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "Xem dải Ngân Hà ở đâu"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "Khí hậu đêm quang đãng"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "Tìm địa điểm…",
+    "searching": "Đang tìm…",
+    "noResults": "Không thấy kết quả"
+  },
+  "legend": {
+    "title": "Cường độ ô nhiễm ánh sáng (dữ liệu vệ tinh VIIRS · {styleLabel})",
+    "hint": "Bấm bản đồ để xem cấp Bortle và giá trị SQM gần đúng tại điểm đó"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "Mở công cụ phân tích độ sáng ảnh bầu trời",
+    "closeAria": "Đóng công cụ phân tích độ sáng ảnh bầu trời",
+    "title": "Phân tích ảnh bầu trời",
+    "tipZenith": "Hướng máy thẳng lên thiên đỉnh",
+    "tipClearSky": "Chụp ban đêm khi trời quang",
+    "tipAutoMode": "Dùng chế độ máy ảnh mặc định/tự động (không phơi sáng thủ công lâu)",
+    "takePhoto": "Chụp ảnh",
+    "choosePhoto": "Chọn ảnh",
+    "analyzing": "Đang phân tích ảnh…",
+    "error": "Không đọc được ảnh này — hãy thử ảnh khác.",
+    "estimatedBortleLabel": "Cấp Bortle ước tính",
+    "referenceSqmLabel": "SQM tham chiếu",
+    "avgBrightnessLabel": "Độ sáng trung bình",
+    "visibleStarsLabel": "Số sao ước tính",
+    "reanalyze": "Phân tích lại",
+    "disclaimer": "Chỉ là ước tính thô — đọc độ sáng điểm ảnh trung bình của ảnh ngay trên thiết bị của bạn, không hiệu chuẩn với chuẩn nào thật (không EXIF, không sao chuẩn đã biết, không trắc quang chuyên nghiệp). Phơi sáng tự động của máy ảnh khác nhau rất nhiều giữa các điện thoại, nên hãy coi đây là minh họa, không phải số đo — giá trị Bortle/SQM của chính bản đồ (từ dữ liệu vệ tinh thật) đáng tin hơn nhiều.",
+    "severity": {
+      "excellent": "Rất tốt",
+      "good": "Tốt",
+      "moderate": "Trung bình",
+      "high": "Cao",
+      "veryHigh": "Rất cao"
+    }
+  },
+  "moonPhase": {
+    "openAria": "Mở bảng pha Mặt Trăng",
+    "closeAria": "Đóng bảng pha Mặt Trăng",
+    "title": "Pha Mặt Trăng",
+    "ageDays": "Tuổi {n} ngày",
+    "illumination": "Độ sáng: {n}%",
+    "nextPhases": "Các pha chính sắp tới",
+    "phaseLabels": {
+      "new-moon": "Trăng non",
+      "waxing-crescent": "Lưỡi liềm đầu tháng",
+      "first-quarter": "Thượng huyền",
+      "waxing-gibbous": "Trăng khuyết đầu tháng",
+      "full-moon": "Trăng tròn",
+      "waning-gibbous": "Trăng khuyết cuối tháng",
+      "last-quarter": "Hạ huyền",
+      "waning-crescent": "Lưỡi liềm cuối tháng"
+    }
+  },
+  "locationHistory": {
+    "openAria": "Mở bảng lịch sử địa điểm",
+    "closeAria": "Đóng bảng lịch sử địa điểm",
+    "title": "Lịch sử địa điểm",
+    "clear": "Xóa",
+    "empty": "Chưa có lịch sử — bấm một điểm trên bản đồ để bắt đầu",
+    "addToCompareAria": "Thêm vào so sánh",
+    "compareTitle": "So sánh (từ tối nhất đến sáng nhất)",
+    "darkestBadge": "Tối nhất",
+    "ratioNote": "Tỷ lệ nền trời là so sánh độ sáng vật lý, không phải dự đoán thời gian phơi sáng hay tỷ số tín hiệu trên nhiễu.",
+    "relativeTime": {
+      "justNow": "Vừa xong",
+      "minutesAgo": "{n} phút trước",
+      "hoursAgo": "{n} giờ trước",
+      "daysAgo": "{n} ngày trước"
+    }
+  },
+  "mapControls": {
+    "openAria": "Mở điều khiển bản đồ",
+    "closeAria": "Đóng điều khiển bản đồ",
+    "title": "Điều khiển bản đồ",
+    "basemapLabel": "Bản đồ nền",
+    "lightPollutionLayerLabel": "Lớp ô nhiễm ánh sáng (VIIRS 2025)",
+    "weatherOverlayLabel": "Lớp thời tiết",
+    "darkSkyPlacesLabel": "Địa điểm bầu trời tối đã chứng nhận",
+    "auroraLabel": "Xác suất cực quang (dự báo NOAA)",
+    "terminatorLabel": "Đường phân cách ngày/đêm",
+    "colorStyleLabel": "Kiểu màu",
+    "opacityLabel": "Độ đục"
+  },
+  "locationDetail": {
+    "title": "Chi tiết địa điểm",
+    "closeAria": "Đóng chi tiết địa điểm",
+    "loadingPlaceName": "Đang tra…",
+    "unknownPlace": "Địa điểm không rõ",
+    "loading": "Đang tải…",
+    "errorText": "Tải không được — hãy thử lại",
+    "retry": "Thử lại",
+    "bortleUnitLabel": "Cấp Bortle · {desc} (gần đúng)",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "Số sao mắt thường ước tính: ~{min}–{max} (ước tính thô)",
+    "trendLoading": "Đang tải biểu đồ xu hướng…",
+    "weatherLoading": "Đang tải thời tiết…",
+    "clearNightsLoading": "Đang tải khí hậu đêm quang đãng…",
+    "clearNightsLabel": "Đêm quang đãng ({month})",
+    "clearNightsValue": "{percent}%",
+    "clearNightsCaption": "Tỷ lệ đêm trong {month} có bầu trời gần như quang, dựa trên {years} năm dữ liệu thời tiết lịch sử — ước tính khí hậu, không phải dự báo.",
+    "viewInStarMap": "Xem địa điểm này trên bản đồ sao"
+  },
+  "darkSkyPlace": {
+    "title": "Địa điểm bầu trời tối đã chứng nhận",
+    "closeAria": "Đóng chi tiết địa điểm bầu trời tối",
+    "yearLabel": "Công nhận: {year}",
+    "areaLabel": "Diện tích đất: {area}",
+    "linkText": "Xem trên DarkSky.org ↗"
+  },
+  "trendChart": {
+    "title": "Xu hướng ô nhiễm ánh sáng ({startYear}–{endYear}, SQM cao hơn = tối hơn)",
+    "ariaLabel": "Biểu đồ cột SQM theo năm",
+    "tooltip": "{year}: SQM ≈ {sqm}, Bortle {bortleClass}",
+    "estimatedTooltip": "{year} (ước tính): SQM ≈ {sqm}, Bortle {bortleClass} — chiếu theo xu hướng, không phải dữ liệu vệ tinh",
+    "estimatedYearLabel": "{year} (ước tính)",
+    "estimatedCaption": "{year} là phép chiếu theo xu hướng những năm gần đây — bản tổng hợp vệ tinh cho {year} chưa được công bố."
+  },
+  "directionalSkyBrightness": {
+    "title": "Độ sáng bầu trời theo hướng",
+    "loading": "Đang tải độ sáng bầu trời theo hướng…",
+    "darkestLabel": "Bầu trời tối nhất",
+    "brightestLabel": "Hào quang sáng nhất",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "Hào quang ước tính theo hướng la bàn, dựa trên nguồn sáng gần đó — mô hình đơn giản hóa, không phải mô phỏng lan truyền khí quyển chính xác."
+  },
+  "weatherSection": {
+    "title": "Thời tiết ban đêm",
+    "bestNightLabel": "Đêm quan sát tốt nhất",
+    "scoreUnit": "điểm",
+    "cloudLabel": "Mây {n}%",
+    "moonLabel": "Trăng {n}%",
+    "bestBadge": "Tốt nhất {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n} km",
+    "footer": "Dữ liệu thời tiết từ Open-Meteo",
+    "yesterday": "Hôm qua",
+    "today": "Hôm nay",
+    "weekdays": [
+      "CN",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7"
+    ],
+    "constraintCloud": "Yếu tố giới hạn chính: mây che",
+    "constraintMoon": "Yếu tố giới hạn chính: ánh trăng",
+    "constraintLightPollution": "Yếu tố giới hạn chính: ô nhiễm ánh sáng",
+    "constraintNone": "Điều kiện trông ổn",
+    "tiers": {
+      "poor": "Kém",
+      "marginal": "Sát mức",
+      "fair": "Khá",
+      "good": "Tốt"
+    }
+  },
+  "exposureCalculator": {
+    "title": "Máy tính phơi sáng (ước tính đơn giản hóa)",
+    "cameraTypeLabel": "Loại máy ảnh",
+    "focalRatioLabel": "Tỷ lệ tiêu cự f/",
+    "recommendedLabel": "Thời gian phơi mỗi khung gợi ý",
+    "cappedNote": "Đã chặn ở mức tối đa {maxSeconds} giây cho một khung — ngân sách nhiễu của bầu trời tối có thể cho phép lâu hơn, nhưng độ chính xác bám sao, vệt vệ tinh và những yếu tố khác khiến điều đó không thực tế",
+    "footnote": "Tín hiệu nền trời ước tính từ SQM {sqm}, nhằm phần đóng góp của nhiễu đọc ở mức {pct}% — ước tính đơn giản hóa chỉ để tham khảo, không phải hướng dẫn phơi sáng chính xác.",
+    "cameraPresets": {
+      "cooled-cmos": "CMOS làm lạnh",
+      "uncooled-cmos": "CMOS không làm lạnh",
+      "dslr": "DSLR/không gương lật"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "Bầu trời tối xuất sắc",
+      "2": "Bầu trời tối điển hình",
+      "3": "Bầu trời nông thôn",
+      "4": "Chuyển tiếp nông thôn/ngoại ô",
+      "5": "Bầu trời ngoại ô",
+      "6": "Bầu trời ngoại ô sáng",
+      "7": "Chuyển tiếp ngoại ô/đô thị",
+      "8": "Bầu trời thành phố",
+      "9": "Bầu trời nội đô"
+    },
+    "weatherCodes": {
+      "0": "Quang",
+      "1": "Chủ yếu quang",
+      "2": "Có mây từng phần",
+      "3": "U ám",
+      "45": "Sương mù",
+      "48": "Sương mù",
+      "51": "Mưa phùn",
+      "53": "Mưa phùn",
+      "55": "Mưa phùn",
+      "56": "Mưa đóng băng",
+      "57": "Mưa đóng băng",
+      "61": "Mưa",
+      "63": "Mưa",
+      "65": "Mưa to",
+      "66": "Mưa đóng băng",
+      "67": "Mưa đóng băng",
+      "71": "Tuyết",
+      "73": "Tuyết",
+      "75": "Tuyết dày",
+      "77": "Hạt tuyết",
+      "80": "Mưa rào",
+      "81": "Mưa rào",
+      "82": "Mưa rào to",
+      "85": "Mưa tuyết",
+      "86": "Mưa tuyết dày",
+      "95": "Dông",
+      "96": "Dông có mưa đá",
+      "99": "Dông có mưa đá"
+    },
+    "unknownWeather": "Thời tiết không rõ",
+    "darkSkyCategories": {
+      "park": "Công viên bầu trời tối",
+      "community": "Cộng đồng bầu trời tối",
+      "sanctuary": "Khu bảo tồn bầu trời tối",
+      "reserve": "Khu dự trữ bầu trời tối",
+      "urban": "Địa điểm bầu trời đêm đô thị"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "Cổ điển",
+        "description": "Vùng rõ"
+      },
+      "soft": {
+        "label": "Sáng",
+        "description": "Cường độ mượt"
+      },
+      "vivid": {
+        "label": "Hào quang",
+        "description": "Ánh hào quang lan"
+      },
+      "amber": {
+        "label": "Khoa học",
+        "description": "Thang SQM cố định"
+      }
+    },
+    "basemaps": {
+      "street": "Đường phố",
+      "dark": "Tối",
+      "satellite": "Vệ tinh"
+    },
+    "weatherOverlays": {
+      "none": "Không",
+      "clouds": "Mây",
+      "rain": "Giáng thủy"
+    }
+  },
+  "starMap": {
+    "navLabel": "Bản đồ sao",
+    "pageTitle": "Bản đồ sao",
+    "pageSubtitle": "Bản đồ bầu trời đêm trực tiếp: sao, hành tinh, Mặt Trăng và Mặt Trời cho thời điểm và địa điểm bạn chọn.",
+    "loadingCanvas": "Đang tải bầu trời đêm…",
+    "dateTimeSectionLabel": "Thời điểm quan sát",
+    "locationSectionLabel": "Địa điểm quan sát",
+    "dateLabel": "Ngày",
+    "timeLabel": "Giờ",
+    "nowButton": "Nhảy tới hiện tại",
+    "liveIndicator": "● Trực tiếp",
+    "frozenIndicator": "Đã dừng ở thời điểm đã chọn",
+    "dragHint": "Kéo hoặc vuốt để nhìn quanh",
+    "contextLostMessage": "Tạm dừng vẽ (trình duyệt đã thu hồi tài nguyên đồ họa của trang, thường vì thẻ nằm nền hoặc không nhìn thấy) — thường tự chạy lại khi thẻ hiện trở lại; nếu không, hãy tải lại trang.",
+    "speedLabel": "Tốc độ",
+    "speedLive": "Trực tiếp",
+    "speedPaused": "Tạm dừng",
+    "speedForwardMinute": "1 phút/giây",
+    "speedForwardHour": "1 giờ/giây",
+    "speedForwardDay": "1 ngày/giây",
+    "speedReverseMinute": "Lùi 1 phút/giây",
+    "speedReverseHour": "Lùi 1 giờ/giây",
+    "speedReverseDay": "Lùi 1 ngày/giây",
+    "searchPlaceholder": "Tìm thiên thể (hành tinh/sao/M31…)",
+    "searchNoResults": "Không thấy thiên thể phù hợp",
+    "searchAria": "Tìm thiên thể",
+    "fovLabel": "Góc nhìn {fov}°",
+    "zoomInAria": "Phóng to",
+    "zoomOutAria": "Thu nhỏ",
+    "fullscreenEnterAria": "Vào toàn màn hình",
+    "fullscreenExitAria": "Thoát toàn màn hình",
+    "fullscreenLabel": "Toàn màn hình",
+    "nightModeLabel": "Chế độ ban đêm",
+    "atmosphereLabel": "Khí quyển",
+    "azimuthalGridLabel": "Lưới phương vị",
+    "equatorialGridLabel": "Lưới xích đạo",
+    "planetNames": {
+      "Sun": "Mặt Trời",
+      "Moon": "Mặt Trăng",
+      "Mercury": "Sao Thủy",
+      "Venus": "Sao Kim",
+      "Mars": "Sao Hỏa",
+      "Jupiter": "Sao Mộc",
+      "Saturn": "Sao Thổ",
+      "Uranus": "Sao Thiên Vương",
+      "Neptune": "Sao Hải Vương"
+    }
+  },
+  "guides": {
+    "backToMap": "Về bản đồ thế giới",
+    "openFullMap": "Mở góc nhìn này trên bản đồ đầy đủ",
+    "mapCaption": "Bản đồ nhúng dùng các dải màu cổ điển và các chấm địa điểm đã công nhận. Kiểu màu, cực quang, thời tiết và đường ngày-đêm nằm trên bản đồ đầy đủ.",
+    "mapPlaceholderTitle": "Bản đồ ô nhiễm ánh sáng tương tác",
+    "mapPlaceholderBody": "Bản đồ tải khi mục này vào tầm nhìn, hoặc khi bạn chọn mở nó.",
+    "mapPlaceholderAction": "Tải bản đồ",
+    "mapHeading": "Bản đồ",
+    "toolEntryTitle": "Mở một địa điểm trên bản đồ",
+    "toolEntryBody": "Tìm một địa điểm và bản đồ ô nhiễm ánh sáng thế giới sẽ mở tại đó. Trang này không tự vẽ lớp độ sáng.",
+    "placesTitle": "Địa điểm đã công nhận",
+    "placesBody": "Mỗi dòng là một địa điểm DarkSky International được giữ cùng trang này: tên, loại, năm, và liên kết tới trang địa điểm đó. Năm bị thiếu là vì hồ sơ không có. Mục cộng đồng hoặc đô thị là chính sách chiếu sáng, không phải số đo bầu trời.",
+    "noPlaces": "Không có địa điểm đã công nhận nào trong danh sách này nằm trong bang. Bản đồ vẫn hiện đèn đêm. Các bang lân cận được liên kết bên dưới.",
+    "yearLabel": "Công nhận năm {year}",
+    "yearMissing": "Hồ sơ không có năm",
+    "unitedStates": "Hoa Kỳ",
+    "officialLink": "Hồ sơ DarkSky",
+    "directoryFilter": "Lọc theo tên",
+    "directoryAll": "Mọi loại",
+    "directoryEmpty": "Không có địa điểm nào khớp bộ lọc.",
+    "faqTitle": "Câu hỏi",
+    "relatedTitle": "Trang liên quan",
+    "sourcesTitle": "Nguồn",
+    "sourceViirs": "Đèn đêm năm NOAA VIIRS (V22) trên Google Earth Engine",
+    "sourceAbout": "Cách trang này đổi bức xạ thành SQM gần đúng và cấp Bortle",
+    "sourceDarkSky": "Mỗi liên kết địa điểm mở hồ sơ DarkSky International đã lưu cùng địa điểm đó. Trang này không thêm hạng bạc hay vàng, và không bịa quy tắc ra vào.",
+    "navUs": "Bản đồ ô nhiễm ánh sáng Hoa Kỳ",
+    "navParks": "Công viên bầu trời tối",
+    "navWhat": "Ô nhiễm ánh sáng là gì",
+    "usStatsTitle": "Về một số trung bình cả nước",
+    "usStatsBody": "Trang này không mở đầu bằng một con số quốc gia. Phần lớn đất Hoa Kỳ là nông thôn, nên trung bình theo diện tích sẽ mô tả đất trống hơn là một thành phố hay một điểm cắm trại. Trang xếp hạng lấy trung bình một phép đổi đơn giản hóa từ đèn đêm NOAA VIIRS cho từng nước. Trang Giới thiệu và dữ liệu giải thích phép đổi đó. Đây không phải số đọc của máy đo chất lượng bầu trời.",
+    "stateNames": {
+      "texas": "Texas",
+      "california": "California",
+      "colorado": "Colorado",
+      "florida": "Florida",
+      "utah": "Utah",
+      "oregon": "Oregon",
+      "michigan": "Michigan",
+      "arizona": "Arizona",
+      "minnesota": "Minnesota",
+      "wisconsin": "Wisconsin",
+      "ohio": "Ohio",
+      "washington": "Washington"
+    }
+  }
+}

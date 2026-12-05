@@ -40,13 +40,13 @@ export default function MoonPhasePanel({ open, onOpenChange }: MoonPhasePanelPro
       </button>
 
       {!open && (
-        <span className="pointer-events-none absolute right-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+        <span className="pointer-events-none absolute end-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
           {t("title")}
         </span>
       )}
 
       {open && info && (
-        <div className="absolute right-0 top-full z-20 mt-2 w-64 rounded-md border border-white/10 bg-zinc-900/90 p-3 text-sm text-zinc-100 shadow-lg backdrop-blur">
+        <div className="absolute end-0 top-full z-20 mt-2 w-64 rounded-md border border-white/10 bg-zinc-900/90 p-3 text-sm text-zinc-100 shadow-lg backdrop-blur">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="font-medium">{t("title")}</h2>
             <button

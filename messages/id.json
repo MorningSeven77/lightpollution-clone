@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "Gunakan lokasi saya",
+    "locatingLabel": "Mencari lokasi…",
+    "geolocationError": "Lokasi Anda tidak berhasil dibaca",
+    "locationPlaceholder": "Cari lokasi…",
+    "searching": "Mencari…",
+    "noResults": "Tidak ada hasil"
+  },
+  "goldenHour": {
+    "navLabel": "Golden hour",
+    "closeAria": "Tutup kalkulator golden hour",
+    "pageTitle": "Kapan golden hour?",
+    "pageSubtitle": "Matahari terbit, terbenam, golden hour, dan blue hour, serta dari arah mana cahayanya datang.",
+    "backToMap": "← Kembali ke peta",
+    "dateLabel": "Tanggal",
+    "coordsApprox": "{lat}, {lng} · kira-kira UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · waktu setempat Anda",
+    "sunrise": "Matahari terbit",
+    "sunset": "Matahari terbenam",
+    "morningBlueHour": "Blue hour pagi",
+    "morningGoldenHour": "Golden hour pagi",
+    "eveningGoldenHour": "Golden hour sore",
+    "eveningBlueHour": "Blue hour sore",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "pada {azimuth}°",
+    "notApplicable": "Tidak terjadi di lokasi ini pada tanggal ini",
+    "definitionTitle": "Apa itu golden hour dan blue hour?",
+    "definitionBody": "Golden hour adalah saat matahari berada antara -4° dan +6° dari cakrawala — cahaya hangat, rendah, dan terarah. Blue hour adalah senja yang lebih dalam, dari -6° sampai -4°, saat langit berubah menjadi biru kobalt. (Definisi: NOAA / U.S. Naval Observatory.)",
+    "timezoneNote": "Jika Anda memakai lokasi sendiri, waktu mengikuti zona waktu perangkat. Untuk lokasi yang dicari, waktu diperkirakan dari garis bujur, bukan zona waktu yang sebenarnya — bisa meleset sampai satu jam di dekat batas zona waktu atau waktu musim panas.",
+    "compassNorth": "U",
+    "compassEast": "T",
+    "compassSouth": "S",
+    "compassWest": "B"
+  },
+  "bestSpots": {
+    "triggerLabel": "Cari tempat terbaik melihat bintang di sekitar sini",
+    "modalTitle": "Cari tempat terbaik melihat bintang",
+    "closeAria": "Tutup pengaturan pencarian",
+    "radiusLabel": "Radius pencarian",
+    "maxResultsLabel": "Jumlah hasil maksimum",
+    "minDistanceLabel": "Jarak minimum antar tempat",
+    "cancel": "Batal",
+    "startSearch": "Mulai cari",
+    "searching": "Mencari…",
+    "searchError": "Pencarian gagal — coba lagi",
+    "resultsTitle": "Hasil ({count})",
+    "closeResultsAria": "Tutup hasil",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "Skor {score}"
+  },
+  "rankings": {
+    "navLabel": "Peringkat",
+    "pageTitle": "Peringkat polusi cahaya dunia",
+    "pageSubtitle": "SQM rata-rata dan rasio polusi cahaya menurut negara atau wilayah, berdasarkan data satelit VIIRS.",
+    "backToMap": "← Kembali ke peta",
+    "searchPlaceholder": "Cari negara atau wilayah…",
+    "columnRank": "Peringkat",
+    "columnCountry": "Negara/wilayah",
+    "columnCode": "Kode",
+    "columnAvgSqm": "SQM rata-rata",
+    "columnRatio": "Rasio",
+    "columnBortleLe4": "Bortle ≤ 4",
+    "columnPixels": "Piksel",
+    "columnTrend": "Tren",
+    "trendButtonLabel": "Tren",
+    "collapseButtonLabel": "Tutup",
+    "noResults": "Tidak ada yang cocok",
+    "countLabel": "{count} negara/wilayah",
+    "methodologyTitle": "Cara angka ini dihitung",
+    "methodologyBody": "SQM rata-rata adalah rata-rata perkiraan SQM per piksel yang disederhanakan (rumus yang sama dengan yang dipakai peta situs ini dan panel detail lokasi) di seluruh daratan tiap negara atau wilayah, dari komposit lampu malam tahunan VIIRS — bukan model rambatan atmosfer yang sama, dan bukan himpunan batas wilayah persis yang dipakai atlas polusi cahaya profesional, jadi selisih beberapa perseratus sebaiknya dianggap derau. Rasio adalah kelipatan kecerahan latar langit dibanding negara atau wilayah tergelap dalam daftar ini (10^((tergelap − yang ini)/2.5), hubungan magnitudo astronomi yang standar). \"Bortle ≤ 4\" adalah bagian luas itu yang berada pada kelas Bortle 4 atau lebih gelap.",
+    "expandTrendAria": "Tampilkan tren tahunan untuk {country}",
+    "collapseTrendAria": "Sembunyikan tren tahunan untuk {country}"
+  },
+  "countryTrend": {
+    "loading": "Memuat tren tahunan…",
+    "error": "Tren tahunan negara ini tidak bisa dimuat — coba lagi nanti.",
+    "latestYearLabel": "Tahun terbaru",
+    "latestSqmLabel": "SQM rata-rata terbaru",
+    "latestRatioLabel": "Rasio terbaru",
+    "bortleLe4Label": "Bortle ≤ 4",
+    "yearSpanLabel": "Rentang tahun",
+    "latestPixelsLabel": "Piksel terbaru",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "Tren SQM, {startYear}–{endYear}",
+    "chartAriaLabel": "Grafik garis SQM rata-rata menurut tahun",
+    "distributionTitle": "Sebaran Bortle 1–9 (berbobot luas, {year})",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "Dihitung sesuai permintaan hanya untuk negara ini (berbeda dari tabel di atas, yang sudah dihitung lebih dulu untuk semuanya) — negara kecil diambil sampelnya mendekati resolusi penuh, negara yang sangat besar (Rusia, Kanada, ...) memakai kisi yang lebih kasar agar tetap cepat. Anggap angka ini pendamping yang ketelitiannya lebih rendah bagi kolom SQM/Bortle di atas, bukan sumber yang lebih berwenang."
+  },
+  "aboutData": {
+    "navLabel": "Tentang & data",
+    "eyebrow": "KETERBUKAAN & DATA",
+    "pageTitle": "Tentang peta ini dan datanya",
+    "pageSubtitle": "Bagaimana peta polusi cahaya ini dibuat, apa arti angkanya, dan dari mana datanya berasal.",
+    "backToMap": "← Kembali ke peta",
+    "dataStatusTitle": "Status data saat ini",
+    "dataStatusBadge": "LAPISAN SATELIT TAHUNAN",
+    "dataStatusBody": "Komposit tahunan NOAA VIIRS terlengkap yang tersedia lewat Google Earth Engine pada saat peta ini dibuat. Memperbarui ke tahun yang lebih baru memerlukan perubahan kode sumber — peta ini tidak disegarkan menurut jadwal.",
+    "producedTitle": "Bagaimana peta ini dibuat",
+    "producedStep1Title": "01 · Masukan satelit",
+    "producedStep1Body": "Komposit tahunan Day/Night Band VIIRS dari NOAA menyediakan radiasi cahaya buatan mentah untuk setiap titik di peta.",
+    "producedStep2Title": "02 · Model kecerahan langit",
+    "producedStep2Body": "Rumus logaritma yang disederhanakan mengubah radiasi itu menjadi nilai kecerahan yang mirip SQM. Ini sengaja dibuat sebagai perkiraan sederhana — bukan model pindah radiasi atmosfer yang dipakai atlas polusi cahaya profesional (misalnya World Atlas karya Falchi & Cinzano).",
+    "producedStep3Title": "03 · Bacaan untuk umum",
+    "producedStep3Body": "SQM adalah nilai pembanding yang lebih presisi. Kelas Bortle adalah acuan yang disederhanakan dan sering dikutip, diturunkan dari kecerahan hasil model itu — bukan pengamatan lapangan langsung.",
+    "limitsTitle": "Batasan yang penting",
+    "limitsBody": "Kondisi pengamatan yang sebenarnya juga bergantung pada awan, aerosol, salju, cahaya bulan, lampu sementara, medan, dan penghalang di sekitar. Nilai hasil model tidak boleh diperlakukan sebagai pengukuran lapangan saat itu juga, atau sebagai jaminan bahwa sesuatu akan terlihat. Untuk merencanakan perjalanan, gabungkan peta ini dengan alat cuaca, fase bulan, dan malam cerah yang ada di dalamnya, lalu kalau bisa cek langsung di tempat.",
+    "otherFeaturesTitle": "Perkiraan lain di peta ini",
+    "otherFeaturesBody": "Skor cuaca malam, kalkulator eksposur, statistik iklim malam cerah, dan grafik kecerahan langit menurut arah semuanya adalah perkiraan sederhana yang diberi label jelas, disusun dari data publik gratis (Open-Meteo, NOAA) — bukan prakiraan atau pengukuran yang presisi. Masing-masing menjelaskan perkiraannya sendiri di tempat angka itu ditampilkan.",
+    "sourcesTitle": "Sumber dan rujukan",
+    "sourceViirs": "Komposit lampu malam tahunan NOAA VIIRS — masukan utama polusi cahaya.",
+    "sourceBortle": "Skala Langit Gelap Bortle — rujukan publik untuk klasifikasi yang ditampilkan di peta.",
+    "sourceOpenMeteo": "Open-Meteo — API prakiraan cuaca dan arsip historis yang gratis, menggerakkan fitur cuaca malam dan malam cerah.",
+    "sourceNoaaSwpc": "NOAA Space Weather Prediction Center — model aurora OVATION, menggerakkan lapisan probabilitas aurora.",
+    "sourceHyg": "Basis data bintang HYG (Hipparcos/Yale/Gliese-Jahreiss, CC BY-SA 4.0) — data posisi dan magnitudo untuk sekitar 8.900 bintang yang terlihat mata telanjang di halaman peta bintang.",
+    "sourceD3Celestial": "d3-celestial (Olaf Frohn, BSD-3-Clause) — gambar garis rasi dan nama dwibahasa di halaman peta bintang.",
+    "sourceAstronomyEngine": "Astronomy Engine (MIT) — pustaka yang menghitung posisi Matahari/Bulan/planet dan waktu sideris di halaman peta bintang.",
+    "contactTitle": "Masukan dan kontak",
+    "contactBody": "Pertanyaan, koreksi, atau masukan boleh dikirim lewat email.",
+    "contactEmailLabel": "Email"
+  },
+  "clearSkyMap": {
+    "pageTitle": "Peta malam cerah: iklim historis",
+    "pageSubtitle": "Catatan iklim malam cerah menurut bulan. Bukan prakiraan untuk malam ini.",
+    "backToMap": "← Kembali ke peta",
+    "loadingMonths": "Memuat data iklim bulanan…",
+    "bestMonthLabel": "Bulan tercerah",
+    "worstMonthLabel": "Bulan paling berawan",
+    "monthStat": "{month} · {percent}%",
+    "chartCaption": "Bagian malam dengan langit yang sebagian besar cerah (tutupan awan malam rata-rata ≤30%) untuk tiap bulan kalender, berdasarkan 5 tahun terakhir arsip historis Open-Meteo — perkiraan iklim, bukan prakiraan untuk malam tertentu.",
+    "definitionTitle": "Cara angka ini dihitung",
+    "definitionBody": "Halaman ini adalah iklim malam cerah historis, bukan prakiraan untuk malam ini dan bukan peta awan per jam. Untuk tiap bulan kalender, halaman ini merata-ratakan tutupan awan malam selama 5 tahun lengkap terakhir di lokasi ini, lalu melaporkan bagian malam yang tutupan awannya rata-rata 30% atau kurang. Angka ini menyaring pola musim. Angka ini tidak menjanjikan malam tertentu."
+  },
+  "siteHeader": {
+    "title": "Peta polusi cahaya",
+    "subtitle": "Peta polusi cahaya dunia — klik di mana saja untuk kelas Bortle perkiraan.",
+    "languageSwitcherAria": "Ganti bahasa",
+    "moreMenuLabel": "Lainnya",
+    "moreMenuAria": "Buka menu halaman lain",
+    "otherMapsMenuLabel": "Peta lain",
+    "otherMapsMenuAria": "Buka menu peta lain"
+  },
+  "infoPanel": {
+    "openAria": "Buka pertanyaan umum peta polusi cahaya",
+    "closeAria": "Tutup pertanyaan umum",
+    "title": "Pertanyaan umum peta polusi cahaya",
+    "intro": "Ini peta polusi cahaya dunia. Klik tempat mana pun untuk kelas Bortle perkiraan. Peta langit gelap, panduan kelas Bortle, dan peta negara bagian Amerika Serikat ada di halaman terpisah.",
+    "qa": [
+      {
+        "question": "Apa itu peta polusi cahaya ini dan bagaimana cara kerjanya?",
+        "answer": "Ini peta polusi cahaya dunia, yang juga dicari orang sebagai peta cahaya malam global. Peta memakai lampu malam tahunan NOAA VIIRS. Klik titik mana pun untuk pembacaan kecerahan perkiraan. Pencarian yang menyebut tahun kalender tetap membuka alat ini. Lapisan yang tampil adalah komposit lampu malam tahunan yang dijelaskan di halaman Tentang dan data, dan judul lapisan itu tidak diganti agar cocok dengan tahun di pencarian. Halaman peta langit gelap yang terpisah adalah tampilan kegelapan di seluruh dunia, dan peta polusi cahaya Amerika Serikat adalah tampilan negara."
+      },
+      {
+        "question": "Apa itu skala Bortle, dan bagaimana kecerahan langit (SQM) diukur?",
+        "answer": "Skala Bortle (juga disebut kelas Bortle) adalah skala 9 tingkat, dari kelas Bortle 1 (langit tergelap yang mungkin, Bima Sakti terlihat jelas) sampai kelas Bortle 9 (langit pusat kota, hanya bintang paling terang yang tampak). Skala ini bertumpu pada bacaan SQM (Sky Quality Meter), pengukuran kualitas langit yang lebih presisi dalam magnitudo per detik busur persegi. Klik di mana saja pada peta untuk melihat kelas Bortle perkiraan di tempat itu, tanpa perlu alat ukur fisik."
+      },
+      {
+        "question": "Bagaimana cara menemukan langit gelap atau tempat tanpa polusi cahaya di dekat saya?",
+        "answer": "Warna yang lebih gelap berarti radiasi yang dimodelkan lebih rendah, bukan penanda taman tersertifikasi. Untuk tempat melihat bintang di dekat Anda, buka Tempat terbaik melihat bintang, yaitu pencarian milik situs ini. Tempat tersertifikasi tercantum di halaman taman langit gelap dan bisa ditampilkan sebagai titik. Cahaya nol yang sungguh-sungguh bukan sesuatu yang disertifikasi peta ini."
+      },
+      {
+        "question": "Seperti apa langit tanpa polusi cahaya, dan bagaimana polusi cahaya diukur, disebabkan, serta dikurangi?",
+        "answer": "Seperti apa langit malam tanpa polusi cahaya, dan apa arti polusi cahaya, dijelaskan di halaman masing-masing. Peta ini memperkirakan kecerahan dari lampu malam satelit. Peta ini tidak mengukur magnitudo batas, dan tidak menampung foto perbandingan."
+      },
+      {
+        "question": "Bagaimana saya memakai peta ini untuk melihat bintang, melihat Bima Sakti, dan astrofotografi?",
+        "answer": "Pakai peta ini untuk membandingkan seberapa terang suatu tempat. Apakah Bima Sakti bisa terlihat juga bergantung pada Bulan, awan, dan musim, yang dijelaskan panduan Bima Sakti. Kalkulator eksposur di panel lokasi adalah perkiraan yang disederhanakan, bukan satu kecepatan rana yang pasti benar."
+      },
+      {
+        "question": "Bisakah saya memeriksa hujan meteor atau kenampakan aurora di peta ini?",
+        "answer": "Situs ini tidak menerbitkan prakiraan hujan meteor. Kontrol aurora adalah lapisan probabilitas NOAA, bukan jaminan bahwa Anda akan melihat aurora. Peta aurora khusus bukan bagian dari situs ini."
+      },
+      {
+        "question": "Apakah ada peta polusi cahaya untuk negara bagian atau kota tertentu di Amerika Serikat?",
+        "answer": "Ya. Peta polusi cahaya Amerika Serikat menautkan ke Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, dan Washington. Pencarian tetap menerbangkan peta dunia ke kota seperti New York atau Las Vegas. Tidak ada halaman kota yang terpisah."
+      }
+    ],
+    "feedbackTitle": "Masukan",
+    "feedbackAboutLink": "Tentang & data",
+    "feedbackEmailLabel": "Email",
+    "relatedTitle": "Halaman terkait",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "Peta polusi cahaya Amerika Serikat"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "Peta skala Bortle"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "Peta langit gelap"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "Tempat terbaik melihat bintang"
+      },
+      {
+        "href": "/star-map",
+        "label": "Peta bintang"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "Apa itu polusi cahaya"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "Taman langit gelap"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "Peta skala Bortle",
+    "subtitle": "Peta skala Bortle dan panduan kelasnya. Klik untuk memperkirakan kelas Bortle di tempat Anda.",
+    "navLabel": "Peta skala Bortle",
+    "legend": {
+      "title": "Peta skala Bortle (data satelit VIIRS · {styleLabel})",
+      "hint": "Klik peta untuk melihat kelas Bortle dan nilai SQM perkiraan di titik itu"
+    },
+    "infoPanel": {
+      "openAria": "Buka pertanyaan umum peta skala Bortle",
+      "closeAria": "Tutup pertanyaan umum",
+      "title": "Pertanyaan umum peta skala Bortle",
+      "intro": "Baru memakai peta skala Bortle? Ini yang perlu diketahui.",
+      "modules": [
+        {
+          "title": "Apa itu",
+          "qa": [
+            {
+              "question": "Apa itu skala Bortle?",
+              "answer": "Skala Bortle (secara resmi skala langit gelap Bortle) adalah skala 9 tingkat yang dibuat astronom John Bortle pada 2001 untuk menilai seberapa gelap atau seberapa kena polusi cahaya langit malam di suatu lokasi, dari kelas 1 (masih asli) sampai kelas 9 (pusat kota)."
+            },
+            {
+              "question": "Apa arti tiap kelas Bortle?",
+              "answer": "Bortle 1 adalah tingkat tergelap pada skala ini, dan Bortle 2 satu tingkat di bawah langit yang masih asli. Bortle 4 adalah tepi terang langit pedesaan atau pinggiran luar kota, tempat Bima Sakti melemah tetapi belum hilang. Kelas 5 dan 6 adalah langit pinggiran kota. Kelas 7–9 adalah langit kota. Itu deskripsi visual aslinya. Kelas yang ditampilkan peta ini adalah bacaan sederhana dari cahaya satelit, bukan pengamatan magnitudo batas."
+            }
+          ]
+        },
+        {
+          "title": "Cara kerjanya",
+          "qa": [
+            {
+              "question": "Saya berada di kelas Bortle berapa?",
+              "answer": "Cari kota Anda atau klik peta. Panel menampilkan kelas Bortle perkiraan untuk titik itu. Angka itu menjawab pertanyaan praktis, dan tetap berupa model, bukan pembacaan alat ukur di kaki Anda."
+            },
+            {
+              "question": "Bagaimana peta skala Bortle ini sebenarnya bekerja?",
+              "answer": "Peta berangkat dari data satelit VIIRS milik NOAA, yang mengukur radiasi cahaya buatan dari angkasa. Rumus logaritma yang disederhanakan mengubah radiasi itu menjadi nilai kecerahan yang mirip SQM, dan kelas Bortle yang tampil adalah acuan sederhana yang diturunkan dari nilai model itu — bukan pengukuran lapangan saat itu juga, dan bukan model atmosfer penuh seperti World Atlas profesional."
+            },
+            {
+              "question": "Apakah peta Bortle ini akurat?",
+              "answer": "Ini perkiraan dari model, bukan pengukuran ilmiah yang presisi — kondisi langit yang sebenarnya juga bergantung pada awan, cahaya bulan, dan medan setempat. SQM adalah nilai pembanding yang lebih presisi, dan kelas Bortle di sini paling baik dipakai sebagai acuan cepat yang mudah dibaca untuk perencanaan, bukan jaminan atas apa yang akan Anda lihat."
+            },
+            {
+              "question": "Apa beda skala Bortle dan SQM?",
+              "answer": "SQM (Sky Quality Meter) memberi bacaan kecerahan hasil model dalam mag/arcsec², sedangkan skala langit gelap Bortle mengelompokkan nilai itu ke dalam 9 kategori sederhana — peta ini mengubah nilai SQM hasil model menjadi kelas Bortle agar mudah dibaca."
+            }
+          ]
+        },
+        {
+          "title": "Untuk siapa",
+          "qa": [
+            {
+              "question": "Kelas Bortle berapa yang saya butuhkan untuk melihat bintang atau astrofotografi?",
+              "answer": "Kelas 1–4 ideal untuk melihat objek langit-dalam yang redup dan Bima Sakti. Kelas 5–6 masih cukup baik untuk planet, Bulan, dan target astrofotografi yang terang."
+            },
+            {
+              "question": "Siapa yang memakai peta ini?",
+              "answer": "Astronom amatir yang merencanakan perjalanan pengamatan, astrofotografer yang mencari lokasi langit gelap, serta pelancong atau pekemah yang ingin tahu apakah Bima Sakti akan terlihat di tujuan mereka, memakai peta Bortle ini sebelum berangkat."
+            },
+            {
+              "question": "Di mana saya bisa menemukan lokasi langit gelap di dekat saya?",
+              "answer": "Pakai peta Bortle untuk menelusuri keluar dari lokasi Anda menuju daerah dengan kelas Bortle rendah (langit gelap) terdekat — taman dan wilayah pedesaan biasanya memberi perbaikan yang paling besar."
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "Masukan",
+      "feedbackAboutLink": "Tentang & data",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Halaman terkait",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Peta polusi cahaya dunia"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "Peta langit gelap"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "Apa itu polusi cahaya"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "Langit malam tanpa polusi cahaya"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "Peta langit gelap",
+    "subtitle": "Bandingkan kegelapan langit malam di seluruh dunia. Definisi kelas ada di peta skala Bortle.",
+    "navLabel": "Peta langit gelap",
+    "legend": {
+      "title": "Skala langit gelap (data satelit VIIRS · {styleLabel})",
+      "hint": "Klik peta untuk melihat kelas Bortle dan nilai SQM perkiraan di titik itu"
+    },
+    "infoPanel": {
+      "openAria": "Buka pertanyaan umum peta langit gelap",
+      "closeAria": "Tutup pertanyaan umum",
+      "title": "Pertanyaan umum peta langit gelap",
+      "intro": "Ini yang ditampilkan peta langit gelap ini, dan cara membacanya.",
+      "qa": [
+        {
+          "question": "Apa yang ditampilkan peta langit gelap ini?",
+          "answer": "Peta ini menampilkan kegelapan langit malam hasil model di seluruh dunia. Warna yang lebih gelap berarti radiasi satelit yang lebih rendah. Peta Amerika Serikat dan panduan kelas Bortle ada di halaman terpisah. Ini bukan peta cuaca."
+        },
+        {
+          "question": "Apa itu skala langit gelap?",
+          "answer": "Warnanya mengikuti gagasan sembilan tingkat yang sama dengan skala Bortle. Penjelasan kelas per kelas, termasuk kelas Bortle di tempat Anda, ada di peta skala Bortle. Halaman ini adalah perbandingan di seluruh dunia."
+        },
+        {
+          "question": "Bagaimana peringkat skala langit gelap dihitung?",
+          "answer": "Data satelit yang mengukur radiasi cahaya buatan diubah menjadi nilai kecerahan langit perkiraan, lalu dipetakan ke skala langit gelap. Ini model yang disederhanakan, bukan pengukuran lapangan yang presisi — kondisi sebenarnya berubah menurut awan, cahaya bulan, dan medan."
+        },
+        {
+          "question": "Apa arti warna yang berbeda di peta langit gelap?",
+          "answer": "Tiap pita warna sesuai dengan satu rentang pada skala langit gelap — dari hitam/hijau (kelas 1–2, langit tergelap) lewat kuning dan jingga (kelas 5–6, pinggiran kota) sampai merah/putih (kelas 8–9, kawasan kota yang terang sekali)."
+        },
+        {
+          "question": "Peringkat skala langit gelap berapa yang dianggap baik untuk melihat bintang?",
+          "answer": "Kelas 1–4 berada di ujung yang lebih gelap, dan kelas 5–6 lebih terang. Itu petunjuk perencanaan, bukan janji bahwa Anda akan melihat Bima Sakti."
+        },
+        {
+          "question": "Seberapa akurat peta langit gelap ini?",
+          "answer": "Peringkatnya adalah perkiraan dari model, bukan pengukuran di tempat — berguna untuk membandingkan lokasi dan merencanakan lebih dulu, tetapi faktor setempat pada malam tertentu bisa menggeser apa yang benar-benar terlihat."
+        },
+        {
+          "question": "Apakah peta langit gelap ini hanya mencakup negara tertentu?",
+          "answer": "Tidak. Peta langit gelap mencakup lokasi di seluruh dunia, jadi Anda bisa memeriksa peringkat skala langit gelap untuk kota, taman, atau koordinat mana pun di Bumi."
+        }
+      ],
+      "feedbackTitle": "Masukan",
+      "feedbackAboutLink": "Tentang & data",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Halaman terkait",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Peta polusi cahaya dunia"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "Peta skala Bortle"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Peta polusi cahaya Amerika Serikat"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Taman langit gelap"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "Tempat terbaik melihat bintang",
+    "subtitle": "Cari tempat yang lebih gelap untuk melihat bintang di sekitar kota atau titik yang Anda pilih.",
+    "navLabel": "Tempat terbaik melihat bintang",
+    "legend": {
+      "title": "Tempat melihat bintang terbaik (data satelit VIIRS · {styleLabel})",
+      "hint": "Penanda ungu bernomor adalah tempat yang disarankan algoritma; titik berwarna adalah Tempat Langit Gelap tersertifikasi. Klik penanda mana pun, atau petanya sendiri, untuk melihat detail."
+    },
+    "infoPanel": {
+      "openAria": "Buka pertanyaan umum tempat terbaik melihat bintang",
+      "closeAria": "Tutup pertanyaan umum",
+      "title": "Pertanyaan umum tempat terbaik melihat bintang",
+      "intro": "Begini cara menemukan tempat terbaik melihat bintang di dekat Anda.",
+      "qa": [
+        {
+          "question": "Apa yang membuat suatu lokasi baik untuk melihat bintang?",
+          "answer": "Tempat terbaik melihat bintang punya polusi cahaya yang minimal, biasanya kelas 1–4 pada skala langit gelap, bersama cakrawala yang terbuka dan cuaca yang stabil — taman nasional, gurun, dan daerah pedesaan yang jauh dari kota biasanya mendapat nilai tertinggi."
+        },
+        {
+          "question": "Bagaimana cara menemukan tempat melihat bintang di dekat saya?",
+          "answer": "Cari daerah Anda di peta untuk melihat lokasi di sekitar yang diurutkan menurut kegelapan langit — perjalanan singkat keluar dari kota pun bisa menempatkan Anda di lokasi yang terasa lebih baik untuk melihat bintang."
+        },
+        {
+          "question": "Di mana Bima Sakti bisa dilihat?",
+          "answer": "Tempat yang lebih gelap membantu, dan kota biasanya menyembunyikannya, tetapi kegelapan saja tidak menjamin pemandangan. Panduan Bima Sakti membahas musim dan Bulan. Pencarian ini tidak menjanjikan bahwa Anda akan melihatnya."
+        },
+        {
+          "question": "Apa beda tempat melihat bintang yang cukup baik dan yang sangat baik?",
+          "answer": "Tempat yang cukup baik hanya perlu polusi cahaya rendah dan langit terbuka. Tempat yang sangat baik juga punya cahaya bulan yang minimal, cuaca yang baik, dan ketinggian, yang mengurangi kabut atmosfer."
+        },
+        {
+          "question": "Bagaimana dengan melihat bintang di Colorado atau di sekitar Denver?",
+          "answer": "Denver berada di Front Range yang terang. Untuk pola negara bagian dan tempat dalam cuplikan kami, buka peta polusi cahaya Colorado. Halaman ini tetap bisa mencari di sekitar titik yang Anda pilih, termasuk Denver, tetapi hasilnya adalah model, bukan jaminan untuk malam ini."
+        },
+        {
+          "question": "Apakah ini pencari lokasi gelap?",
+          "answer": "Cari kota atau titik di peta, dan hasilnya adalah tempat yang lebih gelap di sekitarnya, diurutkan dari model lampu malam. Pencariannya ada di situs ini."
+        },
+        {
+          "question": "Apakah ini memberi tahu apakah malam ini cerah, dan apakah hanya untuk belahan bumi utara?",
+          "answer": "Tidak. Awan malam ini bukan urusan halaman ini. Peta malam cerah adalah iklim malam cerah historis, bukan prakiraan. Pencarian bekerja di kedua belahan bumi; belahan bumi utara bukan mode khusus."
+        }
+      ],
+      "feedbackTitle": "Masukan",
+      "feedbackAboutLink": "Tentang & data",
+      "feedbackEmailLabel": "Email",
+      "relatedTitle": "Halaman terkait",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Peta polusi cahaya Amerika Serikat"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "Peta polusi cahaya Colorado"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Taman langit gelap"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "Di mana melihat Bima Sakti"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "Iklim malam cerah"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "Cari lokasi…",
+    "searching": "Mencari…",
+    "noResults": "Tidak ada hasil"
+  },
+  "legend": {
+    "title": "Intensitas polusi cahaya (data satelit VIIRS · {styleLabel})",
+    "hint": "Klik peta untuk melihat kelas Bortle dan nilai SQM perkiraan di titik itu"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "Buka penganalisis kecerahan foto langit",
+    "closeAria": "Tutup penganalisis kecerahan foto langit",
+    "title": "Analisis foto langit",
+    "tipZenith": "Arahkan kamera lurus ke atas, ke zenit",
+    "tipClearSky": "Ambil foto pada malam hari saat langit cerah",
+    "tipAutoMode": "Pakai mode kamera bawaan/otomatis (tanpa eksposur panjang manual)",
+    "takePhoto": "Ambil foto",
+    "choosePhoto": "Pilih foto",
+    "analyzing": "Menganalisis foto…",
+    "error": "Foto itu tidak bisa dibaca — coba foto lain.",
+    "estimatedBortleLabel": "Kelas Bortle perkiraan",
+    "referenceSqmLabel": "SQM acuan",
+    "avgBrightnessLabel": "Kecerahan rata-rata",
+    "visibleStarsLabel": "Perkiraan bintang yang terlihat",
+    "reanalyze": "Analisis ulang",
+    "disclaimer": "Hanya perkiraan kasar — membaca kecerahan piksel rata-rata foto di perangkat Anda, tidak dikalibrasi terhadap acuan sungguhan (tanpa EXIF, tanpa bintang acuan yang diketahui, tanpa fotometri profesional). Eksposur otomatis kamera sangat berbeda antar ponsel, jadi perlakukan ini sebagai ilustrasi, bukan pengukuran — nilai Bortle/SQM milik peta sendiri (dari data satelit sungguhan) jauh lebih bisa diandalkan.",
+    "severity": {
+      "excellent": "Sangat baik",
+      "good": "Baik",
+      "moderate": "Sedang",
+      "high": "Tinggi",
+      "veryHigh": "Sangat tinggi"
+    }
+  },
+  "moonPhase": {
+    "openAria": "Buka panel fase bulan",
+    "closeAria": "Tutup panel fase bulan",
+    "title": "Fase bulan",
+    "ageDays": "Usia {n} hari",
+    "illumination": "Iluminasi: {n}%",
+    "nextPhases": "Fase penting yang akan datang",
+    "phaseLabels": {
+      "new-moon": "Bulan baru",
+      "waxing-crescent": "Bulan sabit awal",
+      "first-quarter": "Perbani awal",
+      "waxing-gibbous": "Bulan cembung awal",
+      "full-moon": "Bulan purnama",
+      "waning-gibbous": "Bulan cembung akhir",
+      "last-quarter": "Perbani akhir",
+      "waning-crescent": "Bulan sabit akhir"
+    }
+  },
+  "locationHistory": {
+    "openAria": "Buka panel riwayat lokasi",
+    "closeAria": "Tutup panel riwayat lokasi",
+    "title": "Riwayat lokasi",
+    "clear": "Hapus",
+    "empty": "Belum ada riwayat — klik sebuah titik di peta untuk mulai",
+    "addToCompareAria": "Tambahkan ke perbandingan",
+    "compareTitle": "Perbandingan (dari tergelap ke tercerah)",
+    "darkestBadge": "Tergelap",
+    "ratioNote": "Rasio latar langit adalah perbandingan kecerahan fisik, bukan perkiraan waktu eksposur atau rasio sinyal terhadap derau.",
+    "relativeTime": {
+      "justNow": "Baru saja",
+      "minutesAgo": "{n} mnt lalu",
+      "hoursAgo": "{n} jam lalu",
+      "daysAgo": "{n} hari lalu"
+    }
+  },
+  "mapControls": {
+    "openAria": "Buka kontrol peta",
+    "closeAria": "Tutup kontrol peta",
+    "title": "Kontrol peta",
+    "basemapLabel": "Peta dasar",
+    "lightPollutionLayerLabel": "Lapisan polusi cahaya (VIIRS 2025)",
+    "weatherOverlayLabel": "Lapisan cuaca",
+    "darkSkyPlacesLabel": "Tempat langit gelap tersertifikasi",
+    "auroraLabel": "Probabilitas aurora (prakiraan NOAA)",
+    "terminatorLabel": "Garis batas siang/malam",
+    "colorStyleLabel": "Gaya warna",
+    "opacityLabel": "Opasitas"
+  },
+  "locationDetail": {
+    "title": "Detail lokasi",
+    "closeAria": "Tutup detail lokasi",
+    "loadingPlaceName": "Mencari nama…",
+    "unknownPlace": "Lokasi tidak dikenal",
+    "loading": "Memuat…",
+    "errorText": "Gagal memuat — coba lagi",
+    "retry": "Coba lagi",
+    "bortleUnitLabel": "Kelas Bortle · {desc} (perkiraan)",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "Perkiraan bintang yang terlihat mata telanjang: ~{min}-{max} (perkiraan kasar)",
+    "trendLoading": "Memuat grafik tren…",
+    "weatherLoading": "Memuat cuaca…",
+    "clearNightsLoading": "Memuat iklim malam cerah…",
+    "clearNightsLabel": "Malam cerah ({month})",
+    "clearNightsValue": "{percent}%",
+    "clearNightsCaption": "Bagian malam di {month} yang langitnya sebagian besar cerah, berdasarkan {years} tahun terakhir data cuaca historis — perkiraan iklim, bukan prakiraan.",
+    "viewInStarMap": "Lihat lokasi ini di peta bintang"
+  },
+  "darkSkyPlace": {
+    "title": "Tempat langit gelap tersertifikasi",
+    "closeAria": "Tutup detail tempat langit gelap",
+    "yearLabel": "Ditetapkan: {year}",
+    "areaLabel": "Luas daratan: {area}",
+    "linkText": "Lihat di DarkSky.org ↗"
+  },
+  "trendChart": {
+    "title": "Tren polusi cahaya ({startYear}-{endYear}, SQM lebih tinggi = lebih gelap)",
+    "ariaLabel": "Grafik batang tren SQM tahunan",
+    "tooltip": "{year}: SQM ≈ {sqm}, Bortle {bortleClass}",
+    "estimatedTooltip": "{year} (perkiraan): SQM ≈ {sqm}, Bortle {bortleClass} — proyeksi tren, bukan data satelit",
+    "estimatedYearLabel": "{year} (perkiraan)",
+    "estimatedCaption": "{year} adalah proyeksi berdasarkan tren tahun-tahun terakhir — komposit satelit untuk {year} belum terbit."
+  },
+  "directionalSkyBrightness": {
+    "title": "Kecerahan langit menurut arah",
+    "loading": "Memuat kecerahan langit menurut arah…",
+    "darkestLabel": "Langit tergelap",
+    "brightestLabel": "Pendar tercerah",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "Perkiraan pendar langit menurut arah kompas, berdasarkan sumber cahaya di sekitar — model yang disederhanakan, bukan simulasi rambatan atmosfer yang presisi."
+  },
+  "weatherSection": {
+    "title": "Cuaca malam",
+    "bestNightLabel": "Malam pengamatan terbaik",
+    "scoreUnit": "poin",
+    "cloudLabel": "Awan {n}%",
+    "moonLabel": "Bulan {n}%",
+    "bestBadge": "Terbaik {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n} km",
+    "footer": "Data cuaca dari Open-Meteo",
+    "yesterday": "Kemarin",
+    "today": "Hari ini",
+    "weekdays": [
+      "Min",
+      "Sen",
+      "Sel",
+      "Rab",
+      "Kam",
+      "Jum",
+      "Sab"
+    ],
+    "constraintCloud": "Faktor pembatas utama: tutupan awan",
+    "constraintMoon": "Faktor pembatas utama: cahaya bulan",
+    "constraintLightPollution": "Faktor pembatas utama: polusi cahaya",
+    "constraintNone": "Kondisinya terlihat baik",
+    "tiers": {
+      "poor": "Buruk",
+      "marginal": "Pas-pasan",
+      "fair": "Cukup",
+      "good": "Baik"
+    }
+  },
+  "exposureCalculator": {
+    "title": "Kalkulator eksposur (perkiraan sederhana)",
+    "cameraTypeLabel": "Jenis kamera",
+    "focalRatioLabel": "Rasio fokus f/",
+    "recommendedLabel": "Sub-eksposur yang disarankan",
+    "cappedNote": "Dibatasi pada sub-eksposur maksimum {maxSeconds} detik — anggaran derau langit gelap bisa mengizinkan lebih lama, tetapi ketelitian pelacakan, jejak satelit, dan hal semacam itu membuatnya tidak praktis",
+    "footnote": "Perkiraan sinyal latar langit dari SQM {sqm}, dengan target kontribusi derau baca {pct}% — perkiraan sederhana sebagai acuan saja, bukan panduan eksposur yang presisi.",
+    "cameraPresets": {
+      "cooled-cmos": "CMOS berpendingin",
+      "uncooled-cmos": "CMOS tanpa pendingin",
+      "dslr": "DSLR/mirrorless"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "Langit gelap yang sangat baik",
+      "2": "Langit gelap yang biasa",
+      "3": "Langit pedesaan",
+      "4": "Peralihan pedesaan/pinggiran kota",
+      "5": "Langit pinggiran kota",
+      "6": "Langit pinggiran kota yang terang",
+      "7": "Peralihan pinggiran kota/kota",
+      "8": "Langit kota",
+      "9": "Langit pusat kota"
+    },
+    "weatherCodes": {
+      "0": "Cerah",
+      "1": "Sebagian besar cerah",
+      "2": "Berawan sebagian",
+      "3": "Mendung",
+      "45": "Kabut",
+      "48": "Kabut",
+      "51": "Gerimis",
+      "53": "Gerimis",
+      "55": "Gerimis",
+      "56": "Hujan beku",
+      "57": "Hujan beku",
+      "61": "Hujan",
+      "63": "Hujan",
+      "65": "Hujan lebat",
+      "66": "Hujan beku",
+      "67": "Hujan beku",
+      "71": "Salju",
+      "73": "Salju",
+      "75": "Salju lebat",
+      "77": "Butiran salju",
+      "80": "Hujan singkat",
+      "81": "Hujan singkat",
+      "82": "Hujan singkat lebat",
+      "85": "Hujan salju",
+      "86": "Hujan salju lebat",
+      "95": "Badai petir",
+      "96": "Badai petir dengan es",
+      "99": "Badai petir dengan es"
+    },
+    "unknownWeather": "Cuaca tidak dikenal",
+    "darkSkyCategories": {
+      "park": "Taman Langit Gelap",
+      "community": "Komunitas Langit Gelap",
+      "sanctuary": "Suaka Langit Gelap",
+      "reserve": "Cagar Langit Gelap",
+      "urban": "Tempat Langit Malam Perkotaan"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "Klasik",
+        "description": "Zona yang jelas"
+      },
+      "soft": {
+        "label": "Terang",
+        "description": "Intensitas halus"
+      },
+      "vivid": {
+        "label": "Pendar",
+        "description": "Sebaran pendar langit"
+      },
+      "amber": {
+        "label": "Ilmiah",
+        "description": "Skala SQM tetap"
+      }
+    },
+    "basemaps": {
+      "street": "Jalan",
+      "dark": "Gelap",
+      "satellite": "Satelit"
+    },
+    "weatherOverlays": {
+      "none": "Tidak ada",
+      "clouds": "Awan",
+      "rain": "Curah hujan"
+    }
+  },
+  "starMap": {
+    "navLabel": "Peta bintang",
+    "pageTitle": "Peta bintang",
+    "pageSubtitle": "Peta langit malam langsung: bintang, planet, Bulan, dan Matahari untuk waktu dan tempat yang Anda pilih.",
+    "loadingCanvas": "Memuat langit malam…",
+    "dateTimeSectionLabel": "Waktu pengamatan",
+    "locationSectionLabel": "Lokasi pengamatan",
+    "dateLabel": "Tanggal",
+    "timeLabel": "Waktu",
+    "nowButton": "Langsung ke sekarang",
+    "liveIndicator": "● Langsung",
+    "frozenIndicator": "Jeda pada waktu yang dipilih",
+    "dragHint": "Seret atau usap untuk melihat sekeliling",
+    "contextLostMessage": "Render dijeda (peramban mengambil kembali sumber grafis halaman ini, biasanya karena tab berada di latar atau tidak terlihat) -- biasanya lanjut sendiri begitu tab ini terlihat lagi; muat ulang halaman jika tidak.",
+    "speedLabel": "Kecepatan",
+    "speedLive": "Langsung",
+    "speedPaused": "Jeda",
+    "speedForwardMinute": "1 mnt/dtk",
+    "speedForwardHour": "1 jam/dtk",
+    "speedForwardDay": "1 hari/dtk",
+    "speedReverseMinute": "Mundur 1 mnt/dtk",
+    "speedReverseHour": "Mundur 1 jam/dtk",
+    "speedReverseDay": "Mundur 1 hari/dtk",
+    "searchPlaceholder": "Cari objek langit (planet/bintang/M31…)",
+    "searchNoResults": "Tidak ada objek yang cocok",
+    "searchAria": "Cari objek langit",
+    "fovLabel": "FOV {fov}°",
+    "zoomInAria": "Perbesar",
+    "zoomOutAria": "Perkecil",
+    "fullscreenEnterAria": "Masuk layar penuh",
+    "fullscreenExitAria": "Keluar layar penuh",
+    "fullscreenLabel": "Layar penuh",
+    "nightModeLabel": "Mode malam",
+    "atmosphereLabel": "Atmosfer",
+    "azimuthalGridLabel": "Kisi azimut",
+    "equatorialGridLabel": "Kisi ekuator",
+    "planetNames": {
+      "Sun": "Matahari",
+      "Moon": "Bulan",
+      "Mercury": "Merkurius",
+      "Venus": "Venus",
+      "Mars": "Mars",
+      "Jupiter": "Jupiter",
+      "Saturn": "Saturnus",
+      "Uranus": "Uranus",
+      "Neptune": "Neptunus"
+    }
+  },
+  "guides": {
+    "backToMap": "Kembali ke peta dunia",
+    "openFullMap": "Buka tampilan ini di peta penuh",
+    "mapCaption": "Peta yang tertanam memakai pita warna klasik dan titik tempat yang ditetapkan. Gaya, aurora, cuaca, dan garis siang-malam ada di peta penuh.",
+    "mapPlaceholderTitle": "Peta polusi cahaya interaktif",
+    "mapPlaceholderBody": "Peta dimuat ketika bagian ini masuk ke tampilan, atau ketika Anda memilih untuk membukanya.",
+    "mapPlaceholderAction": "Muat peta",
+    "mapHeading": "Peta",
+    "toolEntryTitle": "Buka sebuah tempat di peta",
+    "toolEntryBody": "Cari sebuah tempat, lalu peta polusi cahaya dunia terbuka di sana. Halaman ini tidak menggambar lapisan kecerahannya sendiri.",
+    "placesTitle": "Tempat yang ditetapkan",
+    "placesBody": "Setiap baris adalah tempat DarkSky International yang disimpan bersama situs ini: nama, kategori, tahun, dan tautan ke halaman tempat itu. Tahun yang kosong memang tidak ada di catatan. Daftar komunitas atau perkotaan adalah kebijakan pencahayaan, bukan pengukuran langit.",
+    "noPlaces": "Tidak ada tempat yang ditetapkan dalam daftar ini yang jatuh di dalam negara bagian. Peta tetap menampilkan lampu malam. Negara bagian terdekat ditautkan di bawah.",
+    "yearLabel": "Ditetapkan pada {year}",
+    "yearMissing": "Tahun tidak ada di catatan",
+    "unitedStates": "Amerika Serikat",
+    "officialLink": "Catatan DarkSky",
+    "directoryFilter": "Saring menurut nama",
+    "directoryAll": "Semua kategori",
+    "directoryEmpty": "Tidak ada tempat yang cocok dengan saringan itu.",
+    "faqTitle": "Pertanyaan",
+    "relatedTitle": "Halaman terkait",
+    "sourcesTitle": "Sumber",
+    "sourceViirs": "Lampu malam tahunan NOAA VIIRS (V22) di Google Earth Engine",
+    "sourceAbout": "Bagaimana situs ini mengubah radiasi menjadi SQM dan kelas Bortle perkiraan",
+    "sourceDarkSky": "Setiap tautan tempat membuka catatan DarkSky International yang tersimpan untuk tempat itu. Situs ini tidak menambahkan tingkat perak atau emas, dan tidak mengarang aturan akses.",
+    "navUs": "Peta polusi cahaya Amerika Serikat",
+    "navParks": "Taman langit gelap",
+    "navWhat": "Apa itu polusi cahaya",
+    "usStatsTitle": "Tentang rata-rata nasional",
+    "usStatsBody": "Halaman ini tidak membuka dengan satu angka nasional. Sebagian besar daratan Amerika Serikat adalah pedesaan, jadi rata-rata berbobot luas akan menggambarkan lahan kosong lebih daripada kota atau bumi perkemahan. Halaman peringkat merata-ratakan konversi sederhana lampu malam NOAA VIIRS untuk tiap negara. Halaman Tentang dan data menjelaskan konversi itu. Ini bukan pembacaan alat ukur kualitas langit.",
+    "stateNames": {
+      "texas": "Texas",
+      "california": "California",
+      "colorado": "Colorado",
+      "florida": "Florida",
+      "utah": "Utah",
+      "oregon": "Oregon",
+      "michigan": "Michigan",
+      "arizona": "Arizona",
+      "minnesota": "Minnesota",
+      "wisconsin": "Wisconsin",
+      "ohio": "Ohio",
+      "washington": "Washington"
+    }
+  }
+}

@@ -7,7 +7,7 @@ export const zhGuides: Record<string, GuideCopy> = {
   us: {
     metaTitle: "美国光污染地图 – 美国夜间灯光与暗夜",
     metaDescription:
-      "打开对准美国的光污染地图。城市走廊和乡村看到的是不同的天空。州页面包括得克萨斯、加利福尼亚、科罗拉多和其他九个州。",
+      "在光污染地图上查看美国。城市走廊和乡村看到的是不同的天空。州页面包括得克萨斯、加利福尼亚、科罗拉多和其他九个州。",
     h1: "美国光污染地图",
     eyebrow: "美国",
     lede: [
@@ -133,7 +133,7 @@ export const zhGuides: Record<string, GuideCopy> = {
       },
       {
         id: "use",
-        heading: "怎么读一个针",
+        heading: "怎么看一个图钉",
         paragraphs: [
           "Borrego Springs 和 Julian 是沙漠公园旁边的社区记录。社区记录是照明政策。死亡谷和约书亚树被存为公园。安沙-博雷戈的类别是公园，但我们的副本里年份为空，所以这里不编一个年份。",
           "点击针可以得到近似等级。园区规定、封路和门票在土地管理机构的网站上，不在这里。这一页也不给出加州平均 SQM。",
@@ -200,7 +200,7 @@ export const zhGuides: Record<string, GuideCopy> = {
         answer: "不是。快照里没有丹佛这条认证。它在卫星图层上是明亮的都市。",
       },
       {
-        question: "Westcliffe 和 Silver Cliff 等于荒野公园吗？",
+        question: "Westcliffe 和 Silver Cliff 是荒野公园吗？",
         answer: "它们被存为社区，年份 2015。那是照明政策记录。出发前请读地点页。",
       },
       {
@@ -214,7 +214,7 @@ export const zhGuides: Record<string, GuideCopy> = {
     ]),
   },
   florida: {
-    metaTitle: "佛罗里达州光污染地图与暗空",
+    metaTitle: "佛罗里达州光污染地图与暗夜地图",
     metaDescription:
       "打开佛罗里达州光污染地图。迈阿密、坦帕、奥兰多和杰克逊维尔集中了大部分灯光。基西米草原和大柏树链到各自的 DarkSky 页面。",
     h1: "佛罗里达州光污染地图",
@@ -310,7 +310,7 @@ export const zhGuides: Record<string, GuideCopy> = {
     ]),
   },
   oregon: {
-    metaTitle: "俄勒冈州光污染地图与暗空",
+    metaTitle: "俄勒冈州光污染地图与暗夜地图",
     metaDescription:
       "打开俄勒冈州光污染地图。威拉米特谷是亮带。俄勒冈内陆保护区和高原沙漠公园链到各自的 DarkSky 页面。",
     h1: "俄勒冈州光污染地图",

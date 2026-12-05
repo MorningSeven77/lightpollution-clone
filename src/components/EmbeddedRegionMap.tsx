@@ -143,12 +143,12 @@ export default function EmbeddedRegionMap({ initialView }: { initialView: MapVie
             <button
               type="button"
               onClick={locate}
-              className="absolute bottom-4 left-4 z-10 rounded-md border border-white/10 bg-zinc-900/90 px-3 py-2 text-xs text-zinc-100 shadow-lg backdrop-blur hover:bg-zinc-800"
+              className="absolute bottom-4 start-4 z-10 rounded-md border border-white/10 bg-zinc-900/90 px-3 py-2 text-xs text-zinc-100 shadow-lg backdrop-blur hover:bg-zinc-800"
             >
               {locating ? t("locatingLabel") : t("useMyLocation")}
             </button>
             {geoError && (
-              <p className="absolute bottom-14 left-4 z-10 max-w-xs rounded-md bg-zinc-900/90 px-2 py-1 text-xs text-red-300">
+              <p className="absolute bottom-14 start-4 z-10 max-w-xs rounded-md bg-zinc-900/90 px-2 py-1 text-xs text-red-300">
                 {t("geolocationError")}
               </p>
             )}

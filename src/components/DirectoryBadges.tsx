@@ -19,7 +19,7 @@ export default function DirectoryBadges() {
         onClick={() => setOpen((v) => !v)}
         aria-label="Featured on"
         aria-expanded={open}
-        className="absolute bottom-2 right-12 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-zinc-900/90 text-sm text-zinc-100 shadow-lg backdrop-blur hover:bg-zinc-800"
+        className="absolute bottom-2 end-12 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-zinc-900/90 text-sm text-zinc-100 shadow-lg backdrop-blur hover:bg-zinc-800"
       >
         🏅
       </button>
@@ -47,7 +47,7 @@ export default function DirectoryBadges() {
           contribute to their ancestor's auto width), squeezing the 260px-
           wide DANG badge down to ~110px. */}
       <div
-        className={`absolute bottom-12 right-12 z-40 flex-col items-end gap-2 ${open ? "flex" : "hidden"}`}
+        className={`absolute bottom-12 end-12 z-40 flex-col items-end gap-2 ${open ? "flex" : "hidden"}`}
         aria-hidden={!open}
       >
         <a href="https://dang.ai" target="_blank" rel="dofollow noopener" style={{ display: "inline-block", textDecoration: "none" }}>

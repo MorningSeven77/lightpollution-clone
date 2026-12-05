@@ -370,7 +370,7 @@
   },
   "bestPlacesToStargaze": {
     "title": "最佳观星地点",
-    "subtitle": "围绕一个城镇或你选的地点，查找更暗的观星地方。",
+    "subtitle": "围绕一个城镇或你选的地点，查找更暗的观星地点。",
     "navLabel": "最佳观星地点",
     "legend": {
       "title": "最佳观星地点（VIIRS 卫星数据 · {styleLabel}）",

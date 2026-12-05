@@ -88,7 +88,7 @@ export default function LocationHistoryPanel({ open, onOpenChange, onSelectLocat
       </button>
 
       {!open && (
-        <span className="pointer-events-none absolute right-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+        <span className="pointer-events-none absolute end-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
           {t("title")}
         </span>
       )}
@@ -145,7 +145,7 @@ export default function LocationHistoryPanel({ open, onOpenChange, onSelectLocat
                     <button
                       type="button"
                       onClick={() => onSelectLocation(entry.lat, entry.lng)}
-                      className="min-w-0 flex-1 text-left hover:text-emerald-400"
+                      className="min-w-0 flex-1 text-start hover:text-emerald-400"
                     >
                       <div className="truncate font-medium">
                         {entry.placeName ?? `${entry.lat.toFixed(2)}, ${entry.lng.toFixed(2)}`}

@@ -3,19 +3,8 @@ import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/JsonLd";
 import ClientMessages from "@/i18n/ClientMessages";
 import { pageMetadata } from "@/lib/pageMetadata";
+import { toolPageCopy } from "@/content/toolPageCopy";
 import { breadcrumb, localizedUrl, webPage } from "@/lib/structuredData";
-
-const PAGE_COPY = {
-  en: {
-    title: "Star Map – Live Night Sky Map",
-    description:
-      "Look around a live night sky: stars, planets, the Moon, and the Sun for a time and place you choose.",
-  },
-  zh: {
-    title: "星空图 – 实时夜空星图",
-    description: "查看实时夜空：按你选的时间和地点显示恒星、行星、月亮和太阳。",
-  },
-} as const;
 
 const PATH = "/star-map";
 
@@ -25,8 +14,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = locale === "zh" ? PAGE_COPY.zh : PAGE_COPY.en;
-  return pageMetadata(locale, PATH, copy);
+  const copy = toolPageCopy("star-map", locale);
+  const tHeader = await getTranslations({ locale, namespace: "siteHeader" });
+  return pageMetadata(locale, PATH, {
+    title: copy.title,
+    description: copy.description,
+    siteName: tHeader("title"),
+  });
 }
 
 export default async function StarMapLayout({
@@ -37,7 +31,7 @@ export default async function StarMapLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const copy = locale === "zh" ? PAGE_COPY.zh : PAGE_COPY.en;
+  const copy = toolPageCopy("star-map", locale);
   const t = await getTranslations({ locale, namespace: "starMap" });
   const tHeader = await getTranslations({ locale, namespace: "siteHeader" });
   const url = localizedUrl(locale, PATH);

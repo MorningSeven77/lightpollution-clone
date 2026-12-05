@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "現在地を使う",
+    "locatingLabel": "位置を取得しています…",
+    "geolocationError": "位置を取得できませんでした",
+    "locationPlaceholder": "地点を検索…",
+    "searching": "検索しています…",
+    "noResults": "結果がありません"
+  },
+  "goldenHour": {
+    "navLabel": "ゴールデンアワー",
+    "closeAria": "ゴールデンアワーの計算を閉じる",
+    "pageTitle": "ゴールデンアワーはいつ？",
+    "pageSubtitle": "日の出、日没、ゴールデンアワー、ブルーアワーと、光がどの方角から来るか。",
+    "backToMap": "← 地図に戻る",
+    "dateLabel": "日付",
+    "coordsApprox": "{lat}, {lng} · 約 UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · 端末の現地時刻",
+    "sunrise": "日の出",
+    "sunset": "日没",
+    "morningBlueHour": "朝のブルーアワー",
+    "morningGoldenHour": "朝のゴールデンアワー",
+    "eveningGoldenHour": "夕方のゴールデンアワー",
+    "eveningBlueHour": "夕方のブルーアワー",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "方位 {azimuth}°",
+    "notApplicable": "この地点では、この日には起こりません",
+    "definitionTitle": "ゴールデンアワーとブルーアワーとは",
+    "definitionBody": "ゴールデンアワーは、太陽の高度が地平線の -4° から +6° のあいだにある時間です。光は暖色で低く、方向があります。ブルーアワーは -6° から -4° の、より深い薄明で、空がコバルト色に寄ります。（定義：NOAA／アメリカ海軍天文台）",
+    "timezoneNote": "現在地を使うときは、端末の現地時刻です。検索した地点は、本当のタイムゾーンではなく経度からの概算です。タイムゾーンや夏時間の境界付近では、最大1時間ずれることがあります。",
+    "compassNorth": "北",
+    "compassEast": "東",
+    "compassSouth": "南",
+    "compassWest": "西"
+  },
+  "bestSpots": {
+    "triggerLabel": "近くの星空観察スポットを探す",
+    "modalTitle": "星空観察スポットを探す",
+    "closeAria": "検索設定を閉じる",
+    "radiusLabel": "検索半径",
+    "maxResultsLabel": "最大件数",
+    "minDistanceLabel": "地点の最小間隔",
+    "cancel": "キャンセル",
+    "startSearch": "検索を開始",
+    "searching": "検索しています…",
+    "searchError": "検索に失敗しました。もう一度お試しください",
+    "resultsTitle": "結果（{count}）",
+    "closeResultsAria": "結果を閉じる",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "スコア {score}"
+  },
+  "rankings": {
+    "navLabel": "ランキング",
+    "pageTitle": "世界の光害ランキング",
+    "pageSubtitle": "VIIRS 衛星データに基づく、国・地域ごとの平均 SQM と光害の倍率。",
+    "backToMap": "← 地図に戻る",
+    "searchPlaceholder": "国・地域を検索…",
+    "columnRank": "順位",
+    "columnCountry": "国・地域",
+    "columnCode": "コード",
+    "columnAvgSqm": "平均 SQM",
+    "columnRatio": "倍率",
+    "columnBortleLe4": "ボートル ≤ 4",
+    "columnPixels": "ピクセル",
+    "columnTrend": "推移",
+    "trendButtonLabel": "推移",
+    "collapseButtonLabel": "折りたたむ",
+    "noResults": "一致しません",
+    "countLabel": "{count} の国・地域",
+    "methodologyTitle": "算出方法",
+    "methodologyBody": "平均 SQM は、年間の VIIRS 夜間光合成から、国・地域の陸域について画素ごとに簡略換算した SQM（このサイトの地図と地点詳細と同じ式）を平均したものです。専門的な光害地図帳が使う大気伝播モデルや、同じ境界データセットではありません。百分の数程度の差はノイズと見てください。倍率は、この一覧で最も暗い国・地域に対する天空背景の明るさの倍数です（10^((darkest − this)/2.5)。星等の標準的な関係）。「ボートル ≤ 4」は、その陸域のうちボートル等級 4 か、それより暗い割合です。",
+    "expandTrendAria": "{country} の年次推移を表示",
+    "collapseTrendAria": "{country} の年次推移を隠す"
+  },
+  "countryTrend": {
+    "loading": "年次推移を読み込んでいます…",
+    "error": "この国の年次推移を読み込めませんでした。しばらくしてからもう一度お試しください。",
+    "latestYearLabel": "最新年",
+    "latestSqmLabel": "最新の平均 SQM",
+    "latestRatioLabel": "最新の倍率",
+    "bortleLe4Label": "ボートル ≤ 4",
+    "yearSpanLabel": "年の範囲",
+    "latestPixelsLabel": "最新のピクセル数",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "SQM の推移、{startYear}–{endYear}",
+    "chartAriaLabel": "年平均 SQM の折れ線グラフ",
+    "distributionTitle": "ボートル 1–9 の分布（面積加重、{year}）",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "上の表は全地域をあらかじめ計算したものですが、これは開いた国だけをその場で計算しています。小さい国はほぼ元の解像度でサンプルし、ロシアやカナダのような非常に大きい国は速く返すために粗い格子を使います。上の SQM とボートルの列より権威のある数字ではなく、精度を落とした補足と見てください。"
+  },
+  "aboutData": {
+    "navLabel": "サイトとデータ",
+    "eyebrow": "透明性とデータ",
+    "pageTitle": "この地図とデータの出どころ",
+    "pageSubtitle": "光害マップの作り方、数字の意味、データの出どころ。",
+    "backToMap": "← 地図に戻る",
+    "dataStatusTitle": "いま使っているデータ",
+    "dataStatusBadge": "年間衛星レイヤー",
+    "dataStatusBody": "この地図を作った時点で、Google Earth Engine から使えた、完結している最新の NOAA VIIRS 年間合成です。新しい年へ更新するにはソースコードの変更が必要で、予定どおり自動では更新しません。",
+    "producedTitle": "地図の作り方",
+    "producedStep1Title": "01 · 衛星の入力",
+    "producedStep1Body": "NOAA の VIIRS Day/Night Band の年間合成が、地図上の各地点の人工光の放射輝度です。",
+    "producedStep2Title": "02 · 夜空の明るさのモデル",
+    "producedStep2Body": "その放射輝度を、簡略な対数の式で SQM に似た明るさへ換算します。意図的に簡略した近似であり、Falchi と Cinzano の World Atlas のような専門的な光害地図帳が使う、本物の大気放射伝達モデルではありません。",
+    "producedStep3Title": "03 · 読み方",
+    "producedStep3Body": "比べるときは SQM の方が細かい値です。ボートル等級は、そのモデル上の明るさから導いた、よく引用される簡略な目安であり、現地で目視した等級そのものではありません。",
+    "limitsTitle": "大切な限界",
+    "limitsBody": "実際の観察は、雲、エアロゾル、雪、月光、一時的な照明、地形、近くの遮蔽にも左右されます。モデルの値を、その場の実測や、見えることの保証として扱わないでください。遠征の計画では、この地図に組み込まれた天気、月相、晴夜の道具と合わせ、できるときは現地でも確かめてください。",
+    "otherFeaturesTitle": "この地図にあるほかの見積もり",
+    "otherFeaturesBody": "夜間の天気スコア、露出計算、晴夜の気候統計、方向別の夜空の明るさは、いずれも無料の公開データ（Open-Meteo、NOAA）から作った、簡略な見積もりだと明示しています。精密な予報や測定ではありません。それぞれ、表示している場所で近似の内容を説明しています。",
+    "sourcesTitle": "出典と参照",
+    "sourceViirs": "NOAA VIIRS の年間夜間光合成。光害の主な入力です。",
+    "sourceBortle": "ボートル・ダークスカイ・スケール。地図に出している等級の公開されている参照です。",
+    "sourceOpenMeteo": "Open-Meteo。無料の天気予報と過去アーカイブの API で、夜間の天気と晴夜の機能に使っています。",
+    "sourceNoaaSwpc": "NOAA 宇宙天気予報センター。OVATION オーロラモデルで、オーロラ確率のレイヤーに使っています。",
+    "sourceHyg": "HYG 星表（Hipparcos／Yale／Gliese-Jahreiss、CC BY-SA 4.0）。星図ページの肉眼星およそ 8,900 個の位置と等級です。",
+    "sourceD3Celestial": "d3-celestial（Olaf Frohn、BSD-3-Clause）。星図ページの星座線と、二言語の星座名です。",
+    "sourceAstronomyEngine": "Astronomy Engine（MIT）。星図ページで太陽・月・惑星の位置と恒星時を計算するライブラリです。",
+    "contactTitle": "意見と連絡先",
+    "contactBody": "質問、訂正、意見はメールで受け付けています。",
+    "contactEmailLabel": "メール"
+  },
+  "clearSkyMap": {
+    "pageTitle": "晴夜マップ：過去の晴れた夜",
+    "pageSubtitle": "月ごとの晴れた夜の気候記録です。今夜の予報ではありません。",
+    "backToMap": "← 地図に戻る",
+    "loadingMonths": "月ごとの気候データを読み込んでいます…",
+    "bestMonthLabel": "最も晴れた月",
+    "worstMonthLabel": "最も曇った月",
+    "monthStat": "{month} · {percent}%",
+    "chartCaption": "各暦月について、夜の平均雲量が 30% 以下だった夜の割合です。Open-Meteo の過去アーカイブの直近 5 年に基づく気候の見積もりであり、特定の夜の予報ではありません。",
+    "definitionTitle": "算出方法",
+    "definitionBody": "このページは、過去の晴夜の気候です。今夜の予報ではなく、時間ごとの雲の地図でもありません。各地点の直近 5 つの完結した年について、暦月ごとに夜間の雲量を平均し、平均雲量 30% 以下だった夜の割合を出します。季節の傾向を見るためのもので、ある一夜を約束するものではありません。"
+  },
+  "siteHeader": {
+    "title": "光害マップ",
+    "subtitle": "世界の光害マップ。どこかをクリックすると、おおよそのボートル等級が出ます。",
+    "languageSwitcherAria": "言語を切り替える",
+    "moreMenuLabel": "その他",
+    "moreMenuAria": "その他のページを開く",
+    "otherMapsMenuLabel": "ほかの地図",
+    "otherMapsMenuAria": "ほかの地図メニューを開く"
+  },
+  "infoPanel": {
+    "openAria": "光害マップの質問を開く",
+    "closeAria": "質問を閉じる",
+    "title": "光害マップの質問",
+    "intro": "これは世界の光害マップです。どこかをクリックすると、おおよそのボートル等級が出ます。暗い夜空の地図、ボートル等級の解説、アメリカの州の地図は別のページです。",
+    "qa": [
+      {
+        "question": "この光害マップは何で、どう動いていますか？",
+        "answer": "これは世界の光害マップです。光害地図、世界の夜間光の地図として探すときも同じ道具です。NOAA VIIRS の年間夜間光を使います。地点をクリックすると、おおよその明るさが出ます。検索語に暦年が入っていても開くのはこの道具です。レイヤーは「この地図とデータの出どころ」にある年間夜間光の合成で、検索語の年に合わせて名前を付け替えてはいません。暗い夜空の比較は別ページの暗い夜空マップ、国の範囲はアメリカの光害マップです。"
+      },
+      {
+        "question": "ボートルスケールとは何で、夜空の明るさ（SQM）はどう表しますか？",
+        "answer": "ボートルスケール（ボートル等級）は 9 段階です。ボートル 1 は最も暗い空で天の川がはっきり見え、ボートル 9 は都心で最も明るい星しか残りません。土台は SQM（Sky Quality Meter）で、1 平方秒角あたりの等級という、より細かい夜空の明るさです。測定器を持たなくても、地図のどこかをクリックすれば、今いる場所のおおよそのボートル等級がわかります。"
+      },
+      {
+        "question": "近くの暗い夜空や、光害ゼロの場所はどう探せますか？",
+        "answer": "暗い色は、モデル上の放射輝度が低いという意味で、認定公園のピンではありません。近くの星空観察の場所は、このサイト自身の検索である星空観察スポットを開いてください。認定地はダークスカイパークのページにあり、点としても出せます。本当の光害ゼロを、この地図が証明することはありません。"
+      },
+      {
+        "question": "光害のない夜空はどんな見え方で、光害はどう測り、なぜ起き、どう減らせますか？",
+        "answer": "光害のない夜空の見え方と、光害とは何かは、それぞれ専用のページで説明しています。この地図は衛星の夜間光から明るさを見積もります。極限等級は測らず、比較写真も置いていません。"
+      },
+      {
+        "question": "星空観察、天の川、天体写真にこの地図をどう使いますか？",
+        "answer": "場所の明るさを比べるために使ってください。天の川が見えるかは月、雲、季節にもより、その説明は天の川のページにあります。地点パネルの露出計算は簡略な見積もりで、正しいシャッター速度が一つに決まるものではありません。"
+      },
+      {
+        "question": "流星群やオーロラが見えるかは、この地図でわかりますか？",
+        "answer": "流星群の予報は出していません。オーロラの操作は NOAA の確率レイヤーで、オーロラが見える保証ではありません。専用のオーロラ地図は、このサイトにはありません。"
+      },
+      {
+        "question": "アメリカの特定の州や都市の光害マップはありますか？",
+        "answer": "あります。アメリカの光害マップから、テキサス、カリフォルニア、コロラド、フロリダ、ユタ、オレゴン、ミシガン、アリゾナ、ミネソタ、ウィスコンシン、オハイオ、ワシントンへ行けます。検索すれば、世界地図はニューヨークやラスベガスのような都市へ飛んでいきます。都市だけの別ページはありません。"
+      }
+    ],
+    "feedbackTitle": "フィードバック",
+    "feedbackAboutLink": "サイトとデータ",
+    "feedbackEmailLabel": "メール",
+    "relatedTitle": "関連ページ",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "アメリカの光害マップ"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "ボートルスケール地図"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "暗い夜空マップ"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "近くの星空観察スポット"
+      },
+      {
+        "href": "/star-map",
+        "label": "星図"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "光害とは"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "ダークスカイパーク"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "ボートルスケール地図",
+    "subtitle": "ボートルスケールの地図と等級の解説です。クリックすると、今いる場所のおおよそのボートル等級がわかります。",
+    "navLabel": "ボートルスケール地図",
+    "legend": {
+      "title": "ボートルスケール地図（VIIRS 衛星データ · {styleLabel}）",
+      "hint": "地図をクリックすると、その地点のボートル等級とおおよその SQM が出ます"
+    },
+    "infoPanel": {
+      "openAria": "ボートルスケール地図の質問を開く",
+      "closeAria": "質問を閉じる",
+      "title": "ボートルスケール地図の質問",
+      "intro": "ボートルスケール地図を初めて使うときに、知っておくことです。",
+      "modules": [
+        {
+          "title": "何か",
+          "qa": [
+            {
+              "question": "ボートルスケールとは何ですか？",
+              "answer": "ボートルスケール（正式にはボートル・ダークスカイ・スケール）は、天文学者ジョン・ボートルが 2001 年に作った 9 段階です。ある場所の夜空がどれだけ暗いか、どれだけ光害があるかを、等級 1（手つかず）から等級 9（都心）まで表します。"
+            },
+            {
+              "question": "各ボートル等級は何を意味しますか？",
+              "answer": "ボートル 1 はこの尺度で最も暗い段で、ボートル 2 はその次、手つかずの空から一段明るい空です。ボートル 4 は田舎や郊外の外縁で、まだ明るい側です。天の川は弱りますが、消えはしません。等級 5 と 6 は郊外、等級 7 から 9 は都市の空です。これは元の目視の説明です。この地図の等級は衛星の光を簡略に読んだもので、極限等級の観測ではありません。"
+            }
+          ]
+        },
+        {
+          "title": "仕組み",
+          "qa": [
+            {
+              "question": "今いる場所はボートル何等級ですか？",
+              "answer": "町を検索するか、地図をクリックしてください。パネルに、その地点のおおよそのボートル等級が出ます。実用の問いには答えますが、足元の測定器の読みではありません。"
+            },
+            {
+              "question": "このボートルスケール地図は、実際にはどう動いていますか？",
+              "answer": "地図は NOAA の VIIRS 衛星データから始まります。宇宙から見た人工光の放射輝度です。簡略な対数の式で、それを SQM に似た明るさへ換え、表示するボートル等級はそのモデル値から導いた簡略な目安です。現地の実測ではなく、専門的な World Atlas のような本格的な大気モデルでもありません。"
+            },
+            {
+              "question": "このボートル地図は正確ですか？",
+              "answer": "精密な科学測定ではなく、モデルの見積もりです。実際の夜空は雲、月光、地形にも左右されます。比べるときは SQM の方が細かく、ここのボートル等級は計画のための読みやすい目安であって、見えるものの保証ではありません。"
+            },
+            {
+              "question": "ボートルスケールと SQM の違いは何ですか？",
+              "answer": "SQM（Sky Quality Meter）は mag/arcsec² のモデル上の明るさです。ボートル・ダークスカイ・スケールは、その値を 9 つのわかりやすい区分にまとめます。この地図は、モデル上の SQM を読みやすいボートル等級に換えています。"
+            }
+          ]
+        },
+        {
+          "title": "誰向けか",
+          "qa": [
+            {
+              "question": "星空観察や天体写真には、どのボートル等級が要りますか？",
+              "answer": "淡い深宇宙天体や天の川には等級 1 から 4 が向きます。等級 5 から 6 でも、惑星、月、明るい天体写真の対象には十分使えます。"
+            },
+            {
+              "question": "この地図は誰が使いますか？",
+              "answer": "観測行を計画するアマチュア天文家、暗い夜空を下見する天体写真家、目的地で天の川が見えるか知りたい旅行者やキャンパーが、出かける前にこのボートル地図を使います。"
+            },
+            {
+              "question": "近くの暗い夜空はどこで探せますか？",
+              "answer": "ボートル地図で、今いる場所から外側を見て、ボートル等級の低い（暗い）範囲を探してください。改善が大きいのは、たいてい公園や田舎です。"
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "フィードバック",
+      "feedbackAboutLink": "サイトとデータ",
+      "feedbackEmailLabel": "メール",
+      "relatedTitle": "関連ページ",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "世界の光害マップ"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "暗い夜空マップ"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "光害とは"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "光害のない夜空"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "暗い夜空マップ",
+    "subtitle": "世界の夜空の暗さを比べます。等級の定義はボートルスケール地図にあります。",
+    "navLabel": "暗い夜空マップ",
+    "legend": {
+      "title": "暗い夜空の尺度（VIIRS 衛星データ · {styleLabel}）",
+      "hint": "地図をクリックすると、その地点のボートル等級とおおよその SQM が出ます"
+    },
+    "infoPanel": {
+      "openAria": "暗い夜空マップの質問を開く",
+      "closeAria": "質問を閉じる",
+      "title": "暗い夜空マップの質問",
+      "intro": "この暗い夜空マップが何を示し、どう読むかです。",
+      "qa": [
+        {
+          "question": "この暗い夜空マップは何を示しますか？",
+          "answer": "世界の、モデル上の夜空の暗さです。暗い色は衛星の放射輝度が低いという意味です。アメリカの地図と、ボートル等級の解説は別ページです。天気図ではありません。"
+        },
+        {
+          "question": "暗い夜空の尺度とは何ですか？",
+          "answer": "色は、ボートルスケールと同じ 9 段階の考え方に沿っています。等級ごとの説明と、今いる場所のボートルは、ボートルスケール地図にあります。このページは世界を見比べるためのものです。"
+        },
+        {
+          "question": "暗い夜空の尺度はどう計算していますか？",
+          "answer": "人工光の放射輝度を測った衛星データを、見積もった夜空の明るさに換え、それを暗い夜空の尺度に載せています。精密な現地測定ではなく簡略モデルです。実際の条件は雲、月光、地形で変わります。"
+        },
+        {
+          "question": "暗い夜空マップの色は何を意味しますか？",
+          "answer": "色の帯は暗い夜空の尺度の範囲に対応します。黒や緑（等級 1〜2、最も暗い空）から、黄や橙（等級 5〜6、郊外）、赤や白（等級 8〜9、強く照らされた都市）までです。"
+        },
+        {
+          "question": "星空観察に向く暗い夜空の尺度はどれですか？",
+          "answer": "等級 1〜4 は尺度の暗い側、等級 5〜6 はより明るい側です。計画の目安であり、天の川が見える約束ではありません。"
+        },
+        {
+          "question": "この暗い夜空マップはどのくらい正確ですか？",
+          "answer": "評価は現地測定ではなくモデルの見積もりです。場所を比べ、前もって計画するには役立ちますが、その夜の局地的な条件で実際の見え方は動きます。"
+        },
+        {
+          "question": "この暗い夜空マップは一部の国だけですか？",
+          "answer": "いいえ。世界の地点を覆っているので、地球上の都市、公園、座標の暗い夜空の尺度を調べられます。"
+        }
+      ],
+      "feedbackTitle": "フィードバック",
+      "feedbackAboutLink": "サイトとデータ",
+      "feedbackEmailLabel": "メール",
+      "relatedTitle": "関連ページ",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "世界の光害マップ"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "ボートルスケール地図"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "アメリカの光害マップ"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "ダークスカイパーク"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "近くの星空観察スポット",
+    "subtitle": "町や選んだ地点のまわりで、より暗い星空観察の場所を探します。",
+    "navLabel": "近くの星空観察スポット",
+    "legend": {
+      "title": "星空観察スポット（VIIRS 衛星データ · {styleLabel}）",
+      "hint": "紫の番号はアルゴリズムが勧める地点、色付きの点は認定されたダークスカイ地点です。印か地図自体をクリックすると詳細が出ます。"
+    },
+    "infoPanel": {
+      "openAria": "星空観察スポットの質問を開く",
+      "closeAria": "質問を閉じる",
+      "title": "星空観察スポットの質問",
+      "intro": "近くの星空観察に向く場所の探し方です。",
+      "qa": [
+        {
+          "question": "星空観察に向く場所とは、どういう場所ですか？",
+          "answer": "光害が少なく、暗い夜空の尺度でたいてい等級 1〜4、地平が開け、天候が安定している場所です。都市から離れた国立公園、砂漠、田舎が高く出やすいです。"
+        },
+        {
+          "question": "近くの星空観察スポットはどう探せますか？",
+          "answer": "地図で自分のあたりを検索すると、夜空の暗さで近くの地点が並びます。都市から少し車で出るだけでも、星空観察にははっきり良くなることがあります。"
+        },
+        {
+          "question": "天の川はどこで見えますか？",
+          "answer": "暗い場所の方が有利で、都市ではたいてい隠れます。ただし暗いだけでは見えません。季節と月は天の川の解説にあります。この検索は、見えることを約束しません。"
+        },
+        {
+          "question": "まあまあな星空観察地と、とても良い場所の違いは何ですか？",
+          "answer": "まあまあな場所は、光が少なく空が開けていれば足ります。とても良い場所は、それに加えて月光が少なく、天候が良く、標高があって大気のもやを減らします。"
+        },
+        {
+          "question": "コロラドやデンバー周辺の星空観察はどうですか？",
+          "answer": "デンバーは明るいフロントレンジの上にあります。州の光の分布と、このスナップショットの地点はコロラドの光害マップを開いてください。このページでも、デンバーを含む選んだ地点のまわりを検索できます。結果はモデルであり、今夜の保証ではありません。"
+        },
+        {
+          "question": "これは暗い観測地を探す道具ですか？",
+          "answer": "町や地図上の点を検索すると、夜間光のモデルから、そのまわりのより暗い場所が順位付きで出ます。検索はこのサイト上にあります。"
+        },
+        {
+          "question": "今夜晴れるかはわかりますか？北半球だけですか？",
+          "answer": "いいえ。今夜の雲はこのページではありません。晴夜マップは過去の晴夜の気候で、予報ではありません。検索は南北両方の半球で動きます。北半球だけの特別なモードはありません。"
+        }
+      ],
+      "feedbackTitle": "フィードバック",
+      "feedbackAboutLink": "サイトとデータ",
+      "feedbackEmailLabel": "メール",
+      "relatedTitle": "関連ページ",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "アメリカの光害マップ"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "コロラドの光害マップ"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "ダークスカイパーク"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "天の川はどこで見えるか"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "晴夜の気候"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "地点を検索…",
+    "searching": "検索しています…",
+    "noResults": "結果がありません"
+  },
+  "legend": {
+    "title": "光害の強さ（VIIRS 衛星データ · {styleLabel}）",
+    "hint": "地図をクリックすると、その地点のボートル等級とおおよその SQM が出ます"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "夜空写真の明るさ解析を開く",
+    "closeAria": "夜空写真の明るさ解析を閉じる",
+    "title": "夜空写真を解析",
+    "tipZenith": "カメラを天頂にまっすぐ向ける",
+    "tipClearSky": "晴れた夜に撮る",
+    "tipAutoMode": "標準かオートで撮る（手動の長時間露出は使わない）",
+    "takePhoto": "写真を撮る",
+    "choosePhoto": "写真を選ぶ",
+    "analyzing": "写真を解析しています…",
+    "error": "その写真を読めませんでした。別の写真を試してください。",
+    "estimatedBortleLabel": "推定ボートル等級",
+    "referenceSqmLabel": "参考 SQM",
+    "avgBrightnessLabel": "平均の明るさ",
+    "visibleStarsLabel": "見える星の推定",
+    "reanalyze": "もう一度解析",
+    "disclaimer": "粗い見積もりだけです。端末上で写真の画素の平均の明るさを読むもので、本物の基準には校正していません（EXIF なし、基準星なし、専門的な測光なし）。スマホの自動露出は機種で大きく違うので、測定ではなく説明用と見てください。本物の衛星データから出している、この地図自身のボートルと SQM の方がはるかに信頼できます。",
+    "severity": {
+      "excellent": "非常に良い",
+      "good": "良い",
+      "moderate": "中程度",
+      "high": "高い",
+      "veryHigh": "非常に高い"
+    }
+  },
+  "moonPhase": {
+    "openAria": "月相パネルを開く",
+    "closeAria": "月相パネルを閉じる",
+    "title": "月相",
+    "ageDays": "月齢 {n} 日",
+    "illumination": "照亮度 {n}%",
+    "nextPhases": "これからの主な月相",
+    "phaseLabels": {
+      "new-moon": "新月",
+      "waxing-crescent": "満ちていく三日月",
+      "first-quarter": "上弦の月",
+      "waxing-gibbous": "満ちていく凸月",
+      "full-moon": "満月",
+      "waning-gibbous": "欠けていく凸月",
+      "last-quarter": "下弦の月",
+      "waning-crescent": "欠けていく三日月"
+    }
+  },
+  "locationHistory": {
+    "openAria": "地点の履歴を開く",
+    "closeAria": "地点の履歴を閉じる",
+    "title": "地点の履歴",
+    "clear": "消去",
+    "empty": "履歴はまだありません。地図上の点をクリックして始めてください",
+    "addToCompareAria": "比較に加える",
+    "compareTitle": "比較（暗い順）",
+    "darkestBadge": "最も暗い",
+    "ratioNote": "天空背景の倍率は、物理的な明るさの比較です。露出時間や SN 比の予測ではありません。",
+    "relativeTime": {
+      "justNow": "たった今",
+      "minutesAgo": "{n}分前",
+      "hoursAgo": "{n}時間前",
+      "daysAgo": "{n}日前"
+    }
+  },
+  "mapControls": {
+    "openAria": "地図の操作を開く",
+    "closeAria": "地図の操作を閉じる",
+    "title": "地図の操作",
+    "basemapLabel": "背景地図",
+    "lightPollutionLayerLabel": "光害レイヤー（VIIRS 2025）",
+    "weatherOverlayLabel": "天気の重ね合わせ",
+    "darkSkyPlacesLabel": "認定されたダークスカイ地点",
+    "auroraLabel": "オーロラ確率（NOAA の予報）",
+    "terminatorLabel": "昼夜境界線",
+    "colorStyleLabel": "配色",
+    "opacityLabel": "不透明度"
+  },
+  "locationDetail": {
+    "title": "地点の詳細",
+    "closeAria": "地点の詳細を閉じる",
+    "loadingPlaceName": "地名を調べています…",
+    "unknownPlace": "不明な地点",
+    "loading": "読み込んでいます…",
+    "errorText": "読み込めませんでした。もう一度お試しください",
+    "retry": "再試行",
+    "bortleUnitLabel": "ボートル等級 · {desc}（おおよそ）",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "肉眼で見える恒星の推定：約 {min}〜{max} 個（粗い見積もり）",
+    "trendLoading": "推移の図を読み込んでいます…",
+    "weatherLoading": "天気を読み込んでいます…",
+    "clearNightsLoading": "晴夜の気候を読み込んでいます…",
+    "clearNightsLabel": "晴夜（{month}）",
+    "clearNightsValue": "{percent}%",
+    "clearNightsCaption": "{month} のうち、おおむね晴れた夜の割合です。過去 {years} 年の気象記録に基づく気候の見積もりであり、予報ではありません。",
+    "viewInStarMap": "この地点を星図で見る"
+  },
+  "darkSkyPlace": {
+    "title": "認定ダークスカイ地点",
+    "closeAria": "ダークスカイ地点の詳細を閉じる",
+    "yearLabel": "認定：{year}",
+    "areaLabel": "陸地面積：{area}",
+    "linkText": "DarkSky.org で見る ↗"
+  },
+  "trendChart": {
+    "title": "光害の推移（{startYear}-{endYear}、SQM が大きいほど暗い）",
+    "ariaLabel": "年ごとの SQM の棒グラフ",
+    "tooltip": "{year}：SQM ≈ {sqm}、ボートル {bortleClass}",
+    "estimatedTooltip": "{year}（推定）：SQM ≈ {sqm}、ボートル {bortleClass}。推移からの投影であり、衛星データではありません",
+    "estimatedYearLabel": "{year}（推定）",
+    "estimatedCaption": "{year} は近年の推移からの投影です。{year} の衛星合成は、まだ公開されていません。"
+  },
+  "directionalSkyBrightness": {
+    "title": "方向別の夜空の明るさ",
+    "loading": "方向別の夜空の明るさを読み込んでいます…",
+    "darkestLabel": "最も暗い空",
+    "brightestLabel": "最も明るい光害",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "近くの光源から見積もった、方角ごとのスカイグローです。簡略モデルであり、大気伝播の精密なシミュレーションではありません。"
+  },
+  "weatherSection": {
+    "title": "夜間の天気",
+    "bestNightLabel": "観測に最も向く夜",
+    "scoreUnit": "点",
+    "cloudLabel": "雲量 {n}%",
+    "moonLabel": "月 {n}%",
+    "bestBadge": "最良 {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n}km",
+    "footer": "天気データは Open-Meteo",
+    "yesterday": "昨日",
+    "today": "今日",
+    "weekdays": [
+      "日",
+      "月",
+      "火",
+      "水",
+      "木",
+      "金",
+      "土"
+    ],
+    "constraintCloud": "主な制約：雲量",
+    "constraintMoon": "主な制約：月光",
+    "constraintLightPollution": "主な制約：光害",
+    "constraintNone": "条件は良さそうです",
+    "tiers": {
+      "poor": "悪い",
+      "marginal": "ぎりぎり",
+      "fair": "まずまず",
+      "good": "良い"
+    }
+  },
+  "exposureCalculator": {
+    "title": "露出計算（簡略な見積もり）",
+    "cameraTypeLabel": "カメラの種類",
+    "focalRatioLabel": "焦点比 f/",
+    "recommendedLabel": "推奨する1コマの露出",
+    "cappedNote": "1コマの上限 {maxSeconds} 秒で頭打ちにしています。暗い夜空のノイズ計算上はもっと長くできることもありますが、追尾の精度や人工衛星の光跡などがあり、実用的ではありません",
+    "footnote": "SQM {sqm} から見積もった天空背景の信号で、読み出しノイズの寄与を {pct}% に抑える目安です。参照用の簡略な見積もりであり、精密な露出の指示ではありません。",
+    "cameraPresets": {
+      "cooled-cmos": "冷却 CMOS",
+      "uncooled-cmos": "非冷却 CMOS",
+      "dslr": "一眼／ミラーレス"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "非常に暗い空",
+      "2": "典型的な暗い空",
+      "3": "田舎の空",
+      "4": "田舎から郊外へ",
+      "5": "郊外の空",
+      "6": "明るい郊外の空",
+      "7": "郊外から都市へ",
+      "8": "都市の空",
+      "9": "都心の空"
+    },
+    "weatherCodes": {
+      "0": "快晴",
+      "1": "ほぼ快晴",
+      "2": "晴れ時々曇り",
+      "3": "曇り",
+      "45": "霧",
+      "48": "霧",
+      "51": "霧雨",
+      "53": "霧雨",
+      "55": "霧雨",
+      "56": "着氷性の雨",
+      "57": "着氷性の雨",
+      "61": "雨",
+      "63": "雨",
+      "65": "大雨",
+      "66": "着氷性の雨",
+      "67": "着氷性の雨",
+      "71": "雪",
+      "73": "雪",
+      "75": "大雪",
+      "77": "霧雪",
+      "80": "にわか雨",
+      "81": "にわか雨",
+      "82": "激しいにわか雨",
+      "85": "にわか雪",
+      "86": "激しいにわか雪",
+      "95": "雷雨",
+      "96": "ひょうを伴う雷雨",
+      "99": "ひょうを伴う雷雨"
+    },
+    "unknownWeather": "不明な天気",
+    "darkSkyCategories": {
+      "park": "ダークスカイパーク",
+      "community": "ダークスカイ・コミュニティ",
+      "sanctuary": "ダークスカイ・サンクチュアリ",
+      "reserve": "ダークスカイ保護区",
+      "urban": "都市のナイトスカイプレイス"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "クラシック",
+        "description": "はっきりした区分"
+      },
+      "soft": {
+        "label": "ブライト",
+        "description": "なめらかな強さ"
+      },
+      "vivid": {
+        "label": "グロー",
+        "description": "スカイグローの広がり"
+      },
+      "amber": {
+        "label": "サイエンティフィック",
+        "description": "固定した SQM 目盛り"
+      }
+    },
+    "basemaps": {
+      "street": "道路",
+      "dark": "暗色",
+      "satellite": "衛星写真"
+    },
+    "weatherOverlays": {
+      "none": "なし",
+      "clouds": "雲",
+      "rain": "降水"
+    }
+  },
+  "starMap": {
+    "navLabel": "星図",
+    "pageTitle": "星図",
+    "pageSubtitle": "任意の時刻と場所の恒星、惑星、月、太陽を示す、リアルタイムの夜空の星図です。",
+    "loadingCanvas": "夜空を読み込んでいます…",
+    "dateTimeSectionLabel": "観測時刻",
+    "locationSectionLabel": "観測場所",
+    "dateLabel": "日付",
+    "timeLabel": "時刻",
+    "nowButton": "今に合わせる",
+    "liveIndicator": "● ライブ",
+    "frozenIndicator": "選んだ時刻で停止中",
+    "dragHint": "ドラッグかスワイプで見回す",
+    "contextLostMessage": "描画を止めました（タブが背面にあるなど、見えていないときにブラウザがこのページの描画資源を回収したことが多いです）。タブが再び見えると、たいてい自動で戻ります。戻らなければページを再読み込みしてください。",
+    "speedLabel": "速度",
+    "speedLive": "ライブ",
+    "speedPaused": "一時停止",
+    "speedForwardMinute": "1分／秒",
+    "speedForwardHour": "1時間／秒",
+    "speedForwardDay": "1日／秒",
+    "speedReverseMinute": "逆再生 1分／秒",
+    "speedReverseHour": "逆再生 1時間／秒",
+    "speedReverseDay": "逆再生 1日／秒",
+    "searchPlaceholder": "天体を検索（惑星・恒星・M31…）",
+    "searchNoResults": "一致する天体がありません",
+    "searchAria": "天体を検索",
+    "fovLabel": "視野 {fov}°",
+    "zoomInAria": "拡大",
+    "zoomOutAria": "縮小",
+    "fullscreenEnterAria": "全画面にする",
+    "fullscreenExitAria": "全画面をやめる",
+    "fullscreenLabel": "全画面",
+    "nightModeLabel": "ナイトモード",
+    "atmosphereLabel": "大気",
+    "azimuthalGridLabel": "地平座標の格子",
+    "equatorialGridLabel": "赤道座標の格子",
+    "planetNames": {
+      "Sun": "太陽",
+      "Moon": "月",
+      "Mercury": "水星",
+      "Venus": "金星",
+      "Mars": "火星",
+      "Jupiter": "木星",
+      "Saturn": "土星",
+      "Uranus": "天王星",
+      "Neptune": "海王星"
+    }
+  },
+  "guides": {
+    "backToMap": "世界地図に戻る",
+    "openFullMap": "この範囲を全体地図で開く",
+    "mapCaption": "埋め込み地図は、クラシックの色帯と認定地の点を使います。配色、オーロラ、天気、昼夜境界線は全体地図にあります。",
+    "mapPlaceholderTitle": "操作できる光害マップ",
+    "mapPlaceholderBody": "この節が画面に入ったとき、または開く操作をしたときに地図を読み込みます。",
+    "mapPlaceholderAction": "地図を読み込む",
+    "mapHeading": "地図",
+    "toolEntryTitle": "地図で地点を開く",
+    "toolEntryBody": "地点を検索すると、世界の光害マップがその場所で開きます。このページ自体は明るさのレイヤーを描きません。",
+    "placesTitle": "認定地",
+    "placesBody": "各行は、このサイトが保持している DarkSky International の地点です。名前、区分、年、その地点ページへのリンクを示します。年が空なのは、記録に無かったためです。コミュニティや都市型の掲載は照明の方針であり、夜空の測定値ではありません。",
+    "noPlaces": "この一覧のうち、州内に入る認定地はありません。地図には夜の明かりがそのまま出ます。隣の州へのリンクは下にあります。",
+    "yearLabel": "{year}年に認定",
+    "yearMissing": "記録に年がありません",
+    "unitedStates": "アメリカ合衆国",
+    "officialLink": "DarkSky の記録",
+    "directoryFilter": "名前で絞り込み",
+    "directoryAll": "すべての区分",
+    "directoryEmpty": "その条件に合う地点はありません。",
+    "faqTitle": "質問",
+    "relatedTitle": "関連ページ",
+    "sourcesTitle": "出典",
+    "sourceViirs": "Google Earth Engine 上の NOAA VIIRS 年間夜間光（V22）",
+    "sourceAbout": "このサイトが放射輝度をおおよその SQM とボートル等級に換える方法",
+    "sourceDarkSky": "各地点のリンクは、その地点に保存した DarkSky International の記録を開きます。このサイトはシルバーやゴールドの段階を足さず、利用規則も作りません。",
+    "navUs": "アメリカの光害マップ",
+    "navParks": "ダークスカイパーク",
+    "navWhat": "光害とは",
+    "usStatsTitle": "全国平均について",
+    "usStatsBody": "このページは、全国を一つの数字で始めません。米国の陸地の多くは田舎なので、面積で重みを付けた平均は、都市やキャンプ場より空き地を表します。ランキングのページは、各国について NOAA VIIRS の夜間光を簡略換算して平均しています。その換算は「この地図とデータの出どころ」で説明しています。夜空の測定器の読みではありません。",
+    "stateNames": {
+      "texas": "テキサス州",
+      "california": "カリフォルニア州",
+      "colorado": "コロラド州",
+      "florida": "フロリダ州",
+      "utah": "ユタ州",
+      "oregon": "オレゴン州",
+      "michigan": "ミシガン州",
+      "arizona": "アリゾナ州",
+      "minnesota": "ミネソタ州",
+      "wisconsin": "ウィスコンシン州",
+      "ohio": "オハイオ州",
+      "washington": "ワシントン州"
+    }
+  }
+}

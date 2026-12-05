@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "Mapa de contaminación lumínica de Estados Unidos – luces nocturnas",
+    "metaDescription": "Abre el mapa de contaminación lumínica en Estados Unidos. Los corredores urbanos y el campo muestran cielos distintos. Hay páginas de Texas, California, Colorado y otros nueve estados.",
+    "h1": "Mapa de contaminación lumínica de Estados Unidos",
+    "eyebrow": "ESTADOS UNIDOS",
+    "lede": [
+      "Este es el mapa de contaminación lumínica de Estados Unidos: la misma capa mundial de luces nocturnas, abierta sobre el país y no sobre todo el planeta. Una búsqueda de mapa de contaminación lumínica de EE. UU., mapa de Estados Unidos de noche o mapa del cielo oscuro del país corresponde a esta página. La página de inicio sigue siendo el mapa mundial de contaminación lumínica.",
+      "Los colores oscuros indican menos luz ascendente modelada en el compuesto anual NOAA VIIRS. Un clic da una clase de Bortle aproximada y un valor al estilo SQM. Ninguno de los dos números es un medidor levantado en ese punto, y ninguno es el pronóstico de esta noche."
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "Qué muestra de verdad el mapa nocturno de Estados Unidos",
+        "paragraphs": [
+          "Las zonas brillantes siguen a la gente. El corredor del noreste, las ciudades de los Grandes Lagos, Florida, la franja Houston–Dallas–Austin–San Antonio en Texas y las áreas metropolitanas de la costa del Pacífico concentran la mayor parte de la radiancia. El interior del oeste y las llanuras del norte se ven más oscuros en la misma capa porque hay menos luces, no porque lo diga la designación de un parque.",
+          "Un mapa nocturno de Estados Unidos, con el zoom del país, es una imagen para orientarse. No te dice el cielo sobre el inicio de un sendero. Acerca el mapa, o abre la página de un estado, y pulsa el punto donde piensas ponerte. Alaska se pierde fácil cuando la vista está centrada en los 48 estados contiguos; la tabla de rankings la mantiene en su propia fila."
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "Por qué un promedio nacional describe mal una visita",
+        "paragraphs": [
+          "La mayor parte del territorio de Estados Unidos no es un centro urbano. Un promedio ponderado por superficie se iría hacia el campo, así que esta página no abre con una cifra nacional. La página de rankings y la de Acerca de este mapa y sus datos explican la conversión simplificada de las luces nocturnas NOAA VIIRS. Esa conversión no es la lectura de un medidor de calidad del cielo.",
+          "Si quieres un sitio donde estar, usa el mapa de un estado o el directorio de parques de cielo oscuro. Esas páginas listan lugares de DarkSky International de los que tenemos coordenadas, con un enlace a la ficha de cada lugar."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es distinto del mapa mundial de contaminación lumínica?",
+        "answer": "Sí. La página de inicio es el mapa global de luces nocturnas. Esta página se abre sobre Estados Unidos y enlaza a las páginas de los estados. Las dos usan la misma capa de satélite."
+      },
+      {
+        "question": "¿El mapa del cielo oscuro de EE. UU. muestra parques certificados?",
+        "answer": "La capa de color es radiancia de satélite. Los lugares certificados son una capa aparte de puntos, a partir de nuestra copia. La página del directorio explica las categorías y los huecos."
+      },
+      {
+        "question": "¿Puedo usar esto como mapa de luces de Estados Unidos para un viaje de mañana?",
+        "answer": "Úsalo para comparar lugares. Revisa las nubes y la Luna en el panel del lugar, en el mapa completo, y usa la página de cielo despejado solo como clima mensual histórico, no como el pronóstico de esta noche."
+      },
+      {
+        "question": "¿Qué estados tienen página propia?",
+        "answer": "Texas, California, Colorado, Florida, Utah, Oregón, Míchigan, Arizona, Minnesota, Wisconsin, Ohio y Washington. Los demás estados siguen en este mapa; en este conjunto no tienen página aparte."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Mapa de contaminación lumínica de Texas" },
+      { "href": "/light-pollution-map/california", "label": "Mapa de contaminación lumínica de California" },
+      { "href": "/light-pollution-map/colorado", "label": "Mapa de contaminación lumínica de Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Mapa de contaminación lumínica de Florida" },
+      { "href": "/light-pollution-map/utah", "label": "Mapa del cielo oscuro de Utah" },
+      { "href": "/light-pollution-map/oregon", "label": "Mapa de contaminación lumínica de Oregón" },
+      { "href": "/light-pollution-map/michigan", "label": "Mapa de contaminación lumínica de Míchigan" },
+      { "href": "/light-pollution-map/arizona", "label": "Mapa del cielo oscuro de Arizona" },
+      { "href": "/light-pollution-map/minnesota", "label": "Mapa de contaminación lumínica de Minnesota" },
+      { "href": "/light-pollution-map/wisconsin", "label": "Mapa de contaminación lumínica de Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Mapa de contaminación lumínica de Ohio" },
+      { "href": "/light-pollution-map/washington", "label": "Mapa de contaminación lumínica de Washington" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "Mapa de contaminación lumínica de Texas y cielo oscuro",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Texas. Houston, Dallas, Austin y San Antonio forman la franja brillante. Big Bend y los lugares de Hill Country aparecen con enlace a sus fichas de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de Texas",
+    "eyebrow": "TEXAS",
+    "lede": [
+      "Este mapa de contaminación lumínica de Texas es la capa de luces nocturnas abierta sobre Texas. Mapa de contaminación lumínica de Texas y mapa del cielo oscuro de Texas son la misma página. Cielo oscuro en Texas, aquí, significa dónde la capa del satélite es más oscura, no una designación legal.",
+      "El cielo nocturno de Texas en una ciudad no es el cielo de Big Bend. Pulsa el punto que de verdad vas a usar."
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "La franja brillante y el cielo nocturno de Austin, Texas",
+        "paragraphs": [
+          "Houston, Dallas–Fort Worth, Austin y San Antonio son el grupo brillante de este mapa. El cielo nocturno de Austin, Texas, sobre la ciudad es el de una gran área metropolitana. Nuestra copia también lista comunidades de Hill Country — Bee Cave, Dripping Springs, Wimberley Valley, Blanco, Fredericksburg, Horseshoe Bay, Jonestown y Liberty Hill — como comunidades de cielo oscuro. Eso registra una política de alumbrado. No registra la lectura de un medidor de calidad del cielo, y no convierte el centro de Austin en un lugar oscuro.",
+          "Lakewood Village también está en la copia, al norte del área de Dallas. Trátalo igual: abre la ficha del lugar y luego pulsa el mapa en el punto."
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "El oeste de Texas y las fichas de las llanuras",
+        "paragraphs": [
+          "Más al oeste, la capa suele ser más oscura. En esta copia Big Bend National Park es un parque con año de designación 2012, junto a Big Bend Ranch State Park, Black Gap Wildlife Management Area, Devils River State Natural Area — Del Norte Unit, y Greater Big Bend International Dark Sky Reserve. El nombre de la reserva dice international; la coordenada que guardamos cae en Texas. El límite es la ficha del lugar, no esta frase.",
+          "Caprock Canyons State Park y Copper Breaks State Park son fichas de las llanuras, no de Big Bend. Enchanted Rock, South Llano River, Milton Reimers Ranch, UBarU y Lyndon B. Johnson National Historical Park están en Hill Country, más cerca de las luces de Austin que Big Bend. La distancia importa más que compartir estado."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Dónde debo pulsar para una lectura del cielo oscuro de Texas?",
+        "answer": "Pulsa el inicio del sendero o el punto del parque, no la ciudad más cercana. Una lectura en Austin no describe Big Bend, y una designación de comunidad no describe el cielo."
+      },
+      {
+        "question": "¿Big Bend está certificado en esta copia?",
+        "answer": "Big Bend National Park está guardado como parque con año 2012, y el enlace va a su ficha de DarkSky International. Confirma el estado actual y el acceso allí y con el National Park Service. No publicamos un SQM medido del parque."
+      },
+      {
+        "question": "¿Esta página ordena las ciudades de Texas?",
+        "answer": "No. No hay página de ciudad ni una puntuación de ciudad inventada. El mapa es la consulta."
+      },
+      {
+        "question": "¿Puede decirme si esta noche está despejado en Texas?",
+        "answer": "No. La página de cielo despejado es un clima mensual histórico. La nube a corto plazo y la Luna están en el panel del lugar después de pulsar un punto, y aun así no son una garantía."
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "Mapa de contaminación lumínica de California y cielo oscuro",
+    "metaDescription": "Abre el mapa de contaminación lumínica de California. Las ciudades costeras, de San Diego al Área de la Bahía, son el lado brillante. Death Valley, Joshua Tree y Anza-Borrego aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de California",
+    "eyebrow": "CALIFORNIA",
+    "lede": [
+      "Este mapa de contaminación lumínica de California se abre sobre California. Mapa del cielo oscuro de California es esta misma vista. Las áreas metropolitanas de la costa del Pacífico son la parte brillante del estado. Los parques del desierto son otro clic."
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "Metrópolis costeras frente a desiertos interiores",
+        "paragraphs": [
+          "Los Ángeles, el Área de la Bahía, San Diego y las ciudades del Valle Central explican la mayor parte de la radiancia que se ve en una vista de todo el estado. Una lectura oscura no aparece al desplazar el mapa por esas cuencas. Hay que salir de ellas.",
+          "En esta copia, los puntos de parques y comunidades de California son Anza-Borrego Desert State Park (sin año de designación guardado), Borrego Springs (comunidad, 2009), Death Valley National Park (parque, 2013), Joshua Tree National Park (parque, 2017) y Julian (comunidad, 2021). Great Basin National Park no está en esta lista; su coordenada cae en Nevada."
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "Cómo leer un punto",
+        "paragraphs": [
+          "Borrego Springs y Julian son designaciones de comunidad junto a parques del desierto. Un registro de comunidad es una política de alumbrado. Death Valley y Joshua Tree están guardados como parques. Anza-Borrego tiene categoría de parque y un año nulo en nuestra copia, así que esta página no se inventa uno.",
+          "Pulsa el punto para una clase aproximada. Las normas del parque, los cierres de carretera y las tarifas están en el sitio del gestor del terreno, no aquí. La página del estado no afirma un SQM promedio de California."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Por qué el mapa del cielo oscuro de California brilla tanto en la costa?",
+        "answer": "Porque el satélite está viendo las ciudades costeras. La oscuridad en este mapa está tierra adentro y en los desiertos, y solo un clic en el punto real es una lectura."
+      },
+      {
+        "question": "¿Están listados todos los parques del desierto?",
+        "answer": "Solo los lugares presentes en nuestra copia de DarkSky International. Que falte uno no prueba que un parque no tenga cielo oscuro. Significa que no lo vamos a llamar designado."
+      },
+      {
+        "question": "¿Julian o Borrego Springs garantizan un cielo oscuro?",
+        "answer": "No. Son registros de comunidad. Usa el mapa en el punto y la ficha enlazada."
+      },
+      {
+        "question": "¿Dónde está el mapa del mundo?",
+        "answer": "La página de inicio es el mapa del mundo. Esta página es solo el encuadre de California."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Mapa de contaminación lumínica de Oregón" },
+      { "href": "/light-pollution-map/arizona", "label": "Mapa del cielo oscuro de Arizona" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "Mapa de contaminación lumínica de Colorado y cielo nocturno",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Colorado para el cielo nocturno del estado. El Front Range, Denver incluido, es el corredor brillante. Los parques y pueblos del oeste aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de Colorado",
+    "eyebrow": "COLORADO",
+    "lede": [
+      "Esta página es el mapa de contaminación lumínica de Colorado, para una búsqueda del cielo de Colorado o del cielo nocturno de Colorado que en realidad va de alumbrado exterior. Cielo oscuro de Colorado y mapa del cielo oscuro de Colorado también llegan aquí. No es una página del tiempo ni una carta estelar."
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "El Front Range es la parte brillante del cielo de Colorado",
+        "paragraphs": [
+          "Denver, Boulder y Colorado Springs están en el Front Range, y ese corredor es la columna brillante del estado en esta capa. Un cielo nocturno en Colorado que busques para la Vía Láctea no suele ser el cielo del centro de Denver. Quien busque ver estrellas alrededor de Denver debería tomar la ciudad como punto de partida y pulsar un destino al oeste o en las llanuras, y leer ese punto.",
+          "Los pueblos de la copia pueden ser comunidades dentro o cerca de zonas iluminadas. Breckenridge y Old Snowmass son registros de comunidad. Un año de designación no es una medición del cielo."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Fichas lejos del Front Range",
+        "paragraphs": [
+          "Esta copia incluye Black Canyon of the Gunnison, Curecanti, Great Sand Dunes, Mesa Verde, Florissant Fossil Beds, Browns Canyon, Chimney Rock, Gunnison Gorge y Dinosaur National Monument, además de comunidades como Westcliffe y Silver Cliff, Crestone, Norwood, Nucla y Naturita, Ridgway y Paonia. El punto guardado de Dinosaur National Monument cae en Colorado; el monumento también se extiende hasta Utah, así que usa la ficha del lugar para saber qué lado visitas.",
+          "Jackson Lake State Park está en el lado de las llanuras del Front Range, más cerca del corredor que las fichas del oeste. No trates todos los puntos de Colorado como igual de oscuros. Pulsa cada uno."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Qué dice esto del cielo nocturno en Colorado?",
+        "answer": "Muestra la luz exterior modelada, no una fotografía del cielo de Colorado. El Front Range es brillante. Muchos de los puntos de parque guardados están en las montañas y en el sur."
+      },
+      {
+        "question": "¿Denver es una ciudad de cielo oscuro en este conjunto de datos?",
+        "answer": "No. Denver no es un lugar designado en nuestra copia. Es un área metropolitana brillante en la capa de satélite."
+      },
+      {
+        "question": "¿Westcliffe y Silver Cliff son lo mismo que un parque salvaje?",
+        "answer": "Están guardados como comunidad, año 2015. Es un registro de política de alumbrado. Lee la ficha del lugar antes de planear una noche allí."
+      },
+      {
+        "question": "¿Adónde van las búsquedas de ver estrellas en Colorado?",
+        "answer": "La página de mejores lugares es la búsqueda cerca de ti, incluidas las consultas de Colorado y Denver. Esta página es el mapa del estado que esas consultas pueden abrir después."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Mapa del cielo oscuro de Utah" },
+      { "href": "/best-places-to-stargaze", "label": "Lugares para ver estrellas, también en Colorado y Denver" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "Mapa de contaminación lumínica de Florida y cielo oscuro",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Florida. Miami, Tampa, Orlando y Jacksonville concentran la mayor parte de las luces. Kissimmee Prairie y Big Cypress aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de Florida",
+    "eyebrow": "FLORIDA",
+    "lede": [
+      "Este mapa de contaminación lumínica de Florida es la vista de cielo oscuro de Florida sobre la misma capa de satélite. La península es brillante porque las ciudades bajan por las dos costas y por el corredor interior. Un cielo oscuro en Florida, en este mapa, es un clic concreto en el interior o en una reserva, no una condición de todo el estado."
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "Dónde brilla la península",
+        "paragraphs": [
+          "Miami–Fort Lauderdale, Tampa Bay, Orlando y Jacksonville son las grandes zonas brillantes. Las islas barrera de la costa, que de día parecen vacías, pueden seguir dentro del resplandor de un área metropolitana. No leas un zoom de todo el estado como si Florida estuviera oscura o no lo estuviera."
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie y los otros registros de Florida",
+        "paragraphs": [
+          "Nuestra copia tiene tres lugares de Florida. Kissimmee Prairie Preserve State Park es un parque, año 2016. Big Cypress National Preserve es un parque, año 2016. Groveland es una comunidad, año 2023, y queda del lado de Orlando del estado, así que una etiqueta de comunidad ahí no es una afirmación de naturaleza salvaje.",
+          "Kissimmee Prairie es el lugar al que la gente se refiere con el nombre de cielo oscuro de la reserva. Guardamos la categoría y el año, y enlazamos a la página de DarkSky International. No guardamos horarios de acceso, cierres por quemas ni un SQM medido. Stephen C. Foster State Park cae en Georgia en esta prueba de coordenadas, así que no se lista como Florida."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Florida es un estado de cielo oscuro?",
+        "answer": "El mapa dice que no para las grandes áreas metropolitanas, y no dice nada automático sobre una reserva. Abre Kissimmee Prairie o Big Cypress y pulsa."
+      },
+      {
+        "question": "¿Qué hay listado para el cielo oscuro de Florida?",
+        "answer": "Kissimmee Prairie Preserve State Park, Big Cypress National Preserve y la comunidad de Groveland. Ese es todo el conjunto de Florida en esta copia."
+      },
+      {
+        "question": "¿La pradera estará despejada este fin de semana?",
+        "answer": "Esta página no puede decirlo. Consulta un pronóstico antes de viajar. Nuestra página de cielo despejado es solo la fracción histórica de noches despejadas por mes."
+      },
+      {
+        "question": "¿Por qué el mapa brilla tanto con el zoom de todo el estado?",
+        "answer": "La luz de las ciudades cubre una parte grande de una península pequeña. Acerca el mapa antes de juzgar un punto."
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "Mapa del cielo oscuro de Utah y contaminación lumínica",
+    "metaDescription": "Abre el mapa del cielo oscuro de Utah. El Wasatch Front es la franja brillante. Los parques de cañón, Natural Bridges incluido, aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa del cielo oscuro de Utah",
+    "eyebrow": "UTAH",
+    "lede": [
+      "Este mapa del cielo oscuro de Utah es también el mapa de contaminación lumínica de Utah. Las dos frases son una sola herramienta. El norte de Utah, a lo largo del Wasatch Front, es donde se acumulan las luces. El país de cañones del sur y del este es donde están la mayoría de los puntos de parque de nuestra copia."
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "Wasatch Front frente a la meseta del Colorado",
+        "paragraphs": [
+          "Salt Lake City, las comunidades al norte y al sur, y Utah Valley son la franja brillante. Antelope Island, East Canyon, Jordanelle, Rockport, Steinaker y Timpanogos Cave están en esta copia y quedan más cerca de esa franja que los parques del sur. Timpanogos Cave está guardado como lugar de cielo nocturno urbano, año 2020, no como parque remoto. Snow Canyon está guardado como urbano, año 2025.",
+          "Un punto cerca de un área metropolitana es un registro de designación. Púlsalo antes de suponer que el cielo coincide con el de un parque de cañón."
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "Parques de cañón en la copia",
+        "paragraphs": [
+          "Natural Bridges National Monument es un parque con año 2007, el año de parque más antiguo guardado para Utah en esta copia. Arches, Bryce Canyon, Canyonlands, Capitol Reef y Zion son parques con años posteriores. También lo son Cedar Breaks, Dead Horse Point, Goblin Valley, Goosenecks, Hovenweep, Rainbow Bridge (santuario) y Fremont Indian State Park. El punto de Hovenweep cae en Utah; el monumento está en la línea de Colorado, así que comprueba qué unidad visitas.",
+          "Moab, Bluff, Springdale, Torrey, Helper y Castle Valley son comunidades. El año de comunidad de Moab en esta copia es 2024. El pueblo está junto a parques de cañón y junto a sus propias luces. La etiqueta no es una medición del cielo."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuál es el año de parque de Utah más antiguo en esta copia?",
+        "answer": "Natural Bridges National Monument está guardado como 2007. Es un dato de nuestra copia del directorio, no una auditoría en vivo."
+      },
+      {
+        "question": "¿Una lista larga significa que todo el estado es oscuro?",
+        "answer": "No. El Wasatch Front es brillante. La lista son designaciones, y varias están cerca de ciudades."
+      },
+      {
+        "question": "¿Un año nulo es un error?",
+        "answer": "Antelope Island no tiene año en esta copia. Lo dejamos en blanco en lugar de rellenar uno."
+      },
+      {
+        "question": "¿Dónde compruebo el acceso?",
+        "answer": "En la ficha enlazada de DarkSky International y en el gestor del terreno. Este mapa no sabe si una carretera está abierta."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "Mapa del cielo oscuro de Arizona" },
+      { "href": "/light-pollution-map/colorado", "label": "Mapa de contaminación lumínica de Colorado" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "Mapa de contaminación lumínica de Oregón y cielo oscuro",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Oregón. El valle de Willamette es el corredor brillante. El Oregon Outback y los parques del desierto alto aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de Oregón",
+    "eyebrow": "OREGÓN",
+    "lede": [
+      "Este mapa de contaminación lumínica de Oregón es la página de cielo oscuro de Oregón. Portland y el valle de Willamette concentran la franja más brillante del estado. Al este de las Cascadas la capa suele ser más oscura, por eso las fichas del desierto alto no se pueden cambiar por una lectura de Portland."
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "El valle de Willamette y el desierto alto",
+        "paragraphs": [
+          "Portland, Salem y Eugene definen el valle brillante en una vista de todo el estado. Una búsqueda de cielo oscuro en Oregón que empiece en Portland necesita un destino, no el color de un alejamiento.",
+          "En esta copia los lugares son Antelope (comunidad, 2024), Cottonwood Canyon State Park (parque, 2024), Oregon Caves National Monument and Preserve (parque, 2024), Oregon Outback (santuario, 2024), Prineville Reservoir State Park (parque, 2021) y Sisters (comunidad, 2025). La coordenada de Cottonwood Canyon cae en Oregón, no en Washington."
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Qué es el registro de Oregon Outback",
+        "paragraphs": [
+          "Oregon Outback está guardado como santuario, no como parque, y no como promesa de que cada terreno al este de las Cascadas es igual de oscuro. Sisters es una comunidad al oeste del punto de ese santuario, más cerca de la región de Bend en el mapa. Pulsa cada punto por separado.",
+          "No publicamos un SQM medido de ninguno de estos, y no describimos el estado de las carreteras en el Outback."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿El mapa del cielo oscuro de Oregón es solo el Outback?",
+        "answer": "El mapa es todo el estado. El Outback es un registro de santuario. El valle es la parte brillante."
+      },
+      {
+        "question": "¿Por qué varios años son 2024?",
+        "answer": "Es el año de designación guardado en esas filas. No es una fecha de observación."
+      },
+      {
+        "question": "¿Sisters significa que el pueblo tiene un cielo de naturaleza salvaje?",
+        "answer": "No. Sisters es un registro de comunidad. Lee la ficha del lugar y pulsa el mapa."
+      },
+      {
+        "question": "¿Hay un parque de Washington en esta lista de Oregón?",
+        "answer": "No. La página de Washington explica que esta copia no tiene ningún punto dentro de ese estado."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "Mapa de contaminación lumínica de Washington" },
+      { "href": "/light-pollution-map/california", "label": "Mapa de contaminación lumínica de California" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "Mapa de contaminación lumínica de Míchigan y cielo oscuro",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Míchigan. Detroit y el sur de la Península Inferior son la zona brillante. Headlands, Keweenaw, Beaver Island y Dr. T.K. Lawless County Park aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de Míchigan",
+    "eyebrow": "MÍCHIGAN",
+    "lede": [
+      "Este mapa de contaminación lumínica de Míchigan es el mapa del cielo oscuro de Míchigan para la misma capa. El sur de la Península Inferior, sobre todo alrededor de Detroit, es la región brillante. La Península Superior y el extremo noroeste de la Península Inferior son donde hay que buscar un clic más oscuro."
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "Las ciudades del sur no son la Península Superior",
+        "paragraphs": [
+          "Detroit, Ann Arbor, Lansing, Grand Rapids y los corredores de autopista del sur dominan la radiancia. Una lectura ahí no describe Keweenaw.",
+          "Lugares del área de Chicago como Palos Preserves caen en Illinois en la prueba del polígono, así que no son fichas de Míchigan aunque queden cerca en un mapa regional."
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "Los cuatro registros de Míchigan en esta copia",
+        "paragraphs": [
+          "Headlands es un parque, año 2011, en el extremo noroeste de la Península Inferior. Dr. T.K. Lawless County Park es un parque, año 2019, en el sur. Keweenaw Dark Sky Park es un parque, año 2022, en la península de Keweenaw. Beaver Island State Wildlife Research Area es un santuario, año 2024.",
+          "Cuatro registros no son un plan de ruta. Las normas de acceso difieren, y Beaver Island es una isla. Esta página no describe ferris, temporadas ni un cielo medido."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuántos lugares de Míchigan hay en la copia?",
+        "answer": "Cuatro: Headlands, Dr. T.K. Lawless County Park, Keweenaw Dark Sky Park y Beaver Island State Wildlife Research Area."
+      },
+      {
+        "question": "¿Headlands es el mismo tipo de lugar que una ordenanza de comunidad?",
+        "answer": "Está guardado como parque. Las ciudades del área metropolitana del sur no están en la lista de Míchigan."
+      },
+      {
+        "question": "¿Esto incluye Door County?",
+        "answer": "No. El punto de Newport State Park cae en Wisconsin. Está en la página de Wisconsin."
+      },
+      {
+        "question": "¿El mapa puede decirme si la Península Superior está despejada?",
+        "answer": "Puede mostrar la luz modelada. Las nubes son otro conjunto de datos, y la página de noches despejadas es historia climática."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Mapa de contaminación lumínica de Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Mapa de contaminación lumínica de Ohio" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "Mapa del cielo oscuro de Arizona y contaminación lumínica",
+    "metaDescription": "Abre el mapa del cielo oscuro de Arizona. Phoenix y Tucson son las cuencas brillantes. Flagstaff y los parques de cañón y desierto aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa del cielo oscuro de Arizona",
+    "eyebrow": "ARIZONA",
+    "lede": [
+      "Este mapa del cielo oscuro de Arizona es el mapa de contaminación lumínica de Arizona. Phoenix y Tucson son las cuencas brillantes. La meseta del Colorado y los desiertos del sur son clics distintos. Flagstaff está en la copia como comunidad, no como afirmación de que toda la ciudad coincide con un parque de cañón."
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "El registro de Flagstaff, y lo que no es",
+        "paragraphs": [
+          "Flagstaff, Arizona, está guardado como comunidad de cielo oscuro, con año de designación 2001, el año más antiguo de cualquier fila de Arizona en esta copia. Flagstaff Area National Monuments es una fila de parque aparte, año 2016. La gente busca Flagstaff como ciudad de cielo oscuro por ese registro de comunidad. El registro es una designación de alumbrado. No es un SQM que hayamos medido en el centro, y no describe Phoenix.",
+          "Sedona, Camp Verde, Cottonwood, Big Park / Village of Oak Creek, Fountain Hills, Bisbee y Tubac también son comunidades. Fountain Hills y Apache Junction están en la cuenca de Phoenix. La fila de Apache Junction es un lugar de cielo nocturno urbano, año 2026, para un complejo municipal. Es un sitio pequeño, no una región oscura."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Filas de parques en la copia",
+        "paragraphs": [
+          "Grand Canyon National Park (2016), Grand Canyon-Parashant (2014), Petrified Forest (2018), Chiricahua (2021), Organ Pipe Cactus (2026), Oracle State Park (2014), Kartchner Caverns (2017), Pipe Spring (2021) y Tumacácori (2018) son filas de parque. Saguaro National Park está guardado como lugar de cielo nocturno urbano, año 2023, no en la categoría de parque. Mostramos la categoría guardada en lugar de corregirla.",
+          "El año de Organ Pipe es 2026 en esta copia. Trata cada año como un campo del directorio y confírmalo en la página enlazada antes de repetirlo."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Flagstaff figura como ciudad de cielo oscuro?",
+        "answer": "La copia lista Flagstaff como comunidad de cielo oscuro, año 2001. Ciudad, en una búsqueda, suele referirse a esa categoría de comunidad. No añadimos un ranking ni un cielo medido."
+      },
+      {
+        "question": "¿Por qué Saguaro no está en la categoría de parque?",
+        "answer": "Porque la copia dice urbano. La ficha oficial del lugar es donde se aclara el término."
+      },
+      {
+        "question": "¿El punto del Grand Canyon significa que todo el parque es una sola clase?",
+        "answer": "No. Un parque es grande. Pulsa el mirador que vas a usar. Las instalaciones del South Rim y los puntos remotos del lado norte no son el mismo píxel."
+      },
+      {
+        "question": "¿Las fichas de Phoenix son sitios oscuros?",
+        "answer": "Fountain Hills y Apache Junction son designaciones dentro de una cuenca brillante. Léelas como registros de política."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Mapa del cielo oscuro de Utah" },
+      { "href": "/light-pollution-map/california", "label": "Mapa de contaminación lumínica de California" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "Mapa de contaminación lumínica de Minnesota",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Minnesota. Las Ciudades Gemelas son el núcleo brillante. Boundary Waters y Voyageurs aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de Minnesota",
+    "eyebrow": "MINNESOTA",
+    "lede": [
+      "Este mapa de contaminación lumínica de Minnesota se abre sobre Minnesota. Las Ciudades Gemelas son el núcleo brillante; Duluth y las ciudades regionales son manchas brillantes más pequeñas. El norte es donde están los dos registros designados de esta copia."
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "Dos registros del norte, y un parque canadiense que no es Minnesota",
+        "paragraphs": [
+          "Boundary Waters Canoe Area Wilderness está guardado como santuario, año 2020. Voyageurs National Park está guardado como parque, año 2020. Esas son las filas de Minnesota.",
+          "Quetico Provincial Park está en el conjunto de datos más amplio, y su coordenada cae en Ontario. No es una ficha de Minnesota. Si cruzas la frontera, es otra autoridad del parque y otra página del directorio."
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "No lleves una lectura de las Ciudades Gemelas hacia el norte",
+        "paragraphs": [
+          "Un clic en Minneapolis o St. Paul describe esa cuenca. No describe un lago en Boundary Waters. La zona salvaje tampoco es luz cero por llevar la etiqueta de santuario. Pulsa la zona donde vas a acampar, y recuerda que la aurora, las nubes y la Luna van aparte de esta capa."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuántos lugares de Minnesota hay listados?",
+        "answer": "Dos: Boundary Waters Canoe Area Wilderness y Voyageurs National Park."
+      },
+      {
+        "question": "¿Boundary Waters es un sitio Bortle 1 medido en esta página?",
+        "answer": "No. No publicamos una clase medida para él. El mapa dará un valor aproximado en el punto que pulses."
+      },
+      {
+        "question": "¿Por qué mencionar Quetico?",
+        "answer": "Porque es fácil agruparlo con Boundary Waters, y en esta prueba de coordenadas no está en Minnesota."
+      },
+      {
+        "question": "¿Esta página incluye un promedio de Minnesota?",
+        "answer": "No. No calculamos un promedio del estado. La tabla nacional está ponderada por superficie y se explica en la página de Estados Unidos."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Mapa de contaminación lumínica de Wisconsin" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "Mapa de contaminación lumínica de Wisconsin",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Wisconsin. Milwaukee y Madison son las áreas metropolitanas brillantes. Newport State Park, en Door County, aparece con su ficha de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de Wisconsin",
+    "eyebrow": "WISCONSIN",
+    "lede": [
+      "Este mapa de contaminación lumínica de Wisconsin se abre sobre Wisconsin. El sureste, alrededor de Milwaukee, y el área de Madison son el lado brillante. El norte es más oscuro en la capa de satélite, pero esta copia solo contiene un lugar designado en el estado."
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park es el único registro dentro del estado",
+        "paragraphs": [
+          "Newport State Park está guardado como parque, año 2017. Su coordenada cae en Door County, Wisconsin. Es la única fila de Wisconsin. Headlands y Keweenaw están en Míchigan. No los tomamos prestados para que esta página parezca más llena.",
+          "Door County no es Milwaukee. Una noche pensada para Newport hay que leerla en Newport. Las normas de acceso del parque están en el sitio del gestor del terreno y en la ficha enlazada."
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "El sureste es un cielo metropolitano",
+        "paragraphs": [
+          "Milwaukee, Racine, Kenosha y Madison son ciudades brillantes normales en esta capa. Los condados rurales entre ellas y Door County no están designados de forma automática y no son oscuros de forma automática. Pulsa el condado que te interesa."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Por qué la lista de Wisconsin es tan corta?",
+        "answer": "Porque la copia tiene una coordenada de Wisconsin. Una lista corta es la lista honesta."
+      },
+      {
+        "question": "¿Door County es oscuro en todas partes?",
+        "answer": "No. Newport es un parque. El resto de la península sigue necesitando un clic, y las luces de los pueblos cuentan."
+      },
+      {
+        "question": "¿Puedo ver la Vía Láctea allí?",
+        "answer": "Esta página no lo promete. La oscuridad, las nubes y la Luna tienen que coincidir. La guía de la Vía Láctea explica la diferencia."
+      },
+      {
+        "question": "¿Dónde está la lista de Míchigan?",
+        "answer": "En el mapa de contaminación lumínica de Míchigan, que tiene sus propios cuatro registros."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Mapa de contaminación lumínica de Míchigan" },
+      { "href": "/light-pollution-map/minnesota", "label": "Mapa de contaminación lumínica de Minnesota" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "Mapa de contaminación lumínica de Ohio",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Ohio. Cleveland, Columbus y Cincinnati cubren de luz la mayor parte del estado. Geauga Observatory Park y Fry Family Park aparecen con sus fichas de DarkSky.",
+    "h1": "Mapa de contaminación lumínica de Ohio",
+    "eyebrow": "OHIO",
+    "lede": [
+      "Este mapa de contaminación lumínica de Ohio se abre sobre un estado con tres grandes áreas metropolitanas y muchos pueblos entre ellas. Cleveland, Columbus y Cincinnati son los anclajes brillantes. Una búsqueda de cielo oscuro en Ohio suele ser la búsqueda de un hueco, no de un estado vacío."
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "Tres áreas metropolitanas y la tierra entre ellas",
+        "paragraphs": [
+          "La capa de satélite sobre Ohio está moteada, no partida en una mitad salvaje y una mitad urbana. Las interestatales y las cabeceras de condado mantienen la radiancia repartida. El sureste de Ohio suele ser la parte menos brillante de una vista de todo el estado, y menos brillante sigue siendo un clic, no una clase que asignemos a una región."
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "Dos registros, categorías distintas",
+        "paragraphs": [
+          "Geauga Observatory Park está guardado como parque, año 2011, al este de Cleveland. Fry Family Park está guardado como lugar de cielo nocturno urbano, año 2021. Un lugar de cielo nocturno urbano puede ser un buen proyecto de alumbrado dentro de un pueblo. No es un cielo remoto. No añadimos otros observatorios de Ohio que no están en la copia."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Ohio es demasiado brillante como para abrir el mapa?",
+        "answer": "No. Las diferencias entre un centro urbano y un condado rural se siguen viendo. Solo son más pequeñas que las de Utah o el oeste de Texas."
+      },
+      {
+        "question": "¿Qué lugares están listados?",
+        "answer": "Geauga Observatory Park y Fry Family Park. Ese es todo el conjunto de Ohio en esta copia."
+      },
+      {
+        "question": "¿Van a añadir una página de ciudad para Cleveland o Columbus?",
+        "answer": "No en este conjunto. Busca la ciudad en el mapa y lee el punto."
+      },
+      {
+        "question": "¿El año de Geauga es una medición?",
+        "answer": "No. 2011 es el año de designación guardado con la fila."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Mapa de contaminación lumínica de Míchigan" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "Mapa de contaminación lumínica de Washington",
+    "metaDescription": "Abre el mapa de contaminación lumínica de Washington. Las ciudades de Puget Sound son el lado brillante. Esta lista no tiene ningún lugar de DarkSky International cuyo punto caiga dentro del estado.",
+    "h1": "Mapa de contaminación lumínica de Washington",
+    "eyebrow": "WASHINGTON",
+    "lede": [
+      "Este mapa de contaminación lumínica de Washington se abre sobre el estado de Washington, no sobre Washington, D.C. Seattle, Tacoma y el resto de Puget Sound son el lado brillante. La península Olympic y el territorio al este de las Cascadas se ven más oscuros en la misma capa. Más oscuro no es una designación."
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "En esta copia ningún punto designado cae dentro del estado",
+        "paragraphs": [
+          "Probamos cada coordenada de lugar de nuestra copia de DarkSky International contra los polígonos de los estados. Ninguna cae en Washington. Cottonwood Canyon State Park está en Oregón. No vamos a inventar una designación de Olympic o de Mount Rainier para llenar el hueco.",
+          "Si se añadió una designación después de guardar esta copia, aquí faltará. Usa la organización enlazada para lo que sea más nuevo, y usa el mapa para el patrón de luz de todas formas."
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "Cómo usar el mapa aun así",
+        "paragraphs": [
+          "Pulsa el inicio del sendero o la orilla que te interesa. Un clic en Seattle describe Seattle. Un clic en la costa exterior de Olympic describe ese píxel: sigue siendo un modelo y sigue sin prometer nada sobre las nubes. La página de Oregón, al lado, tiene el Outback y las demás filas de Oregón si comparas el noroeste.",
+          "Las Cascadas afectan al tiempo más de lo que afectan a este producto de satélite. La página de clima de noches despejadas es la herramienta de nubes históricas. No es un pronóstico del fin de semana."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿De verdad no hay parques de cielo oscuro en Washington?",
+        "answer": "Esta copia no tiene ninguno cuyas coordenadas caigan en el estado. Eso no es una afirmación sobre el futuro, ni una afirmación de que el Washington rural sea brillante."
+      },
+      {
+        "question": "¿Por qué el estado tiene página igualmente?",
+        "answer": "Porque el patrón de luz es real y el mapa se puede centrar bien. Una lista de designaciones vacía es parte de la página, no una razón para inventar fichas."
+      },
+      {
+        "question": "¿Esto es Washington, D.C.?",
+        "answer": "No. La vista es el estado del noroeste del Pacífico."
+      },
+      {
+        "question": "¿Dónde están los lugares listados más cercanos?",
+        "answer": "En el mapa de contaminación lumínica de Oregón. No los trates como parques de Washington."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Mapa de contaminación lumínica de Oregón" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "Parques de cielo oscuro, reservas, santuarios y comunidades",
+    "metaDescription": "Recorre parques de cielo oscuro, reservas, santuarios, comunidades y lugares de cielo nocturno urbano en un mapa del mundo. Cada nombre enlaza a su página de DarkSky International.",
+    "h1": "Parques de cielo oscuro",
+    "eyebrow": "DIRECTORIO",
+    "lede": [
+      "Este es un directorio de parques de cielo oscuro y de los otros tipos de lugar de nuestra copia de la lista pública de DarkSky International: parques, reservas, santuarios, comunidades y lugares de cielo nocturno urbano. Los parques internacionales de cielo oscuro y los de Estados Unidos están en la lista cuando sus coordenadas están en la copia.",
+      "El mapa es el mapa de parques de cielo oscuro. Los puntos son la copia. El color debajo es luz de satélite, no una capa de certificación."
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "Qué significan aquí las categorías",
+        "paragraphs": [
+          "Un parque de cielo oscuro, una reserva de cielo oscuro y un santuario de cielo oscuro son filas distintas en la lista de origen. Conservamos la categoría guardada. Una comunidad de cielo oscuro es un lugar con una política de alumbrado; puede estar en un área metropolitana brillante. Un lugar de cielo nocturno urbano es una designación más pequeña en una zona iluminada. Preserve de cielo oscuro y reserva del cielo nocturno, en el habla corriente, no son categorías extra de este conjunto de datos. Si una fila dice reserva, es una reserva. Si no lo dice, no le cambiamos el nombre.",
+          "Una búsqueda de ciudad de cielo oscuro a menudo quiere decir una comunidad. Flagstaff es el ejemplo más claro de esta copia: comunidad, año 2001. Kissimmee Prairie Preserve State Park es la fila de parque de Florida, año 2016. Las preguntas sobre parques de Texas y de Colorado corresponden a esas páginas de estado, además de a esta lista."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "Lo que este directorio se niega a inventar",
+        "paragraphs": [
+          "No guardamos un nivel plata, un nivel oro ni ningún otro nivel. Quien busque un parque internacional de cielo oscuro de nivel plata tiene que mirarlo en la página de la propia organización. Tampoco tenemos una fila llamada International Dark Sky Discovery Center, así que no describimos ninguna.",
+          "Cerca de mí no es un radio ya ordenado. Usa tu ubicación en el mapa, o busca un pueblo. La lista de abajo va en orden alfabético dentro del filtro, no ordenada según tu casa. IDA sigue apareciendo en textos antiguos; los enlaces de lugar que guardamos están en darksky.org.",
+          "Los mejores parques de cielo oscuro de Estados Unidos no se ordenan aquí. Una lista larga de EE. UU. no es un ranking. Pulsa el parque y lee la luz modelada, y luego comprueba el acceso. Que un nombre diga national park significa que la fuente usó ese nombre. No auditamos el estatus del terreno."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Qué es una comunidad de cielo oscuro?",
+        "answer": "En esta copia es una categoría para un pueblo o un distrito reconocido por su política de alumbrado. No es una medición de que el cielo nocturno allí sea prístino. La fila de Flagstaff es el ejemplo habitual."
+      },
+      {
+        "question": "¿Muestran parques internacionales de cielo oscuro de nivel plata?",
+        "answer": "No. Los niveles no son un campo de nuestra copia. La ficha del lugar que enlazamos puede hablar de ellos. No vamos a adivinar."
+      },
+      {
+        "question": "¿Cómo encuentro un parque de cielo oscuro cerca de mí?",
+        "answer": "Usa tu ubicación o busca en el mapa y mira los puntos alrededor de esa vista. Esta página no calcula un radio de conducción."
+      },
+      {
+        "question": "¿Están todos los lugares internacionales de cielo oscuro?",
+        "answer": "Solo los de esta copia fuera de línea. Las designaciones más nuevas pueden faltar. El enlace de cada fila es la fuente de esa fila."
+      },
+      {
+        "question": "¿Una zona de cielo oscuro es lo mismo que un parque?",
+        "answer": "No mapeamos un producto aparte de zona. Los puntos son lugares. El color es radiancia."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Parques de cielo oscuro en Texas" },
+      { "href": "/light-pollution-map/colorado", "label": "Parques de cielo oscuro en Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie y otros registros de Florida" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff y otros registros de Arizona" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "Dónde ver la Vía Láctea",
+    "metaDescription": "Aprende cuándo coinciden un cielo más oscuro, una Luna baja, tiempo despejado y la estación para la Vía Láctea, y abre el mapa de contaminación lumínica de un lugar.",
+    "h1": "Dónde ver la Vía Láctea",
+    "eyebrow": "GUÍA",
+    "lede": [
+      "¿Dónde se puede ver la Vía Láctea? Desde un lugar donde el resplandor del cielo, la luz de la Luna y las nubes estén lo bastante bajos, y en una época del año en que la parte brillante de la galaxia esté sobre tu horizonte. No hay un solo punto que sirva todas las noches.",
+      "Esta página es la explicación. El mapa es la consulta. Un mapa de visibilidad de la Vía Láctea, en el sentido de una capa que prometa la galaxia, no es algo que este sitio dibuje."
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "Qué tiene que cumplirse a la vez",
+        "paragraphs": [
+          "Hace falta un cielo lo bastante oscuro, una Luna baja, una noche lo bastante despejada y que la galaxia esté de verdad arriba. Las clases de Bortle 1 a 3 son las descripciones habituales para una Vía Láctea con detalle. La clase de este sitio es una conversión aproximada de la luz de satélite, así que trata una clase 4 en un clic como una pista para planear. No es una promesa de que verás la galaxia esa noche.",
+          "El mejor lugar para ver la Vía Láctea cerca de una ciudad puede significar solo menos malo que el centro. Los cielos suburbanos a menudo muestran las estrellas más brillantes y aun así pierden la banda polvorienta. Si quieres la banda, planea moverte."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "La estación, en latitudes medias del norte",
+        "paragraphs": [
+          "Desde gran parte de Estados Unidos y de Europa, el centro brillante en Sagitario es un objeto de las tardes de verano. Las tardes de invierno ponen un tramo más tenue de la Vía Láctea sobre la cabeza, por la región de Orión. La primavera y el otoño quedan en medio. El diagrama es un esquema para latitudes medias del norte, no un calendario del hemisferio sur y no una promesa para una semana nublada.",
+          "El mapa estelar en vivo de este sitio muestra dónde está la banda para una fecha, una hora y un lugar que elijas. Úsalo para saber si está arriba. Usa el mapa de contaminación lumínica para saber si el lugar es brillante. Usa un pronóstico de verdad para las nubes. Nuestra página de cielo despejado solo dice qué meses han tenido históricamente más noches despejadas."
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "Las fotografías son otro problema",
+        "paragraphs": [
+          "Cómo ver la Vía Láctea a simple vista es, sobre todo, la lista de arriba. Cómo fotografiar la Vía Láctea añade una cámara, un trípode y la exposición. El panel del lugar en el mapa incluye una calculadora de exposición simplificada. Está calibrada con un ejemplo publicado y marcada como estimación. No te dirá la única velocidad de obturación correcta, y esta página no va a inventar una.",
+          "Un mirador es el lugar que pulsaste, más un horizonte que no tapen árboles ni un estadio. No guardamos una lista de apartaderos con vistas."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Dónde puedo ver la Vía Láctea cerca de mí?",
+        "answer": "Busca tu pueblo en el mapa y mira tierra más oscura a la que de verdad puedas llegar. Luego revisa la Luna y las nubes. Cerca de mí es una pregunta de planear el viaje, no una coordenada que podamos asignar de antemano."
+      },
+      {
+        "question": "¿Qué estados son un punto de partida en EE. UU.?",
+        "answer": "Las páginas de Utah, Arizona, Texas, Oregón y las demás muestran el patrón de luz y los lugares designados que de verdad tenemos. Aun así no garantizan la galaxia."
+      },
+      {
+        "question": "¿Un parque de cielo oscuro es automáticamente un mirador de la Vía Láctea?",
+        "answer": "No. Una designación no es un parte meteorológico, y algunas designaciones de comunidad están en zonas brillantes."
+      },
+      {
+        "question": "¿Muestran un mapa de visibilidad de la Vía Láctea?",
+        "answer": "No hay una capa dedicada. La oscuridad es el mapa de contaminación lumínica. La posición en el cielo es el mapa estelar. Juntos siguen sin ser un sí para esta noche."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "Cuándo está más alta la Vía Láctea brillante, en latitudes medias del norte",
+      "caption": "Solo un esquema. La altura de la barra sugiere lo favorable que suele ser ver de noche el centro galáctico brillante. No es una fotografía ni un pronóstico.",
+      "labels": ["Invierno", "Primavera", "Verano", "Otoño"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "Cómo se ve un cielo nocturno sin contaminación lumínica",
+    "metaDescription": "Mira en qué se diferencia un cielo nocturno más oscuro del cielo brillante de una ciudad, y compara lugares en el mapa de contaminación lumínica.",
+    "h1": "Cielo nocturno sin contaminación lumínica",
+    "eyebrow": "GUÍA",
+    "lede": [
+      "Un cielo nocturno sin contaminación lumínica es el cielo que los astrónomos llaman un sitio oscuro: la Vía Láctea como estructura, no como un indicio, y muchas más estrellas de las que muestra una ciudad. Un cielo sin contaminación lumínica en sentido estricto es raro. Los mapas de satélite siguen viendo algo de luz casi en todas partes donde se ha asentado gente.",
+      "Esta página dice con palabras cómo se ve esa diferencia. No muestra una foto falsa de antes y después."
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "Cómo se ve el cielo a medida que aumenta la luz",
+        "paragraphs": [
+          "Bajo un cielo muy oscuro, la Vía Láctea es evidente en una noche sin Luna y el horizonte no brilla. Un cielo nocturno suburbano suele conservar las estrellas brillantes y los planetas, y pierde la banda tenue. Un cielo de ciudad conserva la Luna, las estrellas más brillantes y un fondo gris o naranja. Esos son los peldaños visuales de la escala de Bortle, de la clase 1 hacia la clase 9. La clase de nuestro mapa es una lectura simplificada de la luz de satélite, así que no coincidirá siempre con una estimación visual cuidadosa.",
+          "¿Cómo se vería el cielo nocturno sin contaminación lumínica desde tu pueblo? Abre el mapa, pulsa una mancha más oscura a la que puedas llegar y compara la clase aproximada con un clic en casa. Es una comparación de modelos, no una foto de ninguno de los dos cielos."
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "Sin contaminación lumínica y cero se exageran con facilidad",
+        "paragraphs": [
+          "Lugares sin contaminación lumínica, zonas sin contaminación lumínica y un cielo con contaminación lumínica cero son frases que la gente usa para los parques más oscuros. El cero de verdad no es algo que este conjunto de datos pueda certificar. Incluso un parque oscuro puede ver una cúpula lejana de resplandor. Poca y la menor son comparaciones. Usa el mapa para comparar, y usa la página de un lugar designado solo para la designación.",
+          "Poca contaminación lumínica cerca de mí es la misma tarea que la búsqueda para ver estrellas: empieza donde estás y luego muévete. El cielo nocturno más oscuro de la Tierra es otra pregunta, y este sitio no lo ordena."
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "La escala es una leyenda, no una foto",
+        "paragraphs": [
+          "Las barras usan el mismo tipo de colores discretos que el estilo Clásico del mapa, de una clase oscura hacia una brillante. No son imágenes de contaminación lumínica ni fotos de un cielo prístino. Si necesitas las definiciones de las clases, el mapa de la escala de Bortle reúne la escala escrita y el mapa interactivo en una sola URL."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cómo se ve el cielo sin contaminación lumínica?",
+        "answer": "En una noche clara y sin Luna, en un sitio muy oscuro, la Vía Láctea se ve con facilidad y el campo de estrellas es denso. La mayoría de quienes leen esto no tienen ese cielo en casa. El mapa muestra cómo cambia el brillo modelado de un lugar a otro."
+      },
+      {
+        "question": "¿Dónde hay lugares con la menor contaminación lumínica cerca de mí?",
+        "answer": "Usa tu ubicación en la página de ver estrellas o en el mapa. No vamos a nombrar el pueblo más cercano sin ese punto."
+      },
+      {
+        "question": "¿Hay un mapa de cero contaminación lumínica?",
+        "answer": "El mapa de contaminación lumínica es la herramienta. Los colores más oscuros son menos radiancia modelada. No hay una capa que marque un cero certificado."
+      },
+      {
+        "question": "¿En qué se diferencia de la página de Bortle?",
+        "answer": "La página de Bortle es el mapa clase por clase. Esta página es la descripción en lenguaje llano de lo que esas clases intentan decir sobre la vista."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "Peldaños esquemáticos de Bortle, de más oscuro a más brillante",
+      "caption": "Una leyenda, no una fotografía de ningún cielo. Los números son las clases de Bortle 1 a 9. La clase del propio mapa en un clic es una aproximación.",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "Qué es la contaminación lumínica",
+    "metaDescription": "Lee qué es la contaminación lumínica, incluido el resplandor del cielo, el deslumbramiento y la luz que se derrama donde no se quiere, y abre el mapa para comparar lugares.",
+    "h1": "Qué es la contaminación lumínica",
+    "eyebrow": "GUÍA",
+    "lede": [
+      "La contaminación lumínica es luz artificial desperdiciada por la noche. Aclara el cielo, entra en sitios que no la pidieron y hace más difícil ver las estrellas. Contaminación del cielo y contaminación por luz son el mismo tema cuando la búsqueda va del cielo nocturno, y no de humo o de agua.",
+      "Un cielo contaminado sobre una ciudad es el ejemplo de todos los días. El cielo nocturno en la ciudad suele ser un fondo brillante más un puñado de estrellas. Esa es la experiencia. El mapa es cómo este sitio compara lugares. No es un álbum de fotos."
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "Los ejemplos habituales",
+        "paragraphs": [
+          "El resplandor del cielo es luz dispersada en el aire, la cúpula sobre una ciudad. El deslumbramiento es una luz tan brillante que te quita capacidad de ver. La intrusión lumínica es luz que cruza a una propiedad o entra por una ventana. El desorden es un montón de letreros brillantes. Esos son los ejemplos de contaminación lumínica de los que habla esta página. El dibujo es un esquema, no la foto de una calle real.",
+          "No publicamos fotos de contaminación lumínica, imágenes ni una galería. Un mapa de satélite es un producto de medición, no una cámara apuntando al horizonte. Si venías por imágenes de contaminación lumínica, usa el mapa para el patrón y trata cualquier foto que veas en otro sitio como la imagen con derechos de otra persona."
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "Cómo se habla de la contaminación lumínica, y qué calculamos de verdad",
+        "paragraphs": [
+          "A veces los astrónomos describen un cielo por la magnitud límite, la estrella más tenue que una persona puede ver. Este sitio no convierte su modelo en una magnitud límite. Parte de la radiancia NOAA VIIRS y aplica el atajo logarítmico simplificado documentado en la página Acerca de y datos, y luego lo agrupa en una clase de Bortle. La contaminación lumínica medida por magnitud límite es otra observación. No cites nuestra clase como si lo fuera.",
+          "El mapa de la escala de Bortle es donde están escritas las nueve clases. La página de inicio es el mapa del mundo. Un año escrito en una búsqueda sigue abriendo esta herramienta. La capa anual es el compuesto descrito en la página de datos. No le cambiamos el título para que coincida con el año de la búsqueda."
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "Reducirla es local y concreto",
+        "paragraphs": [
+          "Cómo disminuir la contaminación lumínica, en el consejo que repiten los programas de cielo oscuro, significa dirigir la luz hacia abajo, usar menos y elegir lámparas más cálidas cuando una lámpara blanca no hace falta. Alumbrado de cielo oscuro y luminarias conformes con el cielo oscuro son frases de política y de producto. Este sitio web no certifica una lámpara, una ordenanza municipal ni una etiqueta de conforme.",
+          "Cómo acabar del todo con la contaminación lumínica no es un interruptor que este mapa pueda pulsar. Las soluciones que funcionan son decisiones municipales y domésticas. Nuestro trabajo es mostrar el patrón del satélite y mantener el texto más corto que la afirmación."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Qué es la contaminación lumínica en una frase?",
+        "answer": "Luz artificial que aclara el cielo nocturno o se derrama más allá de la tarea para la que se instaló."
+      },
+      {
+        "question": "¿La contaminación del cielo es lo mismo que la contaminación del aire?",
+        "answer": "En este sitio, contaminación del cielo significa luz artificial en el cielo nocturno. El humo y la calima también afectan a lo que ves, y no son este mapa."
+      },
+      {
+        "question": "¿Dónde están las fotos?",
+        "answer": "No alojamos fotos comparativas. El esquema nombra los tipos. El mapa muestra el patrón del satélite."
+      },
+      {
+        "question": "¿Cómo veo la escala?",
+        "answer": "Abre el mapa de la escala de Bortle. La guía de clases y el mapa interactivo son la misma URL."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "Tres clases de luz desperdiciada",
+      "caption": "Esquema del resplandor del cielo, el deslumbramiento y la intrusión lumínica. No es una fotografía ni un antes y después de ningún lugar real.",
+      "labels": ["Resplandor del cielo", "Deslumbramiento", "Intrusión lumínica"]
+    },
+    "toolEntry": true
+  }
+}

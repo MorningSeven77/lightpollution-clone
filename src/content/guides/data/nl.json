@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "Lichtvervuilingskaart van de VS – nachtlicht in de Verenigde Staten",
+    "metaDescription": "Open de lichtvervuilingskaart op de Verenigde Staten. Stadscorridors en landelijk gebied laten een andere hemel zien. Staatspagina's behandelen Texas, California, Colorado en negen andere staten.",
+    "h1": "Lichtvervuilingskaart van de VS",
+    "eyebrow": "VERENIGDE STATEN",
+    "lede": [
+      "Dit is de lichtvervuilingskaart van de VS: dezelfde wereldwijde laag nachtlicht, geopend op de Verenigde Staten in plaats van de hele planeet. Een zoekopdracht naar een lichtvervuilingskaart van de VS, een kaart van de VS bij nacht of een donkere-hemelkaart van de VS hoort hier. De homepage blijft de wereldwijde lichtvervuilingskaart.",
+      "Donkere kleuren betekenen minder gemodelleerd opwaarts licht in de jaarlijkse NOAA VIIRS-composiet. Een klik geeft een benaderde Bortle-klasse en een SQM-achtige waarde. Geen van beide cijfers is een meter die je op die plek omhooghoudt, en geen van beide is een verwachting voor vannacht."
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "Wat de nachtkaart van de Verenigde Staten echt toont",
+        "paragraphs": [
+          "De heldere gebieden volgen de mensen. De noordoostelijke corridor, de steden aan de Grote Meren, Florida, de band Houston–Dallas–Austin–San Antonio in Texas en de agglomeraties aan de Pacifische kust dragen het meeste van de straling. Het binnenland van het Westen en de noordelijke vlakten zien er op dezelfde laag donkerder uit omdat daar minder lichten staan, niet omdat een parkaanwijzing dat zegt.",
+          "Een nachtkaart van de VS op nationaal zoomniveau is een zeefbeeld. Ze zegt niet welke hemel er boven een vertrekpunt hangt. Zoom in, of open een staatspagina, en klik op het punt waar je echt wilt staan. Alaska is makkelijk te missen wanneer het beeld op de onderste 48 staten is gecentreerd; de ranglijst houdt Alaska als een eigen rij."
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "Waarom een nationaal gemiddelde een bezoek slecht beschrijft",
+        "paragraphs": [
+          "Het grootste deel van het landoppervlak van de Verenigde Staten is geen binnenstad. Een naar oppervlak gewogen gemiddelde zou naar landelijk gebied worden getrokken, dus deze pagina opent niet met één nationaal cijfer. De ranglijstpagina en de pagina Over deze kaart en de data leggen de vereenvoudigde omzetting uit NOAA VIIRS-nachtlicht uit. Die omzetting is geen aflezing van een hemelkwaliteitsmeter.",
+          "Wil je een plek om te staan, gebruik dan een staatskaart of het register van donkere-hemelparken. Die pagina's noemen DarkSky International-plekken waarvan we coördinaten hebben, met een link naar elke plekpagina."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Verschilt dit van de wereldwijde lichtvervuilingskaart?",
+        "answer": "Ja. De homepage is de wereldkaart van nachtlicht. Deze pagina opent op de Verenigde Staten en linkt naar staatspagina's. Beide gebruiken dezelfde satellietlaag."
+      },
+      {
+        "question": "Toont de donkere-hemelkaart van de VS gecertificeerde parken?",
+        "answer": "De gekleurde laag is satellietstraling. Gecertificeerde plekken zijn een aparte stippenlaag uit onze momentopname. De registerpagina legt de categorieën en de gaten uit."
+      },
+      {
+        "question": "Kan ik dit als lichtkaart van de Verenigde Staten gebruiken voor een reis morgen?",
+        "answer": "Gebruik haar om plekken te vergelijken. Controleer wolken en de Maan in het locatiepaneel op de volledige kaart, en gebruik de heldere-hemelpagina alleen als historisch maandelijks klimaat, niet als verwachting voor vannacht."
+      },
+      {
+        "question": "Welke staten hebben een eigen pagina?",
+        "answer": "Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio en Washington. Andere staten staan nog steeds op deze kaart; ze hebben in deze set geen aparte pagina."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Lichtvervuilingskaart van Texas" },
+      { "href": "/light-pollution-map/california", "label": "Lichtvervuilingskaart van California" },
+      { "href": "/light-pollution-map/colorado", "label": "Lichtvervuilingskaart van Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Lichtvervuilingskaart van Florida" },
+      { "href": "/light-pollution-map/utah", "label": "Donkere-hemelkaart van Utah" },
+      { "href": "/light-pollution-map/oregon", "label": "Lichtvervuilingskaart van Oregon" },
+      { "href": "/light-pollution-map/michigan", "label": "Lichtvervuilingskaart van Michigan" },
+      { "href": "/light-pollution-map/arizona", "label": "Donkere-hemelkaart van Arizona" },
+      { "href": "/light-pollution-map/minnesota", "label": "Lichtvervuilingskaart van Minnesota" },
+      { "href": "/light-pollution-map/wisconsin", "label": "Lichtvervuilingskaart van Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Lichtvervuilingskaart van Ohio" },
+      { "href": "/light-pollution-map/washington", "label": "Lichtvervuilingskaart van Washington" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "Lichtvervuilingskaart van Texas en donkere hemel in Texas",
+    "metaDescription": "Open de lichtvervuilingskaart van Texas. Houston, Dallas, Austin en San Antonio vormen de heldere band. Big Bend en plekken in Hill Country staan vermeld met links naar hun DarkSky-pagina's.",
+    "h1": "Lichtvervuilingskaart van Texas",
+    "eyebrow": "TEXAS",
+    "lede": [
+      "Deze lichtvervuilingskaart van Texas is de nachtlichtlaag, geopend op Texas. Een lichtvervuilingskaart van Texas, een donkere-hemelkaart van Texas en een kaart van de donkere hemel in Texas zijn dezelfde pagina. Donkere hemel in Texas betekent hier „waar de satellietlaag donkerder is”, geen juridische aanwijzing.",
+      "De nachthemel van Texas die je in een stad krijgt, is niet de hemel bij Big Bend. Klik op het punt dat je echt gaat gebruiken."
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "De heldere band, en de nachthemel van Austin, Texas",
+        "paragraphs": [
+          "Houston, Dallas–Fort Worth, Austin en San Antonio zijn de heldere cluster op deze kaart. De nachthemel van Austin, Texas boven de stad is de hemel van een grote agglomeratie. Onze momentopname noemt ook gemeenschappen in Hill Country — Bee Cave, Dripping Springs, Wimberley Valley, Blanco, Fredericksburg, Horseshoe Bay, Jonestown en Liberty Hill — als donkere-hemelgemeenschappen. Dat legt een verlichtingsbeleid vast. Het legt geen aflezing van een hemelkwaliteitsmeter vast, en het maakt de binnenstad van Austin niet tot een donkere plek.",
+          "Lakewood Village staat ook in de momentopname, aan de noordkant van het gebied van Dallas. Behandel haar hetzelfde: open de plekpagina en klik daarna op de kaart bij de speld."
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "West-Texas en de vermeldingen op de vlakten",
+        "paragraphs": [
+          "Verder naar het westen is de laag doorgaans donkerder. In deze momentopname is Big Bend National Park een park met aanwijzingsjaar 2012, naast Big Bend Ranch State Park, Black Gap Wildlife Management Area, Devils River State Natural Area — Del Norte Unit, en het Greater Big Bend International Dark Sky Reserve. De naam van het reservaat zegt dat het internationaal is; de coördinaat die we opslaan valt in Texas. De plekpagina is de grens, niet deze zin.",
+          "Caprock Canyons State Park en Copper Breaks State Park zijn vermeldingen op de vlakten, niet Big Bend. Enchanted Rock, South Llano River, Milton Reimers Ranch, UBarU en Lyndon B. Johnson National Historical Park liggen in Hill Country, dichter bij de lichten van Austin dan Big Bend. Afstand telt zwaarder dan het delen van een staat."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Waar moet ik klikken voor een lezing van de donkere hemel in Texas?",
+        "answer": "Klik op het vertrekpunt of de parkspeld, niet op de dichtstbijzijnde stad. Een lezing in Austin beschrijft Big Bend niet, en een gemeenschapsaanwijzing beschrijft de hemel niet."
+      },
+      {
+        "question": "Is Big Bend in deze momentopname gecertificeerd?",
+        "answer": "Big Bend National Park is opgeslagen als park met jaar 2012, en de link gaat naar de plekpagina van DarkSky International. Bevestig de actuele status en de toegang daar en bij de National Park Service. We publiceren geen gemeten SQM voor het park."
+      },
+      {
+        "question": "Rangschikt deze pagina steden in Texas?",
+        "answer": "Nee. Er is geen stadspagina en geen verzonnen stadsscore. De kaart is de opzoeking."
+      },
+      {
+        "question": "Kan dit zeggen of het vannacht helder is in Texas?",
+        "answer": "Nee. De heldere-hemelpagina is een historisch maandelijks klimaat. Kortetermijninformatie over wolken en de Maan staat in het locatiepaneel nadat je op een punt klikt, en ook dat is geen garantie."
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "Lichtvervuilingskaart van California en donkere hemel",
+    "metaDescription": "Open de lichtvervuilingskaart van California. Kuststeden van San Diego tot de Bay Area zijn de heldere kant. Death Valley, Joshua Tree en Anza-Borrego staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Lichtvervuilingskaart van California",
+    "eyebrow": "CALIFORNIA",
+    "lede": [
+      "Deze lichtvervuilingskaart van California opent op California. Een donkere-hemelkaart van California en een kaart van de donkere hemel in California betekenen ditzelfde beeld. De agglomeraties aan de Pacifische kust zijn het heldere deel van de staat. De woestijnparken zijn een andere klik."
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "Kustagglomeraties tegenover woestijnen in het binnenland",
+        "paragraphs": [
+          "Los Angeles, de Bay Area, San Diego en de steden in de Central Valley verklaren het grootste deel van de straling die een beeld van de hele staat toont. Een donkere lezing verschijnt niet door over die bekkens te schuiven. Je moet ze verlaten.",
+          "In deze momentopname zijn de park- en gemeenschapsspelden van California: Anza-Borrego Desert State Park (geen aanwijzingsjaar opgeslagen), Borrego Springs (gemeenschap, 2009), Death Valley National Park (park, 2013), Joshua Tree National Park (park, 2017) en Julian (gemeenschap, 2021). Great Basin National Park staat niet in deze lijst; de coördinaat valt in Nevada."
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "Hoe je een speld leest",
+        "paragraphs": [
+          "Borrego Springs en Julian zijn gemeenschapsaanwijzingen naast woestijnparken. Een gemeenschapsregistratie is een verlichtingsbeleid. Death Valley en Joshua Tree zijn opgeslagen als parken. Anza-Borrego heeft in onze kopie de categorie park en een leeg jaar, dus deze pagina vult er geen in.",
+          "Klik op de speld voor een benaderde klasse. Parkregels, wegafsluitingen en tarieven staan op de site van de terreinbeheerder, niet hier. De staatspagina claimt geen gemiddelde SQM voor California."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Waarom is de donkere-hemelkaart van California zo helder langs de kust?",
+        "answer": "Omdat de satelliet de kuststeden ziet. Duisternis op deze kaart ligt in het binnenland en in de woestijnen, en alleen een klik op het echte punt is een lezing."
+      },
+      {
+        "question": "Staat elk woestijnpark op de lijst?",
+        "answer": "Alleen plekken die in onze momentopname van DarkSky International staan. Afwezigheid is geen bewijs dat een park geen donkere hemel heeft. Het betekent dat we het niet aangewezen noemen."
+      },
+      {
+        "question": "Garanderen Julian of Borrego Springs een donkere hemel?",
+        "answer": "Nee. Het zijn gemeenschapsregistraties. Gebruik de kaart bij de speld en de gelinkte plekpagina."
+      },
+      {
+        "question": "Waar is de wereldkaart?",
+        "answer": "De homepage is de wereldkaart. Deze pagina is alleen het kader van California."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Lichtvervuilingskaart van Oregon" },
+      { "href": "/light-pollution-map/arizona", "label": "Donkere-hemelkaart van Arizona" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "Lichtvervuilingskaart van Colorado en de nachthemel van Colorado",
+    "metaDescription": "Open de lichtvervuilingskaart van Colorado voor de nachthemel van de staat. De Front Range, inclusief Denver, is de heldere corridor. Westelijke parken en plaatsen staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Lichtvervuilingskaart van Colorado",
+    "eyebrow": "COLORADO",
+    "lede": [
+      "Deze pagina is de lichtvervuilingskaart van Colorado, voor een zoekopdracht naar de hemel of de nachthemel van Colorado die eigenlijk over buitenverlichting gaat. Donkere hemel in Colorado en donkere-hemelkaart van Colorado komen ook hier uit. Het is geen weerpagina en geen sterrenkaart."
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "De Front Range is het heldere deel van de hemel van Colorado",
+        "paragraphs": [
+          "Denver, Boulder en Colorado Springs liggen op de Front Range, en die corridor is de heldere ruggengraat van de staat op deze laag. Een nachthemel in Colorado die je voor de Melkweg wilt, is meestal niet de hemel boven de binnenstad van Denver. Wie zoekt naar sterren kijken rond Denver, moet de stad als vertrekpunt nemen en op een bestemming naar het westen of op de vlakten klikken, en daarna dat punt lezen.",
+          "Plaatsen in de momentopname kunnen nog steeds gemeenschappen in of bij verlichte gebieden zijn. Breckenridge en Old Snowmass zijn gemeenschapsregistraties. Een aanwijzingsjaar is geen hemelmeting."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Vermeldingen weg van de Front Range",
+        "paragraphs": [
+          "Deze momentopname bevat Black Canyon of the Gunnison, Curecanti, Great Sand Dunes, Mesa Verde, Florissant Fossil Beds, Browns Canyon, Chimney Rock, Gunnison Gorge en Dinosaur National Monument, plus gemeenschappen zoals Westcliffe en Silver Cliff, Crestone, Norwood, Nucla en Naturita, Ridgway en Paonia. De opgeslagen speld van Dinosaur National Monument valt in Colorado; het monument zelf loopt ook Utah in, dus gebruik de plekpagina voor de kant die je bezoekt.",
+          "Jackson Lake State Park ligt aan de vlaktekant van de Front Range, dichter bij de corridor dan de westelijke vermeldingen. Behandel niet elke speld in Colorado als even donker. Klik op elke speld apart."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wat zegt dit over de nachthemel in Colorado?",
+        "answer": "Het toont gemodelleerd buitenlicht, geen foto van de hemel van Colorado. De Front Range is helder. Veel van de opgeslagen parkspelden liggen in de bergen en in het zuiden."
+      },
+      {
+        "question": "Is Denver in deze dataset een stad met een donkere hemel?",
+        "answer": "Nee. Denver is in onze momentopname geen aangewezen plek. Het is een heldere agglomeratie op de satellietlaag."
+      },
+      {
+        "question": "Zijn Westcliffe en Silver Cliff hetzelfde als een wildernispark?",
+        "answer": "Ze zijn opgeslagen als gemeenschap, jaar 2015. Dat is een registratie van verlichtingsbeleid. Lees de plekpagina voordat je er een nacht plant."
+      },
+      {
+        "question": "Waar gaan zoekopdrachten naar sterren kijken in Colorado heen?",
+        "answer": "De pagina met de beste plekken is de zoekfunctie bij jou in de buurt, ook voor zoekopdrachten over Colorado en Denver. Deze pagina is de staatskaart die die zoekopdrachten daarna kunnen openen."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Donkere-hemelkaart van Utah" },
+      { "href": "/best-places-to-stargaze", "label": "Plekken om sterren te kijken, ook in Colorado en Denver" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "Lichtvervuilingskaart van Florida en donkere hemel in Florida",
+    "metaDescription": "Open de lichtvervuilingskaart van Florida. Miami, Tampa, Orlando en Jacksonville houden het meeste licht. Kissimmee Prairie en Big Cypress staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Lichtvervuilingskaart van Florida",
+    "eyebrow": "FLORIDA",
+    "lede": [
+      "Deze lichtvervuilingskaart van Florida is het beeld van de donkere hemel in Florida op dezelfde satellietlaag. Het schiereiland is helder omdat de steden langs beide kusten en door de binnenlandse corridor lopen. Een donkere hemel in Florida is op deze kaart een specifieke klik in het binnenland of in een beschermd gebied, geen toestand van de hele staat."
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "Waar het schiereiland helder is",
+        "paragraphs": [
+          "Miami–Fort Lauderdale, Tampa Bay, Orlando en Jacksonville zijn de grote heldere gebieden. Barrière-eilanden aan de kust die overdag leeg lijken, kunnen nog steeds in de gloed van een agglomeratie liggen. Lees een zoom van de hele staat niet als „Florida is donker of niet”."
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie en de andere registraties in Florida",
+        "paragraphs": [
+          "Onze momentopname heeft drie plekken in Florida. Kissimmee Prairie Preserve State Park is een park, jaar 2016. Big Cypress National Preserve is een park, jaar 2016. Groveland is een gemeenschap, jaar 2023, en ligt aan de kant van Orlando, dus een gemeenschapslabel daar is geen claim op wildernis.",
+          "Kissimmee Prairie is de plek die mensen bedoelen met de naam van het natuurgebied voor een donkere hemel. We slaan de categorie en het jaar op en linken naar de pagina van DarkSky International. We slaan geen poorttijden, brandsluitingen of een gemeten SQM op. Stephen C. Foster State Park valt in deze coördinatentest in Georgia, dus het staat niet als Florida vermeld."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is Florida een staat met een donkere hemel?",
+        "answer": "De kaart zegt nee voor de grote agglomeraties en zegt niets automatisch over een beschermd gebied. Open Kissimmee Prairie of Big Cypress en klik."
+      },
+      {
+        "question": "Wat staat er vermeld voor de donkere hemel in Florida?",
+        "answer": "Kissimmee Prairie Preserve State Park, Big Cypress National Preserve en de gemeenschap Groveland. Dat is de volledige set van Florida in deze momentopname."
+      },
+      {
+        "question": "Is de prairie dit weekend helder?",
+        "answer": "Deze pagina kan dat niet zeggen. Gebruik een verwachting voordat je reist. Onze heldere-hemelpagina is alleen het historische aandeel heldere nachten per maand."
+      },
+      {
+        "question": "Waarom is de kaart zo helder bij een zoom van de hele staat?",
+        "answer": "Stadslicht dekt een groot deel van een klein schiereiland. Zoom in voordat je een punt beoordeelt."
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "Donkere-hemelkaart van Utah en lichtvervuilingskaart",
+    "metaDescription": "Open de donkere-hemelkaart van Utah. De Wasatch Front is de heldere band. Canyonparken, inclusief Natural Bridges, staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Donkere-hemelkaart van Utah",
+    "eyebrow": "UTAH",
+    "lede": [
+      "Deze donkere-hemelkaart van Utah is ook de lichtvervuilingskaart van Utah. De twee formuleringen zijn één tool. Noord-Utah langs de Wasatch Front is waar de lichten zich opstapelen. Het canyonland in het zuiden en oosten is waar de meeste parkspelden in onze momentopname liggen."
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "Wasatch Front tegenover het Coloradoplateau",
+        "paragraphs": [
+          "Salt Lake City, de gemeenschappen ten noorden en zuiden ervan, en Utah Valley zijn de heldere band. Antelope Island, East Canyon, Jordanelle, Rockport, Steinaker en Timpanogos Cave staan in deze momentopname en liggen dichter bij die band dan de zuidelijke parken. Timpanogos Cave is opgeslagen als stedelijke nachthemelplek, jaar 2020, niet als afgelegen park. Snow Canyon is opgeslagen als stedelijk, jaar 2025.",
+          "Een speld bij een agglomeratie is een aanwijzingsregistratie. Klik erop voordat je aanneemt dat de hemel op een canyonpark lijkt."
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "Canyonparken in de momentopname",
+        "paragraphs": [
+          "Natural Bridges National Monument is een park met jaar 2007, het vroegste parkjaar dat voor Utah in deze kopie is opgeslagen. Arches, Bryce Canyon, Canyonlands, Capitol Reef en Zion zijn parken met latere jaren. Dat geldt ook voor Cedar Breaks, Dead Horse Point, Goblin Valley, Goosenecks, Hovenweep, Rainbow Bridge (sanctuarium) en Fremont Indian State Park. De speld van Hovenweep valt in Utah; het monument ligt op de lijn met Colorado, dus controleer welke eenheid je bezoekt.",
+          "Moab, Bluff, Springdale, Torrey, Helper en Castle Valley zijn gemeenschappen. Het gemeenschapsjaar van Moab in deze momentopname is 2024. De plaats ligt naast canyonparken en naast haar eigen lichten. Het label is geen hemelmeting."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wat is het oudste parkjaar van Utah in deze momentopname?",
+        "answer": "Natural Bridges National Monument is opgeslagen als 2007. Dat is een feit over onze kopie van het register, geen live controle."
+      },
+      {
+        "question": "Betekent een lange lijst dat de hele staat donker is?",
+        "answer": "Nee. De Wasatch Front is helder. De lijst bestaat uit aanwijzingen, en verscheidene liggen bij steden."
+      },
+      {
+        "question": "Is een leeg jaar een fout?",
+        "answer": "Antelope Island heeft in deze momentopname geen jaar. We laten het leeg in plaats van er een in te vullen."
+      },
+      {
+        "question": "Waar controleer ik de toegang?",
+        "answer": "Op de gelinkte pagina van DarkSky International en bij de terreinbeheerder. Deze kaart weet niet of een weg open is."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "Donkere-hemelkaart van Arizona" },
+      { "href": "/light-pollution-map/colorado", "label": "Lichtvervuilingskaart van Colorado" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "Lichtvervuilingskaart van Oregon en donkere hemel in Oregon",
+    "metaDescription": "Open de lichtvervuilingskaart van Oregon. De Willamette Valley is de heldere corridor. De Oregon Outback en de parken in de hoge woestijn staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Lichtvervuilingskaart van Oregon",
+    "eyebrow": "OREGON",
+    "lede": [
+      "Deze lichtvervuilingskaart van Oregon is de pagina over de donkere hemel in Oregon. Portland en de Willamette Valley houden de helderste band van de staat. Ten oosten van de Cascades is de laag doorgaans donkerder, en daarom zijn de vermeldingen in de hoge woestijn niet inwisselbaar met een lezing in Portland."
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "Willamette Valley en de hoge woestijn",
+        "paragraphs": [
+          "Portland, Salem en Eugene bepalen de heldere vallei op een beeld van de hele staat. Een zoekopdracht naar een donkere hemel in Oregon die in Portland begint, heeft een bestemming nodig, geen kleur van uitgezoomd beeld.",
+          "In deze momentopname zijn de plekken Antelope (gemeenschap, 2024), Cottonwood Canyon State Park (park, 2024), Oregon Caves National Monument and Preserve (park, 2024), de Oregon Outback (sanctuarium, 2024), Prineville Reservoir State Park (park, 2021) en Sisters (gemeenschap, 2025). De coördinaat van Cottonwood Canyon valt in Oregon, niet in Washington."
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Wat de registratie Oregon Outback is",
+        "paragraphs": [
+          "De Oregon Outback is opgeslagen als sanctuarium, niet als park en niet als belofte dat elke hectare ten oosten van de Cascades even donker is. Sisters is een gemeenschap ten westen van de speld van dat sanctuarium, dichter bij de streek van Bend op de kaart. Klik op elke speld apart.",
+          "We publiceren voor geen van deze plekken een gemeten SQM, en we beschrijven de wegomstandigheden in de Outback niet."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is de donkere-hemelkaart van Oregon alleen de Outback?",
+        "answer": "De kaart is de hele staat. De Outback is één sanctuariumregistratie. De vallei is het heldere deel."
+      },
+      {
+        "question": "Waarom zijn verscheidene jaren 2024?",
+        "answer": "Dat is het aanwijzingsjaar dat voor die rijen is opgeslagen. Het is geen waarnemingsdatum."
+      },
+      {
+        "question": "Betekent Sisters dat de plaats een wildernishemel heeft?",
+        "answer": "Nee. Sisters is een gemeenschapsregistratie. Lees de plekpagina en klik op de kaart."
+      },
+      {
+        "question": "Staat er een park van Washington in deze lijst van Oregon?",
+        "answer": "Nee. De eigen pagina van Washington legt uit dat deze momentopname geen speld binnen die staat heeft."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "Lichtvervuilingskaart van Washington" },
+      { "href": "/light-pollution-map/california", "label": "Lichtvervuilingskaart van California" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "Lichtvervuilingskaart van Michigan en donkere-hemelkaart van Michigan",
+    "metaDescription": "Open de lichtvervuilingskaart van Michigan. Detroit en het zuiden van het Lower Peninsula zijn het heldere gebied. Headlands, Keweenaw, Beaver Island en Dr. T.K. Lawless County Park staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Lichtvervuilingskaart van Michigan",
+    "eyebrow": "MICHIGAN",
+    "lede": [
+      "Deze lichtvervuilingskaart van Michigan is de donkere-hemelkaart van Michigan voor dezelfde laag. Het zuiden van het Lower Peninsula, vooral rond Detroit, is de heldere streek. Het Upper Peninsula en de noordwestpunt van het Lower Peninsula zijn waar je naar een donkerdere klik moet zoeken."
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "Zuidelijke steden zijn niet het Upper Peninsula",
+        "paragraphs": [
+          "Detroit, Ann Arbor, Lansing, Grand Rapids en de zuidelijke snelwegcorridors domineren de straling. Een lezing daar beschrijft de Keweenaw niet.",
+          "Plekken in de streek van Chicago, zoals Palos Preserves, vallen in de polygoontest in Illinois, dus het zijn geen vermeldingen van Michigan, ook al liggen ze op een regionale kaart in de buurt."
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "De vier registraties van Michigan in deze momentopname",
+        "paragraphs": [
+          "Headlands is een park, jaar 2011, aan de noordwestpunt van het Lower Peninsula. Dr. T.K. Lawless County Park is een park, jaar 2019, in het zuiden. Keweenaw Dark Sky Park is een park, jaar 2022, op het Keweenaw Peninsula. Beaver Island State Wildlife Research Area is een sanctuarium, jaar 2024.",
+          "Vier registraties zijn geen reisplan. Toegangsregels verschillen, en Beaver Island is een eiland. Deze pagina beschrijft geen veerboten, seizoenen of een gemeten hemel."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hoeveel plekken in Michigan staan in de momentopname?",
+        "answer": "Vier: Headlands, Dr. T.K. Lawless County Park, Keweenaw Dark Sky Park en Beaver Island State Wildlife Research Area."
+      },
+      {
+        "question": "Is Headlands hetzelfde soort plek als een gemeenteverordening?",
+        "answer": "Het is opgeslagen als park. De zuidelijke agglomeratiesteden staan helemaal niet op de lijst van Michigan."
+      },
+      {
+        "question": "Hoort Door County hierbij?",
+        "answer": "Nee. De speld van Newport State Park valt in Wisconsin. Hij staat op de pagina van Wisconsin."
+      },
+      {
+        "question": "Kan de kaart zeggen of het Upper Peninsula helder is?",
+        "answer": "Ze kan gemodelleerd licht tonen. Wolken zijn een andere dataset, en de pagina over heldere nachten is klimaatgeschiedenis."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Lichtvervuilingskaart van Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Lichtvervuilingskaart van Ohio" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "Donkere-hemelkaart van Arizona en lichtvervuilingskaart",
+    "metaDescription": "Open de donkere-hemelkaart van Arizona. Phoenix en Tucson zijn de heldere bekkens. Flagstaff en de canyon- en woestijnparken staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Donkere-hemelkaart van Arizona",
+    "eyebrow": "ARIZONA",
+    "lede": [
+      "Deze donkere-hemelkaart van Arizona is de lichtvervuilingskaart van Arizona. Phoenix en Tucson zijn de heldere bekkens. Het Coloradoplateau en de zuidelijke woestijnen zijn andere klikken. Flagstaff staat in de momentopname als gemeenschap, niet als claim dat de hele stad op een canyonpark lijkt."
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "De registratie van Flagstaff, en wat ze niet is",
+        "paragraphs": [
+          "Flagstaff, Arizona is opgeslagen als donkere-hemelgemeenschap met aanwijzingsjaar 2001, het vroegste jaar op een rij van Arizona in deze kopie. Flagstaff Area National Monuments is een aparte parkrij, jaar 2016. Mensen zoeken Flagstaff als stad met een donkere hemel vanwege die gemeenschapsregistratie. De registratie is een verlichtingsaanwijzing. Het is geen SQM die we in de binnenstad hebben gemeten, en ze beschrijft Phoenix niet.",
+          "Sedona, Camp Verde, Cottonwood, Big Park / Village of Oak Creek, Fountain Hills, Bisbee en Tubac zijn ook gemeenschappen. Fountain Hills en Apache Junction liggen in het bekken van Phoenix. De rij van Apache Junction is een stedelijke nachthemelplek, jaar 2026, voor een gemeentelijk complex. Dat is een kleine plek, geen donkere streek."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Parkrijen in de momentopname",
+        "paragraphs": [
+          "Grand Canyon National Park (2016), Grand Canyon-Parashant (2014), Petrified Forest (2018), Chiricahua (2021), Organ Pipe Cactus (2026), Oracle State Park (2014), Kartchner Caverns (2017), Pipe Spring (2021) en Tumacácori (2018) zijn parkrijen. Saguaro National Park is opgeslagen als stedelijke nachthemelplek, jaar 2023, niet als parkcategorie. We tonen de opgeslagen categorie in plaats van haar te „corrigeren”.",
+          "Het jaar van Organ Pipe is in deze kopie 2026. Behandel elk jaar als een veld uit het register en bevestig het op de gelinkte pagina voordat je het herhaalt."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Staat Flagstaff vermeld als stad met een donkere hemel?",
+        "answer": "De momentopname noemt Flagstaff als donkere-hemelgemeenschap, jaar 2001. „Stad” in een zoekopdracht betekent meestal die gemeenschapscategorie. We voegen geen rangschikking of een gemeten hemel toe."
+      },
+      {
+        "question": "Waarom staat Saguaro niet in de parkcategorie?",
+        "answer": "Omdat de momentopname stedelijk zegt. De officiële plekpagina is de plek om de formulering te controleren."
+      },
+      {
+        "question": "Betekent de speld van de Grand Canyon dat het hele park één klasse is?",
+        "answer": "Nee. Een park is groot. Klik op het uitkijkpunt dat je gaat gebruiken. De voorzieningen op de South Rim en afgelegen punten aan de noordkant zijn niet dezelfde pixel."
+      },
+      {
+        "question": "Zijn de vermeldingen bij Phoenix donkere plekken?",
+        "answer": "Fountain Hills en Apache Junction zijn aanwijzingen binnen een helder bekken. Lees ze als registraties van beleid."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Donkere-hemelkaart van Utah" },
+      { "href": "/light-pollution-map/california", "label": "Lichtvervuilingskaart van California" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "Lichtvervuilingskaart van Minnesota",
+    "metaDescription": "Open de lichtvervuilingskaart van Minnesota. De Twin Cities zijn de heldere kern. Boundary Waters en Voyageurs staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Lichtvervuilingskaart van Minnesota",
+    "eyebrow": "MINNESOTA",
+    "lede": [
+      "Deze lichtvervuilingskaart van Minnesota opent op Minnesota. De Twin Cities zijn de heldere kern; Duluth en de regionale steden zijn kleinere heldere vlekken. Het noorden is waar de twee aangewezen registraties in deze momentopname liggen."
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "Twee noordelijke registraties, en één Canadees park dat niet Minnesota is",
+        "paragraphs": [
+          "Boundary Waters Canoe Area Wilderness is opgeslagen als sanctuarium, jaar 2020. Voyageurs National Park is opgeslagen als park, jaar 2020. Dat zijn de rijen van Minnesota.",
+          "Quetico Provincial Park staat in de bredere dataset, en de coördinaat valt in Ontario. Het is geen vermelding van Minnesota. Als je de grens oversteekt, is dat een andere parkautoriteit en een andere pagina in het register."
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "Neem een lezing uit de Twin Cities niet mee naar het noorden",
+        "paragraphs": [
+          "Een klik in Minneapolis of St. Paul beschrijft dat bekken. Ze beschrijft geen meer in de Boundary Waters. De wildernis is ook niet „nul licht” omdat er een sanctuariumlabel op staat. Klik op het gebied waar je gaat kamperen, en onthoud dat poollicht, wolken en de Maan losstaan van deze laag."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hoeveel plekken in Minnesota staan vermeld?",
+        "answer": "Twee: Boundary Waters Canoe Area Wilderness en Voyageurs National Park."
+      },
+      {
+        "question": "Is de Boundary Waters op deze pagina een gemeten Bortle 1-plek?",
+        "answer": "Nee. We publiceren er geen gemeten klasse voor. De kaart geeft een benaderde waarde op het punt waar je klikt."
+      },
+      {
+        "question": "Waarom Quetico noemen?",
+        "answer": "Omdat het makkelijk bij de Boundary Waters wordt gerekend, en het in deze coördinatentest niet in Minnesota ligt."
+      },
+      {
+        "question": "Bevat deze pagina een gemiddelde voor Minnesota?",
+        "answer": "Nee. We hebben geen staatsgemiddelde berekend. De nationale tabel is naar oppervlak gewogen en wordt op de pagina van de VS uitgelegd."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Lichtvervuilingskaart van Wisconsin" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "Lichtvervuilingskaart van Wisconsin",
+    "metaDescription": "Open de lichtvervuilingskaart van Wisconsin. Milwaukee en Madison zijn de heldere agglomeraties. Newport State Park in Door County staat vermeld met de DarkSky-pagina.",
+    "h1": "Lichtvervuilingskaart van Wisconsin",
+    "eyebrow": "WISCONSIN",
+    "lede": [
+      "Deze lichtvervuilingskaart van Wisconsin opent op Wisconsin. Het zuidoosten, rond Milwaukee, en het gebied van Madison zijn de heldere kant. Het noorden is donkerder op de satellietlaag, maar deze momentopname bevat slechts één aangewezen plek in de staat."
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park is de enige registratie in de staat",
+        "paragraphs": [
+          "Newport State Park is opgeslagen als park, jaar 2017. De coördinaat valt in Door County, Wisconsin. Het is de enige rij van Wisconsin. Headlands en Keweenaw liggen in Michigan. We lenen ze niet om deze pagina voller te laten lijken.",
+          "Door County is niet Milwaukee. Een nacht die voor Newport is gepland, moet bij Newport worden gelezen. De toegangsregels van het park staan op de site van de terreinbeheerder en op de gelinkte plekpagina."
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "Het zuidoosten is een agglomeratiehemel",
+        "paragraphs": [
+          "Milwaukee, Racine, Kenosha en Madison zijn gewone heldere steden op deze laag. Het landelijke gebied tussen hen en Door County is niet automatisch aangewezen en niet automatisch donker. Klik op de county die je bedoelt."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Waarom is de lijst van Wisconsin zo kort?",
+        "answer": "Omdat de momentopname één coördinaat in Wisconsin heeft. Een korte lijst is de eerlijke lijst."
+      },
+      {
+        "question": "Is Door County overal donker?",
+        "answer": "Nee. Newport is één park. De rest van het schiereiland heeft nog steeds een klik nodig, en plaatslichten tellen nog steeds."
+      },
+      {
+        "question": "Kan ik daar de Melkweg zien?",
+        "answer": "Deze pagina belooft dat niet. Duisternis, wolken en de Maan moeten allemaal meewerken. De gids over de Melkweg legt het verschil uit."
+      },
+      {
+        "question": "Waar is de lijst van Michigan?",
+        "answer": "Op de lichtvervuilingskaart van Michigan, die haar eigen vier registraties heeft."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Lichtvervuilingskaart van Michigan" },
+      { "href": "/light-pollution-map/minnesota", "label": "Lichtvervuilingskaart van Minnesota" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "Lichtvervuilingskaart van Ohio",
+    "metaDescription": "Open de lichtvervuilingskaart van Ohio. Cleveland, Columbus en Cincinnati bedekken het grootste deel van de staat met licht. Geauga Observatory Park en Fry Family Park staan vermeld met hun DarkSky-pagina's.",
+    "h1": "Lichtvervuilingskaart van Ohio",
+    "eyebrow": "OHIO",
+    "lede": [
+      "Deze lichtvervuilingskaart van Ohio opent op een staat met drie grote agglomeraties en veel plaatsen ertussen. Cleveland, Columbus en Cincinnati zijn de heldere ankers. Een zoekopdracht naar een donkere hemel in Ohio is meestal een zoektocht naar een pocket, niet naar een lege staat."
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "Drie agglomeraties en het land ertussen",
+        "paragraphs": [
+          "De satellietlaag boven Ohio is gevlekt in plaats van gesplitst in één wilde helft en één stedelijke helft. Snelwegen en de hoofdplaatsen van de county's houden de straling verspreid. Zuidoost-Ohio is op een beeld van de hele staat vaak het minder heldere deel, en „minder helder” is nog steeds een klik, geen klasse die we aan een streek toekennen."
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "Twee registraties, verschillende categorieën",
+        "paragraphs": [
+          "Geauga Observatory Park is opgeslagen als park, jaar 2011, ten oosten van Cleveland. Fry Family Park is opgeslagen als stedelijke nachthemelplek, jaar 2021. Een stedelijke nachthemelplek kan een goed verlichtingsproject binnen een plaats zijn. Het is geen afgelegen hemel. We voegen geen andere sterrenwachten in Ohio toe die in de momentopname ontbreken."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is Ohio te helder om de kaart te openen?",
+        "answer": "Nee. De verschillen tussen een binnenstad en een landelijk county-gebied zijn nog steeds te zien. Ze zijn alleen kleiner dan de verschillen in Utah of in westelijk Texas."
+      },
+      {
+        "question": "Welke plekken staan vermeld?",
+        "answer": "Geauga Observatory Park en Fry Family Park. Dat is de volledige set van Ohio in deze kopie."
+      },
+      {
+        "question": "Komt er een stadspagina voor Cleveland of Columbus?",
+        "answer": "Niet in deze set. Zoek de stad op de kaart en lees het punt."
+      },
+      {
+        "question": "Is het jaar van Geauga een meting?",
+        "answer": "Nee. 2011 is het aanwijzingsjaar dat bij de rij is opgeslagen."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Lichtvervuilingskaart van Michigan" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "Lichtvervuilingskaart van Washington",
+    "metaDescription": "Open de lichtvervuilingskaart van Washington. De steden aan de Puget Sound zijn de heldere kant. Deze lijst heeft geen DarkSky International-plek waarvan de speld binnen de staat valt.",
+    "h1": "Lichtvervuilingskaart van Washington",
+    "eyebrow": "WASHINGTON",
+    "lede": [
+      "Deze lichtvervuilingskaart van Washington opent op de staat Washington, niet op Washington, D.C. Seattle, Tacoma en de rest van de Puget Sound zijn de heldere kant. Het Olympic Peninsula en het land ten oosten van de Cascades zien er op dezelfde laag donkerder uit. Donkerder is geen aanwijzing."
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "Geen aangewezen speld valt in deze momentopname binnen de staat",
+        "paragraphs": [
+          "We hebben elke plekcoördinaat in onze kopie van DarkSky International getest tegen staatspolygonen. Geen enkele valt in Washington. Cottonwood Canyon State Park ligt in Oregon. We verzinnen geen aanwijzing voor Olympic of Mount Rainier om het gat te vullen.",
+          "Als een aanwijzing is toegevoegd nadat deze kopie is opgeslagen, ontbreekt ze hier. Gebruik de gelinkte organisatie voor alles wat nieuwer is, en gebruik de kaart voor het lichtpatroon hoe dan ook."
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "Hoe je de kaart toch gebruikt",
+        "paragraphs": [
+          "Klik op het vertrekpunt of de oever die je bedoelt. Een klik in Seattle beschrijft Seattle. Een klik op de buitenste kust van Olympic beschrijft die pixel, nog steeds als model, nog steeds zonder belofte over wolken. De pagina van Oregon ernaast heeft de Outback en de andere rijen van Oregon als je het noordwesten vergelijkt.",
+          "De Cascades beïnvloeden het weer meer dan dit satellietproduct. De pagina over het klimaat van heldere nachten is het historische wolkengereedschap. Het is geen weekendverwachting."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Zijn er echt geen donkere-hemelparken in Washington?",
+        "answer": "Deze momentopname heeft er geen waarvan de coördinaten in de staat vallen. Dat is geen claim over de toekomst, en het is geen claim dat landelijk Washington helder is."
+      },
+      {
+        "question": "Waarom heeft de staat dan toch een pagina?",
+        "answer": "Omdat het lichtpatroon echt is en de kaart juist gecentreerd kan worden. Een lege aanwijzingslijst hoort bij de pagina, en is geen reden om vermeldingen te verzinnen."
+      },
+      {
+        "question": "Is dit Washington, D.C.?",
+        "answer": "Nee. Het beeld is de staat in de Pacific Northwest."
+      },
+      {
+        "question": "Waar liggen de dichtstbijzijnde vermelde plekken?",
+        "answer": "Op de lichtvervuilingskaart van Oregon. Behandel ze niet als parken van Washington."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Lichtvervuilingskaart van Oregon" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "Donkere-hemelparken, reservaten, sanctuaria en gemeenschappen",
+    "metaDescription": "Blader door donkere-hemelparken, reservaten, sanctuaria, gemeenschappen en stedelijke nachthemelplekken op een wereldkaart. Elke naam linkt naar de pagina van DarkSky International.",
+    "h1": "Donkere-hemelparken",
+    "eyebrow": "REGISTER",
+    "lede": [
+      "Dit is een register van donkere-hemelparken en de andere plektypen in onze momentopname van de publieke lijst van DarkSky International: parken, reservaten, sanctuaria, gemeenschappen en stedelijke nachthemelplekken. Internationale donkere-hemelparken en donkere-hemelparken in de VS staan allebei op de lijst wanneer hun coördinaten in de kopie zitten.",
+      "De kaart is de kaart van donkere-hemelparken. Stippen zijn de momentopname. De kleur eronder is satellietlicht, geen certificeringslaag."
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "Wat de categorieën hier betekenen",
+        "paragraphs": [
+          "Een donkere-hemelpark, een donkere-hemelreservaat en een donkere-hemelsanctuarium zijn verschillende rijen in de bronlijst. We houden de opgeslagen categorie. Een donkere-hemelgemeenschap is een plek met een verlichtingsbeleid; ze kan in een heldere agglomeratie liggen. Een stedelijke nachthemelplek is een kleinere aanwijzing in een verlicht gebied. „Donkere-hemelpreserve” en „nachthemelreservaat” in gewone taal zijn geen extra categorieën in deze dataset. Als een rij reservaat zegt, is het een reservaat. Zo niet, dan hernoemen we haar niet.",
+          "Een zoekopdracht naar een stad met een donkere hemel betekent vaak een gemeenschap. Flagstaff is het duidelijkste voorbeeld in deze kopie: gemeenschap, jaar 2001. Kissimmee Prairie Preserve State Park is de parkrij van Florida, jaar 2016. Vragen over parken in Texas en Colorado horen bij die staatspagina's en ook bij deze lijst."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "Wat dit register weigert te verzinnen",
+        "paragraphs": [
+          "We slaan geen zilveren niveau, gouden niveau of enig ander niveau op. Een zoekopdracht naar een zilveren niveau van een internationaal donkere-hemelpark moet op de eigen pagina van de organisatie worden beantwoord. We hebben ook geen rij met de naam International Dark Sky Discovery Center, dus we beschrijven er geen.",
+          "„Bij mij in de buurt” is geen vooraf gerangschikte straal. Gebruik je locatie op de kaart, of zoek een plaats. De lijst hieronder is alfabetisch binnen het filter, niet gesorteerd op je huis. IDA komt nog voor in oudere teksten; de pleklinks die we opslaan staan op darksky.org.",
+          "De beste donkere-hemelparken in de Verenigde Staten worden hier niet gerangschikt. Een lange lijst van de VS is geen volgorde. Klik op het park en lees het gemodelleerde licht, en controleer daarna de toegang. National park in een naam betekent dat de bron die naam gebruikte. We controleren de landstatus niet."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wat is een donkere-hemelgemeenschap?",
+        "answer": "In deze momentopname is het een categorie voor een plaats of district die is erkend om het verlichtingsbeleid. Het is geen meting dat de nachthemel daar ongerept is. De rij van Flagstaff is het voorbeeld dat mensen meestal bedoelen."
+      },
+      {
+        "question": "Tonen jullie internationale donkere-hemelparken van zilveren niveau?",
+        "answer": "Nee. Niveaus zijn geen veld in onze kopie. De plekpagina waar we naartoe linken, kan ze bespreken. We gokken niet."
+      },
+      {
+        "question": "Hoe vind ik een donkere-hemelpark bij mij in de buurt?",
+        "answer": "Gebruik je locatie of zoek op de kaart en kijk naar de stippen rond dat beeld. Deze pagina berekent geen rijafstand."
+      },
+      {
+        "question": "Zitten alle internationale donkere-hemelplekken erin?",
+        "answer": "Alleen de plekken in deze offline momentopname. Nieuwere aanwijzingen kunnen ontbreken. De link op elke rij is de bron voor die rij."
+      },
+      {
+        "question": "Is een dark-sky-zone hetzelfde als een park?",
+        "answer": "We brengen geen apart „zone”-product in kaart. De stippen zijn plekken. De kleur is straling."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Donkere-hemelparken in Texas" },
+      { "href": "/light-pollution-map/colorado", "label": "Donkere-hemelparken in Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie en andere vermeldingen in Florida" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff en andere vermeldingen in Arizona" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "Waar je de Melkweg ziet",
+    "metaDescription": "Lees wanneer een donkerdere hemel, een lage Maan, helder weer en het seizoen samenvallen voor de Melkweg, en open daarna de lichtvervuilingskaart voor een plek.",
+    "h1": "Waar je de Melkweg ziet",
+    "eyebrow": "GIDS",
+    "lede": [
+      "Waar kun je de Melkweg zien? Vanaf een plek waar hemelgloed, maanlicht en wolken allemaal laag genoeg zijn, en in een tijd van het jaar waarin het heldere deel van het sterrenstelsel boven je horizon staat. Er is geen enkele speld die elke nacht werkt.",
+      "Deze pagina is de uitleg. De kaart is de opzoeking. Een zichtbaarheidskaart van de Melkweg, in de zin van een laag die het sterrenstelsel belooft, is iets wat deze site niet tekent."
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "Wat tegelijk waar moet zijn",
+        "paragraphs": [
+          "Je hebt een hemel nodig die donker genoeg is, een lage Maan, een nacht die helder genoeg is, en het sterrenstelsel dat echt boven staat. Bortle-klassen 1–3 zijn de gebruikelijke beschrijvingen voor een gedetailleerde Melkweg. De klasse van deze site is een benaderde omzetting van satellietlicht, dus behandel „klasse 4” bij een klik als een hint voor je planning. Het is geen belofte dat je het sterrenstelsel die nacht zult zien.",
+          "Een beste plek om de Melkweg te zien bij een stad kan alleen betekenen „minder slecht dan de binnenstad”. Voorstedelijke hemels tonen vaak de helderste sterren en verliezen toch de stoffige band. Wil je de band, plan dan om te verplaatsen."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "Seizoen, voor gematigde noordelijke breedten",
+        "paragraphs": [
+          "Vanuit een groot deel van de Verenigde Staten en Europa is het heldere centrum in Boogschutter een object voor zomeravonden. Winteravonden zetten een zwakkere strook van de Melkweg boven je hoofd, door het gebied van Orion. Lente en herfst liggen daartussen. Het diagram is een schema voor gematigde noordelijke breedten, geen kalender voor het zuidelijk halfrond en geen belofte voor een bewolkte week.",
+          "De live sterrenkaart op deze site toont waar de band staat voor een datum, tijd en plek die je kiest. Gebruik haar voor „staat ze boven?”. Gebruik de lichtvervuilingskaart voor „is deze plek helder?”. Gebruik een echte verwachting voor wolken. Onze heldere-hemelpagina zegt alleen in welke maanden er historisch meer heldere nachten waren."
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "Foto's zijn een ander probleem",
+        "paragraphs": [
+          "Hoe je de Melkweg met het oog bekijkt, is vooral de lijst hierboven. Hoe je de Melkweg fotografeert, voegt een camera, een statief en belichting toe. Het locatiepaneel op de kaart bevat een vereenvoudigde belichtingscalculator. Die is gekalibreerd tegen één gepubliceerd voorbeeld en gelabeld als schatting. Hij zegt niet wat de enige juiste sluitertijd is, en deze pagina verzint er geen.",
+          "Een uitzichtpunt is de plek waar je klikte, plus een horizon die niet door bomen of een stadion wordt geblokkeerd. We houden geen lijst van schilderachtige uitwijkplaatsen bij."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Waar kun je de Melkweg bij mij in de buurt zien?",
+        "answer": "Zoek je plaats op de kaart en kijk naar donkerder land dat je echt kunt bereiken. Controleer daarna de Maan en de wolken. Bij mij in de buurt is een vraag voor reisplanning, geen coördinaat die we van tevoren kunnen toekennen."
+      },
+      {
+        "question": "Welke staten zijn een startpunt in de VS?",
+        "answer": "De staatspagina's voor Utah, Arizona, Texas, Oregon en de andere tonen het lichtpatroon en de aangewezen plekken die we echt hebben. Ze garanderen het sterrenstelsel nog steeds niet."
+      },
+      {
+        "question": "Is een donkere-hemelpark automatisch een uitzichtpunt voor de Melkweg?",
+        "answer": "Nee. Een aanwijzing is geen weerbericht, en sommige gemeenschapsaanwijzingen liggen in heldere gebieden."
+      },
+      {
+        "question": "Tonen jullie een zichtbaarheidskaart van de Melkweg?",
+        "answer": "Geen aparte laag. Duisternis is de lichtvervuilingskaart. De positie aan de hemel is de sterrenkaart. Samen zijn ze nog steeds geen ja voor vannacht."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "Wanneer de heldere Melkweg het hoogst staat, gematigde noordelijke breedten",
+      "caption": "Alleen een schema. De hoogte van de balk suggereert hoe gunstig het avondzicht op het heldere galactische centrum doorgaans is. Het is geen foto en geen verwachting.",
+      "labels": ["Winter", "Lente", "Zomer", "Herfst"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "Hoe een nachthemel zonder lichtvervuiling eruitziet",
+    "metaDescription": "Zie hoe een donkerdere nachthemel verschilt van een heldere stadse hemel, en vergelijk daarna plekken op de lichtvervuilingskaart.",
+    "h1": "Nachthemel zonder lichtvervuiling",
+    "eyebrow": "GIDS",
+    "lede": [
+      "Een nachthemel zonder lichtvervuiling is de hemel die astronomen bedoelen met een donkere plek: de Melkweg als structuur, niet als een hint, en veel meer sterren dan een stad toont. Een hemel zonder lichtvervuiling in de strikte zin is zeldzaam. Satellietkaarten zien nog steeds ergens licht op bijna elke plek waar mensen zich hebben gevestigd.",
+      "Deze pagina zegt in woorden hoe dat verschil eruitziet. Ze toont geen nagemaakte voor-en-nafoto."
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "Hoe de hemel eruitziet als het licht toeneemt",
+        "paragraphs": [
+          "Onder een zeer donkere hemel is de Melkweg op een maanloze nacht duidelijk, en de horizon gloeit niet. Een voorstedelijke nachthemel houdt meestal de heldere sterren en planeten en verliest de zwakke band. Een stadse hemel houdt de Maan, de helderste sterren en een grijze of oranje achtergrond. Dat zijn de visuele treden van de Bortle-schaal, van klasse 1 naar klasse 9. De klasse van onze kaart is een vereenvoudigde lezing van satellietlicht, dus ze komt niet elke keer overeen met een zorgvuldige visuele schatting.",
+          "Hoe zou de nachthemel er zonder lichtvervuiling vanuit jouw plaats uitzien? Open de kaart, klik op een donkerder stuk dat je kunt bereiken, en vergelijk de benaderde klasse met een klik thuis. Dat is een modelvergelijking, geen beeld van een van beide hemels."
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "„Geen lichtvervuiling” en „nul” zijn makkelijk te overdrijven",
+        "paragraphs": [
+          "Plekken zonder lichtvervuiling, gebieden zonder lichtvervuiling en een hemel met nul lichtvervuiling zijn formuleringen die mensen voor de donkerste parken gebruiken. Echt nul is niet iets wat deze dataset kan certificeren. Zelfs een donker park kan een verre koepel van hemelgloed zien. „Weinig” en „het minste” zijn vergelijkend. Gebruik de kaart om te vergelijken, en gebruik een pagina van een aangewezen plek alleen voor de aanwijzing.",
+          "Weinig lichtvervuiling bij mij in de buurt is dezelfde taak als de zoekfunctie om sterren te kijken: begin waar je bent, en verplaats je daarna. De donkerste nachthemel op aarde is een andere vraag, en deze site rangschikt haar niet."
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "De ladder is een legenda, geen foto",
+        "paragraphs": [
+          "De balken gebruiken hetzelfde soort discrete kleuren als de klassieke kaartstijl, van een donkere klasse naar een heldere. Het zijn geen beelden van lichtvervuiling en geen foto's van een ongerepte hemel. Heb je de klasdefinities nodig, dan houdt de Bortle-schaal kaart de geschreven schaal en de interactieve kaart op één URL."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hoe ziet de hemel eruit zonder lichtvervuiling?",
+        "answer": "Op een maanloze, heldere nacht op een zeer donkere plek is de Melkweg makkelijk te zien en is het sterrenveld dicht. De meeste lezers hebben die hemel niet thuis. De kaart toont hoe de gemodelleerde helderheid van plek tot plek verandert."
+      },
+      {
+        "question": "Waar zijn de plekken met de minste lichtvervuiling bij mij in de buurt?",
+        "answer": "Gebruik je locatie op de pagina om sterren te kijken of op de kaart. We noemen geen dichtstbijzijnde plaats zonder dat punt."
+      },
+      {
+        "question": "Bestaat er een kaart zonder lichtvervuiling?",
+        "answer": "De lichtvervuilingskaart is het gereedschap. Donkerdere kleuren zijn minder gemodelleerde straling. Er is geen laag die gecertificeerd nul markeert."
+      },
+      {
+        "question": "Hoe verschilt dit van de Bortle-pagina?",
+        "answer": "De Bortle-pagina is de kaart per klasse. Deze pagina is de beschrijving in gewone taal van wat die klassen over het uitzicht proberen te zeggen."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "Schematische Bortle-treden van donkerder naar helderder",
+      "caption": "Een legenda, geen foto van een hemel. De cijfers zijn Bortle-klassen 1 tot en met 9. De eigen klasse van de kaart bij een klik is een benadering.",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "Wat is lichtvervuiling?",
+    "metaDescription": "Lees wat lichtvervuiling is, inclusief hemelgloed, verblinding en licht dat valt waar het niet gewenst is, en open daarna de kaart om plekken te vergelijken.",
+    "h1": "Wat is lichtvervuiling?",
+    "eyebrow": "GIDS",
+    "lede": [
+      "Lichtvervuiling is verspild kunstlicht in de nacht. Het maakt de hemel helderder, schijnt op plekken die er niet om vroegen, en maakt de sterren moeilijker te zien. Hemelvervuiling en lichtcontaminatie zijn hetzelfde onderwerp wanneer de zoekopdracht over de nachthemel gaat en niet over rook of water.",
+      "Een vervuilde hemel boven een stad is het alledaagse voorbeeld. De nachthemel in de stad is meestal een heldere achtergrond plus een handvol sterren. Dat is de ervaring. De kaart is hoe deze site plekken vergelijkt. Het is geen fotoalbum."
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "De gebruikelijke voorbeelden",
+        "paragraphs": [
+          "Hemelgloed is licht dat in de lucht verstrooid wordt, de koepel boven een stad. Verblinding is licht dat zo fel is dat het je zicht belemmert. Lichthinder is licht dat op een perceel of in een raam valt. Clutter is een opeenhoping van felle borden. Dat zijn de voorbeelden van lichtvervuiling die deze pagina bedoelt. De tekening is een schema, geen beeld van een echte straat.",
+          "We publiceren geen foto's van lichtvervuiling, afbeeldingen of een galerij. Een satellietkaart is een meetproduct, geen camera die op de horizon is gericht. Kwam je voor beelden van lichtvervuiling, gebruik dan de kaart voor het patroon en behandel elke foto die je elders ziet als het auteursrechtelijk beschermde beeld van iemand anders."
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "Hoe er over lichtvervuiling wordt gesproken, en wat wij echt berekenen",
+        "paragraphs": [
+          "Astronomen beschrijven een hemel soms met de grensmagnitude, de zwakste ster die een mens kan zien. Deze site zet haar model niet om in een grensmagnitude. Ze vertrekt van NOAA VIIRS-straling en past de vereenvoudigde logaritmische shortcut toe die op de pagina Over deze kaart en de data staat, en deelt die daarna in een Bortle-klasse in. Lichtvervuiling gemeten via grensmagnitude is een andere waarneming. Citeer onze klasse niet alsof ze dat is.",
+          "De Bortle-schaal kaart is waar de negen klassen zijn opgeschreven. De homepage is de wereldkaart. Een jaar dat in een zoekopdracht staat, opent nog steeds deze tool. De jaarlijkse laag is de composiet die op de datapagina staat. We hernoemen haar niet om het jaar in de zoekopdracht te volgen."
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "Vermindering is lokaal en concreet",
+        "paragraphs": [
+          "Hoe je lichtvervuiling vermindert, in het advies dat programma's voor een donkere hemel herhalen, betekent licht naar beneden richten, er minder van gebruiken, en warmere lampen kiezen waar een witte lamp niet nodig is. Dark-sky-verlichting en armaturen die aan dark-sky-eisen voldoen, zijn formuleringen uit beleid en producten. Deze website certificeert geen lamp, geen plaatselijke verordening en geen label „conform”.",
+          "Hoe je lichtvervuiling helemaal stopt, is geen schakelaar die deze kaart om kan zetten. Oplossingen die werken, zijn beslissingen van gemeenten en huishoudens. Onze taak is het satellietpatroon te tonen en de formulering korter te houden dan de claim."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wat is lichtvervuiling in één zin?",
+        "answer": "Kunstlicht dat de nachthemel helderder maakt of verder valt dan de taak waarvoor het is geplaatst."
+      },
+      {
+        "question": "Is hemelvervuiling hetzelfde als luchtvervuiling?",
+        "answer": "Op deze site betekent hemelvervuiling kunstlicht in de nachthemel. Rook en nevel beïnvloeden ook wat je ziet, en die zijn deze kaart niet."
+      },
+      {
+        "question": "Waar zijn de afbeeldingen?",
+        "answer": "We hosten geen vergelijkingsfoto's. Het schema noemt de soorten. De kaart toont het satellietpatroon."
+      },
+      {
+        "question": "Hoe zie ik de schaal?",
+        "answer": "Open de Bortle-schaal kaart. De klassegids en de interactieve kaart zijn dezelfde URL."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "Drie soorten verspild licht",
+      "caption": "Schematisch diagram van hemelgloed, verblinding en lichthinder. Geen foto en geen voor-en-na van een echte plek.",
+      "labels": ["Hemelgloed", "Verblinding", "Lichthinder"]
+    },
+    "toolEntry": true
+  }
+}

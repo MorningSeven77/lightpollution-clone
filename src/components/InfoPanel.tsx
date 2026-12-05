@@ -36,7 +36,7 @@ export default function InfoPanel({ namespace = "infoPanel", grouped = false }: 
         type="button"
         onClick={() => setOpen(true)}
         aria-label={t("openAria")}
-        className="absolute bottom-4 left-64 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-zinc-900/90 text-sm font-semibold text-zinc-100 shadow-lg backdrop-blur hover:bg-zinc-800"
+        className="absolute bottom-4 start-64 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-zinc-900/90 text-sm font-semibold text-zinc-100 shadow-lg backdrop-blur hover:bg-zinc-800"
       >
         i
       </button>
@@ -47,8 +47,8 @@ export default function InfoPanel({ namespace = "infoPanel", grouped = false }: 
           transform has something to animate from/to instead of just
           appearing. */}
       <div
-        className={`absolute right-0 top-0 bottom-0 z-30 w-80 overflow-y-auto border-l border-white/10 bg-zinc-900 text-sm text-zinc-100 shadow-2xl transition-transform duration-300 ease-out ${
-          open ? "translate-x-0" : "translate-x-full"
+        className={`absolute end-0 top-0 bottom-0 z-30 w-80 overflow-y-auto border-s border-white/10 bg-zinc-900 text-sm text-zinc-100 shadow-2xl transition-transform duration-300 ease-out ${
+          open ? "translate-x-0" : "ltr:translate-x-full rtl:-translate-x-full"
         }`}
       >
         <div className="sticky top-0 z-10 flex items-center justify-between border-b border-white/10 bg-zinc-900 px-4 py-3">

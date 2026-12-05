@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "Meinen Standort verwenden",
+    "locatingLabel": "Standort wird ermittelt…",
+    "geolocationError": "Standort konnte nicht ermittelt werden",
+    "locationPlaceholder": "Ort suchen…",
+    "searching": "Suche läuft…",
+    "noResults": "Keine Treffer"
+  },
+  "goldenHour": {
+    "navLabel": "Goldene Stunde",
+    "closeAria": "Rechner für die goldene Stunde schließen",
+    "pageTitle": "Wann ist die goldene Stunde?",
+    "pageSubtitle": "Sonnenaufgang, Sonnenuntergang, goldene Stunde und blaue Stunde, und aus welcher Richtung das Licht fällt.",
+    "backToMap": "← Zurück zur Karte",
+    "dateLabel": "Datum",
+    "coordsApprox": "{lat}, {lng} · ca. UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · Ihre Ortszeit",
+    "sunrise": "Sonnenaufgang",
+    "sunset": "Sonnenuntergang",
+    "morningBlueHour": "Blaue Stunde am Morgen",
+    "morningGoldenHour": "Goldene Stunde am Morgen",
+    "eveningGoldenHour": "Goldene Stunde am Abend",
+    "eveningBlueHour": "Blaue Stunde am Abend",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "bei {azimuth}°",
+    "notApplicable": "Tritt an diesem Ort an diesem Datum nicht ein",
+    "definitionTitle": "Was sind goldene Stunde und blaue Stunde?",
+    "definitionBody": "Die goldene Stunde ist die Zeit, in der die Sonne zwischen −4° und +6° zum Horizont steht: warmes, tiefes, gerichtetes Licht. Die blaue Stunde ist die tiefere Dämmerung von −6° bis −4°, wenn der Himmel kobaltblau wird. (Definition: NOAA / U.S. Naval Observatory.)",
+    "timezoneNote": "Bei Ihrem eigenen Standort gelten die Zeiten in der Ortszeit Ihres Geräts. Für einen gesuchten Ort werden sie aus der geografischen Länge angenähert, nicht aus der echten Zeitzone. Nahe einer Zeitzonengrenze oder der Sommerzeit kann das bis zu eine Stunde danebenliegen.",
+    "compassNorth": "N",
+    "compassEast": "O",
+    "compassSouth": "S",
+    "compassWest": "W"
+  },
+  "bestSpots": {
+    "triggerLabel": "Beste Orte zum Sternegucken in der Nähe suchen",
+    "modalTitle": "Beste Orte zum Sternegucken suchen",
+    "closeAria": "Sucheinstellungen schließen",
+    "radiusLabel": "Suchradius",
+    "maxResultsLabel": "Maximale Trefferzahl",
+    "minDistanceLabel": "Mindestabstand zwischen den Orten",
+    "cancel": "Abbrechen",
+    "startSearch": "Suche starten",
+    "searching": "Suche läuft…",
+    "searchError": "Suche fehlgeschlagen. Bitte erneut versuchen.",
+    "resultsTitle": "Treffer ({count})",
+    "closeResultsAria": "Treffer schließen",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "Punktzahl {score}"
+  },
+  "rankings": {
+    "navLabel": "Rangliste",
+    "pageTitle": "Weltrangliste der Lichtverschmutzung",
+    "pageSubtitle": "Mittleres SQM und Verhältnis der Lichtverschmutzung nach Land oder Region, auf Basis von VIIRS-Satellitendaten.",
+    "backToMap": "← Zurück zur Karte",
+    "searchPlaceholder": "Land oder Region suchen…",
+    "columnRank": "Rang",
+    "columnCountry": "Land/Region",
+    "columnCode": "Code",
+    "columnAvgSqm": "Mittl. SQM",
+    "columnRatio": "Verhältnis",
+    "columnBortleLe4": "Bortle ≤ 4",
+    "columnPixels": "Pixel",
+    "columnTrend": "Trend",
+    "trendButtonLabel": "Trend",
+    "collapseButtonLabel": "Zuklappen",
+    "noResults": "Keine Treffer",
+    "countLabel": "{count} Länder/Regionen",
+    "methodologyTitle": "So wird das berechnet",
+    "methodologyBody": "Das mittlere SQM ist der Mittelwert einer vereinfachten SQM-Schätzung je Pixel, mit derselben Formel wie auf der Karte und im Ortsfenster dieser Website, über die Landfläche jedes Landes oder jeder Region. Grundlage ist die jährliche VIIRS-Zusammensetzung der Nachtlichter. Das ist nicht das atmosphärische Ausbreitungsmodell und nicht der Grenzdatensatz eines professionellen Atlas der Lichtverschmutzung. Unterschiede von wenigen Hundertsteln sollten Sie als Rauschen lesen. Das Verhältnis ist das Vielfache der Himmelshintergrundhelligkeit gegenüber dem dunkelsten Land oder der dunkelsten Region in dieser Liste, nach 10^((dunkelster Wert − dieser Wert)/2.5), dem üblichen astronomischen Zusammenhang der Größenklassen. „Bortle ≤ 4“ ist der Flächenanteil mit Bortle-Klasse 4 oder dunkler.",
+    "expandTrendAria": "Jahrestrend für {country} anzeigen",
+    "collapseTrendAria": "Jahrestrend für {country} ausblenden"
+  },
+  "countryTrend": {
+    "loading": "Jahrestrend wird geladen…",
+    "error": "Der Jahrestrend für dieses Land konnte nicht geladen werden. Versuchen Sie es später erneut.",
+    "latestYearLabel": "Jüngstes Jahr",
+    "latestSqmLabel": "Jüngstes mittleres SQM",
+    "latestRatioLabel": "Jüngstes Verhältnis",
+    "bortleLe4Label": "Bortle ≤ 4",
+    "yearSpanLabel": "Jahresraum",
+    "latestPixelsLabel": "Jüngste Pixel",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "SQM-Trend, {startYear}–{endYear}",
+    "chartAriaLabel": "Liniendiagramm des mittleren SQM nach Jahr",
+    "distributionTitle": "Verteilung der Bortle-Klassen 1–9 (flächengewichtet, {year})",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "Wird nur für dieses Land bei Bedarf berechnet, anders als die Tabelle oben, die für alle vorausberechnet ist. Kleine Länder werden nahe der vollen Auflösung abgetastet, sehr große wie Russland oder Kanada nutzen ein gröberes Gitter, damit es schnell bleibt. Lesen Sie diese Zahlen als weniger genaue Begleitung der SQM- und Bortle-Spalten oben, nicht als maßgeblichere Quelle."
+  },
+  "aboutData": {
+    "navLabel": "Über uns und Daten",
+    "eyebrow": "TRANSPARENZ UND DATEN",
+    "pageTitle": "Über diese Karte und ihre Daten",
+    "pageSubtitle": "Wie die Lichtverschmutzungskarte entsteht, was ihre Zahlen bedeuten und woher die Daten kommen.",
+    "backToMap": "← Zurück zur Karte",
+    "dataStatusTitle": "Aktueller Datenstand",
+    "dataStatusBadge": "JÄHRLICHE SATELLITENSCHICHT",
+    "dataStatusBody": "Die jüngste vollständige jährliche NOAA-VIIRS-Zusammensetzung, die beim Bau dieser Karte über Google Earth Engine vorlag. Ein neueres Jahr braucht eine Änderung im Quelltext. Diese Karte aktualisiert sich nicht nach einem festen Zeitplan.",
+    "producedTitle": "Wie die Karte entsteht",
+    "producedStep1Title": "01 · Satelliteneingabe",
+    "producedStep1Body": "Die jährliche Zusammensetzung des Day/Night Band von NOAA VIIRS liefert die rohe Strahlung des künstlichen Lichts für jeden Punkt der Karte.",
+    "producedStep2Title": "02 · Modell der Himmelshelligkeit",
+    "producedStep2Body": "Eine vereinfachte logarithmische Formel rechnet diese Strahlung in einen SQM-artigen Helligkeitswert um. Das ist bewusst eine vereinfachte Näherung und nicht das echte atmosphärische Strahlungstransportmodell professioneller Atlanten der Lichtverschmutzung, etwa des World Atlas von Falchi und Cinzano.",
+    "producedStep3Title": "03 · Öffentliche Lesart",
+    "producedStep3Body": "SQM ist der genauere Vergleichswert. Die Bortle-Klasse ist eine vereinfachte, häufig zitierte Einordnung aus dieser modellierten Helligkeit, keine direkte Beobachtung im Gelände.",
+    "limitsTitle": "Wichtige Grenzen",
+    "limitsBody": "Die wirklichen Beobachtungsbedingungen hängen auch von Wolken, Aerosolen, Schnee, Mondlicht, vorübergehender Beleuchtung, Gelände und lokalen Hindernissen ab. Ein Modellwert ist keine Live-Messung im Gelände und keine Garantie der Sichtbarkeit. Für die Reiseplanung verbinden Sie diese Karte mit den eingebauten Werkzeugen für Wetter, Mondphase und klare Nächte und, wo es geht, mit einem Blick vor Ort.",
+    "otherFeaturesTitle": "Weitere Schätzungen auf dieser Karte",
+    "otherFeaturesBody": "Die Bewertung des Nachtwetters, der Belichtungsrechner, die Klimazahl der klaren Nächte und die Darstellung der richtungsabhängigen Himmelshelligkeit sind klar gekennzeichnete vereinfachte Schätzungen aus freien öffentlichen Daten von Open-Meteo und NOAA. Es sind keine genauen Vorhersagen und keine Messungen. Jede erklärt ihre eigene Näherung dort, wo sie steht.",
+    "sourcesTitle": "Quellen und Nachweise",
+    "sourceViirs": "Jährliche NOAA-VIIRS-Zusammensetzung der Nachtlichter, die primäre Eingabe zur Lichtverschmutzung.",
+    "sourceBortle": "Die Bortle-Skala des dunklen Himmels, die öffentliche Referenz für die Klassifizierung auf der Karte.",
+    "sourceOpenMeteo": "Open-Meteo, freie Schnittstelle für Wettervorhersage und historisches Archiv. Sie speist das Nachtwetter und die klaren Nächte.",
+    "sourceNoaaSwpc": "NOAA Space Weather Prediction Center, OVATION-Polarlichtmodell. Es speist die Schicht der Polarlichtwahrscheinlichkeit.",
+    "sourceHyg": "HYG-Sternkatalog (Hipparcos/Yale/Gliese-Jahreiss, CC BY-SA 4.0): Position und Helligkeit der rund 8.900 mit bloßem Auge sichtbaren Sterne auf der Sternkarten-Seite.",
+    "sourceD3Celestial": "d3-celestial (Olaf Frohn, BSD-3-Clause): Sternbildlinien und zweisprachige Namen auf der Sternkarten-Seite.",
+    "sourceAstronomyEngine": "Astronomy Engine (MIT): die Bibliothek, die auf der Sternkarten-Seite die Positionen von Sonne, Mond und Planeten sowie die Sternzeit berechnet.",
+    "contactTitle": "Rückmeldung und Kontakt",
+    "contactBody": "Fragen, Korrekturen oder Rückmeldungen sind per E-Mail willkommen.",
+    "contactEmailLabel": "E-Mail"
+  },
+  "clearSkyMap": {
+    "pageTitle": "Karte klarer Nächte: historisches Klima",
+    "pageSubtitle": "Ein Klimaarchiv klarer Nächte nach Monat. Keine Vorhersage für heute Nacht.",
+    "backToMap": "← Zurück zur Karte",
+    "loadingMonths": "Monatliche Klimadaten werden geladen…",
+    "bestMonthLabel": "Klarster Monat",
+    "worstMonthLabel": "Bewölktester Monat",
+    "monthStat": "{month} · {percent} %",
+    "chartCaption": "Anteil der Nächte mit überwiegend klarem Himmel (mittlere nächtliche Bewölkung ≤30 %) je Kalendermonat, auf Basis der letzten 5 Jahre im historischen Archiv von Open-Meteo. Eine Klimaschätzung, keine Vorhersage für eine bestimmte Nacht.",
+    "definitionTitle": "So wird das berechnet",
+    "definitionBody": "Diese Seite zeigt ein historisches Klima klarer Nächte, keine Vorhersage für heute Nacht und keine stündliche Wolkenkarte. Für jeden Kalendermonat mittelt sie die nächtliche Bewölkung über die letzten 5 vollständigen Jahre an diesem Ort und nennt den Anteil der Nächte mit höchstens 30 % mittlerer Bewölkung. Sie macht saisonale Muster sichtbar. Sie verspricht keine bestimmte Nacht."
+  },
+  "siteHeader": {
+    "title": "Lichtverschmutzungskarte",
+    "subtitle": "Weltweite Lichtverschmutzungskarte. Klicken Sie irgendwohin für eine angenäherte Bortle-Klasse.",
+    "languageSwitcherAria": "Sprache wechseln",
+    "moreMenuLabel": "Mehr",
+    "moreMenuAria": "Menü weiterer Seiten öffnen",
+    "otherMapsMenuLabel": "Weitere Karten",
+    "otherMapsMenuAria": "Menü weiterer Karten öffnen"
+  },
+  "infoPanel": {
+    "openAria": "FAQ zur Lichtverschmutzungskarte öffnen",
+    "closeAria": "FAQ schließen",
+    "title": "FAQ zur Lichtverschmutzungskarte",
+    "intro": "Das ist die weltweite Lichtverschmutzungskarte. Klicken Sie einen Ort an, um eine angenäherte Bortle-Klasse zu sehen. Die Karte des dunklen Himmels, der Ratgeber zur Bortle-Klasse und die Karten der US-Bundesstaaten sind eigene Seiten.",
+    "qa": [
+      {
+        "question": "Was ist diese Lichtverschmutzungskarte, und wie funktioniert sie?",
+        "answer": "Das ist die weltweite Lichtverschmutzungskarte, also das, was eine Suche nach einer Karte der Lichtverschmutzung oder einer globalen Nachtlichtkarte meint. Sie nutzt die jährlichen Nachtlichter von NOAA VIIRS. Ein Klick auf einen Punkt liefert eine angenäherte Helligkeit. Eine Suche, die ein Kalenderjahr nennt, öffnet trotzdem dieses Werkzeug. Die Schicht ist die jährliche Nachtlicht-Zusammensetzung, die auf der Seite Über uns und Daten beschrieben ist. Sie wird nicht umbenannt, damit sie zum Jahr in der Suche passt. Die eigene Seite zur Karte des dunklen Himmels ist die weltweite Ansicht der Dunkelheit, die Lichtverschmutzungskarte der USA die Länderansicht."
+      },
+      {
+        "question": "Was ist die Bortle-Skala, und wie wird die Himmelshelligkeit (SQM) gemessen?",
+        "answer": "Die Bortle-Skala, auch Bortle-Klasse oder Bortle-Wertung genannt, hat 9 Stufen: von Bortle 1, dem dunkelstmöglichen Himmel mit klar sichtbarer Milchstraße, bis Bortle 9, einem Innenstadthimmel, an dem nur die hellsten Sterne bleiben. Sie baut auf SQM auf, dem Sky Quality Meter, einer genaueren Messung der Himmelsqualität in Magnituden pro Quadratbogensekunde. Klicken Sie irgendwo auf die Karte, um eine angenäherte Antwort zu bekommen, in welcher Bortle-Klasse Sie sind. Dafür brauchen Sie kein Messgerät in der Hand. Der Wert auf der Karte bleibt ein Modell, keine Ablesung vor Ort."
+      },
+      {
+        "question": "Wie finde ich einen dunklen Himmel oder Orte ohne Lichtverschmutzung in meiner Nähe?",
+        "answer": "Dunklere Farben bedeuten geringere modellierte Strahlung, keine Nadeln für zertifizierte Parks. Für Orte zum Sternegucken in Ihrer Nähe öffnen Sie Beste Orte zum Sternegucken, die Suche dieser Website. Zertifizierte Orte stehen auf der Seite der Parks mit dunklem Himmel und lassen sich als Punkte einblenden. Echtes Null-Licht bescheinigt diese Karte nicht."
+      },
+      {
+        "question": "Wie sieht der Himmel ohne Lichtverschmutzung aus, und wie wird Lichtverschmutzung gemessen, verursacht und verringert?",
+        "answer": "Wie ein Nachthimmel ohne Lichtverschmutzung aussieht und was Lichtverschmutzung bedeutet, steht auf eigenen Seiten. Diese Karte schätzt die Helligkeit aus Satelliten-Nachtlichtern. Sie misst keine Grenzgröße und zeigt keine Vergleichsfotos."
+      },
+      {
+        "question": "Wie nutze ich diese Karte zum Sternegucken, für die Milchstraße und für Astrofotografie?",
+        "answer": "Mit dieser Karte vergleichen Sie, wie hell Orte sind. Ob die Milchstraße zu sehen ist, hängt außerdem von Mond, Wolken und Jahreszeit ab. Das erklärt der Ratgeber zur Milchstraße. Der Belichtungsrechner im Ortsfenster ist eine vereinfachte Schätzung, nicht die eine richtige Verschlusszeit."
+      },
+      {
+        "question": "Kann ich hier Meteorschauer oder Polarlicht prüfen?",
+        "answer": "Diese Website veröffentlicht keine Vorhersage für Meteorschauer. Die Polarlichtsteuerung ist eine Wahrscheinlichkeitschicht der NOAA, keine Garantie, dass Sie Nordlichter sehen. Eine eigene Polarlichtkarte gehört nicht zu dieser Website."
+      },
+      {
+        "question": "Gibt es Lichtverschmutzungskarten für einzelne US-Bundesstaaten oder Städte?",
+        "answer": "Ja. Die Lichtverschmutzungskarte der USA verlinkt Texas, Kalifornien, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio und Washington. Die Suche fliegt die Weltkarte weiterhin zu einer Stadt wie New York oder Las Vegas. Eine eigene Stadtseite gibt es nicht."
+      }
+    ],
+    "feedbackTitle": "Rückmeldung",
+    "feedbackAboutLink": "Über uns und Daten",
+    "feedbackEmailLabel": "E-Mail",
+    "relatedTitle": "Verwandte Seiten",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "Lichtverschmutzungskarte der USA"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "Karte der Bortle-Skala"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "Karte des dunklen Himmels"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "Beste Orte zum Sternegucken"
+      },
+      {
+        "href": "/star-map",
+        "label": "Sternkarte"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "Was ist Lichtverschmutzung"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "Parks mit dunklem Himmel"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "Bortle-Skala-Karte",
+    "subtitle": "Karte der Bortle-Skala und der Klassenratgeber. Klicken Sie, um zu schätzen, in welcher Bortle-Klasse Sie sind.",
+    "navLabel": "Bortle-Skala-Karte",
+    "legend": {
+      "title": "Bortle-Skala-Karte (VIIRS-Satellitendaten · {styleLabel})",
+      "hint": "Klicken Sie die Karte an, um die Bortle-Klasse und den angenäherten SQM-Wert dieses Punkts zu sehen"
+    },
+    "infoPanel": {
+      "openAria": "FAQ zur Bortle-Skala-Karte öffnen",
+      "closeAria": "FAQ schließen",
+      "title": "FAQ zur Bortle-Skala-Karte",
+      "intro": "Neu auf der Bortle-Skala-Karte? Das sollten Sie wissen.",
+      "modules": [
+        {
+          "title": "Worum es geht",
+          "qa": [
+            {
+              "question": "Was ist die Bortle-Skala?",
+              "answer": "Die Bortle-Skala, formal die Bortle-Skala des dunklen Himmels, hat 9 Stufen. Der Astronom John Bortle hat sie 2001 eingeführt, um zu beschreiben, wie dunkel oder von Lichtverschmutzung geprägt der Nachthimmel an einem Ort ist: von Klasse 1, unberührt, bis Klasse 9, Innenstadt."
+            },
+            {
+              "question": "Was bedeutet jede Bortle-Klasse?",
+              "answer": "Bortle 1 ist die dunkelste Stufe dieser Skala, Bortle 2 die nächste unter einem unberührten Himmel. Bortle 4 ist der helle Rand eines ländlichen oder äußeren Vorstadthimmels: Die Milchstraße ist abgeschwächt, aber nicht weg. Die Klassen 5 und 6 sind vorstädtisch. Die Klassen 7–9 sind Stadthimmel. Das sind die ursprünglichen visuellen Beschreibungen. Die Klasse auf dieser Karte ist eine vereinfachte Lesart des Satellitenlichts, keine Beobachtung der Grenzgröße."
+            }
+          ]
+        },
+        {
+          "title": "So funktioniert es",
+          "qa": [
+            {
+              "question": "In welcher Bortle-Klasse bin ich?",
+              "answer": "Suchen Sie Ihren Ort oder klicken Sie die Karte an. Das Fenster zeigt eine angenäherte Bortle-Klasse für diesen Punkt. Es beantwortet die praktische Frage und bleibt ein Modell, keine Ablesung eines Messgeräts an Ihren Füßen."
+            },
+            {
+              "question": "Wie funktioniert diese Bortle-Skala-Karte wirklich?",
+              "answer": "Die Karte startet bei den VIIRS-Satellitendaten der NOAA, die die Strahlung künstlichen Lichts aus dem All messen. Eine vereinfachte logarithmische Formel rechnet diese Strahlung in einen SQM-artigen Helligkeitswert um. Die gezeigte Bortle-Klasse ist eine vereinfachte Einordnung aus diesem Modellwert, keine Live-Messung im Gelände und kein volles atmosphärisches Modell wie der professionelle World Atlas."
+            },
+            {
+              "question": "Wie genau ist diese Bortle-Karte?",
+              "answer": "Es ist eine Modellschätzung, keine präzise wissenschaftliche Messung. Die wirklichen Bedingungen hängen auch von Wolken, Mondlicht und dem Gelände ab. SQM ist der genauere Vergleichswert. Die Bortle-Klasse ist hier eine schnelle, leicht lesbare Orientierung für die Planung, keine Garantie dessen, was Sie sehen werden."
+            },
+            {
+              "question": "Was ist der Unterschied zwischen Bortle-Skala und SQM?",
+              "answer": "SQM, das Sky Quality Meter, gibt einen modellierten Helligkeitswert in mag/arcsec². Die Bortle-Skala des dunklen Himmels fasst diesen Wert in 9 einfache Kategorien. Diese Karte setzt den modellierten SQM-Wert in eine Bortle-Klasse um, damit er sich leicht lesen lässt."
+            }
+          ]
+        },
+        {
+          "title": "Für wen",
+          "qa": [
+            {
+              "question": "Welche Bortle-Klasse brauche ich zum Sternegucken oder für Astrofotografie?",
+              "answer": "Klasse 1–4 ist der günstige Bereich für schwache Deep-Sky-Objekte und die Milchstraße. Klasse 5–6 taugt weiter gut für Planeten, den Mond und helle Motive der Astrofotografie."
+            },
+            {
+              "question": "Wer nutzt diese Karte?",
+              "answer": "Amateurastronominnen und Amateurastronomen auf der Suche nach einem Beobachtungsort, Menschen, die einen dunklen Himmel für Astrofotografie suchen, und Reisende oder Camper, die wissen wollen, ob am Ziel die Milchstraße zu sehen ist, schauen vor dem Aufbruch auf diese Bortle-Karte."
+            },
+            {
+              "question": "Wo finde ich einen dunklen Himmel in meiner Nähe?",
+              "answer": "Mit der Bortle-Karte suchen Sie von Ihrem Standort nach außen die nächsten Gebiete mit niedriger Bortle-Klasse, also dunklerem Himmel. Parks und ländliche Regionen bringen meist den größten Unterschied."
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "Rückmeldung",
+      "feedbackAboutLink": "Über uns und Daten",
+      "feedbackEmailLabel": "E-Mail",
+      "relatedTitle": "Verwandte Seiten",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Weltkarte der Lichtverschmutzung"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "Karte des dunklen Himmels"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "Was ist Lichtverschmutzung"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "Nachthimmel ohne Lichtverschmutzung"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "Karte des dunklen Himmels",
+    "subtitle": "Vergleichen Sie die Dunkelheit des Nachthimmels weltweit. Die Klassendefinitionen stehen auf der Bortle-Skala-Karte.",
+    "navLabel": "Karte des dunklen Himmels",
+    "legend": {
+      "title": "Skala des dunklen Himmels (VIIRS-Satellitendaten · {styleLabel})",
+      "hint": "Klicken Sie die Karte an, um die Bortle-Klasse und den angenäherten SQM-Wert dieses Punkts zu sehen"
+    },
+    "infoPanel": {
+      "openAria": "FAQ zur Karte des dunklen Himmels öffnen",
+      "closeAria": "FAQ schließen",
+      "title": "FAQ zur Karte des dunklen Himmels",
+      "intro": "Das zeigt diese Karte des dunklen Himmels, und so lesen Sie sie.",
+      "qa": [
+        {
+          "question": "Was zeigt diese Karte des dunklen Himmels?",
+          "answer": "Sie zeigt die modellierte Dunkelheit des Nachthimmels weltweit. Dunklere Farben bedeuten geringere Satellitenstrahlung. Die Karte der Vereinigten Staaten und der Ratgeber zur Bortle-Klasse sind eigene Seiten. Das ist keine Wetterkarte."
+        },
+        {
+          "question": "Was ist die Skala des dunklen Himmels?",
+          "answer": "Die Farben folgen derselben Idee von neun Stufen wie die Bortle-Skala. Die Erklärung Klasse für Klasse, einschließlich der Frage, in welcher Bortle-Klasse Sie sind, steht auf der Bortle-Skala-Karte. Diese Seite ist der weltweite Vergleich."
+        },
+        {
+          "question": "Wie wird die Wertung auf der Skala des dunklen Himmels berechnet?",
+          "answer": "Satellitendaten zur Strahlung künstlichen Lichts werden in einen geschätzten Wert der Himmelshelligkeit umgerechnet und dann auf die Skala des dunklen Himmels gelegt. Es ist ein vereinfachtes Modell, keine genaue Messung im Gelände. Wolken, Mondlicht und Gelände verändern die wirklichen Bedingungen."
+        },
+        {
+          "question": "Was bedeuten die Farben auf der Karte des dunklen Himmels?",
+          "answer": "Jedes Farbband entspricht einem Bereich der Skala: von Schwarz und Grün für Klasse 1–2, die dunkelsten Himmel, über Gelb und Orange für Klasse 5–6, vorstädtisch, bis Rot und Weiß für Klasse 8–9, stark beleuchtete Stadtgebiete."
+        },
+        {
+          "question": "Welche Wertung gilt als günstig zum Sternegucken?",
+          "answer": "Die Klassen 1–4 sind das dunklere Ende der Skala, die Klassen 5–6 das hellere. Das ist ein Hinweis für die Planung, kein Versprechen, dass Sie die Milchstraße sehen."
+        },
+        {
+          "question": "Wie genau ist diese Karte des dunklen Himmels?",
+          "answer": "Die Wertungen sind eine Modellschätzung, keine Messung vor Ort. Sie helfen beim Vergleich von Orten und bei der Planung. Örtliche Faktoren können die Sicht in einer bestimmten Nacht verschieben."
+        },
+        {
+          "question": "Gilt diese Karte des dunklen Himmels nur für bestimmte Länder?",
+          "answer": "Nein. Die Karte des dunklen Himmels deckt Orte weltweit ab. Sie können die Wertung für jede Stadt, jeden Park und jede Koordinate auf der Erde ablesen."
+        }
+      ],
+      "feedbackTitle": "Rückmeldung",
+      "feedbackAboutLink": "Über uns und Daten",
+      "feedbackEmailLabel": "E-Mail",
+      "relatedTitle": "Verwandte Seiten",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Weltkarte der Lichtverschmutzung"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "Karte der Bortle-Skala"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Lichtverschmutzungskarte der USA"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Parks mit dunklem Himmel"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "Beste Orte zum Sternegucken",
+    "subtitle": "Suchen Sie dunklere Orte zum Sternegucken um eine Stadt oder einen Punkt, den Sie wählen.",
+    "navLabel": "Beste Orte zum Sternegucken",
+    "legend": {
+      "title": "Beste Orte zum Sternegucken (VIIRS-Satellitendaten · {styleLabel})",
+      "hint": "Violette nummerierte Markierungen sind rechnerisch vorgeschlagene Orte. Farbige Punkte sind zertifizierte Orte mit dunklem Himmel. Klicken Sie eine Markierung oder die Karte selbst für Details an."
+    },
+    "infoPanel": {
+      "openAria": "FAQ zu den besten Orten zum Sternegucken öffnen",
+      "closeAria": "FAQ schließen",
+      "title": "FAQ zu den besten Orten zum Sternegucken",
+      "intro": "So finden Sie die besten Orte zum Sternegucken in Ihrer Nähe.",
+      "qa": [
+        {
+          "question": "Was macht einen Ort gut zum Sternegucken?",
+          "answer": "Die besten Orte zum Sternegucken haben wenig Lichtverschmutzung, meist Klasse 1–4 auf der Skala des dunklen Himmels, dazu einen freien Horizont und beständiges Wetter. Nationalparks, Wüsten und ländliche Gebiete abseits der Städte schneiden meist am besten ab."
+        },
+        {
+          "question": "Wie finde ich Orte zum Sternegucken in meiner Nähe?",
+          "answer": "Suchen Sie Ihre Gegend auf der Karte. Nahe Orte werden nach der Dunkelheit des Himmels geordnet. Schon eine kurze Fahrt aus der Stadt kann einen spürbar besseren Himmel zum Sternegucken bedeuten."
+        },
+        {
+          "question": "Wo kann man die Milchstraße sehen?",
+          "answer": "Dunklere Orte helfen, und Städte verdecken sie meist. Dunkelheit allein garantiert die Sicht aber nicht. Der Ratgeber zur Milchstraße behandelt Jahreszeit und Mond. Diese Suche verspricht keine Sichtung."
+        },
+        {
+          "question": "Was unterscheidet einen brauchbaren Ort zum Sternegucken von einem sehr guten?",
+          "answer": "Ein brauchbarer Ort braucht vor allem wenig Lichtverschmutzung und offenen Himmel. Ein sehr guter hat dazu wenig Mondlicht, gutes Wetter und etwas Höhe, was den Dunst der Atmosphäre mindert."
+        },
+        {
+          "question": "Wie steht es um das Sternegucken in Colorado oder um Denver?",
+          "answer": "Denver liegt an der hellen Front Range. Für das Muster des Staates und die Orte in unserem Datenstand öffnen Sie die Lichtverschmutzungskarte von Colorado. Diese Seite kann weiterhin um einen Punkt suchen, den Sie wählen, auch um Denver. Das Ergebnis ist ein Modell, keine Garantie für heute Nacht."
+        },
+        {
+          "question": "Ist das eine Suche nach dunklen Standorten?",
+          "answer": "Suchen Sie eine Stadt oder einen Punkt auf der Karte. Die Treffer sind dunklere Orte in der Umgebung, geordnet nach dem Modell der Nachtlichter. Die Suche liegt auf dieser Website."
+        },
+        {
+          "question": "Sagt das, ob heute Nacht klar ist, und gilt es nur für die Nordhalbkugel?",
+          "answer": "Nein. Die Wolken von heute Nacht sind nicht diese Seite. Die Karte klarer Nächte ist ein historisches Klima klarer Nächte, keine Vorhersage. Die Suche funktioniert auf beiden Halbkugeln. Die Nordhalbkugel ist kein eigener Modus."
+        }
+      ],
+      "feedbackTitle": "Rückmeldung",
+      "feedbackAboutLink": "Über uns und Daten",
+      "feedbackEmailLabel": "E-Mail",
+      "relatedTitle": "Verwandte Seiten",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Lichtverschmutzungskarte der USA"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "Lichtverschmutzungskarte von Colorado"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Parks mit dunklem Himmel"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "Wo man die Milchstraße sieht"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "Klima klarer Nächte"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "Ort suchen…",
+    "searching": "Suche läuft…",
+    "noResults": "Keine Treffer"
+  },
+  "legend": {
+    "title": "Intensität der Lichtverschmutzung (VIIRS-Satellitendaten · {styleLabel})",
+    "hint": "Klicken Sie die Karte an, um die Bortle-Klasse und den angenäherten SQM-Wert dieses Punkts zu sehen"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "Analyse der Himmelshelligkeit aus einem Foto öffnen",
+    "closeAria": "Analyse der Himmelshelligkeit aus einem Foto schließen",
+    "title": "Himmelsfoto auswerten",
+    "tipZenith": "Richten Sie die Kamera senkrecht zum Zenit",
+    "tipClearSky": "Fotografieren Sie nachts bei klarem Himmel",
+    "tipAutoMode": "Nutzen Sie den Automatikmodus der Kamera, keine manuelle Langzeitbelichtung",
+    "takePhoto": "Foto aufnehmen",
+    "choosePhoto": "Foto wählen",
+    "analyzing": "Foto wird ausgewertet…",
+    "error": "Dieses Foto ließ sich nicht lesen. Versuchen Sie ein anderes.",
+    "estimatedBortleLabel": "Geschätzte Bortle-Klasse",
+    "referenceSqmLabel": "Referenz-SQM",
+    "avgBrightnessLabel": "Mittlere Helligkeit",
+    "visibleStarsLabel": "Geschätzte sichtbare Sterne",
+    "reanalyze": "Erneut auswerten",
+    "disclaimer": "Nur eine grobe Schätzung. Ausgewertet wird die mittlere Pixelhelligkeit des Fotos auf Ihrem Gerät, ohne Abgleich mit einer echten Referenz: kein EXIF, kein bekannter Referenzstern, keine professionelle Fotometrie. Die Automatikbelichtung unterscheidet sich stark zwischen Telefonen. Nehmen Sie das als Veranschaulichung, nicht als Messung. Die eigenen Bortle- und SQM-Werte der Karte aus echten Satellitendaten sind deutlich verlässlicher.",
+    "severity": {
+      "excellent": "Ausgezeichnet",
+      "good": "Gut",
+      "moderate": "Mäßig",
+      "high": "Hoch",
+      "veryHigh": "Sehr hoch"
+    }
+  },
+  "moonPhase": {
+    "openAria": "Mondphasenfenster öffnen",
+    "closeAria": "Mondphasenfenster schließen",
+    "title": "Mondphase",
+    "ageDays": "Alter {n} Tage",
+    "illumination": "Beleuchtung: {n} %",
+    "nextPhases": "Nächste Hauptphasen",
+    "phaseLabels": {
+      "new-moon": "Neumond",
+      "waxing-crescent": "Zunehmende Sichel",
+      "first-quarter": "Erstes Viertel",
+      "waxing-gibbous": "Zunehmender Mond",
+      "full-moon": "Vollmond",
+      "waning-gibbous": "Abnehmender Mond",
+      "last-quarter": "Letztes Viertel",
+      "waning-crescent": "Abnehmende Sichel"
+    }
+  },
+  "locationHistory": {
+    "openAria": "Fenster der Ortsgeschichte öffnen",
+    "closeAria": "Fenster der Ortsgeschichte schließen",
+    "title": "Ortsgeschichte",
+    "clear": "Leeren",
+    "empty": "Noch keine Einträge. Klicken Sie einen Punkt auf der Karte an, um zu beginnen.",
+    "addToCompareAria": "Zum Vergleich hinzufügen",
+    "compareTitle": "Vergleich (vom dunkelsten zum hellsten)",
+    "darkestBadge": "Dunkelster",
+    "ratioNote": "Das Verhältnis des Himmelshintergrunds vergleicht die physikalische Helligkeit. Es ist keine Vorhersage der Belichtungszeit oder des Signal-Rausch-Verhältnisses.",
+    "relativeTime": {
+      "justNow": "Gerade eben",
+      "minutesAgo": "vor {n} Min.",
+      "hoursAgo": "vor {n} Std.",
+      "daysAgo": "vor {n} T."
+    }
+  },
+  "mapControls": {
+    "openAria": "Kartensteuerung öffnen",
+    "closeAria": "Kartensteuerung schließen",
+    "title": "Kartensteuerung",
+    "basemapLabel": "Basiskarte",
+    "lightPollutionLayerLabel": "Schicht Lichtverschmutzung (VIIRS 2025)",
+    "weatherOverlayLabel": "Wetterüberlagerung",
+    "darkSkyPlacesLabel": "Zertifizierte Orte mit dunklem Himmel",
+    "auroraLabel": "Polarlichtwahrscheinlichkeit (NOAA-Vorhersage)",
+    "terminatorLabel": "Tag-Nacht-Grenze",
+    "colorStyleLabel": "Farbstil",
+    "opacityLabel": "Deckkraft"
+  },
+  "locationDetail": {
+    "title": "Ortsdetails",
+    "closeAria": "Ortsdetails schließen",
+    "loadingPlaceName": "Wird gesucht…",
+    "unknownPlace": "Unbekannter Ort",
+    "loading": "Wird geladen…",
+    "errorText": "Laden fehlgeschlagen. Bitte erneut versuchen.",
+    "retry": "Erneut versuchen",
+    "bortleUnitLabel": "Bortle-Klasse · {desc} (angenähert)",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "Geschätzte mit bloßem Auge sichtbare Sterne: ~{min}–{max} (grobe Schätzung)",
+    "trendLoading": "Trenddiagramm wird geladen…",
+    "weatherLoading": "Wetter wird geladen…",
+    "clearNightsLoading": "Klima der klaren Nächte wird geladen…",
+    "clearNightsLabel": "Klare Nächte ({month})",
+    "clearNightsValue": "{percent} %",
+    "clearNightsCaption": "Anteil der Nächte im {month} mit überwiegend klarem Himmel, auf Basis der letzten {years} Jahre historischer Wetterdaten. Eine Klimaschätzung, keine Vorhersage.",
+    "viewInStarMap": "Diesen Ort in der Sternkarte ansehen"
+  },
+  "darkSkyPlace": {
+    "title": "Zertifizierter Ort mit dunklem Himmel",
+    "closeAria": "Details zum Ort mit dunklem Himmel schließen",
+    "yearLabel": "Ausgewiesen: {year}",
+    "areaLabel": "Landfläche: {area}",
+    "linkText": "Auf DarkSky.org ansehen ↗"
+  },
+  "trendChart": {
+    "title": "Trend der Lichtverschmutzung ({startYear}–{endYear}, höheres SQM = dunkler)",
+    "ariaLabel": "Balkendiagramm des jährlichen SQM-Trends",
+    "tooltip": "{year}: SQM ≈ {sqm}, Bortle {bortleClass}",
+    "estimatedTooltip": "{year} (geschätzt): SQM ≈ {sqm}, Bortle {bortleClass} – Trendfortschreibung, keine Satellitendaten",
+    "estimatedYearLabel": "{year} (gesch.)",
+    "estimatedCaption": "{year} ist eine Trendfortschreibung aus den letzten Jahren. Die Satellitenzusammensetzung für {year} ist noch nicht veröffentlicht."
+  },
+  "directionalSkyBrightness": {
+    "title": "Richtungsabhängige Himmelshelligkeit",
+    "loading": "Richtungsabhängige Himmelshelligkeit wird geladen…",
+    "darkestLabel": "Dunkelster Himmel",
+    "brightestLabel": "Hellstes Leuchten",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "Geschätztes Himmelsleuchten nach Himmelsrichtung, auf Basis naher Lichtquellen. Ein vereinfachtes Modell, keine genaue Simulation der atmosphärischen Ausbreitung."
+  },
+  "weatherSection": {
+    "title": "Nachtwetter",
+    "bestNightLabel": "Beste Beobachtungsnacht",
+    "scoreUnit": "Pkt.",
+    "cloudLabel": "Wolken {n} %",
+    "moonLabel": "Mond {n} %",
+    "bestBadge": "Beste {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n} km",
+    "footer": "Wetterdaten von Open-Meteo",
+    "yesterday": "Gestern",
+    "today": "Heute",
+    "weekdays": [
+      "So",
+      "Mo",
+      "Di",
+      "Mi",
+      "Do",
+      "Fr",
+      "Sa"
+    ],
+    "constraintCloud": "Hauptbegrenzung: Bewölkung",
+    "constraintMoon": "Hauptbegrenzung: Mondlicht",
+    "constraintLightPollution": "Hauptbegrenzung: Lichtverschmutzung",
+    "constraintNone": "Die Bedingungen sehen gut aus",
+    "tiers": {
+      "poor": "Schlecht",
+      "marginal": "Grenzwertig",
+      "fair": "Brauchbar",
+      "good": "Gut"
+    }
+  },
+  "exposureCalculator": {
+    "title": "Belichtungsrechner (vereinfachte Schätzung)",
+    "cameraTypeLabel": "Kameratyp",
+    "focalRatioLabel": "Öffnungsverhältnis f/",
+    "recommendedLabel": "Empfohlene Einzelbelichtung",
+    "cappedNote": "Begrenzt auf die maximale Einzelbelichtung von {maxSeconds} s. Das Rauschbudget unter dunklem Himmel ließe längere Zeiten zu, doch Nachführgenauigkeit, Satellitenspuren und Ähnliches machen das unpraktisch.",
+    "footnote": "Geschätztes Signal des Himmelshintergrunds aus SQM {sqm}, Zielanteil des Ausleserauschens {pct} %. Eine vereinfachte Schätzung nur zur Orientierung, keine präzise Belichtungsanleitung.",
+    "cameraPresets": {
+      "cooled-cmos": "Gekühltes CMOS",
+      "uncooled-cmos": "Ungekühltes CMOS",
+      "dslr": "DSLR/spiegellos"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "Ausgezeichneter dunkler Himmel",
+      "2": "Typischer dunkler Himmel",
+      "3": "Ländlicher Himmel",
+      "4": "Übergang Land/Vorstadt",
+      "5": "Vorstadthimmel",
+      "6": "Heller Vorstadthimmel",
+      "7": "Übergang Vorstadt/Stadt",
+      "8": "Stadthimmel",
+      "9": "Innenstadthimmel"
+    },
+    "weatherCodes": {
+      "0": "Klar",
+      "1": "Überwiegend klar",
+      "2": "Teils bewölkt",
+      "3": "Bedeckt",
+      "45": "Nebel",
+      "48": "Nebel",
+      "51": "Nieselregen",
+      "53": "Nieselregen",
+      "55": "Nieselregen",
+      "56": "Gefrierender Regen",
+      "57": "Gefrierender Regen",
+      "61": "Regen",
+      "63": "Regen",
+      "65": "Starker Regen",
+      "66": "Gefrierender Regen",
+      "67": "Gefrierender Regen",
+      "71": "Schnee",
+      "73": "Schnee",
+      "75": "Starker Schneefall",
+      "77": "Schneegriesel",
+      "80": "Schauer",
+      "81": "Schauer",
+      "82": "Starke Schauer",
+      "85": "Schneeschauer",
+      "86": "Starke Schneeschauer",
+      "95": "Gewitter",
+      "96": "Gewitter mit Hagel",
+      "99": "Gewitter mit Hagel"
+    },
+    "unknownWeather": "Unbekanntes Wetter",
+    "darkSkyCategories": {
+      "park": "Park mit dunklem Himmel",
+      "community": "Gemeinde mit dunklem Himmel",
+      "sanctuary": "Schutzgebiet mit dunklem Himmel",
+      "reserve": "Reservat mit dunklem Himmel",
+      "urban": "Urbaner Nachthimmelort"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "Klassisch",
+        "description": "Klare Zonen"
+      },
+      "soft": {
+        "label": "Hell",
+        "description": "Gleichmäßige Intensität"
+      },
+      "vivid": {
+        "label": "Leuchten",
+        "description": "Ausbreitung des Himmelsleuchtens"
+      },
+      "amber": {
+        "label": "Wissenschaftlich",
+        "description": "Feste SQM-Skala"
+      }
+    },
+    "basemaps": {
+      "street": "Straßen",
+      "dark": "Dunkel",
+      "satellite": "Satellit"
+    },
+    "weatherOverlays": {
+      "none": "Keine",
+      "clouds": "Wolken",
+      "rain": "Niederschlag"
+    }
+  },
+  "starMap": {
+    "navLabel": "Sternkarte",
+    "pageTitle": "Sternkarte",
+    "pageSubtitle": "Eine Live-Karte des Nachthimmels: Sterne, Planeten, Mond und Sonne für jede Zeit und jeden Ort.",
+    "loadingCanvas": "Der Nachthimmel wird geladen…",
+    "dateTimeSectionLabel": "Beobachtungszeit",
+    "locationSectionLabel": "Beobachtungsort",
+    "dateLabel": "Datum",
+    "timeLabel": "Uhrzeit",
+    "nowButton": "Auf jetzt springen",
+    "liveIndicator": "● Live",
+    "frozenIndicator": "Angehalten zur gewählten Zeit",
+    "dragHint": "Ziehen oder wischen, um sich umzusehen",
+    "contextLostMessage": "Die Darstellung ist pausiert. Der Browser hat die Grafikressourcen dieser Seite zurückgeholt, meist weil der Tab im Hintergrund liegt oder nicht sichtbar ist. Sie setzt in der Regel von selbst fort, sobald der Tab wieder sichtbar ist. Laden Sie die Seite neu, falls das nicht geschieht.",
+    "speedLabel": "Tempo",
+    "speedLive": "Live",
+    "speedPaused": "Pause",
+    "speedForwardMinute": "1 Min./s",
+    "speedForwardHour": "1 Std./s",
+    "speedForwardDay": "1 Tag/s",
+    "speedReverseMinute": "Rückwärts 1 Min./s",
+    "speedReverseHour": "Rückwärts 1 Std./s",
+    "speedReverseDay": "Rückwärts 1 Tag/s",
+    "searchPlaceholder": "Himmelsobjekte suchen (Planeten, Sterne, M31…)",
+    "searchNoResults": "Keine passenden Objekte gefunden",
+    "searchAria": "Himmelsobjekte suchen",
+    "fovLabel": "Blickfeld {fov}°",
+    "zoomInAria": "Vergrößern",
+    "zoomOutAria": "Verkleinern",
+    "fullscreenEnterAria": "Vollbild starten",
+    "fullscreenExitAria": "Vollbild beenden",
+    "fullscreenLabel": "Vollbild",
+    "nightModeLabel": "Nachtmodus",
+    "atmosphereLabel": "Atmosphäre",
+    "azimuthalGridLabel": "Azimutgitter",
+    "equatorialGridLabel": "Äquatorgitter",
+    "planetNames": {
+      "Sun": "Sonne",
+      "Moon": "Mond",
+      "Mercury": "Merkur",
+      "Venus": "Venus",
+      "Mars": "Mars",
+      "Jupiter": "Jupiter",
+      "Saturn": "Saturn",
+      "Uranus": "Uranus",
+      "Neptune": "Neptun"
+    }
+  },
+  "guides": {
+    "backToMap": "Zurück zur Weltkarte",
+    "openFullMap": "Diese Ansicht auf der vollständigen Karte öffnen",
+    "mapCaption": "Die eingebettete Karte nutzt die klassischen Farbbänder und die Punkte der ausgewiesenen Orte. Stil, Polarlicht, Wetter und die Tag-Nacht-Linie liegen auf der vollständigen Karte.",
+    "mapPlaceholderTitle": "Interaktive Lichtverschmutzungskarte",
+    "mapPlaceholderBody": "Die Karte lädt, wenn dieser Abschnitt ins Bild kommt, oder wenn Sie sie öffnen.",
+    "mapPlaceholderAction": "Karte laden",
+    "mapHeading": "Karte",
+    "toolEntryTitle": "Einen Ort auf der Karte öffnen",
+    "toolEntryBody": "Suchen Sie einen Ort, und die weltweite Lichtverschmutzungskarte öffnet sich dort. Diese Seite zeichnet keine eigene Helligkeitsschicht.",
+    "placesTitle": "Ausgewiesene Orte",
+    "placesBody": "Jede Zeile ist ein Ort von DarkSky International, der bei dieser Website gespeichert ist: Name, Kategorie, Jahr und ein Link zur Ortsseite. Ein fehlendes Jahr stand nicht im Datensatz. Ein Gemeinde- oder Stadteintrag ist eine Beleuchtungspolitik, keine Himmelsmessung.",
+    "noPlaces": "Kein ausgewiesener Ort dieser Liste liegt im Bundesstaat. Die Karte zeigt weiterhin die Nachtlichter. Benachbarte Staaten sind unten verlinkt.",
+    "yearLabel": "Ausgewiesen {year}",
+    "yearMissing": "Jahr steht nicht im Datensatz",
+    "unitedStates": "Vereinigte Staaten",
+    "officialLink": "DarkSky-Eintrag",
+    "directoryFilter": "Nach Name filtern",
+    "directoryAll": "Alle Kategorien",
+    "directoryEmpty": "Keine Orte passen zu diesem Filter.",
+    "faqTitle": "Fragen",
+    "relatedTitle": "Verwandte Seiten",
+    "sourcesTitle": "Quellen",
+    "sourceViirs": "Jährliche NOAA-VIIRS-Nachtlichter (V22) auf Google Earth Engine",
+    "sourceAbout": "Wie diese Website Strahlung in ein angenähertes SQM und eine Bortle-Klasse umsetzt",
+    "sourceDarkSky": "Jeder Ortslink öffnet den Eintrag von DarkSky International, der zu diesem Ort gespeichert ist. Diese Website fügt keine Silber- oder Goldstufe hinzu und erfindet keine Zugangsregeln.",
+    "navUs": "Lichtverschmutzungskarte der USA",
+    "navParks": "Parks mit dunklem Himmel",
+    "navWhat": "Was ist Lichtverschmutzung",
+    "usStatsTitle": "Zum Landesmittel",
+    "usStatsBody": "Diese Seite stellt keine einzelne Landeszahl voran. Der größte Teil der Fläche der USA ist ländlich, deshalb würde ein flächengewichteter Mittelwert leeres Land stärker beschreiben als eine Stadt oder einen Zeltplatz. Die Ranglistenseite mittelt eine vereinfachte Umrechnung der NOAA-VIIRS-Nachtlichter für jedes Land. Die Seite Über diese Karte und ihre Daten erklärt diese Umrechnung. Es ist keine Ablesung eines Himmelsqualitätsmessgeräts.",
+    "stateNames": {
+      "texas": "Texas",
+      "california": "Kalifornien",
+      "colorado": "Colorado",
+      "florida": "Florida",
+      "utah": "Utah",
+      "oregon": "Oregon",
+      "michigan": "Michigan",
+      "arizona": "Arizona",
+      "minnesota": "Minnesota",
+      "wisconsin": "Wisconsin",
+      "ohio": "Ohio",
+      "washington": "Washington"
+    }
+  }
+}
