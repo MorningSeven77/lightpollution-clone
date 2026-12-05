@@ -6,7 +6,9 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { JsonLd } from "@/components/JsonLd";
+import { isPreviewDeployment } from "@/lib/indexing";
 import { siteGraph } from "@/lib/structuredData";
+import { toolPageCopy } from "@/content/toolPageCopy";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -21,18 +23,6 @@ const geistMono = Geist_Mono({
 
 const SITE_URL = "https://www.lightpollutionmap.io";
 
-const SITE_COPY = {
-  en: {
-    title: "Light Pollution Map – World Night Lights, Bortle and SQM",
-    description:
-      "See artificial night lights worldwide. Click any place for an approximate Bortle class and a sky-brightness estimate from satellite night lights.",
-  },
-  zh: {
-    title: "光污染地图 – 世界夜间灯光、波特尔等级与 SQM",
-    description: "查看全球人工夜间灯光。点击任意地点，得到由卫星夜间灯光换算的近似波特尔等级和天空亮度估计。",
-  },
-} as const;
-
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -43,7 +33,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = locale === "zh" ? SITE_COPY.zh : SITE_COPY.en;
+  const copy = toolPageCopy("home", locale);
   // "as-needed" localePrefix: the default locale (en) lives at the bare
   // path, every other locale gets a /<locale> prefix.
   return {
@@ -54,7 +44,7 @@ export async function generateMetadata({
     // inner page inherit the homepage address.
     // Preview deployments should not be indexed. Production builds leave
     // robots unset so they stay indexable.
-    ...(process.env.VERCEL_ENV === "preview" ? { robots: { index: false, follow: false } } : {}),
+    ...(isPreviewDeployment() ? { robots: { index: false, follow: false } } : {}),
     // Not using the app/icon.svg file convention here on purpose — this
     // layout lives under the [locale] dynamic segment, and that convention
     // generates a per-segment icon route that needs its own
@@ -86,6 +76,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
+      dir={locale === "ar" ? "rtl" : "ltr"}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">

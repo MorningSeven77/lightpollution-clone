@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import type { GeocodeResult } from "@/components/SearchBar";
 
 export type PickedLocation = { lat: number; lng: number; placeName: string; source: "geolocation" | "search" };
@@ -17,6 +17,7 @@ export type LocationSearchFieldProps = {
 // this UI grouped with.
 export default function LocationSearchField({ onSelect }: LocationSearchFieldProps) {
   const t = useTranslations("locationSearch");
+  const locale = useLocale();
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<GeocodeResult[]>([]);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -32,7 +33,7 @@ export default function LocationSearchField({ onSelect }: LocationSearchFieldPro
     debounceRef.current = setTimeout(async () => {
       setSearching(true);
       try {
-        const res = await fetch(`/api/geocode?q=${encodeURIComponent(trimmed)}`);
+        const res = await fetch(`/api/geocode?q=${encodeURIComponent(trimmed)}&lang=${encodeURIComponent(locale)}`);
         const data: GeocodeResult[] = await res.json();
         setResults(data);
         setSearchOpen(true);
@@ -45,7 +46,7 @@ export default function LocationSearchField({ onSelect }: LocationSearchFieldPro
     return () => {
       if (debounceRef.current) clearTimeout(debounceRef.current);
     };
-  }, [query]);
+  }, [query, locale]);
 
   const handleUseMyLocation = () => {
     if (typeof navigator === "undefined" || !("geolocation" in navigator)) {
@@ -101,7 +102,7 @@ export default function LocationSearchField({ onSelect }: LocationSearchFieldPro
                 <li key={`${r.lat}-${r.lng}-${i}`}>
                   <button
                     type="button"
-                    className="block w-full px-3 py-2 text-left hover:bg-zinc-800"
+                    className="block w-full px-3 py-2 text-start hover:bg-zinc-800"
                     onClick={() => {
                       onSelect({ lat: r.lat, lng: r.lng, placeName: r.displayName, source: "search" });
                       setQuery(r.displayName);

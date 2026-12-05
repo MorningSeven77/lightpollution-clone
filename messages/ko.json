@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "내 위치 사용",
+    "locatingLabel": "위치 찾는 중…",
+    "geolocationError": "위치를 가져오지 못했습니다",
+    "locationPlaceholder": "장소 검색…",
+    "searching": "검색 중…",
+    "noResults": "결과가 없습니다"
+  },
+  "goldenHour": {
+    "navLabel": "골든아워",
+    "closeAria": "골든아워 계산기 닫기",
+    "pageTitle": "골든아워는 언제?",
+    "pageSubtitle": "일출, 일몰, 골든아워, 블루아워, 그리고 빛이 어느 쪽에서 오는지.",
+    "backToMap": "← 지도로 돌아가기",
+    "dateLabel": "날짜",
+    "coordsApprox": "{lat}, {lng} · 대략 UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · 이 기기의 현지 시각",
+    "sunrise": "일출",
+    "sunset": "일몰",
+    "morningBlueHour": "아침 블루아워",
+    "morningGoldenHour": "아침 골든아워",
+    "eveningGoldenHour": "저녁 골든아워",
+    "eveningBlueHour": "저녁 블루아워",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "방위 {azimuth}°",
+    "notApplicable": "이 장소, 이 날짜에는 나타나지 않습니다",
+    "definitionTitle": "골든아워와 블루아워란?",
+    "definitionBody": "골든아워는 해가 지평선 위 -4°에서 +6° 사이에 있을 때입니다. 빛이 낮고 따뜻하며 방향이 분명합니다. 블루아워는 -6°에서 -4° 사이의 더 깊은 박명으로, 하늘이 짙은 푸른색으로 바뀝니다. (정의: NOAA / 미국 해군 천문대.)",
+    "timezoneNote": "내 위치를 쓰면 기기 현지 시각입니다. 검색한 장소는 실제 시간대가 아니라 경도로 어림한 시각이라, 시간대 경계나 일광 절약 시간 근처에서는 최대 한 시간까지 어긋날 수 있습니다.",
+    "compassNorth": "북",
+    "compassEast": "동",
+    "compassSouth": "남",
+    "compassWest": "서"
+  },
+  "bestSpots": {
+    "triggerLabel": "가까운 별보기 장소 찾기",
+    "modalTitle": "별보기 장소 찾기",
+    "closeAria": "검색 설정 닫기",
+    "radiusLabel": "검색 반경",
+    "maxResultsLabel": "최대 결과 수",
+    "minDistanceLabel": "장소 사이 최소 거리",
+    "cancel": "취소",
+    "startSearch": "검색 시작",
+    "searching": "검색 중…",
+    "searchError": "검색에 실패했습니다. 다시 시도해 주세요",
+    "resultsTitle": "결과 ({count})",
+    "closeResultsAria": "결과 닫기",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "점수 {score}"
+  },
+  "rankings": {
+    "navLabel": "순위",
+    "pageTitle": "전 세계 광해 순위",
+    "pageSubtitle": "VIIRS 위성 자료를 바탕으로 한 국가·지역별 평균 SQM과 광해 비율.",
+    "backToMap": "← 지도로 돌아가기",
+    "searchPlaceholder": "국가/지역 검색…",
+    "columnRank": "순위",
+    "columnCountry": "국가/지역",
+    "columnCode": "코드",
+    "columnAvgSqm": "평균 SQM",
+    "columnRatio": "비율",
+    "columnBortleLe4": "보틀 ≤ 4",
+    "columnPixels": "픽셀",
+    "columnTrend": "추세",
+    "trendButtonLabel": "추세",
+    "collapseButtonLabel": "접기",
+    "noResults": "일치하는 항목 없음",
+    "countLabel": "{count}개 국가/지역",
+    "methodologyTitle": "계산 방법",
+    "methodologyBody": "평균 SQM은 이 사이트의 지도와 위치 상세가 쓰는 것과 같은 단순 픽셀별 SQM 추정을, 연간 VIIRS 야간광 합성에서 각 국가·지역 육지에 대해 평균한 값입니다. 전문 광해 지도첩의 대기 전파 모형이나 정확한 경계 자료와는 다릅니다. 소수 둘째 자리 정도의 차이는 잡음으로 보세요. 비율은 이 목록에서 가장 어두운 국가·지역 대비 하늘 배경 밝기 배수입니다 (10^((가장 어두움 − 이 값)/2.5), 천문학에서 쓰는 등급 관계). 「보틀 ≤ 4」는 그 면적 가운데 보틀 4등급 또는 더 어두운 곳이 차지하는 비율입니다.",
+    "expandTrendAria": "{country}의 연도별 추세 보기",
+    "collapseTrendAria": "{country}의 연도별 추세 숨기기"
+  },
+  "countryTrend": {
+    "loading": "연도별 추세를 불러오는 중…",
+    "error": "이 나라의 연도별 추세를 불러오지 못했습니다. 나중에 다시 시도해 주세요.",
+    "latestYearLabel": "최근 연도",
+    "latestSqmLabel": "최근 평균 SQM",
+    "latestRatioLabel": "최근 비율",
+    "bortleLe4Label": "보틀 ≤ 4",
+    "yearSpanLabel": "연도 범위",
+    "latestPixelsLabel": "최근 픽셀",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "SQM 추세, {startYear}–{endYear}",
+    "chartAriaLabel": "연도별 평균 SQM 꺾은선 그래프",
+    "distributionTitle": "보틀 1–9 분포 (면적 가중, {year})",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "위 표는 모든 나라를 미리 계산해 둔 값이고, 이 숫자는 이 나라만 그때그때 계산합니다. 작은 나라는 거의 원래 해상도로 샘플하고, 러시아·캐나다처럼 아주 큰 나라는 속도를 위해 더 성긴 격자를 씁니다. 위쪽 SQM/보틀 열을 대체하는 더 권위 있는 값이 아니라, 정밀도가 낮은 참고로 보세요."
+  },
+  "aboutData": {
+    "navLabel": "소개와 데이터",
+    "eyebrow": "투명성과 데이터",
+    "pageTitle": "이 지도와 데이터 출처",
+    "pageSubtitle": "광해 지도가 어떻게 만들어지는지, 숫자가 무엇을 뜻하는지, 데이터가 어디서 오는지.",
+    "backToMap": "← 지도로 돌아가기",
+    "dataStatusTitle": "현재 데이터 상태",
+    "dataStatusBadge": "연간 위성 레이어",
+    "dataStatusBody": "이 지도를 만들 당시 Google Earth Engine에서 쓸 수 있던 가장 최근의 완전한 NOAA VIIRS 연간 합성입니다. 더 새로운 해로 바꾸려면 소스 코드를 고쳐야 합니다. 이 지도는 일정에 따라 자동으로 갱신되지 않습니다.",
+    "producedTitle": "지도가 만들어지는 과정",
+    "producedStep1Title": "01 · 위성 입력",
+    "producedStep1Body": "NOAA VIIRS Day/Night Band 연간 합성이 지도의 모든 점에 대한 인공광 복사 휘도 원자료를 제공합니다.",
+    "producedStep2Title": "02 · 하늘 밝기 모형",
+    "producedStep2Body": "단순 로그 공식이 그 복사 휘도를 SQM과 비슷한 밝기로 바꿉니다. 일부러 단순화한 근사이며, 전문 광해 지도첩(예: Falchi와 Cinzano의 World Atlas)이 쓰는 실제 대기 복사 전달 모형이 아닙니다.",
+    "producedStep3Title": "03 · 공개된 해석",
+    "producedStep3Body": "비교에는 SQM이 더 정밀합니다. 보틀 등급은 그 모형 밝기에서 끌어낸, 흔히 인용되는 단순 참고입니다. 현장에서 직접 본 관측이 아닙니다.",
+    "limitsTitle": "중요한 한계",
+    "limitsBody": "실제 관측은 구름, 에어로졸, 눈, 달빛, 임시 조명, 지형, 주변 가림에도 좌우됩니다. 모형 값을 현장 실시간 측정이나 보임 보장으로 보면 안 됩니다. 여행을 계획할 때는 이 지도의 날씨, 달의 위상, 맑은 밤 도구를 함께 보고, 가능하면 현장에서 확인하세요.",
+    "otherFeaturesTitle": "이 지도의 다른 추정",
+    "otherFeaturesBody": "야간 날씨 점수, 노출 계산기, 맑은 밤 기후 통계, 방향별 하늘 밝기 차트는 모두 무료 공개 자료(Open-Meteo, NOAA)로 만든 단순 추정이며, 그렇게 표시되어 있습니다. 정밀한 예보나 측정이 아닙니다. 각각 화면에 자기 근사를 설명해 둡니다.",
+    "sourcesTitle": "출처와 참고",
+    "sourceViirs": "NOAA VIIRS 연간 야간광 합성 — 광해의 기본 입력.",
+    "sourceBortle": "보틀 어두운 밤하늘 척도 — 지도에 보이는 등급의 공개 참고.",
+    "sourceOpenMeteo": "Open-Meteo — 무료 날씨 예보와 과거 기록 API. 야간 날씨와 맑은 밤 기능에 씁니다.",
+    "sourceNoaaSwpc": "NOAA 우주 기상 예측 센터 — OVATION 오로라 모형. 오로라 확률 레이어에 씁니다.",
+    "sourceHyg": "HYG 별 목록 (Hipparcos/Yale/Gliese-Jahreiss, CC BY-SA 4.0) — 별 지도의 맨눈 별 약 8,900개에 대한 위치와 등급.",
+    "sourceD3Celestial": "d3-celestial (Olaf Frohn, BSD-3-Clause) — 별 지도의 별자리 선과 이중 언어 이름.",
+    "sourceAstronomyEngine": "Astronomy Engine (MIT) — 별 지도에서 해·달·행성 위치와 항성시를 계산하는 라이브러리.",
+    "contactTitle": "의견과 연락",
+    "contactBody": "질문, 정정, 의견은 이메일로 보내 주세요.",
+    "contactEmailLabel": "이메일"
+  },
+  "clearSkyMap": {
+    "pageTitle": "맑은 밤 지도: 과거의 맑은 밤",
+    "pageSubtitle": "달별 맑은 밤의 기후 기록입니다. 오늘 밤 예보는 아닙니다.",
+    "backToMap": "← 지도로 돌아가기",
+    "loadingMonths": "월별 기후 자료를 불러오는 중…",
+    "bestMonthLabel": "가장 맑은 달",
+    "worstMonthLabel": "가장 흐린 달",
+    "monthStat": "{month} · {percent}%",
+    "chartCaption": "달력상 각 달에, 밤 평균 구름량이 30% 이하인 밤의 비율입니다. 최근 5년 Open-Meteo 과거 기록을 바탕으로 한 기후 추정이며, 특정 밤의 예보가 아닙니다.",
+    "definitionTitle": "계산 방법",
+    "definitionBody": "이 페이지는 과거의 맑은 밤 기후입니다. 오늘 밤 예보도 아니고, 시간별 구름 지도도 아닙니다. 달력상 각 달에 대해 이 장소의 최근 5개 완전한 해의 야간 구름량을 평균하고, 평균 구름량 30% 이하인 밤의 비율을 보여 줍니다. 계절 패턴을 가려 보는 용도입니다. 어느 하룻밤을 약속하지 않습니다."
+  },
+  "siteHeader": {
+    "title": "광해 지도",
+    "subtitle": "세계 광해 지도. 아무 곳이나 누르면 대략적인 보틀 등급을 보여 줍니다.",
+    "languageSwitcherAria": "언어 바꾸기",
+    "moreMenuLabel": "더 보기",
+    "moreMenuAria": "더 보기 메뉴 열기",
+    "otherMapsMenuLabel": "다른 지도",
+    "otherMapsMenuAria": "다른 지도 메뉴 열기"
+  },
+  "infoPanel": {
+    "openAria": "광해 지도 질문 열기",
+    "closeAria": "질문 닫기",
+    "title": "광해 지도 질문",
+    "intro": "이것은 세계 광해 지도입니다. 아무 곳이나 누르면 대략적인 보틀 등급을 볼 수 있습니다. 어두운 밤하늘 지도, 보틀 척도 안내, 미국 주 지도는 각각 다른 페이지입니다.",
+    "qa": [
+      {
+        "question": "이 광해 지도는 무엇이고, 어떻게 작동하나요?",
+        "answer": "이것은 세계 광해 지도입니다. 야간 인공광 지도, 광해 지도, 지구 야간광 지도로 부르는 것도 같은 도구입니다. NOAA VIIRS 연간 야간광을 씁니다. 한 점을 누르면 대략적인 밝기를 보여 줍니다. 검색어에 연도가 들어 있어도 열리는 것은 이 도구입니다. 레이어는 소개와 데이터 페이지에 적힌 연간 야간광 합성이며, 검색어의 연도에 맞춰 이름을 바꾸지 않습니다. 어두운 밤하늘 지도는 전 세계의 어둠을 보는 별도 페이지이고, 미국 광해 지도는 그 나라를 연 보기입니다."
+      },
+      {
+        "question": "보틀 척도란 무엇이고, 하늘 밝기(SQM)는 어떻게 재나요?",
+        "answer": "보틀 척도(보틀 등급이라고도 합니다)는 9단계입니다. 보틀 1은 가장 어두운 하늘로 은하수가 분명하고, 보틀 9는 가장 밝은 별만 보이는 도심 하늘입니다. 바탕은 SQM(Sky Quality Meter, 하늘 밝기)입니다. 단위는 제곱각초당 등급으로, 더 잘게 나눈 하늘 품질 값입니다. 지도의 아무 곳이나 누르면 지금 있는 곳의 대략적인 보틀 등급을 바로 볼 수 있습니다. 손에 든 측정기가 필요하지 않습니다."
+      },
+      {
+        "question": "가까운 어두운 밤하늘, 빛이 거의 없는 곳은 어떻게 찾나요?",
+        "answer": "더 어두운 색은 모형 복사 휘도가 낮다는 뜻이지, 인증 공원의 핀이 아닙니다. 가까운 별보기 장소는 이 사이트의 검색인 가까운 별보기 장소 페이지를 여세요. 인증 장소는 어두운 밤하늘 공원 페이지에 있고, 점으로 표시할 수 있습니다. 진짜로 빛이 없는지는 이 지도가 증명하지 않습니다."
+      },
+      {
+        "question": "광해가 없는 하늘은 어떤 모습이고, 광해는 어떻게 재고, 왜 생기며, 어떻게 줄이나요?",
+        "answer": "광해가 없는 밤하늘이 어떤 모습인지, 광해가 무엇인지는 각각의 안내 페이지에 있습니다. 이 지도는 위성 야간광으로 밝기를 추정합니다. 한계 등급을 재지 않고, 비교 사진도 올리지 않습니다."
+      },
+      {
+        "question": "별보기, 은하수, 천체 사진에 이 지도를 어떻게 쓰나요?",
+        "answer": "장소가 얼마나 밝은지 비교하는 데 쓰세요. 은하수가 보이는지는 달, 구름, 계절에도 달립니다. 그 설명은 은하수 안내에 있습니다. 위치 패널의 노출 계산기는 단순 추정이며, 유일한 정답 셔터 속도가 아닙니다."
+      },
+      {
+        "question": "이 지도에서 유성우나 오로라가 보이는지 알 수 있나요?",
+        "answer": "이 사이트는 유성우 예보를 내지 않습니다. 오로라 스위치는 NOAA 확률 레이어이며, 오로라가 보인다는 보장이 아닙니다. 별도의 오로라 지도는 이 사이트에 없습니다."
+      },
+      {
+        "question": "미국 특정 주나 도시의 광해 지도가 있나요?",
+        "answer": "있습니다. 미국 광해 지도에서 텍사스, 캘리포니아, 콜로라도, 플로리다, 유타, 오리건, 미시간, 애리조나, 미네소타, 위스콘신, 오하이오, 워싱턴으로 이어집니다. 검색은 여전히 세계 지도를 뉴욕이나 라스베이거스 같은 도시로 옮깁니다. 도시만의 별도 페이지는 없습니다."
+      }
+    ],
+    "feedbackTitle": "의견",
+    "feedbackAboutLink": "소개와 데이터",
+    "feedbackEmailLabel": "이메일",
+    "relatedTitle": "관련 페이지",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "미국 광해 지도"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "보틀 척도 지도"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "어두운 밤하늘 지도"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "가까운 별보기 장소"
+      },
+      {
+        "href": "/star-map",
+        "label": "실시간 별 지도"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "광해란"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "어두운 밤하늘 공원"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "보틀 척도 지도",
+    "subtitle": "보틀 척도 지도이자 등급 안내입니다. 누르면 지금 있는 곳의 보틀 등급을 추정합니다.",
+    "navLabel": "보틀 척도 지도",
+    "legend": {
+      "title": "보틀 척도 지도 (VIIRS 위성 자료 · {styleLabel})",
+      "hint": "지도를 누르면 그 점의 보틀 등급과 대략적인 SQM을 볼 수 있습니다"
+    },
+    "infoPanel": {
+      "openAria": "보틀 척도 지도 질문 열기",
+      "closeAria": "질문 닫기",
+      "title": "보틀 척도 지도 질문",
+      "intro": "보틀 척도 지도가 처음이신가요? 여기부터 보시면 됩니다.",
+      "modules": [
+        {
+          "title": "무엇인지",
+          "qa": [
+            {
+              "question": "보틀 척도란 무엇인가요?",
+              "answer": "보틀 척도(정식 이름은 보틀 어두운 밤하늘 척도)는 천문학자 John Bortle이 2001년에 만든 9단계입니다. 한 장소의 밤하늘이 얼마나 어두운지, 광해가 얼마나 있는지를 1등급(손대지 않은 하늘)부터 9등급(도심)까지 나눕니다."
+            },
+            {
+              "question": "보틀 등급은 각각 무엇을 뜻하나요?",
+              "answer": "보틀 1은 이 척도에서 가장 어두운 단계이고, 보틀 2는 그다음으로 어두운 하늘입니다. 보틀 4는 시골이나 외곽 교외에서 밝은 쪽입니다. 은하수는 약해지지만 사라지지는 않습니다. 5와 6은 교외, 7–9는 도시 하늘입니다. 이것은 원래의 눈으로 본 설명입니다. 이 지도의 등급은 위성 빛을 단순하게 읽은 값이며, 한계 등급 관측이 아닙니다."
+            }
+          ]
+        },
+        {
+          "title": "어떻게 작동하나",
+          "qa": [
+            {
+              "question": "나는 보틀 몇 등급인가요?",
+              "answer": "마을을 검색하거나 지도를 누르세요. 패널이 그 점의 대략적인 보틀 등급을 보여 줍니다. 실용적인 질문에는 답하지만, 발밑에서 잰 측정기 값은 아닙니다."
+            },
+            {
+              "question": "이 보틀 척도 지도는 실제로 어떻게 계산하나요?",
+              "answer": "지도는 우주에서 인공광 복사 휘도를 재는 NOAA VIIRS 위성 자료에서 시작합니다. 단순 로그 공식이 그 값을 SQM과 비슷한 밝기로 바꾸고, 보이는 보틀 등급은 그 모형 값에서 나온 단순 참고입니다. 현장 실시간 측정도 아니고, 전문 World Atlas 같은 완전한 대기 모형도 아닙니다."
+            },
+            {
+              "question": "이 보틀 지도는 정확한가요?",
+              "answer": "정밀한 과학 측정이 아니라 모형 추정입니다. 실제 하늘은 구름, 달빛, 지형에도 좌우됩니다. 비교에는 SQM이 더 정밀하고, 여기의 보틀 등급은 계획을 위한 빠르고 읽기 쉬운 참고입니다. 무엇을 보게 될지에 대한 보장은 아닙니다."
+            },
+            {
+              "question": "보틀 척도와 SQM은 어떻게 다른가요?",
+              "answer": "SQM(Sky Quality Meter)은 mag/arcsec² 단위의 모형 밝기입니다. 보틀 어두운 밤하늘 척도는 그 값을 9개의 단순한 칸으로 묶습니다. 이 지도는 모형 SQM을 읽기 쉽게 보틀 등급으로 바꿉니다."
+            }
+          ]
+        },
+        {
+          "title": "누구에게 필요한가",
+          "qa": [
+            {
+              "question": "별보기나 천체 사진에는 보틀 몇 등급이 필요한가요?",
+              "answer": "어두운 심원천체와 은하수를 보려면 1–4등급이 알맞습니다. 5–6등급도 행성, 달, 밝은 촬영 대상에는 쓸 만합니다."
+            },
+            {
+              "question": "누가 이 지도를 쓰나요?",
+              "answer": "관측 여행을 계획하는 아마추어 천문가, 어두운 밤하늘을 찾는 천체 사진가, 목적지에서 은하수가 보일지 알고 싶은 여행자와 캠핑객이 나가기 전에 이 보틀 지도를 봅니다."
+            },
+            {
+              "question": "가까운 어두운 밤하늘은 어디서 찾나요?",
+              "answer": "보틀 지도에서 지금 위치 바깥으로 낮은 보틀 등급(어두운 밤하늘)을 살펴보세요. 공원과 시골이 보통 가장 크게 나아집니다."
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "의견",
+      "feedbackAboutLink": "소개와 데이터",
+      "feedbackEmailLabel": "이메일",
+      "relatedTitle": "관련 페이지",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "세계 광해 지도"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "어두운 밤하늘 지도"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "광해란"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "광해 없는 밤하늘"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "어두운 밤하늘 지도",
+    "subtitle": "세계 곳곳의 밤하늘이 얼마나 어두운지 비교합니다. 등급 설명은 보틀 척도 지도에 있습니다.",
+    "navLabel": "어두운 밤하늘 지도",
+    "legend": {
+      "title": "어두운 밤하늘 척도 (VIIRS 위성 자료 · {styleLabel})",
+      "hint": "지도를 누르면 그 점의 보틀 등급과 대략적인 SQM을 볼 수 있습니다"
+    },
+    "infoPanel": {
+      "openAria": "어두운 밤하늘 지도 질문 열기",
+      "closeAria": "질문 닫기",
+      "title": "어두운 밤하늘 지도 질문",
+      "intro": "이 어두운 밤하늘 지도가 무엇을 보여 주고, 어떻게 읽는지 적었습니다.",
+      "qa": [
+        {
+          "question": "이 어두운 밤하늘 지도는 무엇을 보여 주나요?",
+          "answer": "전 세계 밤하늘의 어둠을 모형으로 보여 줍니다. 더 어두운 색은 위성 복사 휘도가 더 낮다는 뜻입니다. 미국 지도와 보틀 등급 안내는 별도 페이지입니다. 날씨 지도가 아닙니다."
+        },
+        {
+          "question": "어두운 밤하늘 척도란 무엇인가요?",
+          "answer": "색은 보틀 척도와 같은 아홉 단계의 생각을 따릅니다. 등급별 설명과 지금 보틀 몇 등급인지는 보틀 척도 지도에 있습니다. 이 페이지는 세계를 견주는 보기입니다."
+        },
+        {
+          "question": "어두운 밤하늘 등급은 어떻게 계산하나요?",
+          "answer": "인공광 복사 휘도를 재는 위성 자료를 추정 하늘 밝기로 바꾼 뒤, 어두운 밤하늘 척도에 대응시킵니다. 단순 모형이며 정밀한 현장 측정이 아닙니다. 실제 조건은 구름, 달빛, 지형에 따라 달라집니다."
+        },
+        {
+          "question": "어두운 밤하늘 지도의 색은 무엇을 뜻하나요?",
+          "answer": "각 색 띠는 어두운 밤하늘 척도의 한 구간입니다. 검정/초록(1–2등급, 가장 어두운 하늘)에서 노랑과 주황(5–6등급, 교외)을 거쳐 빨강/흰색(8–9등급, 밝게 켜진 도시)까지입니다."
+        },
+        {
+          "question": "별보기에 좋은 어두운 밤하늘 등급은 무엇인가요?",
+          "answer": "1–4등급은 척도에서 어두운 쪽이고, 5–6등급은 더 밝습니다. 계획을 위한 힌트이며, 은하수가 보인다는 약속은 아닙니다."
+        },
+        {
+          "question": "이 어두운 밤하늘 지도는 얼마나 정확한가요?",
+          "answer": "등급은 현장 측정이 아니라 모형 추정입니다. 장소를 비교하고 미리 계획하는 데는 쓸모가 있지만, 그날 밤의 실제 보임은 지역 요인에 따라 달라질 수 있습니다."
+        },
+        {
+          "question": "이 어두운 밤하늘 지도는 일부 나라만 다루나요?",
+          "answer": "아닙니다. 전 세계를 다룹니다. 지구의 어느 도시, 공원, 좌표든 어두운 밤하늘 등급을 볼 수 있습니다."
+        }
+      ],
+      "feedbackTitle": "의견",
+      "feedbackAboutLink": "소개와 데이터",
+      "feedbackEmailLabel": "이메일",
+      "relatedTitle": "관련 페이지",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "세계 광해 지도"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "보틀 척도 지도"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "미국 광해 지도"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "어두운 밤하늘 공원"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "가까운 별보기 장소",
+    "subtitle": "마을이나 고른 지점 주변에서 더 어두운 별보기 장소를 찾습니다.",
+    "navLabel": "가까운 별보기 장소",
+    "legend": {
+      "title": "별보기 좋은 곳 (VIIRS 위성 자료 · {styleLabel})",
+      "hint": "보라색 번호는 알고리즘이 고른 장소이고, 색 점은 인증된 어두운 밤하늘 장소입니다. 표시나 지도 자체를 누르면 자세한 내용을 볼 수 있습니다."
+    },
+    "infoPanel": {
+      "openAria": "가까운 별보기 장소 질문 열기",
+      "closeAria": "질문 닫기",
+      "title": "가까운 별보기 장소 질문",
+      "intro": "가까운 별보기 장소를 찾는 방법입니다.",
+      "qa": [
+        {
+          "question": "별보기에 좋은 장소는 어떤 곳인가요?",
+          "answer": "광해가 적고, 어두운 밤하늘 척도로 보통 1–4등급이며, 지평선이 트이고 날씨가 안정된 곳이 별보기에 좋습니다. 국립공원, 사막, 도시에서 떨어진 시골이 보통 가장 높게 나옵니다."
+        },
+        {
+          "question": "가까운 별보기 장소는 어떻게 찾나요?",
+          "answer": "지도에서 주변을 검색하면 하늘이 어두운 순으로 가까운 장소가 나옵니다. 도시에서 조금만 벗어나도 별보기에 눈에 띄게 나은 곳이 있을 수 있습니다."
+        },
+        {
+          "question": "은하수는 어디서 보이나요?",
+          "answer": "더 어두운 곳이 도움이 되고, 도시는 보통 은하수를 가립니다. 다만 어둡다고 보인다는 보장은 없습니다. 은하수 안내는 계절과 달을 다룹니다. 이 검색은 보인다고 약속하지 않습니다."
+        },
+        {
+          "question": "괜찮은 별보기 장소와 아주 좋은 곳은 어떻게 다른가요?",
+          "answer": "괜찮은 곳은 빛이 적고 하늘이 트이면 됩니다. 아주 좋은 곳은 달빛도 적고, 날씨도 좋으며, 고도가 있어 대기 안개가 줄어듭니다."
+        },
+        {
+          "question": "콜로라도나 덴버 근처 별보기는 어떤가요?",
+          "answer": "덴버는 밝은 프런트 레인지에 있습니다. 주 전체의 패턴과 이 스냅숏의 장소는 콜로라도 광해 지도를 여세요. 이 페이지는 고른 점, 덴버를 포함해, 그 주변을 여전히 검색할 수 있습니다. 결과는 모형이며 오늘 밤의 보장이 아닙니다."
+        },
+        {
+          "question": "이것은 어두운 장소 찾기인가요?",
+          "answer": "지도에서 마을이나 한 점을 검색하면, 야간광 모형으로 순위를 매긴 주변의 더 어두운 곳이 나옵니다. 검색은 이 사이트 안에 있습니다."
+        },
+        {
+          "question": "오늘 밤이 맑은지 알려 주나요? 북반구만 되나요?",
+          "answer": "아닙니다. 오늘 밤의 구름은 이 페이지에 없습니다. 맑은 밤 지도는 과거의 맑은 밤 기후이며 예보가 아닙니다. 검색은 남북반구 모두에서 되고, 북반구는 특별한 모드가 아닙니다."
+        }
+      ],
+      "feedbackTitle": "의견",
+      "feedbackAboutLink": "소개와 데이터",
+      "feedbackEmailLabel": "이메일",
+      "relatedTitle": "관련 페이지",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "미국 광해 지도"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "콜로라도 광해 지도"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "어두운 밤하늘 공원"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "은하수는 어디서 보나"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "맑은 밤 기후"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "장소 검색…",
+    "searching": "검색 중…",
+    "noResults": "결과가 없습니다"
+  },
+  "legend": {
+    "title": "광해 세기 (VIIRS 위성 자료 · {styleLabel})",
+    "hint": "지도를 누르면 그 점의 보틀 등급과 대략적인 SQM을 볼 수 있습니다"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "하늘 사진 밝기 분석 열기",
+    "closeAria": "하늘 사진 밝기 분석 닫기",
+    "title": "하늘 사진 분석",
+    "tipZenith": "카메라를 천정, 바로 위로 향하세요",
+    "tipClearSky": "맑은 밤하늘에 찍으세요",
+    "tipAutoMode": "기본/자동 카메라 모드를 쓰세요 (수동 장노출은 쓰지 마세요)",
+    "takePhoto": "사진 찍기",
+    "choosePhoto": "사진 고르기",
+    "analyzing": "사진을 분석하는 중…",
+    "error": "그 사진을 읽지 못했습니다. 다른 사진으로 시도해 주세요.",
+    "estimatedBortleLabel": "추정 보틀 등급",
+    "referenceSqmLabel": "참고 SQM",
+    "avgBrightnessLabel": "평균 밝기",
+    "visibleStarsLabel": "추정 보이는 별",
+    "reanalyze": "다시 분석",
+    "disclaimer": "거친 추정일 뿐입니다. 기기에서 사진의 평균 픽셀 밝기를 읽을 뿐, 실제 기준에 맞춰 보정하지 않습니다 (EXIF 없음, 기준성 없음, 전문 측광 없음). 휴대폰 자동 노출은 기종마다 크게 다르므로, 측정이 아니라 예시로 보세요. 실제 위성 자료로 나온 지도의 보틀/SQM이 훨씬 더 믿을 만합니다.",
+    "severity": {
+      "excellent": "매우 좋음",
+      "good": "좋음",
+      "moderate": "보통",
+      "high": "높음",
+      "veryHigh": "매우 높음"
+    }
+  },
+  "moonPhase": {
+    "openAria": "달의 위상 패널 열기",
+    "closeAria": "달의 위상 패널 닫기",
+    "title": "달의 위상",
+    "ageDays": "월령 {n}일",
+    "illumination": "조도: {n}%",
+    "nextPhases": "다가오는 주요 위상",
+    "phaseLabels": {
+      "new-moon": "삭",
+      "waxing-crescent": "초승달",
+      "first-quarter": "상현",
+      "waxing-gibbous": "상현과 보름 사이",
+      "full-moon": "보름달",
+      "waning-gibbous": "보름과 하현 사이",
+      "last-quarter": "하현",
+      "waning-crescent": "그믐달"
+    }
+  },
+  "locationHistory": {
+    "openAria": "위치 기록 패널 열기",
+    "closeAria": "위치 기록 패널 닫기",
+    "title": "위치 기록",
+    "clear": "지우기",
+    "empty": "아직 기록이 없습니다. 지도의 한 점을 눌러 시작하세요",
+    "addToCompareAria": "비교에 넣기",
+    "compareTitle": "비교 (어두운 곳부터 밝은 곳)",
+    "darkestBadge": "가장 어두움",
+    "ratioNote": "하늘 배경 비율은 물리적인 밝기 비교이며, 노출 시간이나 신호 대 잡음 예측이 아닙니다.",
+    "relativeTime": {
+      "justNow": "방금",
+      "minutesAgo": "{n}분 전",
+      "hoursAgo": "{n}시간 전",
+      "daysAgo": "{n}일 전"
+    }
+  },
+  "mapControls": {
+    "openAria": "지도 컨트롤 열기",
+    "closeAria": "지도 컨트롤 닫기",
+    "title": "지도 컨트롤",
+    "basemapLabel": "바탕 지도",
+    "lightPollutionLayerLabel": "광해 레이어 (VIIRS 2025)",
+    "weatherOverlayLabel": "날씨 오버레이",
+    "darkSkyPlacesLabel": "인증된 어두운 밤하늘 장소",
+    "auroraLabel": "오로라 확률 (NOAA 예보)",
+    "terminatorLabel": "주야 경계선",
+    "colorStyleLabel": "색 스타일",
+    "opacityLabel": "불투명도"
+  },
+  "locationDetail": {
+    "title": "위치 상세",
+    "closeAria": "위치 상세 닫기",
+    "loadingPlaceName": "지명을 찾는 중…",
+    "unknownPlace": "알 수 없는 위치",
+    "loading": "불러오는 중…",
+    "errorText": "불러오지 못했습니다. 다시 시도해 주세요",
+    "retry": "다시 시도",
+    "bortleUnitLabel": "보틀 등급 · {desc} (대략)",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "맨눈으로 보일 것으로 추정되는 별: 약 {min}-{max}개 (거친 추정)",
+    "trendLoading": "추세 그래프를 불러오는 중…",
+    "weatherLoading": "날씨를 불러오는 중…",
+    "clearNightsLoading": "맑은 밤 기후를 불러오는 중…",
+    "clearNightsLabel": "맑은 밤 ({month})",
+    "clearNightsValue": "{percent}%",
+    "clearNightsCaption": "{month}에 대체로 맑았던 밤의 비율입니다. 최근 {years}년의 과거 날씨를 바탕으로 한 기후 추정이며, 예보가 아닙니다.",
+    "viewInStarMap": "이 위치를 별 지도에서 보기"
+  },
+  "darkSkyPlace": {
+    "title": "인증된 어두운 밤하늘 장소",
+    "closeAria": "어두운 밤하늘 장소 상세 닫기",
+    "yearLabel": "지정: {year}",
+    "areaLabel": "육지 면적: {area}",
+    "linkText": "DarkSky.org에서 보기 ↗"
+  },
+  "trendChart": {
+    "title": "광해 추세 ({startYear}-{endYear}, SQM이 높을수록 더 어두움)",
+    "ariaLabel": "연도별 SQM 추세 막대그래프",
+    "tooltip": "{year}: SQM ≈ {sqm}, 보틀 {bortleClass}",
+    "estimatedTooltip": "{year} (추정): SQM ≈ {sqm}, 보틀 {bortleClass} — 추세 연장이지 위성 자료가 아닙니다",
+    "estimatedYearLabel": "{year} (추정)",
+    "estimatedCaption": "{year}년은 최근 몇 해의 추세로 연장한 값입니다. {year}년 위성 합성은 아직 공개되지 않았습니다."
+  },
+  "directionalSkyBrightness": {
+    "title": "방향별 하늘 밝기",
+    "loading": "방향별 하늘 밝기를 불러오는 중…",
+    "darkestLabel": "가장 어두운 하늘",
+    "brightestLabel": "가장 밝은 빛",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "가까운 광원으로 추정한 나침반 방향별 하늘 빛입니다. 단순 모형이며, 정밀한 대기 전파 시뮬레이션이 아닙니다."
+  },
+  "weatherSection": {
+    "title": "야간 날씨",
+    "bestNightLabel": "관측에 가장 나은 밤",
+    "scoreUnit": "점",
+    "cloudLabel": "구름 {n}%",
+    "moonLabel": "달 {n}%",
+    "bestBadge": "최고 {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n}km",
+    "footer": "날씨 자료: Open-Meteo",
+    "yesterday": "어제",
+    "today": "오늘",
+    "weekdays": [
+      "일",
+      "월",
+      "화",
+      "수",
+      "목",
+      "금",
+      "토"
+    ],
+    "constraintCloud": "주로 막히는 요인: 구름",
+    "constraintMoon": "주로 막히는 요인: 달빛",
+    "constraintLightPollution": "주로 막히는 요인: 광해",
+    "constraintNone": "조건이 괜찮아 보입니다",
+    "tiers": {
+      "poor": "나쁨",
+      "marginal": "아슬아슬",
+      "fair": "보통",
+      "good": "좋음"
+    }
+  },
+  "exposureCalculator": {
+    "title": "노출 계산기 (단순 추정)",
+    "cameraTypeLabel": "카메라 종류",
+    "focalRatioLabel": "조리개비 f/",
+    "recommendedLabel": "권하는 단노출",
+    "cappedNote": "단노출 상한 {maxSeconds}초에 맞춰 두었습니다. 어두운 밤하늘에서는 잡음 예산상 더 길 수 있지만, 추적 정밀도와 위성 궤적 등을 생각하면 실용적이지 않습니다",
+    "footnote": "SQM {sqm}에서 추정한 하늘 배경 신호로, 읽기 잡음 기여 {pct}%를 목표로 한 값입니다. 참고용 단순 추정이며 정밀한 노출 지침이 아닙니다.",
+    "cameraPresets": {
+      "cooled-cmos": "냉각 CMOS",
+      "uncooled-cmos": "비냉각 CMOS",
+      "dslr": "DSLR/미러리스"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "아주 어두운 밤하늘",
+      "2": "전형적인 어두운 밤하늘",
+      "3": "시골 하늘",
+      "4": "시골과 교외 사이",
+      "5": "교외 하늘",
+      "6": "밝은 교외 하늘",
+      "7": "교외와 도시 사이",
+      "8": "도시 하늘",
+      "9": "도심 하늘"
+    },
+    "weatherCodes": {
+      "0": "맑음",
+      "1": "대체로 맑음",
+      "2": "구름 조금",
+      "3": "흐림",
+      "45": "안개",
+      "48": "안개",
+      "51": "이슬비",
+      "53": "이슬비",
+      "55": "이슬비",
+      "56": "어는 비",
+      "57": "어는 비",
+      "61": "비",
+      "63": "비",
+      "65": "강한 비",
+      "66": "어는 비",
+      "67": "어는 비",
+      "71": "눈",
+      "73": "눈",
+      "75": "강한 눈",
+      "77": "싸락눈",
+      "80": "소나기",
+      "81": "소나기",
+      "82": "강한 소나기",
+      "85": "눈 소나기",
+      "86": "강한 눈 소나기",
+      "95": "뇌우",
+      "96": "우박을 동반한 뇌우",
+      "99": "우박을 동반한 뇌우"
+    },
+    "unknownWeather": "알 수 없는 날씨",
+    "darkSkyCategories": {
+      "park": "어두운 밤하늘 공원",
+      "community": "어두운 밤하늘 공동체",
+      "sanctuary": "어두운 밤하늘 보호지",
+      "reserve": "어두운 밤하늘 보전지",
+      "urban": "도시 밤하늘 장소"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "클래식",
+        "description": "선명한 구역"
+      },
+      "soft": {
+        "label": "밝게",
+        "description": "부드러운 세기"
+      },
+      "vivid": {
+        "label": "글로우",
+        "description": "하늘 빛 번짐"
+      },
+      "amber": {
+        "label": "과학",
+        "description": "고정 SQM 눈금"
+      }
+    },
+    "basemaps": {
+      "street": "도로",
+      "dark": "어둡게",
+      "satellite": "위성"
+    },
+    "weatherOverlays": {
+      "none": "없음",
+      "clouds": "구름",
+      "rain": "강수"
+    }
+  },
+  "starMap": {
+    "navLabel": "별 지도",
+    "pageTitle": "실시간 별 지도",
+    "pageSubtitle": "실시간 밤하늘 지도. 고른 시각과 장소의 별, 행성, 달, 해.",
+    "loadingCanvas": "밤하늘을 불러오는 중…",
+    "dateTimeSectionLabel": "관측 시각",
+    "locationSectionLabel": "관측 장소",
+    "dateLabel": "날짜",
+    "timeLabel": "시각",
+    "nowButton": "지금으로",
+    "liveIndicator": "● 실시간",
+    "frozenIndicator": "고른 시각에 멈춰 있음",
+    "dragHint": "끌어 주변을 둘러보세요",
+    "contextLostMessage": "그리기가 멈췄습니다. 브라우저가 이 페이지의 그래픽 자원을 거둬 갔습니다. 탭이 뒤에 있거나 보이지 않을 때 흔합니다. 이 탭이 다시 보이면 보통 저절로 이어집니다. 이어지지 않으면 페이지를 새로고침하세요.",
+    "speedLabel": "속도",
+    "speedLive": "실시간",
+    "speedPaused": "일시정지",
+    "speedForwardMinute": "1분/초",
+    "speedForwardHour": "1시간/초",
+    "speedForwardDay": "1일/초",
+    "speedReverseMinute": "되감기 1분/초",
+    "speedReverseHour": "되감기 1시간/초",
+    "speedReverseDay": "되감기 1일/초",
+    "searchPlaceholder": "하늘 대상 검색 (행성/별/M31…)",
+    "searchNoResults": "맞는 대상이 없습니다",
+    "searchAria": "하늘 대상 검색",
+    "fovLabel": "시야 {fov}°",
+    "zoomInAria": "확대",
+    "zoomOutAria": "축소",
+    "fullscreenEnterAria": "전체 화면",
+    "fullscreenExitAria": "전체 화면 끝내기",
+    "fullscreenLabel": "전체 화면",
+    "nightModeLabel": "야간 모드",
+    "atmosphereLabel": "대기",
+    "azimuthalGridLabel": "지평 격자",
+    "equatorialGridLabel": "적도 격자",
+    "planetNames": {
+      "Sun": "태양",
+      "Moon": "달",
+      "Mercury": "수성",
+      "Venus": "금성",
+      "Mars": "화성",
+      "Jupiter": "목성",
+      "Saturn": "토성",
+      "Uranus": "천왕성",
+      "Neptune": "해왕성"
+    }
+  },
+  "guides": {
+    "backToMap": "세계 지도로 돌아가기",
+    "openFullMap": "이 보기를 전체 지도에서 열기",
+    "mapCaption": "끼워 넣은 지도는 클래식 색 띠와 지정 장소 점을 씁니다. 스타일, 오로라, 날씨, 주야 경계선은 전체 지도에 있습니다.",
+    "mapPlaceholderTitle": "눌러 보는 광해 지도",
+    "mapPlaceholderBody": "이 구역이 보이면 지도가 로드되거나, 직접 열 수도 있습니다.",
+    "mapPlaceholderAction": "지도 불러오기",
+    "mapHeading": "지도",
+    "toolEntryTitle": "지도에서 장소 열기",
+    "toolEntryBody": "장소를 검색하면 세계 광해 지도가 그곳으로 열립니다. 이 페이지는 자기 밝기 레이어를 그리지 않습니다.",
+    "placesTitle": "지정 장소",
+    "placesBody": "각 행은 이 사이트가 보관하는 DarkSky International 장소입니다. 이름, 분류, 연도, 그 장소 페이지 링크가 있습니다. 연도가 없으면 기록에 없었다는 뜻입니다. 공동체나 도시 항목은 조명 정책이지 하늘 측정이 아닙니다.",
+    "noPlaces": "이 목록에서 그 주 안에 떨어지는 지정 장소는 없습니다. 지도는 여전히 야간광을 보여 줍니다. 이웃 주는 아래에 연결되어 있습니다.",
+    "yearLabel": "{year}년에 지정",
+    "yearMissing": "기록에 연도가 없습니다",
+    "unitedStates": "미국",
+    "officialLink": "DarkSky 기록",
+    "directoryFilter": "이름으로 걸러 보기",
+    "directoryAll": "모든 분류",
+    "directoryEmpty": "그 조건에 맞는 장소가 없습니다.",
+    "faqTitle": "질문",
+    "relatedTitle": "관련 페이지",
+    "sourcesTitle": "출처",
+    "sourceViirs": "Google Earth Engine의 NOAA VIIRS 연간 야간광 (V22)",
+    "sourceAbout": "이 사이트가 복사 휘도를 대략적인 SQM과 보틀 등급으로 바꾸는 방법",
+    "sourceDarkSky": "각 장소 링크는 그 장소와 함께 저장된 DarkSky International 기록을 엽니다. 이 사이트는 실버나 골드 등급을 더하지 않고, 출입 규칙을 지어내지 않습니다.",
+    "navUs": "미국 광해 지도",
+    "navParks": "어두운 밤하늘 공원",
+    "navWhat": "광해란",
+    "usStatsTitle": "전국 평균에 대하여",
+    "usStatsBody": "이 페이지는 하나의 전국 숫자로 시작하지 않습니다. 미국 땅의 대부분은 시골이라, 면적 가중 평균은 도시나 캠프장보다 빈 땅을 더 잘 설명합니다. 순위 페이지는 나라마다 NOAA VIIRS 야간광을 단순 환산해 평균합니다. 소개와 데이터 페이지가 그 환산을 설명합니다. 하늘 밝기 측정기 값이 아닙니다.",
+    "stateNames": {
+      "texas": "텍사스",
+      "california": "캘리포니아",
+      "colorado": "콜로라도",
+      "florida": "플로리다",
+      "utah": "유타",
+      "oregon": "오리건",
+      "michigan": "미시간",
+      "arizona": "애리조나",
+      "minnesota": "미네소타",
+      "wisconsin": "위스콘신",
+      "ohio": "오하이오",
+      "washington": "워싱턴"
+    }
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "Gebruik mijn locatie",
+    "locatingLabel": "Locatie bepalen…",
+    "geolocationError": "Kon je locatie niet ophalen",
+    "locationPlaceholder": "Zoek een plek…",
+    "searching": "Zoeken…",
+    "noResults": "Geen resultaten gevonden"
+  },
+  "goldenHour": {
+    "navLabel": "Gouden uur",
+    "closeAria": "Calculator voor het gouden uur sluiten",
+    "pageTitle": "Wanneer is het gouden uur?",
+    "pageSubtitle": "Zonsopkomst, zonsondergang, het gouden uur en het blauwe uur, en van welke kant het licht komt.",
+    "backToMap": "← Terug naar de kaart",
+    "dateLabel": "Datum",
+    "coordsApprox": "{lat}, {lng} · ca. UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · je lokale tijd",
+    "sunrise": "Zonsopkomst",
+    "sunset": "Zonsondergang",
+    "morningBlueHour": "Het blauwe uur 's ochtends",
+    "morningGoldenHour": "Het gouden uur 's ochtends",
+    "eveningGoldenHour": "Het gouden uur 's avonds",
+    "eveningBlueHour": "Het blauwe uur 's avonds",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "op {azimuth}°",
+    "notApplicable": "Komt op deze plek op deze datum niet voor",
+    "definitionTitle": "Wat zijn het gouden uur en het blauwe uur?",
+    "definitionBody": "Het gouden uur is wanneer de zon tussen -4° en +6° ten opzichte van de horizon staat — warm, laag, gericht licht. Het blauwe uur is de diepere schemering van -6° tot -4°, wanneer de hemel kobaltblauw kleurt. (Definitie: NOAA / U.S. Naval Observatory.)",
+    "timezoneNote": "Tijden gebruiken de lokale tijd van je apparaat als je je eigen locatie gebruikt; voor een gezochte plek zijn ze benaderd vanuit de lengtegraad, niet de echte tijdzone — bij een tijdzonegrens of zomertijd kan het tot een uur schelen.",
+    "compassNorth": "N",
+    "compassEast": "O",
+    "compassSouth": "Z",
+    "compassWest": "W"
+  },
+  "bestSpots": {
+    "triggerLabel": "Zoek de beste plekken om sterren te kijken in de buurt",
+    "modalTitle": "Zoek de beste plekken om sterren te kijken",
+    "closeAria": "Zoekinstellingen sluiten",
+    "radiusLabel": "Zoekstraal",
+    "maxResultsLabel": "Maximaal aantal resultaten",
+    "minDistanceLabel": "Minimale afstand tussen plekken",
+    "cancel": "Annuleren",
+    "startSearch": "Zoeken starten",
+    "searching": "Zoeken…",
+    "searchError": "Zoeken mislukt — probeer het opnieuw",
+    "resultsTitle": "Resultaten ({count})",
+    "closeResultsAria": "Resultaten sluiten",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "Score {score}"
+  },
+  "rankings": {
+    "navLabel": "Ranglijst",
+    "pageTitle": "Wereldranglijst lichtvervuiling",
+    "pageSubtitle": "Gemiddelde SQM en verhouding van lichtvervuiling per land of regio, op basis van VIIRS-satellietdata.",
+    "backToMap": "← Terug naar de kaart",
+    "searchPlaceholder": "Zoek land/regio…",
+    "columnRank": "Rang",
+    "columnCountry": "Land/regio",
+    "columnCode": "Code",
+    "columnAvgSqm": "Gem. SQM",
+    "columnRatio": "Verhouding",
+    "columnBortleLe4": "Bortle ≤ 4",
+    "columnPixels": "Pixels",
+    "columnTrend": "Trend",
+    "trendButtonLabel": "Trend",
+    "collapseButtonLabel": "Inklappen",
+    "noResults": "Geen overeenkomsten",
+    "countLabel": "{count} landen/regio''s",
+    "methodologyTitle": "Hoe dit is berekend",
+    "methodologyBody": "Gem. SQM is het gemiddelde van een vereenvoudigde SQM-schatting per pixel (dezelfde formule als de kaart en het locatiepaneel van deze site) over het landoppervlak van elk land of elke regio, uit de jaarlijkse VIIRS-composiet van nachtlicht — niet hetzelfde atmosferische verspreidingsmodel of dezelfde exacte grensdataset als een professionele atlas van lichtvervuiling, dus verschillen van een paar honderdsten mag je als ruis zien. De verhouding is de helderheidsfactor van de hemelachtergrond ten opzichte van het donkerste land of de donkerste regio in deze lijst (10^((donkerste − deze)/2.5), de standaard astronomische magnituderelatie). \"Bortle ≤ 4\" is het aandeel van dat oppervlak op Bortle-klasse 4 of donkerder.",
+    "expandTrendAria": "Jaartrend tonen voor {country}",
+    "collapseTrendAria": "Jaartrend verbergen voor {country}"
+  },
+  "countryTrend": {
+    "loading": "Jaartrend laden…",
+    "error": "De jaartrend voor dit land kon niet worden geladen — probeer het later opnieuw.",
+    "latestYearLabel": "Laatste jaar",
+    "latestSqmLabel": "Laatste gem. SQM",
+    "latestRatioLabel": "Laatste verhouding",
+    "bortleLe4Label": "Bortle ≤ 4",
+    "yearSpanLabel": "Jarenreeks",
+    "latestPixelsLabel": "Laatste pixels",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "SQM-trend, {startYear}–{endYear}",
+    "chartAriaLabel": "Lijndiagram van de gemiddelde SQM per jaar",
+    "distributionTitle": "Verdeling Bortle 1–9 (naar oppervlak gewogen, {year})",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "Op aanvraag berekend voor alleen dit land (anders dan de tabel hierboven, die vooraf voor alle landen is berekend) — kleine landen worden bijna op volle resolutie bemonsterd, zeer grote landen (Rusland, Canada, ...) gebruiken een grover raster om snel te blijven. Behandel deze cijfers daarom als een minder precieze aanvulling op de SQM- en Bortle-kolommen hierboven, niet als een gezaghebbendere bron."
+  },
+  "aboutData": {
+    "navLabel": "Over ons en data",
+    "eyebrow": "TRANSPARANTIE EN DATA",
+    "pageTitle": "Over deze kaart en de data",
+    "pageSubtitle": "Hoe de lichtvervuilingskaart is gemaakt, wat de cijfers betekenen en waar de data vandaan komen.",
+    "backToMap": "← Terug naar de kaart",
+    "dataStatusTitle": "Huidige datastatus",
+    "dataStatusBadge": "JAARLIJKSE SATELLIETLAAG",
+    "dataStatusBody": "De meest recente volledige jaarlijkse NOAA VIIRS-composiet die via Google Earth Engine beschikbaar was toen deze kaart werd gemaakt. Een nieuwer jaar vraagt een wijziging in de broncode — deze kaart ververst niet volgens een schema.",
+    "producedTitle": "Hoe de kaart wordt gemaakt",
+    "producedStep1Title": "01 · Satellietinvoer",
+    "producedStep1Body": "De jaarlijkse composiet van de NOAA VIIRS Day/Night Band levert de ruwe straling van kunstlicht voor elk punt op de kaart.",
+    "producedStep2Title": "02 · Model voor hemelhelderheid",
+    "producedStep2Body": "Een vereenvoudigde logaritmische formule zet die straling om in een SQM-achtige helderheidswaarde. Dit is bewust een vereenvoudigde benadering — niet het echte atmosferische stralingstransportmodel dat professionele atlassen van lichtvervuiling (bijv. de World Atlas van Falchi en Cinzano) gebruiken.",
+    "producedStep3Title": "03 · Publieke duiding",
+    "producedStep3Body": "SQM is de preciezere vergelijkingswaarde. De Bortle-klasse is een vereenvoudigde, veelgenoemde referentie afgeleid van die gemodelleerde helderheid — geen directe waarneming in het veld.",
+    "limitsTitle": "Belangrijke grenzen",
+    "limitsBody": "De werkelijke waarnemingsomstandigheden hangen ook af van wolken, aerosolen, sneeuw, maanlicht, tijdelijke verlichting, terrein en lokale obstakels. Een modelwaarde is geen live veldmeting en geen garantie voor zichtbaarheid. Combineer deze kaart voor een reis met de ingebouwde tools voor weer, maanstand en heldere nachten en, waar dat kan, een controle ter plaatse.",
+    "otherFeaturesTitle": "Andere schattingen op deze kaart",
+    "otherFeaturesBody": "De score voor nachtelijk weer, de belichtingscalculator, de klimaatstatistiek van heldere nachten en de grafiek van hemelhelderheid per richting zijn allemaal duidelijk gelabelde vereenvoudigde schattingen op basis van vrije openbare data (Open-Meteo, NOAA) — geen precieze verwachtingen of metingen. Elk onderdeel legt zijn eigen benadering uit waar het staat.",
+    "sourcesTitle": "Bronnen en verwijzingen",
+    "sourceViirs": "Jaarlijkse NOAA VIIRS-composiet van nachtelijk licht — primaire invoer voor lichtvervuiling.",
+    "sourceBortle": "De Bortle Dark-Sky Scale — publieke referentie voor de klasse op de kaart.",
+    "sourceOpenMeteo": "Open-Meteo — gratis API voor weersverwachting en historisch archief; voedt de functies voor nachtelijk weer en heldere nachten.",
+    "sourceNoaaSwpc": "NOAA Space Weather Prediction Center — OVATION-poollichtmodel; voedt de laag met poollichtkans.",
+    "sourceHyg": "HYG-sterrendatabase (Hipparcos/Yale/Gliese-Jahreiss, CC BY-SA 4.0) — positie- en magnitudedata voor de ongeveer 8.900 sterren die met het blote oog zichtbaar zijn op de sterrenkaart.",
+    "sourceD3Celestial": "d3-celestial (Olaf Frohn, BSD-3-Clause) — sterrenbeeldlijnen en tweetalige namen op de sterrenkaart.",
+    "sourceAstronomyEngine": "Astronomy Engine (MIT) — de bibliotheek die de posities van Zon, Maan en planeten en de sterrentijd berekent op de sterrenkaart.",
+    "contactTitle": "Feedback en contact",
+    "contactBody": "Vragen, correcties of feedback zijn welkom per e-mail.",
+    "contactEmailLabel": "E-mail"
+  },
+  "clearSkyMap": {
+    "pageTitle": "Kaart van heldere nachten: historisch klimaat",
+    "pageSubtitle": "Een klimaatarchief van heldere nachten per maand. Geen verwachting voor vannacht.",
+    "backToMap": "← Terug naar de kaart",
+    "loadingMonths": "Maandelijkse klimaatdata laden…",
+    "bestMonthLabel": "Helderste maand",
+    "worstMonthLabel": "Meest bewolkte maand",
+    "monthStat": "{month} · {percent}%",
+    "chartCaption": "Aandeel nachten met overwegend heldere hemel (gemiddelde nachtelijke bewolking ≤30%) per kalendermaand, op basis van de laatste 5 jaar uit het historische archief van Open-Meteo — een klimaatschatting, geen verwachting voor een bepaalde nacht.",
+    "definitionTitle": "Hoe dit is berekend",
+    "definitionBody": "Deze pagina is een historisch klimaat van heldere nachten, geen verwachting voor vannacht en geen uurlijkse wolkenkaart. Voor elke kalendermaand middelt ze de nachtelijke bewolking over de laatste 5 volledige jaren op deze plek en geeft ze het aandeel nachten met gemiddeld 30% bewolking of minder. Ze laat seizoenspatronen zien. Ze belooft geen bepaalde nacht."
+  },
+  "siteHeader": {
+    "title": "Lichtvervuilingskaart",
+    "subtitle": "Wereldwijde lichtvervuilingskaart — klik ergens voor een benaderde Bortle-klasse.",
+    "languageSwitcherAria": "Taal wisselen",
+    "moreMenuLabel": "Meer",
+    "moreMenuAria": "Menu met meer pagina's openen",
+    "otherMapsMenuLabel": "Andere kaarten",
+    "otherMapsMenuAria": "Menu met andere kaarten openen"
+  },
+  "infoPanel": {
+    "openAria": "Veelgestelde vragen over de lichtvervuilingskaart openen",
+    "closeAria": "Veelgestelde vragen sluiten",
+    "title": "Veelgestelde vragen over de lichtvervuilingskaart",
+    "intro": "Dit is de wereldwijde lichtvervuilingskaart. Klik op een plek voor een benaderde Bortle-klasse. Kaarten van de donkere hemel, de gids bij de Bortle-schaal en kaarten van Amerikaanse staten staan op aparte pagina's.",
+    "qa": [
+      {
+        "question": "Wat is deze lichtvervuilingskaart en hoe werkt ze?",
+        "answer": "Dit is de wereldwijde lichtvervuilingskaart, ook wat mensen bedoelen met een kaart van lichtvervuiling of een wereldkaart van nachtlicht. Ze gebruikt de jaarlijkse nachtlichten van NOAA VIIRS. Klik op een punt voor een benaderde helderheidslezing. Een zoekopdracht die een kalenderjaar noemt, opent nog steeds deze tool. De laag is de jaarlijkse nachtlichtcomposiet die op de pagina Over deze kaart en de data staat, en ze wordt niet hernoemd om het jaar in de zoekopdracht te volgen. De aparte donkere-hemelkaart is het wereldwijde beeld van de duisternis, en de lichtvervuilingskaart van de VS is het landbeeld."
+      },
+      {
+        "question": "Wat is de Bortle-schaal, en hoe wordt de hemelhelderheid (SQM) gemeten?",
+        "answer": "De Bortle-schaal (ook Bortle-klasse of Bortle-waardering genoemd) is een schaal van 9 niveaus, van Bortle 1 (de donkerst mogelijke hemel, de Melkweg duidelijk zichtbaar) tot Bortle 9 (binnenstedelijke hemel waar alleen de helderste sterren te zien zijn). Ze steunt op SQM-metingen (Sky Quality Meter) — een preciezere meting van hemelkwaliteit in magnituden per vierkante boogseconde. Klik ergens op de kaart om meteen te zien in welke Bortle-klasse je zit, zonder een fysieke meter voor de donkere hemel."
+      },
+      {
+        "question": "Hoe vind ik een donkere hemel of plekken zonder lichtvervuiling bij mij in de buurt?",
+        "answer": "Donkerdere kleuren zijn lagere gemodelleerde straling, geen spelden voor gecertificeerde parken. Voor plekken om sterren te kijken bij jou in de buurt open je Beste plekken om sterren te kijken, de eigen zoekfunctie van deze site. Gecertificeerde plekken staan op de pagina met donkere-hemelparken en kunnen als stippen worden getoond. Echt nul licht is iets wat deze kaart niet certificeert."
+      },
+      {
+        "question": "Hoe ziet de hemel eruit zonder lichtvervuiling, en hoe wordt lichtvervuiling gemeten, veroorzaakt en verminderd?",
+        "answer": "Hoe een nachthemel zonder lichtvervuiling eruitziet, en wat lichtvervuiling betekent, staat op aparte pagina's. Deze kaart schat de helderheid uit satellietnachtlicht. Ze meet geen grensmagnitude en toont geen vergelijkingsfoto's."
+      },
+      {
+        "question": "Hoe kan ik deze kaart gebruiken voor sterren kijken, de Melkweg en astrofotografie?",
+        "answer": "Gebruik deze kaart om te vergelijken hoe helder plekken zijn. Of je de Melkweg kunt zien, hangt ook af van de Maan, wolken en het seizoen; dat legt de gids over de Melkweg uit. De belichtingscalculator in het locatiepaneel is een vereenvoudigde schatting, niet één juiste sluitertijd."
+      },
+      {
+        "question": "Kan ik de zichtbaarheid van meteorenregens of poollicht op deze kaart controleren?",
+        "answer": "Deze site publiceert geen verwachting voor meteorenregens. De poollichtknop is een kanslaag van NOAA, geen garantie dat je het noorderlicht ziet. Een aparte poollichtkaart hoort niet bij deze site."
+      },
+      {
+        "question": "Zijn er lichtvervuilingskaarten voor bepaalde Amerikaanse staten of steden?",
+        "answer": "Ja. De lichtvervuilingskaart van de VS linkt naar Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio en Washington. Zoeken vliegt de wereldkaart nog steeds naar een stad zoals New York of Las Vegas. Er is geen aparte stadspagina."
+      }
+    ],
+    "feedbackTitle": "Feedback",
+    "feedbackAboutLink": "Over ons en data",
+    "feedbackEmailLabel": "E-mail",
+    "relatedTitle": "Gerelateerde pagina's",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "Lichtvervuilingskaart van de VS"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "Bortle-schaal kaart"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "Donkere-hemelkaart"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "Beste plekken om sterren te kijken"
+      },
+      {
+        "href": "/star-map",
+        "label": "Sterrenkaart"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "Wat is lichtvervuiling"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "Donkere-hemelparken"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "Bortle-schaal kaart",
+    "subtitle": "Bortle-schaal kaart en de klassegids. Klik om te schatten in welke Bortle-klasse je zit.",
+    "navLabel": "Bortle-schaal kaart",
+    "legend": {
+      "title": "Bortle-schaal kaart (VIIRS-satellietdata · {styleLabel})",
+      "hint": "Klik op de kaart voor de Bortle-klasse en de benaderde SQM-waarde van dat punt"
+    },
+    "infoPanel": {
+      "openAria": "Veelgestelde vragen over de Bortle-schaal kaart openen",
+      "closeAria": "Veelgestelde vragen sluiten",
+      "title": "Veelgestelde vragen over de Bortle-schaal kaart",
+      "intro": "Nieuw op de Bortle-schaal kaart? Dit moet je weten.",
+      "modules": [
+        {
+          "title": "Wat het is",
+          "qa": [
+            {
+              "question": "Wat is de Bortle-schaal?",
+              "answer": "De Bortle-schaal (formeel de Bortle-schaal voor de donkere hemel) is een schaal van 9 niveaus, in 2001 bedacht door astronoom John Bortle om te beoordelen hoe donker of lichtvervuild de nachthemel op een plek is, van klasse 1 (ongerept) tot klasse 9 (binnenstad)."
+            },
+            {
+              "question": "Wat betekent elke Bortle-klasse?",
+              "answer": "Bortle 1 is de donkerste trede op deze schaal, en Bortle 2 is de trede daaronder ten opzichte van een ongerepte hemel. Bortle 4 is de heldere rand van een landelijke of buitenstedelijke hemel, waar de Melkweg verzwakt is maar niet weg. Klassen 5 en 6 zijn voorstedelijk. Klassen 7–9 zijn stadse hemels. Dit zijn de oorspronkelijke visuele beschrijvingen. De klasse die deze kaart toont, is een vereenvoudigde lezing van satellietlicht, geen waarneming van de grensmagnitude."
+            }
+          ]
+        },
+        {
+          "title": "Hoe het werkt",
+          "qa": [
+            {
+              "question": "In welke Bortle-klasse zit ik?",
+              "answer": "Zoek je plaats of klik op de kaart. Het paneel toont een benaderde Bortle-klasse voor dat punt. Het beantwoordt de praktische vraag, en het blijft een model, geen meterstand bij je voeten."
+            },
+            {
+              "question": "Hoe werkt deze Bortle-schaal kaart echt?",
+              "answer": "De kaart vertrekt van de VIIRS-satellietdata van NOAA, die de straling van kunstlicht vanuit de ruimte meet. Een vereenvoudigde logaritmische formule zet die straling om in een SQM-achtige helderheidswaarde, en de getoonde Bortle-klasse is een vereenvoudigde referentie afgeleid van die modelwaarde — geen live veldmeting en geen volledig atmosferisch model zoals de professionele World Atlas."
+            },
+            {
+              "question": "Is deze Bortle-kaart nauwkeurig?",
+              "answer": "Het is een gemodelleerde schatting, geen precieze wetenschappelijke meting — de echte hemel hangt ook af van wolken, maanlicht en het lokale terrein. SQM is de preciezere vergelijkingswaarde, en de Bortle-klasse hier is het best te gebruiken als snelle, leesbare referentie voor je planning, geen garantie voor wat je zult zien."
+            },
+            {
+              "question": "Wat is het verschil tussen de Bortle-schaal en SQM?",
+              "answer": "SQM (Sky Quality Meter) geeft een gemodelleerde helderheidslezing in mag/arcsec², terwijl de Bortle-schaal voor de donkere hemel die waarde in 9 eenvoudige categorieën groepeert — deze kaart zet de gemodelleerde SQM-waarde om in een Bortle-klasse zodat je hem makkelijk kunt lezen."
+            }
+          ]
+        },
+        {
+          "title": "Voor wie",
+          "qa": [
+            {
+              "question": "Welke Bortle-klasse heb ik nodig om sterren te kijken of voor astrofotografie?",
+              "answer": "Klasse 1–4 is ideaal om zwakke deep-skyobjecten en de Melkweg te zien; klasse 5–6 werkt nog goed voor planeten, de Maan en heldere astrofotografiedoelen."
+            },
+            {
+              "question": "Wie gebruikt deze kaart?",
+              "answer": "Amateurastronomen die een waarnemingsreis plannen, astrofotografen die een donkere hemel zoeken, en reizigers of kampeerders die willen weten of ze de Melkweg op hun bestemming zien, gebruiken deze Bortle-kaart allemaal voordat ze vertrekken."
+            },
+            {
+              "question": "Waar vind ik locaties met een donkere hemel bij mij in de buurt?",
+              "answer": "Gebruik de Bortle-kaart om vanuit je locatie naar buiten te zoeken naar de dichtstbijzijnde gebieden met een lage Bortle-klasse (donkere hemel) — parken en landelijke streken geven meestal de grootste verbetering."
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "Feedback",
+      "feedbackAboutLink": "Over ons en data",
+      "feedbackEmailLabel": "E-mail",
+      "relatedTitle": "Gerelateerde pagina's",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Wereldkaart van lichtvervuiling"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "Donkere-hemelkaart"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "Wat is lichtvervuiling"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "Nachthemel zonder lichtvervuiling"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "Donkere-hemelkaart",
+    "subtitle": "Vergelijk de donkere hemel wereldwijd. Klasdefinities staan op de Bortle-schaal kaart.",
+    "navLabel": "Donkere-hemelkaart",
+    "legend": {
+      "title": "Schaal van de donkere hemel (VIIRS-satellietdata · {styleLabel})",
+      "hint": "Klik op de kaart voor de Bortle-klasse en de benaderde SQM-waarde van dat punt"
+    },
+    "infoPanel": {
+      "openAria": "Veelgestelde vragen over de donkere-hemelkaart openen",
+      "closeAria": "Veelgestelde vragen sluiten",
+      "title": "Veelgestelde vragen over de donkere-hemelkaart",
+      "intro": "Dit toont deze donkere-hemelkaart, en zo lees je haar.",
+      "qa": [
+        {
+          "question": "Wat toont deze donkere-hemelkaart?",
+          "answer": "Ze toont de gemodelleerde duisternis van de nachthemel wereldwijd. Donkerdere kleuren betekenen lagere satellietstraling. De kaart van de Verenigde Staten en de gids bij de Bortle-klasse zijn aparte pagina's. Dit is geen weerkaart."
+        },
+        {
+          "question": "Wat is de schaal van de donkere hemel?",
+          "answer": "De kleuren volgen hetzelfde idee van negen treden als de Bortle-schaal. De uitleg per klasse, inclusief in welke Bortle je zit, staat op de Bortle-schaal kaart. Deze pagina is de wereldwijde vergelijking."
+        },
+        {
+          "question": "Hoe wordt de waardering op de schaal van de donkere hemel berekend?",
+          "answer": "Satellietdata die de straling van kunstlicht meten, worden omgezet in een geschatte hemelhelderheid, en die wordt daarna op de schaal van de donkere hemel gezet. Het is een vereenvoudigd model, geen precieze veldmeting — de werkelijke omstandigheden wisselen met wolken, maanlicht en terrein."
+        },
+        {
+          "question": "Wat betekenen de verschillende kleuren op de donkere-hemelkaart?",
+          "answer": "Elke kleurband hoort bij een bereik op de schaal van de donkere hemel — van zwart/groen (klasse 1–2, donkerste hemels) via geel en oranje (klasse 5–6, voorstedelijk) tot rood/wit (klasse 8–9, zwaar verlichte stedelijke gebieden)."
+        },
+        {
+          "question": "Welke waardering op de schaal van de donkere hemel is goed om sterren te kijken?",
+          "answer": "Klassen 1–4 zijn het donkere uiteinde van de schaal en klassen 5–6 zijn helderder. Dat is een hint voor je planning, geen belofte dat je de Melkweg zult zien."
+        },
+        {
+          "question": "Hoe nauwkeurig is deze donkere-hemelkaart?",
+          "answer": "De waarderingen zijn een gemodelleerde schatting en geen meting ter plaatse — nuttig om plekken te vergelijken en vooruit te plannen, maar lokale factoren op een bepaalde nacht kunnen het echte zicht verschuiven."
+        },
+        {
+          "question": "Is deze donkere-hemelkaart beperkt tot bepaalde landen?",
+          "answer": "Nee — de donkere-hemelkaart dekt locaties wereldwijd, dus je kunt de waardering op de schaal van de donkere hemel voor elke stad, elk park of elke coördinaat op aarde bekijken."
+        }
+      ],
+      "feedbackTitle": "Feedback",
+      "feedbackAboutLink": "Over ons en data",
+      "feedbackEmailLabel": "E-mail",
+      "relatedTitle": "Gerelateerde pagina's",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Wereldkaart van lichtvervuiling"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "Bortle-schaal kaart"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Lichtvervuilingskaart van de VS"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Donkere-hemelparken"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "Beste plekken om sterren te kijken",
+    "subtitle": "Zoek donkerdere plekken om sterren te kijken rond een plaats of een punt dat je kiest.",
+    "navLabel": "Beste plekken om sterren te kijken",
+    "legend": {
+      "title": "Beste plekken om sterren te kijken (VIIRS-satellietdata · {styleLabel})",
+      "hint": "Paarse genummerde markeringen zijn algoritmisch aanbevolen plekken; gekleurde stippen zijn gecertificeerde donkere-hemelplekken. Klik op een markering of op de kaart zelf voor details."
+    },
+    "infoPanel": {
+      "openAria": "Veelgestelde vragen over de beste plekken om sterren te kijken openen",
+      "closeAria": "Veelgestelde vragen sluiten",
+      "title": "Veelgestelde vragen over de beste plekken om sterren te kijken",
+      "intro": "Zo vind je de beste plekken om sterren te kijken bij jou in de buurt.",
+      "qa": [
+        {
+          "question": "Wat maakt een plek goed om sterren te kijken?",
+          "answer": "De beste plekken om sterren te kijken hebben minimale lichtvervuiling, doorgaans klasse 1–4 op de schaal van de donkere hemel, plus een vrije horizon en stabiel weer — nationale parken, woestijnen en landelijke gebieden weg van steden scoren meestal het hoogst."
+        },
+        {
+          "question": "Hoe vind ik plekken om sterren te kijken bij mij in de buurt?",
+          "answer": "Zoek je omgeving op de kaart om nabije locaties te zien, gerangschikt op hemelduisternis — zelfs een korte rit buiten een stad kan je ergens brengen dat merkbaar beter is om sterren te kijken bij jou in de buurt."
+        },
+        {
+          "question": "Waar kun je de Melkweg zien?",
+          "answer": "Donkerdere plekken helpen, en steden verbergen haar meestal, maar duisternis alleen garandeert geen zicht. De gids over de Melkweg behandelt seizoen en de Maan. Deze zoekfunctie belooft geen waarneming."
+        },
+        {
+          "question": "Wat is het verschil tussen een redelijke plek om sterren te kijken en een geweldige?",
+          "answer": "Een redelijke plek heeft alleen weinig lichtvervuiling en open hemel nodig; een geweldige heeft ook weinig maanlicht, goed weer en wat hoogte, wat atmosferische nevel vermindert."
+        },
+        {
+          "question": "Hoe zit het met sterren kijken in Colorado of rond Denver?",
+          "answer": "Denver ligt op de heldere Front Range. Voor het patroon van de staat en de plekken in onze momentopname open je de lichtvervuilingskaart van Colorado. Deze pagina kan nog steeds rond een punt zoeken dat je kiest, ook Denver, maar het resultaat is een model, geen garantie voor vannacht."
+        },
+        {
+          "question": "Is dit een zoeker van donkere plekken?",
+          "answer": "Zoek een plaats of een punt op de kaart en de resultaten zijn donkerdere plekken eromheen, gerangschikt vanuit het nachtlichtmodel. De zoekfunctie staat op deze site."
+        },
+        {
+          "question": "Zegt dit of het vannacht helder is, en geldt het alleen voor het noordelijk halfrond?",
+          "answer": "Nee. De wolken van vannacht horen niet bij deze pagina. De kaart van heldere nachten is een historisch klimaat van heldere nachten, geen verwachting. De zoekfunctie werkt op beide halfronden; het noordelijk halfrond is geen aparte modus."
+        }
+      ],
+      "feedbackTitle": "Feedback",
+      "feedbackAboutLink": "Over ons en data",
+      "feedbackEmailLabel": "E-mail",
+      "relatedTitle": "Gerelateerde pagina's",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Lichtvervuilingskaart van de VS"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "Lichtvervuilingskaart van Colorado"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Donkere-hemelparken"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "Waar je de Melkweg ziet"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "Klimaat van heldere nachten"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "Zoek een plek…",
+    "searching": "Zoeken…",
+    "noResults": "Geen resultaten gevonden"
+  },
+  "legend": {
+    "title": "Intensiteit van lichtvervuiling (VIIRS-satellietdata · {styleLabel})",
+    "hint": "Klik op de kaart voor de Bortle-klasse en de benaderde SQM-waarde van dat punt"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "Helderheidsanalyse van een hemelfoto openen",
+    "closeAria": "Helderheidsanalyse van een hemelfoto sluiten",
+    "title": "Hemelfoto analyseren",
+    "tipZenith": "Richt je camera recht omhoog naar het zenit",
+    "tipClearSky": "Maak de foto 's nachts bij een heldere hemel",
+    "tipAutoMode": "Gebruik de standaard/automatische camerastand (geen handmatige lange belichting)",
+    "takePhoto": "Foto maken",
+    "choosePhoto": "Foto kiezen",
+    "analyzing": "Foto analyseren…",
+    "error": "Die foto kon niet worden gelezen — probeer een andere.",
+    "estimatedBortleLabel": "Geschatte Bortle-klasse",
+    "referenceSqmLabel": "Referentie-SQM",
+    "avgBrightnessLabel": "Gem. helderheid",
+    "visibleStarsLabel": "Geschat zichtbare sterren",
+    "reanalyze": "Opnieuw analyseren",
+    "disclaimer": "Alleen een ruwe schatting — leest de gemiddelde pixelhelderheid van de foto op je apparaat, niet gekalibreerd tegen een echte referentie (geen EXIF, geen bekende referentiester, geen professionele fotometrie). Automatische belichting verschilt sterk tussen telefoons, dus zie dit als illustratie, niet als meting — de eigen Bortle/SQM-waarden van de kaart (uit echte satellietdata) zijn veel betrouwbaarder.",
+    "severity": {
+      "excellent": "Uitstekend",
+      "good": "Goed",
+      "moderate": "Matig",
+      "high": "Hoog",
+      "veryHigh": "Zeer hoog"
+    }
+  },
+  "moonPhase": {
+    "openAria": "Maanstandpaneel openen",
+    "closeAria": "Maanstandpaneel sluiten",
+    "title": "Maanstand",
+    "ageDays": "Leeftijd {n} dagen",
+    "illumination": "Verlichting: {n}%",
+    "nextPhases": "Komende hoofdstanden",
+    "phaseLabels": {
+      "new-moon": "Nieuwe maan",
+      "waxing-crescent": "Wassende sikkel",
+      "first-quarter": "Eerste kwartier",
+      "waxing-gibbous": "Wassende bolle maan",
+      "full-moon": "Volle maan",
+      "waning-gibbous": "Afnemende bolle maan",
+      "last-quarter": "Laatste kwartier",
+      "waning-crescent": "Afnemende sikkel"
+    }
+  },
+  "locationHistory": {
+    "openAria": "Locatiegeschiedenis openen",
+    "closeAria": "Locatiegeschiedenis sluiten",
+    "title": "Locatiegeschiedenis",
+    "clear": "Wissen",
+    "empty": "Nog geen geschiedenis — klik op een punt op de kaart om te beginnen",
+    "addToCompareAria": "Aan vergelijking toevoegen",
+    "compareTitle": "Vergelijking (donkerst naar helderst)",
+    "darkestBadge": "Donkerste",
+    "ratioNote": "De verhouding van de hemelachtergrond is een fysische helderheidsvergelijking, geen voorspelling van belichtingstijd of signaal-ruisverhouding.",
+    "relativeTime": {
+      "justNow": "Zojuist",
+      "minutesAgo": "{n}m geleden",
+      "hoursAgo": "{n}u geleden",
+      "daysAgo": "{n}d geleden"
+    }
+  },
+  "mapControls": {
+    "openAria": "Kaartbediening openen",
+    "closeAria": "Kaartbediening sluiten",
+    "title": "Kaartbediening",
+    "basemapLabel": "Basiskaart",
+    "lightPollutionLayerLabel": "Lichtvervuilingslaag (VIIRS 2025)",
+    "weatherOverlayLabel": "Weerlaag",
+    "darkSkyPlacesLabel": "Gecertificeerde donkere-hemelplekken",
+    "auroraLabel": "Poollichtkans (NOAA-verwachting)",
+    "terminatorLabel": "Dag-nachtgrens",
+    "colorStyleLabel": "Kleurstijl",
+    "opacityLabel": "Dekking"
+  },
+  "locationDetail": {
+    "title": "Locatiedetails",
+    "closeAria": "Locatiedetails sluiten",
+    "loadingPlaceName": "Opzoeken…",
+    "unknownPlace": "Onbekende locatie",
+    "loading": "Laden…",
+    "errorText": "Laden mislukt — probeer opnieuw",
+    "retry": "Opnieuw",
+    "bortleUnitLabel": "Bortle-klasse · {desc} (benaderd)",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "Geschat aantal sterren met het blote oog: ~{min}-{max} (ruwe schatting)",
+    "trendLoading": "Trendgrafiek laden…",
+    "weatherLoading": "Weer laden…",
+    "clearNightsLoading": "Klimaat van heldere nachten laden…",
+    "clearNightsLabel": "Heldere nachten ({month})",
+    "clearNightsValue": "{percent}%",
+    "clearNightsCaption": "Aandeel nachten in {month} met overwegend heldere hemel, op basis van de laatste {years} jaar historische weerdata — een klimaatschatting, geen verwachting.",
+    "viewInStarMap": "Bekijk deze locatie op de sterrenkaart"
+  },
+  "darkSkyPlace": {
+    "title": "Gecertificeerde donkere-hemelplek",
+    "closeAria": "Details van de dark-sky-plek sluiten",
+    "yearLabel": "Aangewezen: {year}",
+    "areaLabel": "Landoppervlak: {area}",
+    "linkText": "Bekijk op DarkSky.org ↗"
+  },
+  "trendChart": {
+    "title": "Trend van lichtvervuiling ({startYear}-{endYear}, hogere SQM = donkerder)",
+    "ariaLabel": "Staafdiagram van de jaarlijkse SQM-trend",
+    "tooltip": "{year}: SQM ≈ {sqm}, Bortle {bortleClass}",
+    "estimatedTooltip": "{year} (geschat): SQM ≈ {sqm}, Bortle {bortleClass} — trendprojectie, geen satellietdata",
+    "estimatedYearLabel": "{year} (schatting)",
+    "estimatedCaption": "{year} is een trendprojectie op basis van recente jaren — de satellietcomposiet voor {year} is nog niet gepubliceerd."
+  },
+  "directionalSkyBrightness": {
+    "title": "Hemelhelderheid per richting",
+    "loading": "Hemelhelderheid per richting laden…",
+    "darkestLabel": "Donkerste hemel",
+    "brightestLabel": "Helderste gloed",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "Geschatte hemelgloed per kompasrichting, op basis van nabije lichtbronnen — een vereenvoudigd model, geen precieze simulatie van atmosferische verspreiding."
+  },
+  "weatherSection": {
+    "title": "Nachtelijk weer",
+    "bestNightLabel": "Beste waarneemnacht",
+    "scoreUnit": "pt",
+    "cloudLabel": "Bewolking {n}%",
+    "moonLabel": "Maan {n}%",
+    "bestBadge": "Beste {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n}km",
+    "footer": "Weerdata van Open-Meteo",
+    "yesterday": "Gisteren",
+    "today": "Vandaag",
+    "weekdays": [
+      "Zo",
+      "Ma",
+      "Di",
+      "Wo",
+      "Do",
+      "Vr",
+      "Za"
+    ],
+    "constraintCloud": "Belangrijkste beperking: bewolking",
+    "constraintMoon": "Belangrijkste beperking: maanlicht",
+    "constraintLightPollution": "Belangrijkste beperking: lichtvervuiling",
+    "constraintNone": "De omstandigheden zien er goed uit",
+    "tiers": {
+      "poor": "Slecht",
+      "marginal": "Matig",
+      "fair": "Redelijk",
+      "good": "Goed"
+    }
+  },
+  "exposureCalculator": {
+    "title": "Belichtingscalculator (vereenvoudigde schatting)",
+    "cameraTypeLabel": "Cameratype",
+    "focalRatioLabel": "Brandpuntsverhouding f/",
+    "recommendedLabel": "Aanbevolen deelbelichting",
+    "cappedNote": "Begrensd op de maximale deelbelichting van {maxSeconds}s — ruisbudgetten onder een donkere hemel zouden langer kunnen toelaten, maar volgnauwkeurigheid, satellietsporen enzovoort maken dat onpraktisch",
+    "footnote": "Geschat signaal van de hemelachtergrond uit SQM {sqm}, gericht op {pct}% bijdrage van uitleesruis — een vereenvoudigde schatting ter referentie, geen precieze belichtingsinstructie.",
+    "cameraPresets": {
+      "cooled-cmos": "Gekoelde CMOS",
+      "uncooled-cmos": "Ongekoelde CMOS",
+      "dslr": "DSLR/systeemcamera"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "Uitstekende donkere hemel",
+      "2": "Typische donkere hemel",
+      "3": "Landelijke hemel",
+      "4": "Overgang landelijk/voorstedelijk",
+      "5": "Voorstedelijke hemel",
+      "6": "Heldere voorstedelijke hemel",
+      "7": "Overgang voorstedelijk/stedelijk",
+      "8": "Stedelijke hemel",
+      "9": "Binnenstedelijke hemel"
+    },
+    "weatherCodes": {
+      "0": "Helder",
+      "1": "Overwegend helder",
+      "2": "Gedeeltelijk bewolkt",
+      "3": "Bewolkt",
+      "45": "Mist",
+      "48": "Mist",
+      "51": "Motregen",
+      "53": "Motregen",
+      "55": "Motregen",
+      "56": "IJzel",
+      "57": "IJzel",
+      "61": "Regen",
+      "63": "Regen",
+      "65": "Zware regen",
+      "66": "IJzel",
+      "67": "IJzel",
+      "71": "Sneeuw",
+      "73": "Sneeuw",
+      "75": "Zware sneeuw",
+      "77": "Sneeuwkorrels",
+      "80": "Buien",
+      "81": "Buien",
+      "82": "Zware buien",
+      "85": "Sneeuwbuien",
+      "86": "Zware sneeuwbuien",
+      "95": "Onweer",
+      "96": "Onweer met hagel",
+      "99": "Onweer met hagel"
+    },
+    "unknownWeather": "Onbekend weer",
+    "darkSkyCategories": {
+      "park": "Donkere-hemelpark",
+      "community": "Donkere-hemelgemeenschap",
+      "sanctuary": "Donkere-hemelsanctuarium",
+      "reserve": "Donkere-hemelreservaat",
+      "urban": "Stedelijke nachthemelplek"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "Klassiek",
+        "description": "Duidelijke zones"
+      },
+      "soft": {
+        "label": "Helder",
+        "description": "Vloeiende intensiteit"
+      },
+      "vivid": {
+        "label": "Gloed",
+        "description": "Spreiding van hemelgloed"
+      },
+      "amber": {
+        "label": "Wetenschappelijk",
+        "description": "Vaste SQM-schaal"
+      }
+    },
+    "basemaps": {
+      "street": "Straten",
+      "dark": "Donker",
+      "satellite": "Satelliet"
+    },
+    "weatherOverlays": {
+      "none": "Geen",
+      "clouds": "Bewolking",
+      "rain": "Neerslag"
+    }
+  },
+  "starMap": {
+    "navLabel": "Sterrenkaart",
+    "pageTitle": "Sterrenkaart",
+    "pageSubtitle": "Een live sterrenkaart van de nachthemel: sterren, planeten, de Maan en de Zon voor een tijd en een plek die je kiest.",
+    "loadingCanvas": "Nachthemel laden…",
+    "dateTimeSectionLabel": "Waarneemtijd",
+    "locationSectionLabel": "Waarneemplek",
+    "dateLabel": "Datum",
+    "timeLabel": "Tijd",
+    "nowButton": "Spring naar nu",
+    "liveIndicator": "● Live",
+    "frozenIndicator": "Gepauzeerd op de gekozen tijd",
+    "dragHint": "Sleep / veeg om rond te kijken",
+    "contextLostMessage": "Renderen gepauzeerd (de browser heeft de grafische bronnen van deze pagina teruggenomen, meestal omdat het tabblad op de achtergrond staat of niet zichtbaar is) -- het hervat meestal vanzelf zodra dit tabblad weer zichtbaar is; laad de pagina opnieuw als dat niet gebeurt.",
+    "speedLabel": "Snelheid",
+    "speedLive": "Live",
+    "speedPaused": "Gepauzeerd",
+    "speedForwardMinute": "1 min/s",
+    "speedForwardHour": "1 uur/s",
+    "speedForwardDay": "1 dag/s",
+    "speedReverseMinute": "Achteruit 1 min/s",
+    "speedReverseHour": "Achteruit 1 uur/s",
+    "speedReverseDay": "Achteruit 1 dag/s",
+    "searchPlaceholder": "Zoek hemelobjecten (planeten/sterren/M31…)",
+    "searchNoResults": "Geen overeenkomende objecten gevonden",
+    "searchAria": "Hemelobjecten zoeken",
+    "fovLabel": "FOV {fov}°",
+    "zoomInAria": "Inzoomen",
+    "zoomOutAria": "Uitzoomen",
+    "fullscreenEnterAria": "Volledig scherm",
+    "fullscreenExitAria": "Volledig scherm verlaten",
+    "fullscreenLabel": "Volledig scherm",
+    "nightModeLabel": "Nachtmodus",
+    "atmosphereLabel": "Atmosfeer",
+    "azimuthalGridLabel": "Azimutraster",
+    "equatorialGridLabel": "Equatorraster",
+    "planetNames": {
+      "Sun": "Zon",
+      "Moon": "Maan",
+      "Mercury": "Mercurius",
+      "Venus": "Venus",
+      "Mars": "Mars",
+      "Jupiter": "Jupiter",
+      "Saturn": "Saturnus",
+      "Uranus": "Uranus",
+      "Neptune": "Neptunus"
+    }
+  },
+  "guides": {
+    "backToMap": "Terug naar de wereldkaart",
+    "openFullMap": "Open deze weergave op de volledige kaart",
+    "mapCaption": "De ingesloten kaart gebruikt de klassieke kleurstroken en de stippen van aangewezen plekken. Stijl, poollicht, weer en de dag-nachtlijn staan op de volledige kaart.",
+    "mapPlaceholderTitle": "Interactieve lichtvervuilingskaart",
+    "mapPlaceholderBody": "De kaart laadt wanneer dit onderdeel in beeld komt, of wanneer je ervoor kiest hem te openen.",
+    "mapPlaceholderAction": "Kaart laden",
+    "mapHeading": "Kaart",
+    "toolEntryTitle": "Open een plek op de kaart",
+    "toolEntryBody": "Zoek een plek en de wereldwijde lichtvervuilingskaart opent daar. Deze pagina tekent zelf geen helderheidslaag.",
+    "placesTitle": "Aangewezen plekken",
+    "placesBody": "Elke rij is een DarkSky International-plek die bij deze site hoort: de naam, de categorie, het jaar en een link naar de plekpagina. Een ontbrekend jaar stond niet in de registratie. Een vermelding als gemeenschap of als stedelijke plek is een verlichtingsbeleid, geen hemelmeting.",
+    "noPlaces": "Geen aangewezen plek in deze lijst valt binnen de staat. De kaart toont nog steeds nachtlicht. Naburige staten staan hieronder gelinkt.",
+    "yearLabel": "Aangewezen in {year}",
+    "yearMissing": "Jaar niet in de registratie",
+    "unitedStates": "Verenigde Staten",
+    "officialLink": "DarkSky-registratie",
+    "directoryFilter": "Filter op naam",
+    "directoryAll": "Alle categorieën",
+    "directoryEmpty": "Geen plekken passen bij dat filter.",
+    "faqTitle": "Vragen",
+    "relatedTitle": "Gerelateerde pagina's",
+    "sourcesTitle": "Bronnen",
+    "sourceViirs": "Jaarlijkse NOAA VIIRS-nachtlichten (V22) op Google Earth Engine",
+    "sourceAbout": "Hoe deze site straling omzet in een benaderde SQM en Bortle-klasse",
+    "sourceDarkSky": "Elke pleklink opent de DarkSky International-registratie die bij die plek is opgeslagen. Deze site voegt geen zilveren of gouden niveaus toe en verzint geen toegangsregels.",
+    "navUs": "Lichtvervuilingskaart van de VS",
+    "navParks": "Donkere-hemelparken",
+    "navWhat": "Wat is lichtvervuiling",
+    "usStatsTitle": "Over een nationaal gemiddelde",
+    "usStatsBody": "Deze pagina opent niet met één nationaal cijfer. Het meeste land in de VS is landelijk, dus een naar oppervlak gewogen gemiddelde zou leeg land beschrijven, meer dan een stad of een kampeerplek. De ranglijstpagina middelt een vereenvoudigde omzetting van NOAA VIIRS-nachtlicht per land. De pagina Over deze kaart en de data legt die omzetting uit. Het is geen aflezing van een hemelkwaliteitsmeter.",
+    "stateNames": {
+      "texas": "Texas",
+      "california": "California",
+      "colorado": "Colorado",
+      "florida": "Florida",
+      "utah": "Utah",
+      "oregon": "Oregon",
+      "michigan": "Michigan",
+      "arizona": "Arizona",
+      "minnesota": "Minnesota",
+      "wisconsin": "Wisconsin",
+      "ohio": "Ohio",
+      "washington": "Washington"
+    }
+  }
+}

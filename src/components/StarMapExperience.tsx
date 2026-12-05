@@ -160,7 +160,7 @@ export default function StarMapExperience() {
       className="relative min-h-0 flex-1 bg-zinc-950"
       style={nightMode ? { filter: NIGHT_MODE_FILTER } : undefined}
     >
-        <div className="group absolute right-4 top-16 z-10">
+        <div className="group absolute end-4 top-16 z-10">
           <button
             type="button"
             onClick={() => setNightMode((v) => !v)}
@@ -181,12 +181,12 @@ export default function StarMapExperience() {
               directly beneath it). Opening sideways into the open space to
               the left avoids colliding with any neighboring button
               regardless of how many buttons end up in this stack. */}
-          <span className="pointer-events-none absolute right-full top-1/2 z-20 mr-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+          <span className="pointer-events-none absolute end-full top-1/2 z-20 me-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
             {t("nightModeLabel")}
           </span>
         </div>
 
-        <div className="group absolute right-4 top-28 z-10">
+        <div className="group absolute end-4 top-28 z-10">
           <button
             type="button"
             onClick={() => setShowAtmosphere((v) => !v)}
@@ -198,12 +198,12 @@ export default function StarMapExperience() {
           >
             🌅
           </button>
-          <span className="pointer-events-none absolute right-full top-1/2 z-20 mr-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+          <span className="pointer-events-none absolute end-full top-1/2 z-20 me-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
             {t("atmosphereLabel")}
           </span>
         </div>
 
-        <div className="group absolute right-4 top-40 z-10">
+        <div className="group absolute end-4 top-40 z-10">
           <button
             type="button"
             onClick={() => setShowAzimuthalGrid((v) => !v)}
@@ -215,12 +215,12 @@ export default function StarMapExperience() {
           >
             🧭
           </button>
-          <span className="pointer-events-none absolute right-full top-1/2 z-20 mr-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+          <span className="pointer-events-none absolute end-full top-1/2 z-20 me-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
             {t("azimuthalGridLabel")}
           </span>
         </div>
 
-        <div className="group absolute right-4 top-52 z-10">
+        <div className="group absolute end-4 top-52 z-10">
           <button
             type="button"
             onClick={() => setShowEquatorialGrid((v) => !v)}
@@ -232,7 +232,7 @@ export default function StarMapExperience() {
           >
             🌐
           </button>
-          <span className="pointer-events-none absolute right-full top-1/2 z-20 mr-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+          <span className="pointer-events-none absolute end-full top-1/2 z-20 me-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
             {t("equatorialGridLabel")}
           </span>
         </div>
@@ -249,7 +249,7 @@ export default function StarMapExperience() {
           showAtmosphere={showAtmosphere}
         />
 
-        <div className="group absolute right-4 top-4 z-10">
+        <div className="group absolute end-4 top-4 z-10">
           <button
             type="button"
             onClick={toggleFullscreen}
@@ -258,12 +258,12 @@ export default function StarMapExperience() {
           >
             ⛶
           </button>
-          <span className="pointer-events-none absolute right-full top-1/2 z-20 mr-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+          <span className="pointer-events-none absolute end-full top-1/2 z-20 me-2 -translate-y-1/2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
             {t("fullscreenLabel")}
           </span>
         </div>
 
-        <div className="absolute left-4 top-16 z-10 w-full max-w-xs rounded-md border border-white/10 bg-zinc-900/90 p-3 shadow-lg backdrop-blur sm:max-w-sm">
+        <div className="absolute start-4 top-16 z-10 w-full max-w-xs rounded-md border border-white/10 bg-zinc-900/90 p-3 shadow-lg backdrop-blur sm:max-w-sm">
           <div className="mb-2">
             <CelestialSearchField onSelect={handleSearchSelect} />
           </div>
@@ -276,7 +276,7 @@ export default function StarMapExperience() {
             buttons are the touch/click-accessible equivalent, positioned
             like a typical map's zoom control (bottom-right, matching
             Map.tsx's own MapLibre zoom buttons on the main page). */}
-        <div className="absolute bottom-4 right-4 z-10 flex flex-col items-center gap-1">
+        <div className="absolute bottom-4 end-4 z-10 flex flex-col items-center gap-1">
           <span className="rounded-md border border-white/10 bg-zinc-900/90 px-2 py-1 text-[10px] text-zinc-400 shadow-lg backdrop-blur">
             {t("fovLabel", { fov: Math.round(fov) })}
           </span>

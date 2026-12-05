@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "美國光害地圖｜美國夜間燈光",
+    "metaDescription": "打開美國光害地圖，看城市走廊和鄉村不一樣的夜空。州頁面有德克薩斯、加州、科羅拉多和其他九個州。搜尋美國光污染、美國夜間燈光，也是這一頁。",
+    "h1": "美國光害地圖",
+    "eyebrow": "美國",
+    "lede": [
+      "這是美國光害地圖：同一層世界夜間燈光，打開時對準美國，而不是整顆地球。搜尋美國光污染地圖、美國夜景地圖，或美國暗空地圖，都應該落到這裡。首頁仍然是世界光害地圖。",
+      "顏色越暗，代表 NOAA VIIRS 年度合成裡、向上的人造光越少。點一下，會給出大約的 Bortle 等級，以及類似 SQM 的數值。這兩個數字都不是有人拿儀器在當地測到的，也不是今晚的天氣預報。"
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "美國夜間地圖實際在顯示什麼",
+        "paragraphs": [
+          "亮的地方跟著人走。東北走廊、五大湖沿岸城市、佛羅里達、德克薩斯的休士頓（休斯敦）–達拉斯–奧斯汀–聖安東尼奧一帶，以及太平洋岸的都會，佔了大部分輻射。內陸西部和北部平原在同一層上看起來更暗，是因為燈少，不是因為某張證書這麼寫。",
+          "全國尺度的夜圖只適合先看格局。它不會告訴你某條步道口上方的天空。放大，或打開州頁面，再點你真正要站的那個位置。視圖對準本土 48 州時，很容易漏掉阿拉斯加；排行榜裡阿拉斯加是單獨一行。"
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "為什麼全國平均不適合用來形容一次出行",
+        "paragraphs": [
+          "美國大部分土地不是市中心。按面積加權的平均會被鄉村土地拉過去，所以這一頁不以一個全國數字開頭。排行榜和「關於與資料」頁說明了 NOAA VIIRS 夜間燈光的簡化換算。那個換算不是天空品質計的讀數。",
+          "如果要找一個能站上去的地方，用州地圖或暗空公園名錄。那些頁面列出我們有座標的 DarkSky International 地點，並連到各自的地點頁。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "這和世界光害地圖有什麼不同？",
+        "answer": "首頁是全球夜間燈光地圖。這一頁打開在美國，並連到各州。兩頁用的是同一層衛星資料。"
+      },
+      {
+        "question": "美國暗空地圖會顯示認證公園嗎？",
+        "answer": "彩色圖層是衛星輻射。認證地點是另一層圓點，來自我們保存的名單。類別和缺漏寫在名錄頁。"
+      },
+      {
+        "question": "能用它計畫明天的美國行程嗎？",
+        "answer": "可以用它比較地點。雲和月亮要看完整地圖裡、點下去之後的位置面板。晴夜頁只是歷史月份氣候，不是今晚的預報。"
+      },
+      {
+        "question": "哪些州有自己的頁面？",
+        "answer": "德克薩斯、加州、科羅拉多、佛羅里達、猶他、奧勒岡（俄勒岡）、密西根（密歇根）、亞利桑那、明尼蘇達、威斯康辛（威斯康星）、俄亥俄和華盛頓。其他州仍在這張地圖上，只是這一批沒有單獨頁面。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "德克薩斯光害地圖" },
+      { "href": "/light-pollution-map/california", "label": "加州光害地圖" },
+      { "href": "/light-pollution-map/colorado", "label": "科羅拉多光害地圖" },
+      { "href": "/light-pollution-map/florida", "label": "佛羅里達光害地圖" },
+      { "href": "/light-pollution-map/utah", "label": "猶他暗空地圖" },
+      { "href": "/light-pollution-map/oregon", "label": "奧勒岡光害地圖" },
+      { "href": "/light-pollution-map/michigan", "label": "密西根光害地圖" },
+      { "href": "/light-pollution-map/arizona", "label": "亞利桑那暗空地圖" },
+      { "href": "/light-pollution-map/minnesota", "label": "明尼蘇達光害地圖" },
+      { "href": "/light-pollution-map/wisconsin", "label": "威斯康辛光害地圖" },
+      { "href": "/light-pollution-map/ohio", "label": "俄亥俄光害地圖" },
+      { "href": "/light-pollution-map/washington", "label": "華盛頓州光害地圖" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "德克薩斯光害地圖與德州暗空",
+    "metaDescription": "打開德克薩斯光害地圖。休士頓（休斯敦）、達拉斯、奧斯汀和聖安東尼奧連成亮帶。Big Bend 和 Hill Country 的地點附有 DarkSky 頁面。搜尋德州光污染，也是這一頁。",
+    "h1": "德克薩斯光害地圖",
+    "eyebrow": "德克薩斯",
+    "lede": [
+      "這張德克薩斯光害地圖，是把夜間燈光圖層打開在德州。搜尋德州光污染地圖、德州暗空地圖，指的是同一頁。這裡說的暗空，是衛星圖上比較暗的地方，不是法律上的指定。",
+      "城市裡的德州夜空，不是 Big Bend 的夜空。請點你真正會用的那個位置。"
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "亮帶，以及奧斯汀的夜空",
+        "paragraphs": [
+          "休士頓（休斯敦）、達拉斯–沃斯堡、奧斯汀和聖安東尼奧，是這張圖上的亮團。奧斯汀市區是大城市夜空。我們的名單裡，Hill Country 的 Bee Cave、Dripping Springs、Wimberley Valley、Blanco、Fredericksburg、Horseshoe Bay、Jonestown 和 Liberty Hill 被記成暗空社區。那是照明政策，不是天空品質計的讀數，也不能把奧斯汀市中心說成暗處。",
+          "Lakewood Village 也在名單裡，位於達拉斯北側。同樣先打開地點頁，再在地圖上點那個針。"
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "西德州和平原上的條目",
+        "paragraphs": [
+          "再往西，圖層通常更暗。這份名單裡 Big Bend National Park 是公園，指定年份 2012，旁邊還有 Big Bend Ranch State Park、Black Gap Wildlife Management Area、Devils River State Natural Area — Del Norte Unit，以及 Greater Big Bend International Dark Sky Reserve。這座保留區的名字裡有 International；我們記錄的座標落在德州。邊界以對方的地點頁為準，不是這一句話。",
+          "Caprock Canyons State Park 和 Copper Breaks State Park 是平原條目，不是 Big Bend。Enchanted Rock、South Llano River、Milton Reimers Ranch、UBarU 和 Lyndon B. Johnson National Historical Park 在 Hill Country，離奧斯汀的燈光比 Big Bend 近得多。同在一州，不等於一樣暗。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "想看德州暗空，應該點哪裡？",
+        "answer": "點步道口或公園的針，不要點最近的城市。奧斯汀的讀數不能描述 Big Bend，社區指定也不能描述天空。"
+      },
+      {
+        "question": "這份名單裡 Big Bend 算指定公園嗎？",
+        "answer": "Big Bend National Park 列為公園，年份 2012，連結指向 DarkSky International 的地點頁。現況和開放資訊以該頁和國家公園管理局為準。我們不公布這座公園的實測 SQM。"
+      },
+      {
+        "question": "這一頁會給德州城市打分嗎？",
+        "answer": "不會。沒有城市頁，也沒有編出來的城市分數。要數字就點地圖。"
+      },
+      {
+        "question": "能告訴我今晚德州晴不晴嗎？",
+        "answer": "不能。晴夜頁是歷史月份氣候。點下地點之後的短期雲量和月相，也仍然不是保證。"
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "加州光害地圖與暗空",
+    "metaDescription": "打開加州光害地圖，看加利福尼亞的光污染。從聖地牙哥（聖地亞哥）到舊金山（三藩市）灣區的海岸城市是亮的一側。Death Valley、Joshua Tree 和 Anza-Borrego 附有 DarkSky 頁面。",
+    "h1": "加州光害地圖",
+    "eyebrow": "加州",
+    "lede": [
+      "這張加州光害地圖打開在加利福尼亞。加州暗空地圖指的是同一個畫面。太平洋岸的都會是全州亮的部分，沙漠公園是另一次點選。"
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "海岸都會和內陸沙漠",
+        "paragraphs": [
+          "洛杉磯、灣區、聖地牙哥和中央谷的城市，構成全州視圖裡的大部分輻射。在這些盆地裡平移，不會突然出現一片暗空。你得離開它們。",
+          "這份名單裡落在加州的公園和社區是：Anza-Borrego Desert State Park（沒有存指定年份）、Borrego Springs（社區，2009）、Death Valley National Park（公園，2013）、Joshua Tree National Park（公園，2017）和 Julian（社區，2021）。Great Basin National Park 不在這份名單裡，它的座標落在內華達。"
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "怎麼看一個圖釘",
+        "paragraphs": [
+          "Borrego Springs 和 Julian 是沙漠公園旁邊的社區指定。社區紀錄是照明政策。Death Valley 和 Joshua Tree 列為公園。Anza-Borrego 的類別是公園，但我們的副本裡年份是空的，所以這一頁不編一個年份。",
+          "點那個針，可以得到大約的等級。園區規定、封路和收費在土地管理單位的網站上，不在這裡。這一頁也不給出加州的平均 SQM。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "為什麼加州暗空地圖的海岸這麼亮？",
+        "answer": "因為衛星看到的是海岸城市。這張圖上更暗的是內陸和沙漠，而且只有點到那個位置才算一個讀數。"
+      },
+      {
+        "question": "是不是每座沙漠公園都列出來了？",
+        "answer": "只列出這份 DarkSky International 名單裡有的。沒有列出，不能證明那座公園的天空不暗，只是我們不會稱它已指定。"
+      },
+      {
+        "question": "Julian 或 Borrego Springs 能保證天空很暗嗎？",
+        "answer": "不能。它們是社區紀錄。請看地圖上的針，以及連結的地點頁。"
+      },
+      {
+        "question": "世界地圖在哪裡？",
+        "answer": "首頁是世界地圖。這一頁只是加州的取景。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "奧勒岡光害地圖" },
+      { "href": "/light-pollution-map/arizona", "label": "亞利桑那暗空地圖" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "科羅拉多光害地圖與夜空",
+    "metaDescription": "打開科羅拉多光害地圖，看這個州的夜空和光污染。包括丹佛在內的 Front Range 是亮帶。西部的公園和城鎮附有 DarkSky 頁面。",
+    "h1": "科羅拉多光害地圖",
+    "eyebrow": "科羅拉多",
+    "lede": [
+      "這一頁是科羅拉多光害地圖，給「科羅拉多的天空」「科羅拉多夜空」這類其實在問戶外燈光的搜尋。科羅拉多暗空地圖也落在這裡。它不是天氣頁，也不是星圖。"
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "Front Range 是科羅拉多夜空裡亮的一側",
+        "paragraphs": [
+          "丹佛、博爾德和科羅拉多泉坐落在 Front Range，這條走廊是全州圖層上的亮脊。若要在科羅拉多看銀河，夜空通常不是丹佛市中心的夜空。從丹佛出發找觀星地，應把城市當起點，再點西邊或平原上的目的地，讀那個點。",
+          "名單裡的城鎮仍可能是燈光附近的社區。Breckenridge 和 Old Snowmass 是社區紀錄。指定年份不是天空測量。"
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "離開 Front Range 的條目",
+        "paragraphs": [
+          "這份名單包括 Black Canyon of the Gunnison、Curecanti、Great Sand Dunes、Mesa Verde、Florissant Fossil Beds、Browns Canyon、Chimney Rock、Gunnison Gorge 和 Dinosaur National Monument，以及 Westcliffe 與 Silver Cliff、Crestone、Norwood、Nucla and Naturita、Ridgway、Paonia 等社區。Dinosaur National Monument 記錄的針落在科羅拉多；紀念地本身也延伸到猶他，你去的是哪一側，以地點頁為準。",
+          "Jackson Lake State Park 在 Front Range 的平原一側，比西部條目更靠近亮帶。不要把每個科羅拉多的針都當成一樣暗。逐個點。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "這一頁怎麼說科羅拉多的夜空？",
+        "answer": "它顯示的是模型算出的戶外燈光，不是科羅拉多天空的照片。Front Range 是亮的。許多記錄裡的公園針在山區和南部。"
+      },
+      {
+        "question": "丹佛在這份資料裡是暗空城市嗎？",
+        "answer": "不是。我們的名單裡沒有丹佛這條指定。它在衛星圖層上是明亮的都會。"
+      },
+      {
+        "question": "Westcliffe 和 Silver Cliff 等於荒野公園嗎？",
+        "answer": "它們列為社區，年份 2015。那是照明政策紀錄。計畫去那裡過夜之前，先讀地點頁。"
+      },
+      {
+        "question": "科羅拉多觀星的搜尋該去哪？",
+        "answer": "最佳觀星地點頁是附近搜尋，包括科羅拉多和丹佛。這一頁是那些搜尋接著可以打開的州地圖。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "猶他暗空地圖" },
+      { "href": "/best-places-to-stargaze", "label": "觀星地點，包括科羅拉多和丹佛" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "佛羅里達光害地圖與暗空",
+    "metaDescription": "打開佛羅里達光害地圖。邁阿密、坦帕、奧蘭多和傑克遜維爾集中了大部分燈光。Kissimmee Prairie 和 Big Cypress 附有 DarkSky 頁面。找佛羅里達光污染與暗空，看這一頁。",
+    "h1": "佛羅里達光害地圖",
+    "eyebrow": "佛羅里達",
+    "lede": [
+      "這張佛羅里達光害地圖，是同一層衛星資料上的佛羅里達暗空畫面。半島很亮，是因為城市沿著兩岸和內陸走廊排下來。在這張圖上，佛羅里達的暗空是某一次內陸或保護地的點選，不是全州的狀態。"
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "半島哪裡亮",
+        "paragraphs": [
+          "邁阿密–羅德岱堡、坦帕灣、奧蘭多和傑克遜維爾是大片亮區。白天看著空的沙洲，夜裡仍可能浸在都會的天光裡。不要用全州縮放就判斷「佛羅里達到底暗不暗」。"
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie 和另外兩條佛羅里達紀錄",
+        "paragraphs": [
+          "我們的名單裡，佛羅里達有三個地點。Kissimmee Prairie Preserve State Park 是公園，年份 2016。Big Cypress National Preserve 是公園，年份 2016。Groveland 是社區，年份 2023，靠近奧蘭多這一側，所以那裡的社區標籤不是荒野聲明。",
+          "人們說的那座草原暗空，指的就是 Kissimmee Prairie Preserve State Park。我們記錄類別和年份，並連到 DarkSky International 頁面。我們不記錄開門時間、火燒期間的封閉，或實測 SQM。Stephen C. Foster State Park 在這次座標檢驗裡落在喬治亞，所以不列為佛羅里達。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "佛羅里達是暗空州嗎？",
+        "answer": "對大都市來說，不是。對保護地，地圖不會自動下結論。請打開 Kissimmee Prairie 或 Big Cypress 再點。"
+      },
+      {
+        "question": "佛羅里達暗空列出了哪些？",
+        "answer": "Kissimmee Prairie Preserve State Park、Big Cypress National Preserve，以及 Groveland 這個社區。這就是這份名單裡的全部佛羅里達條目。"
+      },
+      {
+        "question": "這個週末草原會放晴嗎？",
+        "answer": "這一頁不能說。出門前請看天氣預報。本站的晴夜頁只給出歷史上各月晴夜所佔的比例。"
+      },
+      {
+        "question": "為什麼全州縮放看起來這麼亮？",
+        "answer": "城市燈光蓋住了一個不大的半島的很大一部分。先放大，再判斷一個點。"
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "猶他暗空地圖與光害",
+    "metaDescription": "打開猶他暗空地圖，也就是猶他光害地圖。瓦薩奇山前（Wasatch Front）是亮帶。包括 Natural Bridges 在內的峽谷公園附有 DarkSky 頁面。",
+    "h1": "猶他暗空地圖",
+    "eyebrow": "猶他",
+    "lede": [
+      "這張猶他暗空地圖也就是猶他光害地圖，兩個說法是同一個工具。猶他北部沿著瓦薩奇山前，是燈光堆起來的地方。南部和東部的峽谷，是我們名單裡多數公園針所在的地方。"
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "瓦薩奇山前和科羅拉多高原",
+        "paragraphs": [
+          "鹽湖城、它南北的社區，以及猶他谷，是亮帶。名單裡的 Antelope Island、East Canyon、Jordanelle、Rockport、Steinaker 和 Timpanogos Cave，比南部公園更靠近這條亮帶。Timpanogos Cave 列為城市夜空地點，年份 2020，不是偏遠公園。Snow Canyon 列為城市夜空地點，年份 2025。",
+          "都會附近的針是一條指定紀錄。先點它，再假設那裡的天空像不像峽谷公園。"
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "名單裡的峽谷公園",
+        "paragraphs": [
+          "Natural Bridges National Monument 是公園，年份 2007，是這份猶他副本裡最早的公園年份。Arches、Bryce Canyon、Canyonlands、Capitol Reef 和 Zion 是年份更晚的公園。Cedar Breaks、Dead Horse Point、Goblin Valley、Goosenecks、Hovenweep、Rainbow Bridge（保護區 sanctuary）和 Fremont Indian State Park 也在列。Hovenweep 的針落在猶他；紀念地在科羅拉多州界上，你去的是哪一側要核對。",
+          "Moab、Bluff、Springdale、Torrey、Helper 和 Castle Valley 是社區。Moab 在這份名單裡的社區年份是 2024。這個鎮挨著峽谷公園，也有自己的燈。標籤不是天空測量。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "這份名單裡，猶他最早的公園年份是哪一條？",
+        "answer": "Natural Bridges National Monument 記的是 2007。這是我們目錄副本裡的事實，不是一次現場審計。"
+      },
+      {
+        "question": "條目多是不是表示全州都很暗？",
+        "answer": "不是。瓦薩奇山前很亮。名單是指定，其中好幾條靠近城市。"
+      },
+      {
+        "question": "年份是空的，算錯誤嗎？",
+        "answer": "Antelope Island 在這份名單裡沒有年份。我們留空，不填一個進去。"
+      },
+      {
+        "question": "開放資訊去哪裡查？",
+        "answer": "看連結的 DarkSky International 頁面和土地管理單位。這張地圖不知道某條路開不開。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "亞利桑那暗空地圖" },
+      { "href": "/light-pollution-map/colorado", "label": "科羅拉多光害地圖" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "奧勒岡光害地圖｜俄勒岡暗空",
+    "metaDescription": "打開奧勒岡（俄勒岡）光害地圖。威拉美特谷是亮帶。Oregon Outback 和高地沙漠的公園附有 DarkSky 頁面。搜尋俄勒岡光污染，也是這一頁。",
+    "h1": "奧勒岡光害地圖",
+    "eyebrow": "奧勒岡",
+    "lede": [
+      "這張奧勒岡光害地圖就是俄勒岡暗空頁面。波特蘭和威拉美特谷是全州最亮的一帶。喀斯開山脈（Cascades）以東通常更暗，所以高地沙漠的條目不能和波特蘭的讀數互換。"
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "威拉美特谷和高地沙漠",
+        "paragraphs": [
+          "波特蘭、塞勒姆和尤金，構成全州視圖裡的亮谷。從波特蘭開始找奧勒岡暗空，需要一個目的地，而不是把地圖縮小後看顏色。",
+          "這份名單裡的地點是：Antelope（社區，2024）、Cottonwood Canyon State Park（公園，2024）、Oregon Caves National Monument and Preserve（公園，2024）、Oregon Outback（保護區 sanctuary，2024）、Prineville Reservoir State Park（公園，2021）和 Sisters（社區，2025）。Cottonwood Canyon 的座標落在奧勒岡，不是華盛頓州。"
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Oregon Outback 這條紀錄是什麼",
+        "paragraphs": [
+          "Oregon Outback 列為保護區（sanctuary），不是公園，也不是承諾喀斯開山脈以東每一塊地都一樣暗。Sisters 是社區，位置更靠近本德那一帶。每個針要分開點。",
+          "我們不公布其中任何一處的實測 SQM，也不描述 Oregon Outback 的路況。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "奧勒岡暗空地圖是不是只有內陸？",
+        "answer": "地圖是整個州。Oregon Outback 是一條保護區紀錄。河谷是亮的部分。"
+      },
+      {
+        "question": "為什麼有好幾個年份是 2024？",
+        "answer": "那是這些列裡記錄的指定年份，不是觀測日期。"
+      },
+      {
+        "question": "Sisters 是不是表示小鎮有荒野天空？",
+        "answer": "不是。Sisters 是社區紀錄。請讀地點頁，並點地圖。"
+      },
+      {
+        "question": "這份奧勒岡名單裡有華盛頓州的公園嗎？",
+        "answer": "沒有。華盛頓州自己的頁面會說明，這份名單裡沒有落在該州的針。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "華盛頓州光害地圖" },
+      { "href": "/light-pollution-map/california", "label": "加州光害地圖" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "密西根光害地圖｜密歇根暗空",
+    "metaDescription": "打開密西根（密歇根）光害地圖。底特律和下半島南部是亮區。Headlands、Keweenaw Dark Sky Park、Beaver Island 和 Dr. T.K. Lawless County Park 附有 DarkSky 頁面。",
+    "h1": "密西根光害地圖",
+    "eyebrow": "密西根",
+    "lede": [
+      "這張密西根光害地圖，就是同一層資料上的密歇根暗空地圖。下半島南部，尤其是底特律一帶，是亮區。要找更暗的點，得看上半島和下半島的西北角。"
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "南部城市不是上半島",
+        "paragraphs": [
+          "底特律、安娜堡、蘭辛、大急流城和南部的州際走廊，主導了輻射。那裡的讀數不能描述 Keweenaw。",
+          "芝加哥一帶的 Palos Preserves，在多邊形檢驗裡落在伊利諾，所以即使在區域地圖上很近，也不算密西根的條目。"
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "這份名單裡的四條密西根紀錄",
+        "paragraphs": [
+          "Headlands 是公園，年份 2011，在下半島西北角。Dr. T.K. Lawless County Park 是公園，年份 2019，在南部。Keweenaw Dark Sky Park 是公園，年份 2022，在基韋諾半島。Beaver Island State Wildlife Research Area 是保護區（sanctuary），年份 2024。",
+          "四條紀錄不是一份行程。開放規則不同，Beaver Island 是一座島。這一頁不寫渡輪、季節，或實測的天空。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "名單裡有幾個密西根地點？",
+        "answer": "四個：Headlands、Dr. T.K. Lawless County Park、Keweenaw Dark Sky Park，以及 Beaver Island State Wildlife Research Area。"
+      },
+      {
+        "question": "Headlands 和社區照明條例是同一類嗎？",
+        "answer": "它列為公園。南部的都會本身根本不在密西根名單裡。"
+      },
+      {
+        "question": "包括 Door County 嗎？",
+        "answer": "不包括。Newport State Park 的針落在威斯康辛，寫在威斯康辛頁面上。"
+      },
+      {
+        "question": "地圖能告訴我上半島晴不晴嗎？",
+        "answer": "它能顯示模型燈光。雲是另一套資料，晴夜頁是氣候歷史。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "威斯康辛光害地圖" },
+      { "href": "/light-pollution-map/ohio", "label": "俄亥俄光害地圖" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "亞利桑那暗空地圖與光害",
+    "metaDescription": "打開亞利桑那暗空地圖，看這個州的光污染。鳳凰城和土桑（圖森）是亮的盆地。旗桿市（Flagstaff）以及峽谷和沙漠公園附有 DarkSky 頁面。",
+    "h1": "亞利桑那暗空地圖",
+    "eyebrow": "亞利桑那",
+    "lede": [
+      "這張亞利桑那暗空地圖，就是亞利桑那的光害地圖。鳳凰城和土桑是亮的盆地。科羅拉多高原和南部沙漠是不同的點選。旗桿市（Flagstaff）在名單裡是社區，並不表示整座城市等於一座峽谷公園。"
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "Flagstaff 的紀錄，以及它不是什麼",
+        "paragraphs": [
+          "亞利桑那的旗桿市（Flagstaff）列為暗空社區，指定年份 2001，是這份亞利桑那副本裡最早的年份。Flagstaff Area National Monuments 是另外一條公園紀錄，年份 2016。人們把 Flagstaff 搜成暗空城市，是因為這條社區紀錄。紀錄是照明指定，不是我們在市中心測到的 SQM，也不能描述鳳凰城。",
+          "塞多納（Sedona）、Camp Verde、Cottonwood、Big Park / Village of Oak Creek、Fountain Hills、Bisbee 和 Tubac 也是社區。Fountain Hills 和 Apache Junction 在鳳凰城盆地裡。Apache Junction 那一列是城市夜空地點，年份 2026，對象是一處市政綜合設施。那是小場地，不是一片暗區。"
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "名單裡的公園列",
+        "paragraphs": [
+          "Grand Canyon National Park（2016）、Grand Canyon-Parashant（2014）、Petrified Forest（2018）、Chiricahua（2021）、Organ Pipe Cactus（2026）、Oracle State Park（2014）、Kartchner Caverns（2017）、Pipe Spring（2021）和 Tumacácori（2018）是公園列。Saguaro National Park 列為城市夜空地點，年份 2023，不是公園類別。我們照記錄的類別顯示，不自行改寫。",
+          "Organ Pipe 在這份副本裡的年份是 2026。所有年份都只是目錄欄位，引用之前請到連結頁面核對。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Flagstaff 被列成暗空城市了嗎？",
+        "answer": "名單把 Flagstaff 列為暗空社區，年份 2001。搜尋裡的「城市」通常就是這個社區類別。我們不另加排名或實測天空。"
+      },
+      {
+        "question": "為什麼 Saguaro 不在公園類別裡？",
+        "answer": "因為名單寫的是城市類。用詞以官方地點頁為準。"
+      },
+      {
+        "question": "Grand Canyon 的針是不是表示整座公園同一級？",
+        "answer": "不是。公園很大。請點你要去的觀景點。南緣設施和北側偏遠的點不是同一個像素。"
+      },
+      {
+        "question": "鳳凰城的條目是暗處嗎？",
+        "answer": "Fountain Hills 和 Apache Junction 是明亮盆地裡的指定。把它們讀成政策紀錄。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "猶他暗空地圖" },
+      { "href": "/light-pollution-map/california", "label": "加州光害地圖" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "明尼蘇達光害地圖",
+    "metaDescription": "打開明尼蘇達光害地圖。雙城是亮核。Boundary Waters 和 Voyageurs 附有 DarkSky 頁面。搜尋明尼蘇達光污染，也是這一頁。",
+    "h1": "明尼蘇達光害地圖",
+    "eyebrow": "明尼蘇達",
+    "lede": [
+      "這張明尼蘇達光害地圖打開在明尼蘇達。雙城是亮核；杜魯斯和其他地區城市是較小的亮點。北部才是這份名單裡兩條指定紀錄所在的地方。"
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "兩條北部紀錄，以及一座不屬於明尼蘇達的加拿大公園",
+        "paragraphs": [
+          "Boundary Waters Canoe Area Wilderness 列為保護區（sanctuary），年份 2020。Voyageurs National Park 列為公園，年份 2020。這是明尼蘇達的兩列。",
+          "Quetico Provincial Park 也在更大的資料集裡，座標落在安大略。它不是明尼蘇達的條目。如果要過境，那是另一個公園管理單位，也是名錄裡的另一頁。"
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "不要把雙城的讀數帶到北邊",
+        "paragraphs": [
+          "在明尼亞波利斯或聖保羅點一下，描述的是那個盆地，不是 Boundary Waters 裡的一座湖。荒野也不會因為有保護區標籤就變成「零光害」。點你要露營的區域，並記住極光、雲和月亮與這一層無關。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "列出了幾個明尼蘇達地點？",
+        "answer": "兩個：Boundary Waters Canoe Area Wilderness 和 Voyageurs National Park。"
+      },
+      {
+        "question": "這一頁把 Boundary Waters 標成實測的 Bortle 1 嗎？",
+        "answer": "沒有。我們不公布它的實測等級。地圖會在你點的位置給出大約的值。"
+      },
+      {
+        "question": "為什麼要提 Quetico？",
+        "answer": "因為它很容易和 Boundary Waters 寫在一起，而這次座標檢驗裡它不在明尼蘇達。"
+      },
+      {
+        "question": "有明尼蘇達的州平均嗎？",
+        "answer": "沒有。我們沒有計算州平均。國家表是按面積加權的，說明在美國頁面。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "威斯康辛光害地圖" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "威斯康辛光害地圖｜威斯康星夜間燈光",
+    "metaDescription": "打開威斯康辛（威斯康星）光害地圖。密爾瓦基和麥迪遜是明亮的都會。Door County 的 Newport State Park 附有 DarkSky 頁面。",
+    "h1": "威斯康辛光害地圖",
+    "eyebrow": "威斯康辛",
+    "lede": [
+      "這張威斯康辛光害地圖打開在威斯康星。東南部的密爾瓦基一帶，以及麥迪遜，是亮的一側。北部在衛星圖層上更暗，但這份名單裡全州只有一個指定地點。"
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park 是州內唯一的紀錄",
+        "paragraphs": [
+          "Newport State Park 列為公園，年份 2017。座標落在威斯康辛的 Door County（多爾縣）。它是唯一的威斯康辛列。Headlands 和 Keweenaw 在密西根。我們不會拿它們來把這一頁湊滿。",
+          "Door County 不是密爾瓦基。計畫去 Newport，就要讀 Newport 那個點。開放規則在土地管理單位和連結的地點頁上。"
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "東南部是都會夜空",
+        "paragraphs": [
+          "密爾瓦基、拉辛、基諾沙和麥迪遜，在這一層上就是普通的明亮城市。它們和 Door County 之間的鄉村縣不會自動獲得指定，也不會自動變暗。點你指的那個縣。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "為什麼威斯康辛的名單這麼短？",
+        "answer": "因為名單裡只有一個威斯康辛座標。短名單才是誠實的名單。"
+      },
+      {
+        "question": "Door County 到處都很暗嗎？",
+        "answer": "不是。Newport 是一座公園。半島其餘地方仍要點，鎮上的燈仍然算數。"
+      },
+      {
+        "question": "在那裡能看見銀河嗎？",
+        "answer": "這一頁不保證。黑暗、雲和月亮都得配合。銀河說明頁解釋了差別。"
+      },
+      {
+        "question": "密西根的名單在哪裡？",
+        "answer": "在密西根光害地圖上，那裡有它自己的四條紀錄。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "密西根光害地圖" },
+      { "href": "/light-pollution-map/minnesota", "label": "明尼蘇達光害地圖" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "俄亥俄光害地圖",
+    "metaDescription": "打開俄亥俄光害地圖。克利夫蘭、哥倫布和辛辛那提讓這個州大部分地區都有燈光。Geauga Observatory Park 和 Fry Family Park 附有 DarkSky 頁面。",
+    "h1": "俄亥俄光害地圖",
+    "eyebrow": "俄亥俄",
+    "lede": [
+      "這張俄亥俄光害地圖打開的，是一個有三座大都市、城鎮之間也很密的州。克利夫蘭、哥倫布和辛辛那提是亮的支點。在俄亥俄找暗空，通常是在找一塊空隙，不是在找一個空的州。"
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "三座都會和它們之間的土地",
+        "paragraphs": [
+          "俄亥俄上空的衛星圖層是斑駁的，不是一半荒野、一半城市。州際公路和縣城把輻射鋪開。東南部往往是全州視圖裡不那麼亮的部分，而「不那麼亮」仍然只是一次點選，不是我們給一個地區指定的等級。"
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "兩條紀錄，類別不同",
+        "paragraphs": [
+          "Geauga Observatory Park 列為公園，年份 2011，在克利夫蘭以東。Fry Family Park 列為城市夜空地點，年份 2021。城市夜空地點可以是鎮上做得好的照明安排，不是偏遠的天空。名單裡沒有的其他俄亥俄天文台，我們不會添上。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "俄亥俄是不是亮到不值得打開地圖？",
+        "answer": "不是。市中心和鄉村縣的差別仍然看得到，只是比猶他或西德州的差別小。"
+      },
+      {
+        "question": "列出了哪些地點？",
+        "answer": "Geauga Observatory Park 和 Fry Family Park。這就是這份副本裡的全部俄亥俄條目。"
+      },
+      {
+        "question": "會為克利夫蘭或哥倫布做城市頁嗎？",
+        "answer": "這一批不會。在地圖上搜尋城市，讀那個點。"
+      },
+      {
+        "question": "Geauga 的年份是測量值嗎？",
+        "answer": "不是。2011 是這一列記錄的指定年份。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "密西根光害地圖" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "華盛頓州光害地圖",
+    "metaDescription": "打開華盛頓州光害地圖。普吉特灣的城市是亮的一側。這份名單裡沒有座標落在華盛頓州境內的 DarkSky International 地點。搜尋華盛頓光污染，也是這一頁。",
+    "h1": "華盛頓州光害地圖",
+    "eyebrow": "華盛頓州",
+    "lede": [
+      "這張華盛頓州光害地圖打開的是華盛頓州，不是華盛頓特區。西雅圖、塔科馬和普吉特灣其餘城市是亮的一側。奧林匹克半島和喀斯開山脈以東，在同一層上看起來更暗。更暗不是指定。"
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "這份名單裡沒有落在州內的指定針",
+        "paragraphs": [
+          "我們用州界多邊形檢驗了 DarkSky International 副本裡的每個座標。沒有一個落在華盛頓州。Cottonwood Canyon State Park 在奧勒岡。我們不會編造 Olympic 或 Mount Rainier 的指定來填這個空。",
+          "如果指定是在這份副本保存之後才出現的，這裡就會缺。更新的資訊去看該組織；燈光格局則仍然用地圖看。"
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "沒有名錄時，地圖仍然能用",
+        "paragraphs": [
+          "點你要去的步道口或海岸。西雅圖的點描述西雅圖。奧林匹克外海岸的點描述那個像素，它仍是模型，仍不承諾雲況。若要比較西北，隔壁的奧勒岡頁面有 Oregon Outback 和其他奧勒岡列。",
+          "喀斯開山脈對天氣的影響，大於對這套衛星產品的影響。晴夜氣候頁是歷史雲量工具，不是週末預報。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "華盛頓州真的沒有暗空公園嗎？",
+        "answer": "這份名單裡沒有座標落在州內的。這不是對未來的判斷，也不是說華盛頓州的鄉村很亮。"
+      },
+      {
+        "question": "為什麼還做這一頁？",
+        "answer": "因為燈光格局是真的，地圖可以對準。指定名單是空的，這是頁面的一部分，不是編造條目的理由。"
+      },
+      {
+        "question": "這是華盛頓特區嗎？",
+        "answer": "不是。畫面是太平洋西北的那個州。"
+      },
+      {
+        "question": "最近的已列出地點在哪裡？",
+        "answer": "在奧勒岡光害地圖上。不要把它們當成華盛頓州的公園。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "奧勒岡光害地圖" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "暗空公園、保留區、保護區與社區",
+    "metaDescription": "在世界地圖上瀏覽暗空公園、暗空保留區、暗空保護區、暗空社區和城市夜空地點。每個名稱都連到它的 DarkSky International 頁面。",
+    "h1": "暗空公園",
+    "eyebrow": "名錄",
+    "lede": [
+      "這是暗空公園名錄，以及我們這份 DarkSky International 公開名單副本裡的其他類型：公園、保留區、保護區、社區和城市夜空地點。國際暗空公園和美國暗空公園，只要座標在副本裡，都會出現。",
+      "地圖就是暗空公園地圖。圓點是這份名單。底下的顏色是衛星燈光，不是認證圖層。"
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "這裡的類別是什麼意思",
+        "paragraphs": [
+          "暗空公園、暗空保留區（reserve）和暗空保護區（sanctuary）在來源名單裡是不同的列。我們保留記錄裡的類別。暗空社區是有照明政策的地方，可以位於明亮的都會裡。城市夜空地點是更小的、在有燈光區域裡的指定。口語裡說的「暗空保護地」或「夜空保留區」，在這份資料裡不會另成一類。列上寫了 reserve，才是保留區；沒寫，我們就不改名。",
+          "搜暗空城市，多半是在找社區。Flagstaff 是這份副本裡最清楚的例子：社區，年份 2001。Kissimmee Prairie Preserve State Park 是佛羅里達的公園列，年份 2016。德克薩斯和科羅拉多的公園問題，也寫在各自的州頁面上。"
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "這份名錄拒絕編造的內容",
+        "paragraphs": [
+          "我們不記錄銀級、金級或其他級別。搜尋國際暗空公園的銀級，必須到該組織自己的頁面找答案。我們也沒有名為 International Dark Sky Discovery Center 的列，所以不去描述它。",
+          "「附近」不是預先排好的半徑。在地圖上用你的位置，或搜尋一個鎮。下面的列表在篩選後按名稱排列，不按你家的距離排。舊文章裡仍會見到 IDA；我們保存的地點連結在 darksky.org。",
+          "這裡不排名美國最佳暗空公園。美國條目多，並不構成順序。點公園，看模型燈光，再核對是否開放。名字裡的 national park 以來源用詞為準。我們不審計土地權屬。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "什麼是暗空社區？",
+        "answer": "在這份名單裡，它是因照明政策被記錄的城鎮或片區類別。它不是在測量那裡的夜空有多乾淨。Flagstaff 那一列就是人們通常指的例子。"
+      },
+      {
+        "question": "會顯示銀級的國際暗空公園嗎？",
+        "answer": "不會。檔位不是我們副本裡的欄位。連結的地點頁也許會討論。我們不猜測。"
+      },
+      {
+        "question": "怎麼找附近的暗空公園？",
+        "answer": "在地圖上用你的位置或搜尋，看那個畫面周圍的點。這一頁不計算車程半徑。"
+      },
+      {
+        "question": "所有國際暗空地點都在嗎？",
+        "answer": "只有這份離線名單裡的。更新的指定可能缺失。每一列的連結是該列的來源。"
+      },
+      {
+        "question": "暗空區等於公園嗎？",
+        "answer": "我們沒有單獨的「區」產品。點是地點。顏色是輻射。"
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "德克薩斯的暗空公園" },
+      { "href": "/light-pollution-map/colorado", "label": "科羅拉多的暗空公園" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie 與佛羅里達的其他紀錄" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff 與亞利桑那的其他紀錄" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "哪裡能看到銀河",
+    "metaDescription": "了解更暗的天空、偏低的月亮、晴朗天氣和季節怎樣一起影響銀河，再打開光害地圖看一個地點。光污染地圖上的亮度，只是其中一個條件。",
+    "h1": "哪裡能看到銀河",
+    "eyebrow": "說明",
+    "lede": [
+      "哪裡能看到銀河？在天光、月光和雲都夠低，而且一年裡銀河較亮的部分升到你的地平線以上的時候。沒有一個針每天晚上都有效。",
+      "這一頁是說明。地圖是查詢。本站不會畫一層保證能看見銀河的可見度圖。"
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "必須同時成立的條件",
+        "paragraphs": [
+          "你需要夠暗的天空、偏低的月亮、夠晴的夜晚，以及銀河確實升起來了。Bortle 1 到 3 級是人們描述細緻銀河時常用的說法。本站的等級是衛星燈光的近似換算，所以點下去得到的「4 級」只是計畫時的提示，不是當晚一定看得到銀河的承諾。",
+          "城市附近「看銀河的最佳地點」可能只是「比市中心不那麼差」。郊區夜空常常還留著亮星，卻失去那條黯淡的帶。若要看那條帶，就得計畫移動。"
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "季節：針對中緯度北半球",
+        "paragraphs": [
+          "在美國和歐洲的很多地方，人馬座方向的銀河亮核是夏季傍晚的目標。冬季傍晚，頭頂是銀河較暗的一段，經過獵戶座一帶。春秋介於兩者之間。這張圖是中緯度北半球的示意，不是南半球的日曆，也不是陰一週的承諾。",
+          "本站的即時星空圖可以按你選的日期、時間和地點，顯示這條帶在哪裡。用它回答「升起來了嗎」。用光害地圖回答「這個地方亮不亮」。雲要用真正的預報。晴夜頁只說明哪些月份在歷史上晴夜更多。"
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "拍照是另一件事",
+        "paragraphs": [
+          "用眼睛看銀河，主要就是上面那些條件。拍攝銀河還要相機、腳架和曝光。地圖的位置面板裡有一個簡化的曝光計算器。它對照過一個已公開的例子，並標明是估計。它不會告訴你唯一正確的快門，這一頁也不會編一個。",
+          "觀景點就是你點的地方，再加上沒有被樹或球場擋住的地平線。我們不維護風景停車點名單。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "我家附近哪裡能看到銀河？",
+        "answer": "在地圖上搜尋你的鎮，找你真正能到達的更暗土地。再看月亮和雲。附近是行程問題，不是我們可以事先指定的一個座標。"
+      },
+      {
+        "question": "在美國從哪些州看起？",
+        "answer": "猶他、亞利桑那、德克薩斯、奧勒岡和其他州頁面，展示燈光格局和我們確實有的指定地點。它們仍然不保證銀河。"
+      },
+      {
+        "question": "暗空公園是不是自動就是銀河觀景點？",
+        "answer": "不是。指定不是天氣預報，有些社區指定還在明亮地區。"
+      },
+      {
+        "question": "有銀河可見度地圖嗎？",
+        "answer": "沒有專門圖層。暗不暗看光害地圖。在天空的位置看星空圖。合在一起，也仍然不是對今晚的肯定回答。"
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "中緯度北半球，銀河亮核何時更高",
+      "caption": "只是示意。柱高表示傍晚觀看銀河亮核通常有多有利。不是照片，也不是預報。",
+      "labels": ["冬季", "春季", "夏季", "秋季"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "沒有光害的夜空長什麼樣",
+    "metaDescription": "看看更暗的夜空和明亮的城市夜空差在哪裡，再在光害地圖上比較地點。沒有光污染的夜空，指的是同一件事。",
+    "h1": "沒有光害的夜空",
+    "eyebrow": "說明",
+    "lede": [
+      "沒有光害的夜空，是天文學裡說的暗處：銀河是結構，而不只是一點痕跡，星星也比城市裡多得多。嚴格說來完全沒有光污染的天空很少。有人定居的地方，衛星圖幾乎總能看見一些光。",
+      "這一頁用文字說明差別。它不展示假的前後對比照片。"
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "燈光增加時，天空看起來怎樣",
+        "paragraphs": [
+          "在很暗的天空下，沒有月亮而且晴朗時，銀河很明顯，地平線也不發亮。郊區夜空通常還留著亮星和行星，但失去黯淡的帶。城市天空留下月亮、最亮的星，以及灰色或橙色的背景。這就是 Bortle 等級從 1 級走向 9 級想描述的視覺台階。我們地圖上的等級是衛星燈光的簡化讀數，不會每次都和仔細的目視估計一致。",
+          "如果你的鎮沒有光害，夜空會是什麼樣？打開地圖，點一塊你能到達的更暗處，再和家裡的點比較大約的等級。這是模型比較，不是兩地天空的照片。"
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "「沒有光害」和「零」很容易說滿",
+        "paragraphs": [
+          "人們會把最暗的公園說成沒有光污染的地方、零光害的天空。真正的零，不是這套資料能證明的。即使是暗的公園，也可能看見遠處的天光穹。「很少」和「最少」是比較。用地圖比較；指定地點的頁面只說明指定。",
+          "附近光害低，和觀星搜尋是同一件事：從你所在的地方出發，再移動。地球上最暗的夜空是另一個問題，本站不給它排名。"
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "階梯是圖例，不是照片",
+        "paragraphs": [
+          "色條用的是和經典地圖風格類似的分檔顏色，從暗的等級到亮的等級。它們不是光害的照片，也不是原始夜空的照片。若要等級定義，Bortle 等級地圖把文字說明和互動地圖放在同一個網址上。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "沒有光害的天空是什麼樣？",
+        "answer": "在沒有月亮、天氣晴朗的極暗地點，銀河容易看見，星也很密。多數讀者家裡不是這種天空。地圖顯示的是模型亮度如何隨地點變化。"
+      },
+      {
+        "question": "附近光害最少的地方在哪裡？",
+        "answer": "在觀星頁或地圖上用你的位置。沒有這個點，我們不會指名最近的鎮。"
+      },
+      {
+        "question": "有沒有「無光污染地圖」？",
+        "answer": "工具就是光害地圖。顏色越暗，模型輻射越低。沒有一層專門標出經認證的零。"
+      },
+      {
+        "question": "這和 Bortle 頁面有何不同？",
+        "answer": "Bortle 頁面是逐級的地圖。這一頁是用白話說明那些等級想表達的景象。"
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "從更暗到更亮的 Bortle 階梯示意",
+      "caption": "這是圖例，不是任何一片天空的照片。數字是 Bortle 1 到 9 級。地圖點下去給出的等級是近似值。",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "什麼是光害？",
+    "metaDescription": "說明光害是什麼，包括天空輝光、眩光，以及照到不該照的地方的光，再打開地圖比較各地。光污染指的是同一件事。",
+    "h1": "什麼是光害",
+    "eyebrow": "說明",
+    "lede": [
+      "光害是夜裡被浪費的人造光。它照亮天空，照進並不需要它的地方，並讓星星更難看清。當搜尋說的是夜空，而不是煙或水，天空污染和光污染指的是同一件事。",
+      "城市上空被照亮的天空是日常例子。城市夜空通常是明亮的背景加上幾顆星。那是體驗。地圖是本站用來比較地點的方法。它不是相簿。"
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "常見的幾種",
+        "paragraphs": [
+          "天空輝光是光在空氣裡散射，也就是城市上空的光穹。眩光是亮到讓你看不清別的東西的光。溢光是光照過地界，或照進窗戶。雜光是一堆明亮招牌。這一頁說的光害例子就是這些。圖是示意，不是某一條真實街道的照片。",
+          "我們不發布光害照片、圖片或圖庫。衛星地圖是測量產品，不是對著地平線的相機。如果你是來找光污染圖片的，請用地圖看格局，並把別處的照片視為別人的版權作品。"
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "人們怎麼談論測量，以及我們實際算什麼",
+        "paragraphs": [
+          "天文學家有時用極限星等描述天空，也就是人眼能看見的最暗恆星。本站不把模型換算成極限星等。它從 NOAA VIIRS 輻射出發，使用「關於與資料」頁寫明的簡化對數公式，再歸入 Bortle 等級。用極限星等測量光害是另一種觀測。不要把我們的等級引用成那種觀測。",
+          "九個等級寫在 Bortle 等級地圖上。首頁是世界地圖。搜尋裡如果寫了年份，打開的仍是這個工具。年度層是資料頁說明的那一層合成。我們不會按搜尋詞裡的年份給它改名。"
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "減少是本地的、具體的",
+        "paragraphs": [
+          "暗空計畫反覆說的減少辦法，是把光朝下照、少用一些，並在不需要白燈時選用更暖的燈。暗空照明和「符合暗空」的燈具是政策和產品用語。本網站不認證一盞燈、一部城鎮條例，或一個「合規」標籤。",
+          "徹底停止光害，不是這張地圖能按的開關。有效的辦法是市政和家庭的決定。我們的工作是顯示衛星格局，並把話說得比結論短。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "用一句話說明什麼是光害？",
+        "answer": "人造光照亮了夜空，或者溢到它裝上去時並不負責的地方。"
+      },
+      {
+        "question": "天空污染等於空氣污染嗎？",
+        "answer": "在本站，天空污染指夜空中的人造光。煙和霾也會影響你看見什麼，但它們不是這張地圖。"
+      },
+      {
+        "question": "圖片在哪裡？",
+        "answer": "我們不提供對比照片。示意圖標出類型。地圖顯示衛星格局。"
+      },
+      {
+        "question": "等級在哪裡看？",
+        "answer": "打開 Bortle 等級地圖。等級說明和互動地圖是同一個網址。"
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "三種被浪費的光",
+      "caption": "天空輝光、眩光和溢光的示意圖。不是照片，也不是任何真實地點的前後對比。",
+      "labels": ["天空輝光", "眩光", "溢光"]
+    },
+    "toolEntry": true
+  }
+}

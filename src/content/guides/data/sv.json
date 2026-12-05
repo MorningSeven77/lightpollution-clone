@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "Karta över ljusföroreningar i USA – nattljus i USA",
+    "metaDescription": "Öppna kartan över ljusföroreningar över USA. Stadskorridorer och landsbygd ger olika himmel. Delstatssidorna täcker Texas, Kalifornien, Colorado och nio andra delstater.",
+    "h1": "Karta över ljusföroreningar i USA",
+    "eyebrow": "USA",
+    "lede": [
+      "Det här är kartan över ljusföroreningar i USA: samma världslager av nattljus, öppnat över USA i stället för hela planeten. En sökning efter karta över ljusföroreningar i USA, en nattkarta över USA eller en karta över mörk himmel i USA hör hemma här. Startsidan förblir världskartan över ljusföroreningar.",
+      "Mörka färger betyder mindre modellerat uppåtriktat ljus i den årliga NOAA VIIRS-sammansättningen. Ett klick ger en ungefärlig Bortle-klass och ett SQM-liknande värde. Inget av talen är en mätare som hålls upp på platsen, och inget av dem är en prognos för i natt."
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "Vad nattkartan över USA faktiskt visar",
+        "paragraphs": [
+          "De ljusa områdena följer människorna. Nordostkorridoren, städerna vid Stora sjöarna, Florida, bandet Houston–Dallas–Austin–San Antonio i Texas och storstadsområdena längs Stillahavskusten bär det mesta av strålningen. Inre västern och de norra slätterna ser mörkare ut i samma lager för att det finns färre ljus där, inte för att en parkutnämning säger det.",
+          "En nattkarta över USA i nationell zoom är en översiktsbild. Den säger inte hur himlen är över en vandringsstart. Zooma in, eller öppna en delstatssida, och klicka på punkten du tänker stå på. Alaska är lätt att missa när vyn är centrerad på de 48 sammanhängande delstaterna. Rankingtavlan har Alaska som en egen rad."
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "Varför ett nationellt medelvärde beskriver ett besök dåligt",
+        "paragraphs": [
+          "Större delen av USAs landyta är inte en stadskärna. Ett ytviktat medelvärde skulle dras mot landsbygden, så den här sidan leder inte med en nationell siffra. Rankingsidan och sidan Om sidan och data förklarar den förenklade omräkningen från NOAA VIIRS nattljus. Den omräkningen är inte en avläsning från en himmelskvalitetsmätare.",
+          "Om du vill ha en plats att stå på, använd en delstatskarta eller katalogen över parker med mörk himmel. De sidorna listar DarkSky International-platser vars koordinater vi har, med en länk till varje platssida."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Skiljer sig det här från världskartan över ljusföroreningar?",
+        "answer": "Ja. Startsidan är den globala kartan över nattljus. Den här sidan öppnas över USA och länkar till delstatssidor. Båda använder samma satellitlager."
+      },
+      {
+        "question": "Visar kartan över mörk himmel i USA certifierade parker?",
+        "answer": "Det färgade lagret är satellitstrålning. Certifierade platser är ett separat pricklager från vår ögonblicksbild. Katalogsidan förklarar kategorierna och luckorna."
+      },
+      {
+        "question": "Kan jag använda det här som en ljuskarta över USA för en resa i morgon?",
+        "answer": "Använd den för att jämföra platser. Kontrollera moln och månen i platspanelen på hela kartan, och använd sidan för klar himmel bara som ett historiskt månadsklimat för klara nätter, inte som en prognos för i natt."
+      },
+      {
+        "question": "Vilka delstater har egna sidor?",
+        "answer": "Texas, Kalifornien, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio och Washington. Övriga delstater finns fortfarande på den här kartan. De har ingen separat sida i den här uppsättningen."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Karta över ljusföroreningar i Texas" },
+      { "href": "/light-pollution-map/california", "label": "Karta över ljusföroreningar i Kalifornien" },
+      { "href": "/light-pollution-map/colorado", "label": "Karta över ljusföroreningar i Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Karta över ljusföroreningar i Florida" },
+      { "href": "/light-pollution-map/utah", "label": "Karta över mörk himmel i Utah" },
+      { "href": "/light-pollution-map/oregon", "label": "Karta över ljusföroreningar i Oregon" },
+      { "href": "/light-pollution-map/michigan", "label": "Karta över ljusföroreningar i Michigan" },
+      { "href": "/light-pollution-map/arizona", "label": "Karta över mörk himmel i Arizona" },
+      { "href": "/light-pollution-map/minnesota", "label": "Karta över ljusföroreningar i Minnesota" },
+      { "href": "/light-pollution-map/wisconsin", "label": "Karta över ljusföroreningar i Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Karta över ljusföroreningar i Ohio" },
+      { "href": "/light-pollution-map/washington", "label": "Karta över ljusföroreningar i Washington" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "Karta över ljusföroreningar i Texas och mörk himmel",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Texas. Houston, Dallas, Austin och San Antonio bildar det ljusa bandet. Platser i Big Bend och Hill Country listas med länkar till sina DarkSky-sidor.",
+    "h1": "Karta över ljusföroreningar i Texas",
+    "eyebrow": "TEXAS",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Texas är nattljuslagret öppnat över Texas. Karta över ljusföroreningar i Texas och karta över mörk himmel i Texas är samma sida. Mörk himmel i Texas betyder här var satellitlagret är mörkare, inte en juridisk utnämning.",
+      "Natthimlen du får i en stad i Texas är inte himlen vid Big Bend. Klicka på punkten du faktiskt ska använda."
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "Det ljusa bandet, och natthimlen över Austin i Texas",
+        "paragraphs": [
+          "Houston, Dallas–Fort Worth, Austin och San Antonio är det ljusa klustret på den här kartan. Natthimlen över staden Austin i Texas är en storstadshimmel. Vår ögonblicksbild listar också orter i Hill Country — Bee Cave, Dripping Springs, Wimberley Valley, Blanco, Fredericksburg, Horseshoe Bay, Jonestown och Liberty Hill — som Dark Sky Communities. Det är en belysningspolicy. Det är inte en avläsning från en himmelskvalitetsmätare, och det gör inte centrala Austin till en mörk plats.",
+          "Lakewood Village finns också i ögonblicksbilden, på norra sidan av Dallasområdet. Behandla den på samma sätt: öppna platssidan och klicka sedan på kartan vid nålen."
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "Västra Texas och posterna på slätten",
+        "paragraphs": [
+          "Längre västerut är lagret i allmänhet mörkare. I den här ögonblicksbilden är Big Bend National Park en park med utnämningsår 2012, tillsammans med Big Bend Ranch State Park, Black Gap Wildlife Management Area, Devils River State Natural Area — Del Norte Unit och Greater Big Bend International Dark Sky Reserve. Ordet international står i reservatets namn. Koordinaten vi lagrar ligger i Texas. Platssidan är gränsen, inte den här meningen.",
+          "Caprock Canyons State Park och Copper Breaks State Park är poster på slätten, inte Big Bend. Enchanted Rock, South Llano River, Milton Reimers Ranch, UBarU och Lyndon B. Johnson National Historical Park ligger i Hill Country, närmare ljusen i Austin än Big Bend. Avståndet betyder mer än att dela delstat."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Var ska jag klicka för ett värde för mörk himmel i Texas?",
+        "answer": "Klicka på vandringsstarten eller parknålen, inte på närmaste stad. En avläsning i Austin beskriver inte Big Bend, och en samhällsutnämning beskriver inte himlen."
+      },
+      {
+        "question": "Är Big Bend certifierad i den här ögonblicksbilden?",
+        "answer": "Big Bend National Park är lagrad som en park med år 2012, och länken går till platssidan hos DarkSky International. Bekräfta aktuell status och tillträde där och hos National Park Service. Vi publicerar inget uppmätt SQM för parken."
+      },
+      {
+        "question": "Rangordnar den här sidan städer i Texas?",
+        "answer": "Nej. Det finns ingen stadssida och inget påhittat stadsbetyg. Kartan är uppslaget."
+      },
+      {
+        "question": "Kan den här sidan säga om det är klart i Texas i natt?",
+        "answer": "Nej. Sidan för klar himmel är ett historiskt månadsklimat för klara nätter. Moln på kort sikt och månen finns i platspanelen efter att du klickat på en punkt, och det är fortfarande ingen garanti."
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "Karta över ljusföroreningar i Kalifornien och mörk himmel",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Kalifornien. Kuststäderna från San Diego till Bay Area är den ljusa sidan. Death Valley, Joshua Tree och Anza-Borrego listas med sina DarkSky-sidor.",
+    "h1": "Karta över ljusföroreningar i Kalifornien",
+    "eyebrow": "KALIFORNIEN",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Kalifornien öppnas över Kalifornien. Karta över mörk himmel i Kalifornien betyder samma vy. Storstadsområdena vid Stillahavskusten är den ljusa delen av delstaten. Ökenparkerna är ett annat klick."
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "Kustmetropoler mot inlandets öknar",
+        "paragraphs": [
+          "Los Angeles, Bay Area, San Diego och städerna i Central Valley står för det mesta av den strålning en delstatsvy visar. En mörk avläsning dyker inte upp om du bara panorerar över de sänkorna. Du måste lämna dem.",
+          "I den här ögonblicksbilden är park- och samhällsnålarna i Kalifornien Anza-Borrego Desert State Park (inget utnämningsår lagrat), Borrego Springs (samhälle, 2009), Death Valley National Park (park, 2013), Joshua Tree National Park (park, 2017) och Julian (samhälle, 2021). Great Basin National Park finns inte i den här listan. Dess koordinat ligger i Nevada."
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "Så läser du en nål",
+        "paragraphs": [
+          "Borrego Springs och Julian är samhällsutnämningar intill ökenparker. En samhällspost är en belysningspolicy. Death Valley och Joshua Tree är lagrade som parker. Anza-Borrego har kategorin park och ett tomt år i vår kopia, så den här sidan hittar inte på ett år.",
+          "Klicka på nålen för en ungefärlig klass. Parkregler, vägavstängningar och avgifter finns hos markförvaltaren, inte här. Delstatssidan påstår inget genomsnittligt SQM för Kalifornien."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Varför är kartan över mörk himmel i Kalifornien så ljus längs kusten?",
+        "answer": "För att satelliten ser kuststäderna. Mörker på den här kartan ligger i inlandet och i öknarna, och bara ett klick på den faktiska punkten är en avläsning."
+      },
+      {
+        "question": "Finns varje ökenpark med?",
+        "answer": "Bara platser som finns i vår ögonblicksbild från DarkSky International. Frånvaro är inte ett bevis för att en park saknar mörk himmel. Det betyder att vi inte kallar den utnämnd."
+      },
+      {
+        "question": "Garanterar Julian eller Borrego Springs en mörk himmel?",
+        "answer": "Nej. De är samhällsposter. Använd kartan vid nålen och den länkade platssidan."
+      },
+      {
+        "question": "Var finns världskartan?",
+        "answer": "Startsidan är världskartan. Den här sidan är bara inramningen för Kalifornien."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Karta över ljusföroreningar i Oregon" },
+      { "href": "/light-pollution-map/arizona", "label": "Karta över mörk himmel i Arizona" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "Karta över ljusföroreningar i Colorado och natthimlen",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Colorado för delstatens natthimmel. Front Range, inklusive Denver, är den ljusa korridoren. Parker och orter i väster listas med sina DarkSky-sidor.",
+    "h1": "Karta över ljusföroreningar i Colorado",
+    "eyebrow": "COLORADO",
+    "lede": [
+      "Den här sidan är kartan över ljusföroreningar i Colorado, för en fråga om himlen eller natthimlen i Colorado som egentligen handlar om utomhusbelysning. Mörk himmel i Colorado och kartan över mörk himmel i Colorado landar också här. Det är inte en vädersida och inte ett stjärndiagram."
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "Front Range är den ljusa delen av himlen i Colorado",
+        "paragraphs": [
+          "Denver, Boulder och Colorado Springs ligger på Front Range, och den korridoren är delstatens ljusa ryggrad i det här lagret. En natthimmel i Colorado som du vill ha för Vintergatan är vanligtvis inte himlen över centrala Denver. Den som söker stjärnskådning runt Denver bör se staden som startpunkt och klicka på ett mål i väster eller på slätten, och sedan läsa den punkten.",
+          "Orter i ögonblicksbilden kan ändå vara samhällen i eller nära upplysta områden. Breckenridge och Old Snowmass är samhällsposter. Ett utnämningsår är inte en himmelsmätning."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Poster bort från Front Range",
+        "paragraphs": [
+          "Den här ögonblicksbilden innehåller Black Canyon of the Gunnison, Curecanti, Great Sand Dunes, Mesa Verde, Florissant Fossil Beds, Browns Canyon, Chimney Rock, Gunnison Gorge och Dinosaur National Monument, plus samhällen som Westcliffe och Silver Cliff, Crestone, Norwood, Nucla and Naturita, Ridgway och Paonia. Den lagrade nålen för Dinosaur National Monument ligger i Colorado. Monumentet sträcker sig också in i Utah, så använd platssidan för vilken sida du besöker.",
+          "Jackson Lake State Park ligger på slättsidan av Front Range, närmare korridoren än posterna i väster. Behandla inte varje nål i Colorado som lika mörk. Klicka på var och en."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vad säger det här om natthimlen i Colorado?",
+        "answer": "Det visar modellerat utomhusljus, inte ett fotografi av himlen i Colorado. Front Range är ljus. Många av de lagrade parknålarna ligger i bergen och i söder."
+      },
+      {
+        "question": "Är Denver en stad med mörk himmel i det här datat?",
+        "answer": "Nej. Denver är inte en utpekad plats i vår ögonblicksbild. Det är en ljus storstad i satellitlagret."
+      },
+      {
+        "question": "Är Westcliffe och Silver Cliff samma sak som en vildmarkspark?",
+        "answer": "De är lagrade som ett samhälle, år 2015. Det är en post om belysningspolicy. Läs platssidan innan du planerar en natt där."
+      },
+      {
+        "question": "Vart tar sökningar om stjärnskådning i Colorado vägen?",
+        "answer": "Sidan för bästa platser är sökningen nära dig, även frågor om Colorado och Denver. Den här sidan är delstatskartan som de frågorna kan öppna sedan."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Karta över mörk himmel i Utah" },
+      { "href": "/best-places-to-stargaze", "label": "Stjärnskådningsplatser, även Colorado och Denver" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "Karta över ljusföroreningar i Florida och mörk himmel",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Florida. Miami, Tampa, Orlando och Jacksonville har det mesta ljuset. Kissimmee Prairie och Big Cypress listas med sina DarkSky-sidor.",
+    "h1": "Karta över ljusföroreningar i Florida",
+    "eyebrow": "FLORIDA",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Florida är vyn för mörk himmel i Florida av samma satellitlager. Halvön är ljus för att städerna löper längs båda kusterna och genom korridoren i inlandet. Mörk himmel i Florida är på den här kartan ett visst klick i inlandet eller i ett skyddsområde, inte ett tillstånd för hela delstaten."
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "Var halvön är ljus",
+        "paragraphs": [
+          "Miami–Fort Lauderdale, Tampa Bay, Orlando och Jacksonville är de stora ljusa områdena. Barriäröar vid kusten som ser tomma ut på dagen kan ändå ligga i en storstads glöd. Läs inte en zoom över hela delstaten som att Florida antingen är mörkt eller inte."
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie och de andra posterna i Florida",
+        "paragraphs": [
+          "Vår ögonblicksbild har tre platser i Florida. Kissimmee Prairie Preserve State Park är en park, år 2016. Big Cypress National Preserve är en park, år 2016. Groveland är ett samhälle, år 2023, och det ligger på Orlando-sidan av delstaten, så en samhällsetikett där är inte ett påstående om vildmark.",
+          "Kissimmee Prairie är platsen som avses med skyddsområdets namn för mörk himmel. Vi lagrar kategori och år och länkar till sidan hos DarkSky International. Vi lagrar inte grindtider, avstängningar vid bränning eller ett uppmätt SQM. Stephen C. Foster State Park ligger i Georgia i det här koordinattestet, så det listas inte som Florida."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Är Florida en delstat med mörk himmel?",
+        "answer": "Kartan säger nej för de stora städerna och säger inget automatiskt om ett skyddsområde. Öppna Kissimmee Prairie eller Big Cypress och klicka."
+      },
+      {
+        "question": "Vad listas för mörk himmel i Florida?",
+        "answer": "Kissimmee Prairie Preserve State Park, Big Cypress National Preserve och samhället Groveland. Det är hela uppsättningen för Florida i den här ögonblicksbilden."
+      },
+      {
+        "question": "Blir prärien klar i helgen?",
+        "answer": "Den här sidan kan inte säga det. Använd en prognos innan du reser. Vår sida för klar himmel är bara den historiska andelen klara nätter per månad."
+      },
+      {
+        "question": "Varför är kartan så ljus i en zoom över hela delstaten?",
+        "answer": "Stadsljus täcker en stor del av en liten halvö. Zooma in innan du bedömer en punkt."
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "Karta över mörk himmel i Utah och ljusförorening",
+    "metaDescription": "Öppna kartan över mörk himmel i Utah. Wasatch Front är det ljusa bandet. Kanjonparker, inklusive Natural Bridges, listas med sina DarkSky-sidor.",
+    "h1": "Karta över mörk himmel i Utah",
+    "eyebrow": "UTAH",
+    "lede": [
+      "Den här kartan över mörk himmel i Utah är också kartan över ljusföroreningar i Utah. De två fraserna är ett verktyg. Norra Utah längs Wasatch Front är där ljusen hopar sig. Kanjonlandet i söder och öster är där de flesta parknålarna i vår ögonblicksbild ligger."
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "Wasatch Front mot Coloradoplatån",
+        "paragraphs": [
+          "Salt Lake City, samhällena norr och söder om staden och Utah Valley är det ljusa bandet. Antelope Island, East Canyon, Jordanelle, Rockport, Steinaker och Timpanogos Cave finns i den här ögonblicksbilden och ligger närmare det bandet än parkerna i söder. Timpanogos Cave är lagrad som en stadsnära natthimmelsplats, år 2020, inte som en avlägsen park. Snow Canyon är lagrad som stadsnära natthimmelsplats, år 2025.",
+          "En nål nära en storstad är en utnämningspost. Klicka på den innan du antar att himlen motsvarar en kanjonpark."
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "Kanjonparker i ögonblicksbilden",
+        "paragraphs": [
+          "Natural Bridges National Monument är en park med år 2007, det tidigaste parkåret som lagrats för Utah i den här kopian. Arches, Bryce Canyon, Canyonlands, Capitol Reef och Zion är parker med senare år. Det är också Cedar Breaks, Dead Horse Point, Goblin Valley, Goosenecks, Hovenweep, Rainbow Bridge (fristad) och Fremont Indian State Park. Nålen för Hovenweep ligger i Utah. Monumentet ligger vid gränsen mot Colorado, så kontrollera vilken enhet du besöker.",
+          "Moab, Bluff, Springdale, Torrey, Helper och Castle Valley är samhällen. Moabs samhällsår i den här ögonblicksbilden är 2024. Orten ligger intill kanjonparker och intill sina egna ljus. Etiketten är inte en himmelsmätning."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vilket är det äldsta parkåret för Utah i den här ögonblicksbilden?",
+        "answer": "Natural Bridges National Monument är lagrad som 2007. Det är ett faktum om vår kopia av katalogen, inte en aktuell granskning."
+      },
+      {
+        "question": "Betyder en lång lista att hela delstaten är mörk?",
+        "answer": "Nej. Wasatch Front är ljus. Listan är utnämningar, och flera av dem ligger nära städer."
+      },
+      {
+        "question": "Är ett tomt år ett fel?",
+        "answer": "Antelope Island har inget år i den här ögonblicksbilden. Vi lämnar det tomt i stället för att fylla i ett."
+      },
+      {
+        "question": "Var kontrollerar jag tillträde?",
+        "answer": "På den länkade sidan hos DarkSky International och hos markförvaltaren. Den här kartan vet inte om en väg är öppen."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "Karta över mörk himmel i Arizona" },
+      { "href": "/light-pollution-map/colorado", "label": "Karta över ljusföroreningar i Colorado" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "Karta över ljusföroreningar i Oregon och mörk himmel",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Oregon. Willamette Valley är den ljusa korridoren. Oregon Outback och parkerna i högöknet listas med sina DarkSky-sidor.",
+    "h1": "Karta över ljusföroreningar i Oregon",
+    "eyebrow": "OREGON",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Oregon är sidan för mörk himmel i Oregon. Portland och Willamette Valley håller delstatens ljusaste band. Öster om Kaskadbergen är lagret i allmänhet mörkare, och därför går posterna i högöknet inte att byta mot en avläsning i Portland."
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "Willamette Valley och högöknet",
+        "paragraphs": [
+          "Portland, Salem och Eugene ritar den ljusa dalen i en vy över hela delstaten. En sökning efter mörk himmel i Oregon som börjar i Portland behöver ett mål, inte en färg i utzoomning.",
+          "I den här ögonblicksbilden är platserna Antelope (samhälle, 2024), Cottonwood Canyon State Park (park, 2024), Oregon Caves National Monument and Preserve (park, 2024), Oregon Outback (fristad, 2024), Prineville Reservoir State Park (park, 2021) och Sisters (samhälle, 2025). Koordinaten för Cottonwood Canyon ligger i Oregon, inte i Washington."
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Vad posten Oregon Outback är",
+        "paragraphs": [
+          "Oregon Outback är lagrad som en fristad, inte som en park och inte som ett löfte om att varje tunnland öster om Kaskadbergen är lika mörkt. Sisters är ett samhälle väster om den fristadens nål, närmare Bends del av kartan. Klicka på varje nål för sig.",
+          "Vi publicerar inget uppmätt SQM för någon av dem, och vi beskriver inte vägförhållanden i Outback."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Är kartan över mörk himmel i Oregon bara Outback?",
+        "answer": "Kartan är hela delstaten. Outback är en fristadspost. Dalen är den ljusa delen."
+      },
+      {
+        "question": "Varför är flera år 2024?",
+        "answer": "Det är utnämningsåret som lagrats för de raderna. Det är inte ett observationsdatum."
+      },
+      {
+        "question": "Betyder Sisters att orten har en vildmarkshimmel?",
+        "answer": "Nej. Sisters är en samhällspost. Läs platssidan och klicka på kartan."
+      },
+      {
+        "question": "Finns det en park i Washington i den här listan för Oregon?",
+        "answer": "Nej. Washingtons egen sida förklarar att den här ögonblicksbilden inte har någon nål inne i den delstaten."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "Karta över ljusföroreningar i Washington" },
+      { "href": "/light-pollution-map/california", "label": "Karta över ljusföroreningar i Kalifornien" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "Karta över ljusföroreningar i Michigan och mörk himmel",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Michigan. Detroit och den södra nedre halvön är det ljusa området. Headlands, Keweenaw, Beaver Island och Dr. T.K. Lawless County Park listas med sina DarkSky-sidor.",
+    "h1": "Karta över ljusföroreningar i Michigan",
+    "eyebrow": "MICHIGAN",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Michigan är kartan över mörk himmel i Michigan för samma lager. Den södra delen av den nedre halvön, särskilt runt Detroit, är den ljusa regionen. Den övre halvön och den nordvästra spetsen av den nedre halvön är där du får leta efter ett mörkare klick."
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "Städerna i söder är inte den övre halvön",
+        "paragraphs": [
+          "Detroit, Ann Arbor, Lansing, Grand Rapids och korridorerna i söder dominerar strålningen. En avläsning där beskriver inte Keweenaw.",
+          "Platser i Chicago-området som Palos Preserves hamnar i Illinois i polygontestet, så de är inte poster för Michigan även om de ligger nära på en regional karta."
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "De fyra posterna för Michigan i den här ögonblicksbilden",
+        "paragraphs": [
+          "Headlands är en park, år 2011, vid den nordvästra spetsen av den nedre halvön. Dr. T.K. Lawless County Park är en park, år 2019, i söder. Keweenaw Dark Sky Park är en park, år 2022, på Keweenaw Peninsula. Beaver Island State Wildlife Research Area är en fristad, år 2024.",
+          "Fyra poster är ingen resplan. Tillträdesreglerna skiljer sig, och Beaver Island är en ö. Den här sidan beskriver inte färjor, säsonger eller en uppmätt himmel."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hur många platser i Michigan finns i ögonblicksbilden?",
+        "answer": "Fyra: Headlands, Dr. T.K. Lawless County Park, Keweenaw Dark Sky Park och Beaver Island State Wildlife Research Area."
+      },
+      {
+        "question": "Är Headlands samma slags plats som en samhällsföreskrift?",
+        "answer": "Den är lagrad som en park. Storstadsorterna i söder finns inte alls i listan för Michigan."
+      },
+      {
+        "question": "Ingår Door County?",
+        "answer": "Nej. Nålen för Newport State Park ligger i Wisconsin. Den finns på sidan för Wisconsin."
+      },
+      {
+        "question": "Kan kartan säga om den övre halvön är klar?",
+        "answer": "Den kan visa modellerat ljus. Moln kommer från ett annat underlag, och sidan för klara nätter är klimathistoria."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Karta över ljusföroreningar i Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Karta över ljusföroreningar i Ohio" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "Karta över mörk himmel i Arizona och ljusförorening",
+    "metaDescription": "Öppna kartan över mörk himmel i Arizona. Phoenix och Tucson är de ljusa sänkorna. Flagstaff och kanjon- och ökenparkerna listas med sina DarkSky-sidor.",
+    "h1": "Karta över mörk himmel i Arizona",
+    "eyebrow": "ARIZONA",
+    "lede": [
+      "Den här kartan över mörk himmel i Arizona är kartan över ljusföroreningar för Arizona. Phoenix och Tucson är de ljusa sänkorna. Coloradoplatån och öknarna i söder är andra klick. Flagstaff finns i ögonblicksbilden som ett samhälle, inte som ett påstående om att hela staden motsvarar en kanjonpark."
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "Posten för Flagstaff, och vad den inte är",
+        "paragraphs": [
+          "Flagstaff, Arizona är lagrad som Dark Sky Community med utnämningsår 2001, det tidigaste året på någon rad för Arizona i den här kopian. Flagstaff Area National Monuments är en separat parkrad, år 2016. Många söker Flagstaff som en stad med mörk himmel på grund av den samhällsposten. Posten är en belysningsutnämning. Det är inte ett SQM vi mätt i centrum, och den beskriver inte Phoenix.",
+          "Sedona, Camp Verde, Cottonwood, Big Park / Village of Oak Creek, Fountain Hills, Bisbee och Tubac är också samhällen. Fountain Hills och Apache Junction ligger i sänkan runt Phoenix. Raden för Apache Junction är en stadsnära natthimmelsplats, år 2026, för ett kommunalt komplex. Det är en liten plats, inte en mörk region."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Parkrader i ögonblicksbilden",
+        "paragraphs": [
+          "Grand Canyon National Park (2016), Grand Canyon-Parashant (2014), Petrified Forest (2018), Chiricahua (2021), Organ Pipe Cactus (2026), Oracle State Park (2014), Kartchner Caverns (2017), Pipe Spring (2021) och Tumacácori (2018) är parkrader. Saguaro National Park är lagrad som en stadsnära natthimmelsplats, år 2023, inte som kategorin park. Vi visar den lagrade kategorin i stället för att rätta den.",
+          "Året för Organ Pipe är 2026 i den här kopian. Behandla varje år som ett katalogfält, och bekräfta det på den länkade sidan innan du upprepar det."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Är Flagstaff listad som en stad med mörk himmel?",
+        "answer": "Ögonblicksbilden listar Flagstaff som Dark Sky Community, år 2001. Stad i en sökning betyder oftast den samhällskategorin. Vi lägger inte till en ranking eller en uppmätt himmel."
+      },
+      {
+        "question": "Varför ligger Saguaro inte i kategorin park?",
+        "answer": "För att ögonblicksbilden säger stadsnära. Den officiella platssidan är rätt ställe för att reda ut ordalydelsen."
+      },
+      {
+        "question": "Betyder nålen för Grand Canyon att hela parken är en klass?",
+        "answer": "Nej. En park är stor. Klicka på utsiktsplatsen du ska använda. Anläggningarna på South Rim och avlägsna punkter på nordsidan är inte samma pixel."
+      },
+      {
+        "question": "Är posterna i Phoenix mörka platser?",
+        "answer": "Fountain Hills och Apache Junction är utnämningar inne i en ljus sänka. Läs dem som poster om belysningspolicy."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Karta över mörk himmel i Utah" },
+      { "href": "/light-pollution-map/california", "label": "Karta över ljusföroreningar i Kalifornien" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "Karta över ljusföroreningar i Minnesota",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Minnesota. Twin Cities är den ljusa kärnan. Boundary Waters och Voyageurs listas med sina DarkSky-sidor.",
+    "h1": "Karta över ljusföroreningar i Minnesota",
+    "eyebrow": "MINNESOTA",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Minnesota öppnas över Minnesota. Twin Cities är den ljusa kärnan. Duluth och regionstäderna är mindre ljusa fläckar. I norr ligger de två utpekade posterna i den här ögonblicksbilden."
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "Två nordliga poster, och en kanadensisk park som inte är Minnesota",
+        "paragraphs": [
+          "Boundary Waters Canoe Area Wilderness är lagrad som en fristad, år 2020. Voyageurs National Park är lagrad som en park, år 2020. Det är raderna för Minnesota.",
+          "Quetico Provincial Park finns i det bredare datat, och dess koordinat ligger i Ontario. Det är inte en post för Minnesota. Om du korsar gränsen är det en annan parkmyndighet och en annan sida i katalogen."
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "Ta inte med en avläsning från Twin Cities norrut",
+        "paragraphs": [
+          "Ett klick i Minneapolis eller St. Paul beskriver den sänkan. Det beskriver inte en sjö i Boundary Waters. Vildmarken är inte heller noll ljus bara för att den har etiketten fristad. Klicka på området där du ska tälta, och kom ihåg att norrsken, moln och månen är skilda från det här lagret."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hur många platser i Minnesota är listade?",
+        "answer": "Två: Boundary Waters Canoe Area Wilderness och Voyageurs National Park."
+      },
+      {
+        "question": "Är Boundary Waters en uppmätt Bortle 1-plats på den här sidan?",
+        "answer": "Nej. Vi publicerar ingen uppmätt klass för den. Kartan ger ett ungefärligt värde på punkten du klickar."
+      },
+      {
+        "question": "Varför nämns Quetico?",
+        "answer": "För att det är lätt att gruppera med Boundary Waters, och det ligger inte i Minnesota i det här koordinattestet."
+      },
+      {
+        "question": "Har den här sidan ett medelvärde för Minnesota?",
+        "answer": "Nej. Vi har inte räknat ett delstatsmedel. Den nationella tabellen är ytviktad och förklaras på sidan för USA."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Karta över ljusföroreningar i Wisconsin" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "Karta över ljusföroreningar i Wisconsin",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Wisconsin. Milwaukee och Madison är de ljusa storstäderna. Newport State Park i Door County listas med sin DarkSky-sida.",
+    "h1": "Karta över ljusföroreningar i Wisconsin",
+    "eyebrow": "WISCONSIN",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Wisconsin öppnas över Wisconsin. Sydost, runt Milwaukee, och området runt Madison är den ljusa sidan. Norr är mörkare i satellitlagret, men den här ögonblicksbilden innehåller bara en utpekad plats i delstaten."
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park är den enda posten i delstaten",
+        "paragraphs": [
+          "Newport State Park är lagrad som en park, år 2017. Dess koordinat ligger i Door County, Wisconsin. Det är den enda raden för Wisconsin. Headlands och Keweenaw ligger i Michigan. Vi lånar dem inte för att få sidan att se fylligare ut.",
+          "Door County är inte Milwaukee. En natt planerad för Newport måste läsas vid Newport. Parkens tillträdesregler finns hos markförvaltaren och på den länkade platssidan."
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "Sydost är en storstadshimmel",
+        "paragraphs": [
+          "Milwaukee, Racine, Kenosha och Madison är vanliga ljusa städer i det här lagret. Lantliga countyn mellan dem och Door County är varken automatiskt utnämnda eller automatiskt mörka. Klicka på det county du syftar på."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Varför är listan för Wisconsin så kort?",
+        "answer": "För att ögonblicksbilden har en koordinat i Wisconsin. En kort lista är den ärliga listan."
+      },
+      {
+        "question": "Är Door County mörkt överallt?",
+        "answer": "Nej. Newport är en park. Resten av halvön behöver fortfarande ett klick, och ortens ljus räknas fortfarande."
+      },
+      {
+        "question": "Kan jag se Vintergatan där?",
+        "answer": "Den här sidan lovar inte det. Mörker, moln och månen måste samverka. Guiden om Vintergatan förklarar skillnaden."
+      },
+      {
+        "question": "Var finns listan för Michigan?",
+        "answer": "På kartan över ljusföroreningar i Michigan, som har sina egna fyra poster."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Karta över ljusföroreningar i Michigan" },
+      { "href": "/light-pollution-map/minnesota", "label": "Karta över ljusföroreningar i Minnesota" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "Karta över ljusföroreningar i Ohio",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Ohio. Cleveland, Columbus och Cincinnati täcker större delen av delstaten med ljus. Geauga Observatory Park och Fry Family Park listas med sina DarkSky-sidor.",
+    "h1": "Karta över ljusföroreningar i Ohio",
+    "eyebrow": "OHIO",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Ohio öppnas över en delstat med tre stora städer och många orter mellan dem. Cleveland, Columbus och Cincinnati är de ljusa fästpunkterna. En sökning efter mörk himmel i Ohio är oftast en sökning efter en ficka, inte efter en tom delstat."
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "Tre storstäder och landet mellan dem",
+        "paragraphs": [
+          "Satellitlagret över Ohio är fläckigt snarare än delat i en vild halva och en urban halva. Interstate-vägar och county-huvudorter håller strålningen utspridd. Sydöstra Ohio är ofta den mindre ljusa delen av en vy över hela delstaten, och mindre ljust är fortfarande ett klick, inte en klass vi tilldelar en region."
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "Två poster, olika kategorier",
+        "paragraphs": [
+          "Geauga Observatory Park är lagrad som en park, år 2011, öster om Cleveland. Fry Family Park är lagrad som en stadsnära natthimmelsplats, år 2021. En stadsnära natthimmelsplats kan vara ett bra belysningsprojekt inne i en ort. Det är inte en avlägsen himmel. Vi lägger inte till andra observatorier i Ohio som saknas i ögonblicksbilden."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Är Ohio för ljust för att det ska vara värt att öppna kartan?",
+        "answer": "Nej. Skillnaderna mellan en stadskärna och ett ruralt county syns fortfarande. De är bara mindre än skillnaderna i Utah eller västra Texas."
+      },
+      {
+        "question": "Vilka platser är listade?",
+        "answer": "Geauga Observatory Park och Fry Family Park. Det är hela uppsättningen för Ohio i den här kopian."
+      },
+      {
+        "question": "Lägger ni till en stadssida för Cleveland eller Columbus?",
+        "answer": "Inte i den här uppsättningen. Sök staden på kartan och läs punkten."
+      },
+      {
+        "question": "Är året för Geauga en mätning?",
+        "answer": "Nej. 2011 är utnämningsåret som lagrats med raden."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Karta över ljusföroreningar i Michigan" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "Karta över ljusföroreningar i Washington",
+    "metaDescription": "Öppna kartan över ljusföroreningar i Washington. Städerna vid Puget Sound är den ljusa sidan. Den här listan har ingen DarkSky International-plats vars nål ligger inne i delstaten.",
+    "h1": "Karta över ljusföroreningar i Washington",
+    "eyebrow": "WASHINGTON",
+    "lede": [
+      "Den här kartan över ljusföroreningar i Washington öppnas över delstaten Washington, inte över Washington, D.C. Seattle, Tacoma och resten av Puget Sound är den ljusa sidan. Olympic-halvön och landet öster om Kaskadbergen ser mörkare ut i samma lager. Mörkare är inte en utnämning."
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "Ingen utpekad nål ligger inne i delstaten i den här ögonblicksbilden",
+        "paragraphs": [
+          "Vi testade varje platskoordinat i vår kopia från DarkSky International mot delstatspolygoner. Ingen hamnar i Washington. Cottonwood Canyon State Park ligger i Oregon. Vi hittar inte på en utnämning för Olympic eller Mount Rainier för att fylla luckan.",
+          "Om en utnämning tillkom efter att den här kopian sparades saknas den här. Använd den länkade organisationen för något nyare, och använd kartan för ljusmönstret oavsett."
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "Så använder du kartan ändå",
+        "paragraphs": [
+          "Klicka på vandringsstarten eller stranden du menar. Ett klick i Seattle beskriver Seattle. Ett klick på den yttre Olympic-kusten beskriver den pixeln, fortfarande som en modell, fortfarande utan ett löfte om moln. Sidan för Oregon intill har Outback och de andra raderna för Oregon om du jämför nordväst.",
+          "Kaskadbergen påverkar vädret mer än de påverkar den här satellitprodukten. Sidan för klimatet för klara nätter är det historiska molnverktyget. Den är inte en helgprognos."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Finns det verkligen inga parker med mörk himmel i Washington?",
+        "answer": "Den här ögonblicksbilden har ingen vars koordinater ligger i delstaten. Det är inte ett påstående om framtiden, och det är inte ett påstående om att landsbygden i Washington är ljus."
+      },
+      {
+        "question": "Varför har delstaten ändå en sida?",
+        "answer": "För att ljusmönstret är verkligt och kartan kan centreras rätt. En tom utnämningslista är en del av sidan, inte ett skäl att hitta på poster."
+      },
+      {
+        "question": "Är det här Washington, D.C.?",
+        "answer": "Nej. Vyn är delstaten i nordvästra USA."
+      },
+      {
+        "question": "Var finns de närmaste listade platserna?",
+        "answer": "På kartan över ljusföroreningar i Oregon. Behandla dem inte som parker i Washington."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Karta över ljusföroreningar i Oregon" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "Parker, reservat, fristäder och samhällen med mörk himmel",
+    "metaDescription": "Bläddra bland parker, reservat, fristäder, samhällen och stadsnära natthimmelsplatser med mörk himmel på en världskarta. Varje namn länkar till sin sida hos DarkSky International.",
+    "h1": "Parker med mörk himmel",
+    "eyebrow": "KATALOG",
+    "lede": [
+      "Det här är en katalog över parker med mörk himmel och de andra platstyperna i vår ögonblicksbild av den offentliga listan hos DarkSky International: parker, reservat, fristäder, samhällen och stadsnära natthimmelsplatser. Internationella parker med mörk himmel och parker med mörk himmel i USA finns båda med när deras koordinater finns i kopian.",
+      "Kartan är kartan över parker med mörk himmel. Prickarna är ögonblicksbilden. Färgen under dem är satellitljus, inte ett certifieringslager."
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "Vad kategorierna betyder här",
+        "paragraphs": [
+          "En park med mörk himmel, ett reservat med mörk himmel och en fristad med mörk himmel är olika rader i källistan. Vi behåller den lagrade kategorin. Ett samhälle med mörk himmel är en plats med en belysningspolicy. Det kan ligga i en ljus storstad. En stadsnära natthimmelsplats är en mindre utnämning i ett upplyst område. Mörk himmel-skydd och natthimmelsreservat i vanligt tal är inte extra kategorier i det här datat. Om en rad säger reservat är det ett reservat. Om den inte gör det byter vi inte etikett.",
+          "En sökning efter stad med mörk himmel betyder ofta ett samhälle. Flagstaff är det tydligaste exemplet i den här kopian: samhälle, år 2001. Kissimmee Prairie Preserve State Park är parkraden för Florida, år 2016. Frågor om parker i Texas och Colorado hör till de delstatssidorna och till den här listan."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "Vad den här katalogen vägrar att hitta på",
+        "paragraphs": [
+          "Vi lagrar inte en silvernivå, en guldnivå eller någon annan nivå. En sökning efter en internationell park med mörk himmel på silvernivå måste besvaras på organisationens egen sida. Vi har inte heller en rad som heter International Dark Sky Discovery Center, så vi beskriver ingen sådan.",
+          "Nära mig är inte en färdigradie. Använd din position på kartan, eller sök en ort. Listan nedan är alfabetisk inom filtret, inte sorterad efter ditt hus. IDA förekommer fortfarande i äldre text. Platslänkarna vi lagrar ligger på darksky.org.",
+          "De bästa parkerna med mörk himmel i USA rangordnas inte här. En lång lista för USA är inte en ordning. Klicka på parken och läs det modellerade ljuset, och kontrollera sedan tillträde. Nationalpark i ett namn betyder att källan använde det namnet. Vi granskar inte markstatus."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vad är ett samhälle med mörk himmel?",
+        "answer": "I den här ögonblicksbilden är det en kategori för en ort eller ett distrikt som erkänts för sin belysningspolicy. Det är inte en mätning av att natthimlen där är orörd. Raden för Flagstaff är det vanliga exemplet som avses."
+      },
+      {
+        "question": "Visar ni internationella parker med mörk himmel på silvernivå?",
+        "answer": "Nej. Nivåer är inte ett fält i vår kopia. Platssidan vi länkar till kan ta upp dem. Vi gissar inte."
+      },
+      {
+        "question": "Hur hittar jag en park med mörk himmel nära mig?",
+        "answer": "Använd din position eller sök på kartan och titta på prickarna runt den vyn. Den här sidan räknar inte ut en körsträcka."
+      },
+      {
+        "question": "Ingår alla internationella platser med mörk himmel?",
+        "answer": "Bara de som finns i den här sparade ögonblicksbilden. Nyare utnämningar kan saknas. Länken på varje rad är källan för den raden."
+      },
+      {
+        "question": "Är en zon med mörk himmel samma sak som en park?",
+        "answer": "Vi kartlägger ingen separat zonprodukt. Prickarna är platser. Färgen är strålning."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Parker med mörk himmel i Texas" },
+      { "href": "/light-pollution-map/colorado", "label": "Parker med mörk himmel i Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie och andra poster i Florida" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff och andra poster i Arizona" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "Var du ser Vintergatan",
+    "metaDescription": "Lär dig när en mörkare himmel, en låg måne, klart väder och årstiden sammanfaller för Vintergatan, och öppna sedan kartan över ljusföroreningar för en plats.",
+    "h1": "Var du ser Vintergatan",
+    "eyebrow": "GUIDE",
+    "lede": [
+      "Var kan du se Vintergatan? Från en plats där himmelsglöd, månljus och moln alla är tillräckligt låga, och vid en tid på året när den ljusa delen av galaxen står över din horisont. Det finns ingen enda nål som fungerar varje natt.",
+      "Den här sidan är förklaringen. Kartan är uppslaget. En siktkarta för Vintergatan, i betydelsen ett lager som lovar galaxen, är inget den här sidan ritar."
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "Vad som måste vara sant samtidigt",
+        "paragraphs": [
+          "Du behöver en tillräckligt mörk himmel, en låg måne, en tillräckligt klar natt och att galaxen faktiskt är uppe. Bortle-klass 1–3 är de vanliga beskrivningarna för en detaljerad Vintergata. Klassen på den här sidan är en ungefärlig omräkning från satellitljus, så behandla klass 4 vid ett klick som en planeringshint. Det är inte ett löfte om att du får se galaxen den natten.",
+          "En bästa plats för att se Vintergatan nära en stad kan bara betyda mindre dåligt än centrum. Förortshimlar visar ofta de ljusaste stjärnorna och tappar ändå det dammiga bandet. Om du vill se bandet behöver du flytta dig."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "Årstid, för mellersta nordliga breddgrader",
+        "paragraphs": [
+          "Från stora delar av USA och Europa är det ljusa centrumet i Skytten ett sommarkvällsobjekt. Vinterkvällar lägger en svagare sträcka av Vintergatan över huvudet, genom området kring Orion. Vår och höst ligger däremellan. Diagrammet är en skiss för mellersta nordliga breddgrader, inte en kalender för södra halvklotet och inte ett löfte för en molnig vecka.",
+          "Stjärnkartan i realtid på den här sidan visar var bandet står för ett datum, en tid och en plats du väljer. Använd den för frågan om den är uppe. Använd kartan över ljusföroreningar för frågan om platsen är ljus. Använd en riktig prognos för moln. Vår sida för klara nätter säger bara vilka månader som historiskt haft fler klara nätter."
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "Fotografier är ett annat problem",
+        "paragraphs": [
+          "Hur man ser Vintergatan med ögat är i stort listan ovan. Hur man fotograferar Vintergatan lägger till en kamera, ett stativ och exponering. Platspanelen på kartan har en förenklad exponeringskalkylator. Den är kalibrerad mot ett publicerat exempel och märkt som en uppskattning. Den säger inte den enda korrekta slutartiden, och den här sidan hittar inte på en.",
+          "En utsiktspunkt är platsen du klickade på, plus en horisont som inte skyms av träd eller en arena. Vi har ingen lista över natursköna fickor."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Var kan du se Vintergatan nära mig?",
+        "answer": "Sök din ort på kartan och leta efter mörkare mark du faktiskt kan nå. Kontrollera sedan månen och molnen. Nära mig är en reseplaneringsfråga, inte en koordinat vi kan dela ut i förväg."
+      },
+      {
+        "question": "Vilka delstater är en startpunkt i USA?",
+        "answer": "Delstatssidorna för Utah, Arizona, Texas, Oregon och de andra visar ljusmönstret och de utpekade platser vi faktiskt har. De garanterar ändå inte galaxen."
+      },
+      {
+        "question": "Är en park med mörk himmel automatiskt en utsiktspunkt för Vintergatan?",
+        "answer": "Nej. En utnämning är inte en väderrapport, och vissa samhällsutnämningar ligger i ljusa områden."
+      },
+      {
+        "question": "Visar ni en siktkarta för Vintergatan?",
+        "answer": "Inget särskilt lager. Mörkret är kartan över ljusföroreningar. Läget på himlen är stjärnkartan. Tillsammans är de ändå inte ett ja för i natt."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "När den ljusa Vintergatan står som högst, mellersta nordliga breddgrader",
+      "caption": "Endast en skiss. Stapelhöjden antyder hur gynnsam kvällssynen av det ljusa galaxcentrumet brukar vara. Det är inte ett fotografi och inte en prognos.",
+      "labels": ["Vinter", "Vår", "Sommar", "Höst"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "Så ser en natthimmel utan ljusförorening ut",
+    "metaDescription": "Se hur en mörkare natthimmel skiljer sig från en ljus stadshimmel, och jämför sedan platser på kartan över ljusföroreningar.",
+    "h1": "Natthimmel utan ljusförorening",
+    "eyebrow": "GUIDE",
+    "lede": [
+      "En natthimmel utan ljusförorening är himlen astronomer menar med en mörk plats: Vintergatan som struktur, inte som en aning, och långt fler stjärnor än en stad visar. En himmel utan ljusförorening i strikt mening är sällsynt. Satellitkartor ser fortfarande visst ljus nästan överallt där människor bosatt sig.",
+      "Den här sidan säger med ord hur den skillnaden ser ut. Den visar inte ett fejkat före-och-efter-foto."
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "Hur himlen ser ut när ljuset ökar",
+        "paragraphs": [
+          "Under en mycket mörk himmel är Vintergatan tydlig en månlös natt och horisonten glöder inte. En förortsnatthimmel behåller oftast de ljusa stjärnorna och planeterna och tappar det svaga bandet. En stadshimmel behåller månen, de ljusaste stjärnorna och en grå eller orange bakgrund. Det är Bortle-skalans visuella steg, från klass 1 mot klass 9. Klassen på vår karta är en förenklad avläsning av satellitljus, så den matchar inte en noggrann visuell uppskattning varje gång.",
+          "Hur skulle natthimlen se ut utan ljusförorening från din ort? Öppna kartan, klicka på en mörkare fläck du kan nå och jämför den ungefärliga klassen med ett klick hemma. Det är en modelljämförelse, inte en bild av någon av himlarna."
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "Ingen ljusförorening och noll är lätta att överdriva",
+        "paragraphs": [
+          "Platser utan ljusförorening, områden utan ljusförorening och en himmel med noll ljusförorening är fraser folk använder för de mörkaste parkerna. Verkligt noll är inte något det här datat kan intyga. Även en mörk park kan se en avlägsen kupol av himmelsglöd. Lite och minst är jämförande. Använd kartan för att jämföra, och använd en sida för en utpekad plats bara för utnämningen.",
+          "Låg ljusförorening nära mig är samma uppgift som stjärnskådningssökningen: börja där du är och flytta dig sedan. Den mörkaste natthimlen på jorden är en annan fråga, och den här sidan rangordnar den inte."
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "Stegen är en förklaring, inte ett foto",
+        "paragraphs": [
+          "Staplarna använder samma slags diskreta färger som den klassiska kartstilen, från en mörk klass mot en ljus. De är inte bilder av ljusförorening och inte foton av en orörd himmel. Om du behöver klassdefinitionerna har Bortle-kartan den skrivna skalan och den interaktiva kartan på samma adress."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hur ser himlen ut utan ljusförorening?",
+        "answer": "En månlös, klar natt på en mycket mörk plats är Vintergatan lätt att se och stjärnfältet tätt. De flesta läsare har inte den himlen hemma. Kartan visar hur den modellerade ljusstyrkan ändras från plats till plats."
+      },
+      {
+        "question": "Var finns platserna med minst ljusförorening nära mig?",
+        "answer": "Använd din position på stjärnskådningssidan eller på kartan. Vi namnger inte en närmaste ort utan den punkten."
+      },
+      {
+        "question": "Finns det en karta utan ljusförorening?",
+        "answer": "Kartan över ljusföroreningar är verktyget. Mörkare färger är mindre modellerad strålning. Det finns inget lager som markerar intygat noll."
+      },
+      {
+        "question": "Hur skiljer sig det här från Bortle-sidan?",
+        "answer": "Bortle-sidan är kartan klass för klass. Den här sidan är beskrivningen i vanlig text av vad de klasserna försöker säga om vyn."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "Schematiska Bortle-steg från mörkare till ljusare",
+      "caption": "En förklaring, inte ett fotografi av någon himmel. Siffrorna är Bortle-klass 1 till 9. Klassens egen avläsning på kartan vid ett klick är en uppskattning.",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "Vad är ljusförorening?",
+    "metaDescription": "Läs vad ljusförorening är, bland annat himmelsglöd, bländning och ljus som spiller dit det inte är avsett, och öppna sedan kartan för att jämföra platser.",
+    "h1": "Vad är ljusförorening?",
+    "eyebrow": "GUIDE",
+    "lede": [
+      "Ljusförorening är slösat artificiellt ljus på natten. Det gör himlen ljusare, lyser in på platser som inte bett om det och gör stjärnorna svårare att se. Förorening av himlen och ljusförorening är samma ämne när sökningen handlar om natthimlen och inte om rök eller vatten.",
+      "En förorenad himmel över en stad är vardagsexemplet. Natthimlen i staden är oftast en ljus bakgrund plus en handfull stjärnor. Det är upplevelsen. Kartan är hur den här sidan jämför platser. Den är inte ett fotoalbum."
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "De vanliga exemplen",
+        "paragraphs": [
+          "Himmelsglöd är ljus som sprids i luften, kupolen över en stad. Bländning är ljus så starkt att det försämrar din förmåga att se. Ljusintrång är ljus som korsar in på en fastighet eller in genom ett fönster. Virrvarr är en mängd ljusa skyltar. Det är exemplen på ljusförorening som den här sidan menar. Teckningen är en skiss, inte en bild av en verklig gata.",
+          "Vi publicerar inte foton av ljusförorening, bilder eller ett galleri. En satellitkarta är en mätprodukt, inte en kamera riktad mot horisonten. Om du kom för bilder av ljusförorening, använd kartan för mönstret och behandla ett foto du ser någon annanstans som någon annans upphovsrättsskyddade bild."
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "Hur man talar om ljusförorening, och vad vi faktiskt räknar",
+        "paragraphs": [
+          "Astronomer beskriver ibland en himmel med gränsmagnitud, den svagaste stjärna en person kan se. Den här sidan omvandlar inte sin modell till en gränsmagnitud. Den utgår från NOAA VIIRS-strålning och tillämpar den förenklade logaritmiska genvägen som dokumenteras på sidan Om sidan och data, och delar sedan in det i en Bortle-klass. Ljusförorening mätt med gränsmagnitud är en annan observation. Citera inte vår klass som om den vore en sådan.",
+          "Bortle-kartan är där de nio klasserna är nedskrivna. Startsidan är världskartan. Ett år som skrivs in i en sökning öppnar ändå det här verktyget. Årslagret är sammansättningen som beskrivs på datasidan. Vi byter inte titel på det för att matcha året i sökningen."
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "Minskning är lokal och konkret",
+        "paragraphs": [
+          "Hur man minskar ljusförorening, i råden som program för mörk himmel upprepar, betyder att rikta ljuset nedåt, använda mindre av det och välja varmare lampor där en vit lampa inte behövs. Belysning för mörk himmel och armaturer som sägs följa mörk himmel är policy- och produktfraser. Den här webbplatsen certifierar inte en lampa, en kommunal föreskrift eller en etikett om att något är godkänt.",
+          "Hur man stoppar ljusförorening helt är inte en strömbrytare den här kartan kan slå om. Lösningar som fungerar är beslut i kommun och hushåll. Vår uppgift är att visa satellitmönstret och att hålla ordalydelsen kortare än påståendet."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vad är ljusförorening i en mening?",
+        "answer": "Artificiellt ljus som gör natthimlen ljusare eller spiller bortom uppgiften det sattes upp för."
+      },
+      {
+        "question": "Är förorening av himlen samma sak som luftförorening?",
+        "answer": "På den här sidan betyder förorening av himlen artificiellt ljus på natthimlen. Rök och dis påverkar också vad du ser, och de är inte den här kartan."
+      },
+      {
+        "question": "Var är bilderna?",
+        "answer": "Vi har inga jämförelsefoton. Skissen namnger typerna. Kartan visar satellitmönstret."
+      },
+      {
+        "question": "Hur ser jag skalan?",
+        "answer": "Öppna Bortle-kartan. Klassguiden och den interaktiva kartan är samma adress."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "Tre slag av slösat ljus",
+      "caption": "Schematisk bild av himmelsglöd, bländning och ljusintrång. Inte ett fotografi och inte en före-och-efter-bild av någon verklig plats.",
+      "labels": ["Himmelsglöd", "Bländning", "Ljusintrång"]
+    },
+    "toolEntry": true
+  }
+}

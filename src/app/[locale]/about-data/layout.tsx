@@ -3,19 +3,8 @@ import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/JsonLd";
 import ClientMessages from "@/i18n/ClientMessages";
 import { pageMetadata } from "@/lib/pageMetadata";
+import { toolPageCopy } from "@/content/toolPageCopy";
 import { breadcrumb, localizedUrl, webPage } from "@/lib/structuredData";
-
-const PAGE_COPY = {
-  en: {
-    title: "About & Data | Light Pollution Map",
-    description:
-      "How this light pollution map is built, what SQM and Bortle class mean here, and where the satellite and weather data comes from.",
-  },
-  zh: {
-    title: "关于本站与数据来源 | 光污染地图",
-    description: "光污染地图是怎么做出来的、SQM 和波特尔等级在本站代表什么、卫星与天气数据都来自哪里。",
-  },
-} as const;
 
 const PATH = "/about-data";
 
@@ -25,8 +14,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = locale === "zh" ? PAGE_COPY.zh : PAGE_COPY.en;
-  return pageMetadata(locale, PATH, copy);
+  const copy = toolPageCopy("about-data", locale);
+  const tHeader = await getTranslations({ locale, namespace: "siteHeader" });
+  return pageMetadata(locale, PATH, {
+    title: copy.title,
+    description: copy.description,
+    siteName: tHeader("title"),
+  });
 }
 
 export default async function AboutDataLayout({
@@ -37,7 +31,7 @@ export default async function AboutDataLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const copy = locale === "zh" ? PAGE_COPY.zh : PAGE_COPY.en;
+  const copy = toolPageCopy("about-data", locale);
   const t = await getTranslations({ locale, namespace: "aboutData" });
   const tHeader = await getTranslations({ locale, namespace: "siteHeader" });
   const url = localizedUrl(locale, PATH);

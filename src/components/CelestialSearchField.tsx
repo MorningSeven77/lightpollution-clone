@@ -50,7 +50,7 @@ export default function CelestialSearchField({ onSelect }: CelestialSearchFieldP
               <li key={r.id}>
                 <button
                   type="button"
-                  className="block w-full px-3 py-2 text-left hover:bg-zinc-800"
+                  className="block w-full px-3 py-2 text-start hover:bg-zinc-800"
                   onClick={() => {
                     onSelect(r);
                     setQuery(r.label);

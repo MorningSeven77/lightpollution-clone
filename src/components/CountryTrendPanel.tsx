@@ -97,7 +97,7 @@ export default function CountryTrendPanel({ data, darkestSqm }: CountryTrendPane
                   style={{ width: `${(b.percent / maxBortlePercent) * 100}%`, backgroundColor: `#${BORTLE_SWATCHES[b.bortleClass - 1]}` }}
                 />
               </div>
-              <span className="w-10 shrink-0 text-right text-[10px] tabular-nums text-zinc-400">{b.percent.toFixed(1)}%</span>
+              <span className="w-10 shrink-0 text-end text-[10px] tabular-nums text-zinc-400">{b.percent.toFixed(1)}%</span>
             </div>
           ))}
         </div>

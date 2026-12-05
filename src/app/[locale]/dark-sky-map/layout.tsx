@@ -3,19 +3,8 @@ import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/JsonLd";
 import ClientMessages from "@/i18n/ClientMessages";
 import { pageMetadata } from "@/lib/pageMetadata";
+import { toolPageCopy } from "@/content/toolPageCopy";
 import { breadcrumb, faqPage, localizedUrl, webPage, type QAItem } from "@/lib/structuredData";
-
-const PAGE_COPY = {
-  en: {
-    title: "Dark Sky Map – Worldwide Night-Sky Darkness",
-    description:
-      "Compare how dark the night sky looks around the world. Open the map, click a place, and read the darkness estimate.",
-  },
-  zh: {
-    title: "暗夜地图 – 全球夜空黑暗程度",
-    description: "比较世界各地的夜空有多暗。打开地图，点击一个地点，查看黑暗程度的估计。",
-  },
-} as const;
 
 const PATH = "/dark-sky-map";
 
@@ -25,8 +14,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = locale === "zh" ? PAGE_COPY.zh : PAGE_COPY.en;
-  return pageMetadata(locale, PATH, copy);
+  const copy = toolPageCopy("dark-sky-map", locale);
+  const tHeader = await getTranslations({ locale, namespace: "siteHeader" });
+  return pageMetadata(locale, PATH, {
+    title: copy.title,
+    description: copy.description,
+    siteName: tHeader("title"),
+  });
 }
 
 export default async function DarkSkyMapLayout({
@@ -37,7 +31,7 @@ export default async function DarkSkyMapLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const copy = locale === "zh" ? PAGE_COPY.zh : PAGE_COPY.en;
+  const copy = toolPageCopy("dark-sky-map", locale);
   const t = await getTranslations({ locale, namespace: "darkSkyMap" });
   const tHeader = await getTranslations({ locale, namespace: "siteHeader" });
   const url = localizedUrl(locale, PATH);

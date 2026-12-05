@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "Lichtverschmutzungskarte der USA – Nachtlichter der Vereinigten Staaten",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte der Vereinigten Staaten. Stadtachsen und ländliches Land zeigen unterschiedliche Himmel. Eigene Seiten gibt es für Texas, Kalifornien, Colorado und neun weitere Bundesstaaten.",
+    "h1": "Lichtverschmutzungskarte der USA",
+    "eyebrow": "VEREINIGTE STAATEN",
+    "lede": [
+      "Das ist die Lichtverschmutzungskarte der USA: dieselbe weltweite Schicht der Nachtlichter, hier auf die Vereinigten Staaten gelegt statt auf den ganzen Planeten. Eine Suche nach einer Lichtverschmutzungskarte der USA, einer Karte der USA bei Nacht oder einer Karte des dunklen Himmels in den USA gehört hierher. Die Startseite bleibt die weltweite Lichtverschmutzungskarte.",
+      "Dunkle Farben bedeuten weniger modelliertes, nach oben gerichtetes Licht in der jährlichen NOAA-VIIRS-Zusammensetzung. Ein Klick liefert eine angenäherte Bortle-Klasse und einen SQM-artigen Wert. Keiner der beiden Werte ist ein Messgerät, das an diesem Punkt hochgehalten wird, und keiner ist eine Vorhersage für heute Nacht."
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "Was die Nachtkarte der Vereinigten Staaten tatsächlich zeigt",
+        "paragraphs": [
+          "Die hellen Flächen folgen den Menschen. Der Korridor im Nordosten, die Städte an den Großen Seen, Florida, das Band Houston–Dallas–Austin–San Antonio in Texas und die Metropolen an der Pazifikküste tragen den größten Teil der Strahlung. Der innere Westen und die nördlichen Prärien wirken auf derselben Schicht dunkler, weil dort weniger Lichter stehen, nicht weil eine Parkausweisung das so sagt.",
+          "Eine Nachtkarte der USA im Landeszoom ist ein Übersichtsbild. Sie sagt nicht, wie der Himmel über einem Wanderparkplatz ist. Zoomen Sie hinein oder öffnen Sie eine Bundesstaatenseite und klicken Sie den Punkt an, an dem Sie stehen wollen. Alaska geht leicht unter, wenn die Ansicht auf die unteren 48 Staaten zentriert ist. In der Rangliste bleibt Alaska eine eigene Zeile."
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "Warum ein Landesmittel eine Reise schlecht beschreibt",
+        "paragraphs": [
+          "Der größte Teil der Landfläche der Vereinigten Staaten ist keine Innenstadt. Ein flächengewichteter Mittelwert würde in Richtung ländlichen Lands gezogen. Deshalb stellt diese Seite keine einzelne Landeszahl voran. Die Ranglistenseite und die Seite Über diese Karte und ihre Daten erklären die vereinfachte Umrechnung der NOAA-VIIRS-Nachtlichter. Diese Umrechnung ist keine Ablesung eines Himmelsqualitätsmessgeräts.",
+          "Wenn Sie einen Ort zum Stehen suchen, nehmen Sie eine Bundesstaatenkarte oder das Verzeichnis der Parks mit dunklem Himmel. Dort stehen Orte von DarkSky International, deren Koordinaten wir haben, jeweils mit Link zur Ortsseite."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Unterscheidet sich das von der weltweiten Lichtverschmutzungskarte?",
+        "answer": "Ja. Die Startseite ist die globale Karte der Nachtlichter. Diese Seite öffnet sich auf den Vereinigten Staaten und verlinkt die Bundesstaaten. Beide nutzen dieselbe Satellitenschicht."
+      },
+      {
+        "question": "Zeigt die Karte des dunklen Himmels in den USA zertifizierte Parks?",
+        "answer": "Die farbige Schicht ist Satellitenstrahlung. Zertifizierte Orte sind eine eigene Punktschicht aus unserem Datenstand. Die Verzeichnisseite erklärt die Kategorien und die Lücken."
+      },
+      {
+        "question": "Kann ich das als Lichtkarte der Vereinigten Staaten für eine Reise morgen nutzen?",
+        "answer": "Nutzen Sie sie, um Orte zu vergleichen. Wolken und Mond prüfen Sie im Ortsfenster der vollständigen Karte. Die Seite zu den klaren Nächten ist nur ein historisches Monatsklima, keine Vorhersage für heute Nacht."
+      },
+      {
+        "question": "Welche Bundesstaaten haben eigene Seiten?",
+        "answer": "Texas, Kalifornien, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio und Washington. Die übrigen Staaten liegen weiter auf dieser Karte. In dieser Reihe haben sie keine eigene Seite."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Lichtverschmutzungskarte von Texas" },
+      { "href": "/light-pollution-map/california", "label": "Lichtverschmutzungskarte von Kalifornien" },
+      { "href": "/light-pollution-map/colorado", "label": "Lichtverschmutzungskarte von Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Lichtverschmutzungskarte von Florida" },
+      { "href": "/light-pollution-map/utah", "label": "Karte des dunklen Himmels in Utah" },
+      { "href": "/light-pollution-map/oregon", "label": "Lichtverschmutzungskarte von Oregon" },
+      { "href": "/light-pollution-map/michigan", "label": "Lichtverschmutzungskarte von Michigan" },
+      { "href": "/light-pollution-map/arizona", "label": "Karte des dunklen Himmels in Arizona" },
+      { "href": "/light-pollution-map/minnesota", "label": "Lichtverschmutzungskarte von Minnesota" },
+      { "href": "/light-pollution-map/wisconsin", "label": "Lichtverschmutzungskarte von Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Lichtverschmutzungskarte von Ohio" },
+      { "href": "/light-pollution-map/washington", "label": "Lichtverschmutzungskarte von Washington" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "Lichtverschmutzungskarte von Texas und dunkler Himmel in Texas",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Texas. Houston, Dallas, Austin und San Antonio bilden das helle Band. Orte in Big Bend und im Hill Country sind mit Links zu ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Texas",
+    "eyebrow": "TEXAS",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Texas ist die Nachtlichtschicht, geöffnet auf Texas. Eine Suche nach der Lichtverschmutzung in Texas oder nach dem dunklen Himmel in Texas landet auf derselben Seite. Dunkler Himmel heißt hier: wo die Satellitenschicht dunkler ist, nicht eine rechtliche Ausweisung.",
+      "Der Nachthimmel in einer texanischen Stadt ist nicht der Himmel von Big Bend. Klicken Sie den Punkt an, den Sie wirklich nutzen."
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "Das helle Band und der Nachthimmel über Austin, Texas",
+        "paragraphs": [
+          "Houston, Dallas–Fort Worth, Austin und San Antonio sind die helle Gruppe auf dieser Karte. Der Nachthimmel über der Stadt Austin, Texas ist der Himmel einer großen Metropole. Unser Datenstand führt außerdem Gemeinden im Hill Country auf: Bee Cave, Dripping Springs, Wimberley Valley, Blanco, Fredericksburg, Horseshoe Bay, Jonestown und Liberty Hill, jeweils als Gemeinde mit dunklem Himmel. Das hält eine Beleuchtungspolitik fest. Es ist keine Ablesung eines Himmelsqualitätsmessgeräts und macht die Innenstadt von Austin nicht zu einem dunklen Standort.",
+          "Lakewood Village steht ebenfalls im Datenstand, nördlich des Großraums Dallas. Behandeln Sie den Eintrag genauso: Öffnen Sie die Ortsseite und klicken Sie dann die Karte an der Markierung an."
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "Westtexas und die Einträge in den Prärien",
+        "paragraphs": [
+          "Weiter westlich ist die Schicht im Allgemeinen dunkler. In diesem Datenstand ist Big Bend National Park ein Park mit dem Ausweisungsjahr 2012, neben Big Bend Ranch State Park, Black Gap Wildlife Management Area, Devils River State Natural Area — Del Norte Unit und dem Greater Big Bend International Dark Sky Reserve. Der Name des Reservats sagt international. Die Koordinate, die wir speichern, liegt in Texas. Die Grenze steht auf der Ortsseite, nicht in diesem Satz.",
+          "Caprock Canyons State Park und Copper Breaks State Park sind Einträge der Prärien, nicht von Big Bend. Enchanted Rock, South Llano River, Milton Reimers Ranch, UBarU und Lyndon B. Johnson National Historical Park liegen im Hill Country, näher an den Lichtern von Austin als an Big Bend. Die Entfernung zählt mehr als der gemeinsame Bundesstaat."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wo soll ich für einen Wert zum dunklen Himmel in Texas klicken?",
+        "answer": "Klicken Sie den Wanderparkplatz oder die Parkmarkierung an, nicht die nächste Stadt. Ein Wert in Austin beschreibt nicht Big Bend, und eine Gemeindeausweisung beschreibt nicht den Himmel."
+      },
+      {
+        "question": "Ist Big Bend in diesem Datenstand zertifiziert?",
+        "answer": "Big Bend National Park ist als Park mit dem Jahr 2012 gespeichert, und der Link führt zur Ortsseite bei DarkSky International. Den aktuellen Status und den Zugang prüfen Sie dort und beim National Park Service. Wir veröffentlichen kein gemessenes SQM für den Park."
+      },
+      {
+        "question": "Reiht diese Seite Städte in Texas?",
+        "answer": "Nein. Es gibt keine Stadtseite und keine erfundene Stadtpunktzahl. Die Karte ist die Abfrage."
+      },
+      {
+        "question": "Sagt diese Seite, ob es heute Nacht in Texas klar ist?",
+        "answer": "Nein. Die Seite der klaren Nächte ist ein historisches Monatsklima. Kurzfristige Wolken und der Mond stehen im Ortsfenster, nachdem Sie einen Punkt angeklickt haben, und auch das ist keine Garantie."
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "Lichtverschmutzungskarte von Kalifornien und dunkler Himmel",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Kalifornien. Die Küstenstädte von San Diego bis zur Bay Area sind die helle Seite. Death Valley, Joshua Tree und Anza-Borrego sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Kalifornien",
+    "eyebrow": "KALIFORNIEN",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Kalifornien öffnet sich auf Kalifornien. Eine Karte des dunklen Himmels in Kalifornien meint dieselbe Ansicht. Die Metropolen an der Pazifikküste sind der helle Teil des Staates. Die Wüstenparks sind ein anderer Klick."
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "Küstenmetropolen und Wüsten im Landesinneren",
+        "paragraphs": [
+          "Los Angeles, die Bay Area, San Diego und die Städte des Central Valley tragen den größten Teil der Strahlung, die eine landesweite Ansicht zeigt. Ein dunkler Wert entsteht nicht, indem man über diese Becken schwenkt. Man muss sie verlassen.",
+          "In diesem Datenstand sind die Park- und Gemeindemarkierungen in Kalifornien: Anza-Borrego Desert State Park (kein Ausweisungsjahr gespeichert), Borrego Springs (Gemeinde, 2009), Death Valley National Park (Park, 2013), Joshua Tree National Park (Park, 2017) und Julian (Gemeinde, 2021). Great Basin National Park steht nicht in dieser Liste. Seine Koordinate liegt in Nevada."
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "Wie man eine Markierung liest",
+        "paragraphs": [
+          "Borrego Springs und Julian sind Gemeindeausweisungen neben Wüstenparks. Ein Gemeindeeintrag ist eine Beleuchtungspolitik. Death Valley und Joshua Tree sind als Parks gespeichert. Anza-Borrego hat die Kategorie Park und in unserer Kopie ein leeres Jahr. Diese Seite erfindet keines.",
+          "Klicken Sie die Markierung für eine angenäherte Klasse an. Parkregeln, Straßensperrungen und Gebühren stehen auf der Seite der Flächenverwaltung, nicht hier. Die Staatsseite behauptet kein durchschnittliches SQM für Kalifornien."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Warum ist die Karte des dunklen Himmels in Kalifornien entlang der Küste so hell?",
+        "answer": "Weil der Satellit die Küstenstädte sieht. Dunkelheit auf dieser Karte liegt im Landesinneren und in den Wüsten, und nur ein Klick am tatsächlichen Punkt ist ein Wert."
+      },
+      {
+        "question": "Ist jeder Wüstenpark aufgeführt?",
+        "answer": "Nur Orte, die in unserem Datenstand von DarkSky International vorkommen. Fehlen ist kein Beweis, dass ein Park keinen dunklen Himmel hat. Es heißt, wir nennen ihn nicht ausgewiesen."
+      },
+      {
+        "question": "Garantieren Julian oder Borrego Springs einen dunklen Himmel?",
+        "answer": "Nein. Das sind Gemeindeeinträge. Nutzen Sie die Karte an der Markierung und die verlinkte Ortsseite."
+      },
+      {
+        "question": "Wo ist die Weltkarte?",
+        "answer": "Die Startseite ist die Weltkarte. Diese Seite ist nur der Ausschnitt Kalifornien."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Lichtverschmutzungskarte von Oregon" },
+      { "href": "/light-pollution-map/arizona", "label": "Karte des dunklen Himmels in Arizona" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "Lichtverschmutzungskarte von Colorado und der Nachthimmel dort",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Colorado für den Nachthimmel des Staates. Die Front Range, einschließlich Denver, ist der helle Korridor. Parks und Orte im Westen sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Colorado",
+    "eyebrow": "COLORADO",
+    "lede": [
+      "Diese Seite ist die Lichtverschmutzungskarte von Colorado, für eine Frage nach dem Himmel oder dem Nachthimmel in Colorado, die eigentlich die Außenbeleuchtung meint. Dunkler Himmel in Colorado und die Karte des dunklen Himmels dort landen ebenfalls hier. Es ist keine Wetterseite und keine Sternkarte."
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "Die Front Range ist der helle Teil des Himmels in Colorado",
+        "paragraphs": [
+          "Denver, Boulder und Colorado Springs liegen an der Front Range, und dieser Korridor ist das helle Rückgrat des Staates auf dieser Schicht. Ein Nachthimmel in Colorado, den man für die Milchstraße will, ist meist nicht der Himmel über der Innenstadt von Denver. Wer Sternegucken rund um Denver sucht, sollte die Stadt als Startpunkt nehmen, ein Ziel im Westen oder in den Prärien anklicken und diesen Punkt lesen.",
+          "Orte im Datenstand können trotzdem Gemeinden in oder nahe beleuchteten Gebieten sein. Breckenridge und Old Snowmass sind Gemeindeeinträge. Ein Ausweisungsjahr ist keine Himmelsmessung."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Einträge abseits der Front Range",
+        "paragraphs": [
+          "Dieser Datenstand enthält Black Canyon of the Gunnison, Curecanti, Great Sand Dunes, Mesa Verde, Florissant Fossil Beds, Browns Canyon, Chimney Rock, Gunnison Gorge und Dinosaur National Monument, dazu Gemeinden wie Westcliffe und Silver Cliff, Crestone, Norwood, Nucla und Naturita, Ridgway und Paonia. Die gespeicherte Markierung von Dinosaur National Monument liegt in Colorado. Das Monument selbst reicht auch nach Utah. Nutzen Sie die Ortsseite für die Seite, die Sie besuchen.",
+          "Jackson Lake State Park liegt auf der Prärieseite der Front Range, näher am Korridor als die westlichen Einträge. Behandeln Sie nicht jede Markierung in Colorado als gleich dunkel. Klicken Sie jede einzeln an."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Was sagt das über den Nachthimmel in Colorado?",
+        "answer": "Es zeigt modelliertes Außenlicht, kein Foto des Himmels in Colorado. Die Front Range ist hell. Viele der gespeicherten Parkmarkierungen liegen in den Bergen und im Süden."
+      },
+      {
+        "question": "Ist Denver in diesem Datensatz eine Stadt mit dunklem Himmel?",
+        "answer": "Nein. Denver ist in unserem Datenstand kein ausgewiesener Ort. Es ist eine helle Metropole auf der Satellitenschicht."
+      },
+      {
+        "question": "Sind Westcliffe und Silver Cliff dasselbe wie ein Wildnispark?",
+        "answer": "Sie sind als Gemeinde gespeichert, Jahr 2015. Das ist ein Eintrag zur Beleuchtungspolitik. Lesen Sie die Ortsseite, bevor Sie eine Nacht dort planen."
+      },
+      {
+        "question": "Wohin gehen Suchen nach Sternegucken in Colorado?",
+        "answer": "Die Seite der besten Orte ist die Suche in der Nähe, einschließlich Anfragen zu Colorado und Denver. Diese Seite ist die Staatskarte, die solche Anfragen als Nächstes öffnen können."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Karte des dunklen Himmels in Utah" },
+      { "href": "/best-places-to-stargaze", "label": "Orte zum Sternegucken, auch in Colorado und Denver" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "Lichtverschmutzungskarte von Florida und dunkler Himmel in Florida",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Florida. Miami, Tampa, Orlando und Jacksonville tragen die meisten Lichter. Kissimmee Prairie und Big Cypress sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Florida",
+    "eyebrow": "FLORIDA",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Florida ist die Ansicht des dunklen Himmels in Florida auf derselben Satellitenschicht. Die Halbinsel ist hell, weil die Städte an beiden Küsten und durch den inneren Korridor liegen. Ein dunkler Himmel in Florida ist auf dieser Karte ein bestimmter Klick im Landesinneren oder in einem Schutzgebiet, kein landesweiter Zustand."
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "Wo die Halbinsel hell ist",
+        "paragraphs": [
+          "Miami–Fort Lauderdale, Tampa Bay, Orlando und Jacksonville sind die großen hellen Flächen. Küsteninseln, die am Tag leer wirken, können trotzdem im Leuchten einer Metropole liegen. Lesen Sie einen landesweiten Zoom nicht so, als wäre Florida entweder ganz dunkel oder ganz hell."
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie und die anderen Einträge in Florida",
+        "paragraphs": [
+          "Unser Datenstand hat drei Orte in Florida. Kissimmee Prairie Preserve State Park ist ein Park, Jahr 2016. Big Cypress National Preserve ist ein Park, Jahr 2016. Groveland ist eine Gemeinde, Jahr 2023, und liegt auf der Orlando-Seite des Staates. Ein Gemeindelabel dort ist kein Wildnisanspruch.",
+          "Kissimmee Prairie ist der Ort, den Leute mit dem Namen des Schutzgebiets für dunklen Himmel meinen. Wir speichern Kategorie und Jahr und verlinken die Seite von DarkSky International. Wir speichern keine Torzeiten, keine Brandsperrungen und kein gemessenes SQM. Stephen C. Foster State Park liegt in diesem Koordinatentest in Georgia und ist deshalb nicht als Florida aufgeführt."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ist Florida ein Staat mit dunklem Himmel?",
+        "answer": "Die Karte sagt nein für die großen Metropolen und sagt nichts Automatisches über ein Schutzgebiet. Öffnen Sie Kissimmee Prairie oder Big Cypress und klicken Sie."
+      },
+      {
+        "question": "Was ist für den dunklen Himmel in Florida aufgeführt?",
+        "answer": "Kissimmee Prairie Preserve State Park, Big Cypress National Preserve und die Gemeinde Groveland. Das ist der gesamte Florida-Satz in diesem Datenstand."
+      },
+      {
+        "question": "Wird die Prärie an diesem Wochenende klar sein?",
+        "answer": "Das kann diese Seite nicht sagen. Nutzen Sie vor der Reise eine Vorhersage. Unsere Seite klarer Nächte nennt nur den historischen Anteil klarer Nächte nach Monat."
+      },
+      {
+        "question": "Warum ist die Karte im landesweiten Zoom so hell?",
+        "answer": "Stadtlicht bedeckt einen großen Teil einer kleinen Halbinsel. Zoomen Sie hinein, bevor Sie einen Punkt beurteilen."
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "Karte des dunklen Himmels in Utah und Lichtverschmutzungskarte",
+    "metaDescription": "Öffnen Sie die Karte des dunklen Himmels in Utah. Die Wasatch Front ist das helle Band. Canyon-Parks, darunter Natural Bridges, sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Karte des dunklen Himmels in Utah",
+    "eyebrow": "UTAH",
+    "lede": [
+      "Diese Karte des dunklen Himmels in Utah ist zugleich die Lichtverschmutzungskarte von Utah. Die beiden Formulierungen sind ein Werkzeug. Im nördlichen Utah an der Wasatch Front türmen sich die Lichter. Im südlichen und östlichen Canyonland sitzen die meisten Parkmarkierungen unseres Datenstands."
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "Wasatch Front und Colorado-Plateau",
+        "paragraphs": [
+          "Salt Lake City, die Gemeinden nördlich und südlich davon und Utah Valley sind das helle Band. Antelope Island, East Canyon, Jordanelle, Rockport, Steinaker und Timpanogos Cave sind in diesem Datenstand gespeichert und liegen näher an diesem Band als die südlichen Parks. Timpanogos Cave ist als urbaner Nachthimmelort gespeichert, Jahr 2020, nicht als abgelegener Park. Snow Canyon ist als urban gespeichert, Jahr 2025.",
+          "Eine Markierung nahe einer Metropole ist ein Ausweisungseintrag. Klicken Sie sie an, bevor Sie annehmen, der Himmel gleiche einem Canyon-Park."
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "Canyon-Parks im Datenstand",
+        "paragraphs": [
+          "Natural Bridges National Monument ist ein Park mit dem Jahr 2007, dem frühesten für Utah gespeicherten Parkjahr in dieser Kopie. Arches, Bryce Canyon, Canyonlands, Capitol Reef und Zion sind Parks mit späteren Jahren. Ebenso Cedar Breaks, Dead Horse Point, Goblin Valley, Goosenecks, Hovenweep, Rainbow Bridge (Schutzgebiet) und Fremont Indian State Park. Die Markierung von Hovenweep liegt in Utah. Das Monument liegt an der Linie zu Colorado. Prüfen Sie, welche Einheit Sie besuchen.",
+          "Moab, Bluff, Springdale, Torrey, Helper und Castle Valley sind Gemeinden. Das Gemeindejahr von Moab in diesem Datenstand ist 2024. Die Stadt liegt neben Canyon-Parks und neben ihren eigenen Lichtern. Das Label ist keine Himmelsmessung."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Welches ist das älteste Parkjahr von Utah in diesem Datenstand?",
+        "answer": "Natural Bridges National Monument ist als 2007 gespeichert. Das ist eine Tatsache über unsere Kopie des Verzeichnisses, keine aktuelle Prüfung."
+      },
+      {
+        "question": "Heißt eine lange Liste, dass der ganze Staat dunkel ist?",
+        "answer": "Nein. Die Wasatch Front ist hell. Die Liste sind Ausweisungen, und mehrere davon liegen nahe bei Städten."
+      },
+      {
+        "question": "Ist ein leeres Jahr ein Fehler?",
+        "answer": "Antelope Island hat in diesem Datenstand kein Jahr. Wir lassen es leer, statt eines einzusetzen."
+      },
+      {
+        "question": "Wo prüfe ich den Zugang?",
+        "answer": "Auf der verlinkten Seite von DarkSky International und bei der Flächenverwaltung. Diese Karte weiß nicht, ob eine Straße offen ist."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "Karte des dunklen Himmels in Arizona" },
+      { "href": "/light-pollution-map/colorado", "label": "Lichtverschmutzungskarte von Colorado" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "Lichtverschmutzungskarte von Oregon und dunkler Himmel in Oregon",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Oregon. Das Willamette Valley ist der helle Korridor. Das Oregon Outback und die Parks der Hochwüste sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Oregon",
+    "eyebrow": "OREGON",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Oregon ist die Seite zum dunklen Himmel in Oregon. Portland und das Willamette Valley tragen das hellste Band des Staates. Östlich der Cascades ist die Schicht im Allgemeinen dunkler. Deshalb sind die Einträge der Hochwüste nicht mit einem Wert aus Portland austauschbar."
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "Willamette Valley und die Hochwüste",
+        "paragraphs": [
+          "Portland, Salem und Eugene bestimmen das helle Tal in der landesweiten Ansicht. Eine Suche nach dunklem Himmel in Oregon, die in Portland beginnt, braucht ein Ziel, nicht eine Farbe im herausgezoomten Bild.",
+          "In diesem Datenstand sind die Orte: Antelope (Gemeinde, 2024), Cottonwood Canyon State Park (Park, 2024), Oregon Caves National Monument and Preserve (Park, 2024), das Oregon Outback (Schutzgebiet, 2024), Prineville Reservoir State Park (Park, 2021) und Sisters (Gemeinde, 2025). Die Koordinate von Cottonwood Canyon liegt in Oregon, nicht in Washington."
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Was der Eintrag Oregon Outback ist",
+        "paragraphs": [
+          "Das Oregon Outback ist als Schutzgebiet gespeichert, nicht als Park und nicht als Versprechen, dass jeder Flecken Land östlich der Cascades gleich dunkel ist. Sisters ist eine Gemeinde westlich der Markierung dieses Schutzgebiets, näher an der Region von Bend auf der Karte. Klicken Sie jede Markierung getrennt an.",
+          "Wir veröffentlichen für keinen dieser Orte ein gemessenes SQM und beschreiben keine Straßenverhältnisse im Outback."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ist die Karte des dunklen Himmels in Oregon nur das Outback?",
+        "answer": "Die Karte ist der ganze Staat. Das Outback ist ein Schutzgebietseintrag. Das Tal ist der helle Teil."
+      },
+      {
+        "question": "Warum sind mehrere Jahre 2024?",
+        "answer": "Das ist das Ausweisungsjahr, das für diese Zeilen gespeichert ist. Es ist kein Beobachtungsdatum."
+      },
+      {
+        "question": "Heißt Sisters, dass der Ort einen Wildnishimmel hat?",
+        "answer": "Nein. Sisters ist ein Gemeindeeintrag. Lesen Sie die Ortsseite und klicken Sie die Karte an."
+      },
+      {
+        "question": "Steht ein Park aus Washington in dieser Oregon-Liste?",
+        "answer": "Nein. Die eigene Seite von Washington erklärt, dass dieser Datenstand keine Markierung in diesem Staat hat."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "Lichtverschmutzungskarte von Washington" },
+      { "href": "/light-pollution-map/california", "label": "Lichtverschmutzungskarte von Kalifornien" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "Lichtverschmutzungskarte von Michigan und Karte des dunklen Himmels",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Michigan. Detroit und die südliche untere Halbinsel sind das helle Gebiet. Headlands, Keweenaw, Beaver Island und Dr. T.K. Lawless County Park sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Michigan",
+    "eyebrow": "MICHIGAN",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Michigan ist die Karte des dunklen Himmels in Michigan für dieselbe Schicht. Die südliche untere Halbinsel, vor allem um Detroit, ist die helle Region. Die obere Halbinsel und die Nordwestspitze der unteren Halbinsel sind die Gegend, in der Sie nach einem dunkleren Klick suchen."
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "Die Städte im Süden sind nicht die obere Halbinsel",
+        "paragraphs": [
+          "Detroit, Ann Arbor, Lansing, Grand Rapids und die südlichen Interstate-Korridore bestimmen die Strahlung. Ein Wert dort beschreibt nicht die Keweenaw.",
+          "Orte aus dem Raum Chicago wie Palos Preserves fallen im Polygontest nach Illinois und sind deshalb keine Michigan-Einträge, auch wenn sie auf einer Regionalkarte nahe liegen."
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "Die vier Michigan-Einträge in diesem Datenstand",
+        "paragraphs": [
+          "Headlands ist ein Park, Jahr 2011, an der Nordwestspitze der unteren Halbinsel. Dr. T.K. Lawless County Park ist ein Park, Jahr 2019, im Süden. Keweenaw Dark Sky Park ist ein Park, Jahr 2022, auf der Keweenaw-Halbinsel. Beaver Island State Wildlife Research Area ist ein Schutzgebiet, Jahr 2024.",
+          "Vier Einträge sind kein Reiseplan. Die Zugangsregeln unterscheiden sich, und Beaver Island ist eine Insel. Diese Seite beschreibt keine Fähren, keine Saisons und keinen gemessenen Himmel."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wie viele Orte in Michigan stehen im Datenstand?",
+        "answer": "Vier: Headlands, Dr. T.K. Lawless County Park, Keweenaw Dark Sky Park und Beaver Island State Wildlife Research Area."
+      },
+      {
+        "question": "Ist Headlands dieselbe Art Ort wie eine Gemeindesatzung?",
+        "answer": "Es ist als Park gespeichert. Die südlichen Metropolen stehen in der Michigan-Liste überhaupt nicht."
+      },
+      {
+        "question": "Gehört Door County dazu?",
+        "answer": "Nein. Die Markierung von Newport State Park liegt in Wisconsin. Sie steht auf der Wisconsin-Seite."
+      },
+      {
+        "question": "Kann die Karte sagen, ob die obere Halbinsel klar ist?",
+        "answer": "Sie kann modelliertes Licht zeigen. Wolken sind ein anderer Datensatz, und die Seite der klaren Nächte ist Klimageschichte, keine Vorhersage."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Lichtverschmutzungskarte von Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Lichtverschmutzungskarte von Ohio" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "Karte des dunklen Himmels in Arizona und Lichtverschmutzungskarte",
+    "metaDescription": "Öffnen Sie die Karte des dunklen Himmels in Arizona. Phoenix und Tucson sind die hellen Becken. Flagstaff und die Canyon- und Wüstenparks sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Karte des dunklen Himmels in Arizona",
+    "eyebrow": "ARIZONA",
+    "lede": [
+      "Diese Karte des dunklen Himmels in Arizona ist die Lichtverschmutzungskarte für Arizona. Phoenix und Tucson sind die hellen Becken. Das Colorado-Plateau und die südlichen Wüsten sind andere Klicks. Flagstaff steht im Datenstand als Gemeinde, nicht als Behauptung, die ganze Stadt gleiche einem Canyon-Park."
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "Der Eintrag von Flagstaff, und was er nicht ist",
+        "paragraphs": [
+          "Flagstaff, Arizona ist als Gemeinde mit dunklem Himmel gespeichert, Ausweisungsjahr 2001, das früheste Jahr in jeder Arizona-Zeile dieser Kopie. Flagstaff Area National Monuments sind eine eigene Parkzeile, Jahr 2016. Leute suchen Flagstaff als Stadt mit dunklem Himmel wegen dieses Gemeindeeintrags. Der Eintrag ist eine Beleuchtungsausweisung. Es ist kein SQM, das wir in der Innenstadt gemessen haben, und er beschreibt nicht Phoenix.",
+          "Sedona, Camp Verde, Cottonwood, Big Park / Village of Oak Creek, Fountain Hills, Bisbee und Tubac sind ebenfalls Gemeinden. Fountain Hills und Apache Junction liegen im Becken von Phoenix. Die Zeile von Apache Junction ist ein urbaner Nachthimmelort, Jahr 2026, für einen kommunalen Komplex. Das ist ein kleiner Standort, keine dunkle Region."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Parkzeilen im Datenstand",
+        "paragraphs": [
+          "Grand Canyon National Park (2016), Grand Canyon-Parashant (2014), Petrified Forest (2018), Chiricahua (2021), Organ Pipe Cactus (2026), Oracle State Park (2014), Kartchner Caverns (2017), Pipe Spring (2021) und Tumacácori (2018) sind Parkzeilen. Saguaro National Park ist als urbaner Nachthimmelort gespeichert, Jahr 2023, nicht in der Parkkategorie. Wir zeigen die gespeicherte Kategorie, statt sie umzubenennen.",
+          "Das Jahr von Organ Pipe ist in dieser Kopie 2026. Behandeln Sie jedes Jahr als Verzeichnisfeld und bestätigen Sie es auf der verlinkten Seite, bevor Sie es weitergeben."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ist Flagstaff als Stadt mit dunklem Himmel aufgeführt?",
+        "answer": "Der Datenstand führt Flagstaff als Gemeinde mit dunklem Himmel auf, Jahr 2001. Stadt in einer Suche meint meist diese Gemeindekategorie. Wir fügen keine Rangliste und keinen gemessenen Himmel hinzu."
+      },
+      {
+        "question": "Warum steht Saguaro nicht in der Parkkategorie?",
+        "answer": "Weil der Datenstand urban sagt. Die offizielle Ortsseite ist der Ort, um die Formulierung zu klären."
+      },
+      {
+        "question": "Heißt die Markierung des Grand Canyon, dass der ganze Park eine Klasse ist?",
+        "answer": "Nein. Ein Park ist groß. Klicken Sie den Aussichtspunkt an, den Sie nutzen werden. Die Einrichtungen am South Rim und abgelegene Punkte auf der Nordseite sind nicht dasselbe Pixel."
+      },
+      {
+        "question": "Sind die Einträge bei Phoenix dunkle Standorte?",
+        "answer": "Fountain Hills und Apache Junction sind Ausweisungen in einem hellen Becken. Lesen Sie sie als Einträge zur Beleuchtungspolitik."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Karte des dunklen Himmels in Utah" },
+      { "href": "/light-pollution-map/california", "label": "Lichtverschmutzungskarte von Kalifornien" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "Lichtverschmutzungskarte von Minnesota",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Minnesota. Die Twin Cities sind der helle Kern. Boundary Waters und Voyageurs sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Minnesota",
+    "eyebrow": "MINNESOTA",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Minnesota öffnet sich auf Minnesota. Die Twin Cities sind der helle Kern. Duluth und die regionalen Städte sind kleinere helle Flecken. Im Norden liegen die beiden ausgewiesenen Einträge dieses Datenstands."
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "Zwei nördliche Einträge und ein kanadischer Park, der nicht Minnesota ist",
+        "paragraphs": [
+          "Die Boundary Waters Canoe Area Wilderness ist als Schutzgebiet gespeichert, Jahr 2020. Voyageurs National Park ist als Park gespeichert, Jahr 2020. Das sind die Zeilen von Minnesota.",
+          "Quetico Provincial Park steht im weiteren Datensatz, und seine Koordinate liegt in Ontario. Es ist kein Eintrag von Minnesota. Wenn Sie die Grenze überqueren, ist das eine andere Parkbehörde und eine andere Seite im Verzeichnis."
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "Tragen Sie einen Wert aus den Twin Cities nicht nach Norden",
+        "paragraphs": [
+          "Ein Klick in Minneapolis oder St. Paul beschreibt dieses Becken. Er beschreibt nicht einen See in den Boundary Waters. Die Wildnis ist auch durch ein Schutzgebietslabel nicht null Licht. Klicken Sie das Gebiet an, in dem Sie zelten werden, und denken Sie daran, dass Polarlicht, Wolken und der Mond von dieser Schicht getrennt sind."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wie viele Orte in Minnesota sind aufgeführt?",
+        "answer": "Zwei: Boundary Waters Canoe Area Wilderness und Voyageurs National Park."
+      },
+      {
+        "question": "Ist die Boundary Waters auf dieser Seite ein gemessener Bortle-1-Ort?",
+        "answer": "Nein. Wir veröffentlichen keine gemessene Klasse dafür. Die Karte gibt am angeklickten Punkt einen angenäherten Wert."
+      },
+      {
+        "question": "Warum Quetico erwähnen?",
+        "answer": "Weil man es leicht mit den Boundary Waters zusammenlegt, und es in diesem Koordinatentest nicht in Minnesota liegt."
+      },
+      {
+        "question": "Enthält diese Seite einen Durchschnitt für Minnesota?",
+        "answer": "Nein. Wir haben keinen Staatsdurchschnitt berechnet. Die nationale Tabelle ist flächengewichtet und wird auf der USA-Seite erklärt."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Lichtverschmutzungskarte von Wisconsin" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "Lichtverschmutzungskarte von Wisconsin",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Wisconsin. Milwaukee und Madison sind die hellen Metropolen. Newport State Park in Door County ist mit seiner DarkSky-Seite aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Wisconsin",
+    "eyebrow": "WISCONSIN",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Wisconsin öffnet sich auf Wisconsin. Der Südosten um Milwaukee und der Raum Madison sind die helle Seite. Der Norden ist auf der Satellitenschicht dunkler, doch dieser Datenstand enthält nur einen ausgewiesenen Ort im Staat."
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park ist der einzige Eintrag im Staat",
+        "paragraphs": [
+          "Newport State Park ist als Park gespeichert, Jahr 2017. Seine Koordinate liegt in Door County, Wisconsin. Es ist die einzige Wisconsin-Zeile. Headlands und Keweenaw liegen in Michigan. Wir übernehmen sie nicht, um diese Seite voller aussehen zu lassen.",
+          "Door County ist nicht Milwaukee. Eine Nacht, die für Newport geplant ist, muss in Newport gelesen werden. Die Zugangsregeln des Parks stehen auf der Seite der Flächenverwaltung und auf der verlinkten Ortsseite."
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "Der Südosten ist ein Metropolenhimmel",
+        "paragraphs": [
+          "Milwaukee, Racine, Kenosha und Madison sind auf dieser Schicht gewöhnliche helle Städte. Ländliche Countys zwischen ihnen und Door County sind nicht automatisch ausgewiesen und nicht automatisch dunkel. Klicken Sie das County an, das Sie meinen."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Warum ist die Wisconsin-Liste so kurz?",
+        "answer": "Weil der Datenstand eine Wisconsin-Koordinate hat. Eine kurze Liste ist die ehrliche Liste."
+      },
+      {
+        "question": "Ist Door County überall dunkel?",
+        "answer": "Nein. Newport ist ein Park. Der Rest der Halbinsel braucht weiter einen Klick, und die Lichter der Orte zählen weiterhin."
+      },
+      {
+        "question": "Kann ich dort die Milchstraße sehen?",
+        "answer": "Diese Seite verspricht das nicht. Dunkelheit, Wolken und der Mond müssen zusammenpassen. Der Ratgeber zur Milchstraße erklärt den Unterschied."
+      },
+      {
+        "question": "Wo ist die Michigan-Liste?",
+        "answer": "Auf der Lichtverschmutzungskarte von Michigan, die ihre eigenen vier Einträge hat."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Lichtverschmutzungskarte von Michigan" },
+      { "href": "/light-pollution-map/minnesota", "label": "Lichtverschmutzungskarte von Minnesota" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "Lichtverschmutzungskarte von Ohio",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Ohio. Cleveland, Columbus und Cincinnati bedecken den größten Teil des Staates mit Licht. Geauga Observatory Park und Fry Family Park sind mit ihren DarkSky-Seiten aufgeführt.",
+    "h1": "Lichtverschmutzungskarte von Ohio",
+    "eyebrow": "OHIO",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Ohio öffnet sich auf einen Staat mit drei großen Metropolen und vielen Orten dazwischen. Cleveland, Columbus und Cincinnati sind die hellen Anker. Eine Suche nach dunklem Himmel in Ohio sucht meist einen dunkleren Fleck, nicht einen leeren Staat."
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "Drei Metropolen und das Land dazwischen",
+        "paragraphs": [
+          "Die Satellitenschicht über Ohio ist fleckig, nicht in eine wilde und eine städtische Hälfte geteilt. Interstates und die Hauptorte der Countys halten die Strahlung verteilt. Der Südosten von Ohio ist in der landesweiten Ansicht oft der weniger helle Teil, und weniger hell bleibt ein Klick, keine Klasse, die wir einer Region zuweisen."
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "Zwei Einträge, unterschiedliche Kategorien",
+        "paragraphs": [
+          "Geauga Observatory Park ist als Park gespeichert, Jahr 2011, östlich von Cleveland. Fry Family Park ist als urbaner Nachthimmelort gespeichert, Jahr 2021. Ein urbaner Nachthimmelort kann ein gutes Beleuchtungsprojekt in einer Stadt sein. Er ist kein abgelegener Himmel. Wir fügen keine anderen Sternwarten in Ohio hinzu, die im Datenstand fehlen."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ist Ohio zu hell, um die Karte überhaupt zu öffnen?",
+        "answer": "Nein. Die Unterschiede zwischen einer Innenstadt und einem ländlichen County zeigen sich weiter. Sie sind nur kleiner als die Unterschiede in Utah oder im Westen von Texas."
+      },
+      {
+        "question": "Welche Orte sind aufgeführt?",
+        "answer": "Geauga Observatory Park und Fry Family Park. Das ist der vollständige Ohio-Satz in dieser Kopie."
+      },
+      {
+        "question": "Kommt eine Stadtseite für Cleveland oder Columbus?",
+        "answer": "Nicht in dieser Reihe. Suchen Sie die Stadt auf der Karte und lesen Sie den Punkt."
+      },
+      {
+        "question": "Ist das Jahr von Geauga eine Messung?",
+        "answer": "Nein. 2011 ist das Ausweisungsjahr, das mit der Zeile gespeichert ist."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Lichtverschmutzungskarte von Michigan" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "Lichtverschmutzungskarte von Washington",
+    "metaDescription": "Öffnen Sie die Lichtverschmutzungskarte von Washington. Die Städte am Puget Sound sind die helle Seite. Diese Liste hat keinen Ort von DarkSky International, dessen Markierung im Staat liegt.",
+    "h1": "Lichtverschmutzungskarte von Washington",
+    "eyebrow": "WASHINGTON",
+    "lede": [
+      "Diese Lichtverschmutzungskarte von Washington öffnet sich auf den Bundesstaat Washington, nicht auf Washington, D.C. Seattle, Tacoma und der übrige Puget Sound sind die helle Seite. Die Olympic Peninsula und das Land östlich der Cascades wirken auf derselben Schicht dunkler. Dunkler ist keine Ausweisung."
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "In diesem Datenstand liegt keine ausgewiesene Markierung im Staat",
+        "paragraphs": [
+          "Wir haben jede Ortskoordinate in unserer Kopie von DarkSky International gegen die Staatspolygone geprüft. Keine liegt in Washington. Cottonwood Canyon State Park liegt in Oregon. Wir erfinden keine Ausweisung für Olympic oder Mount Rainier, um die Lücke zu füllen.",
+          "Wenn eine Ausweisung nach dem Speichern dieser Kopie hinzukam, fehlt sie hier. Nutzen Sie die verlinkte Organisation für alles Neuere, und nutzen Sie die Karte für das Lichtmuster unabhängig davon."
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "Wie Sie die Karte trotzdem nutzen",
+        "paragraphs": [
+          "Klicken Sie den Wanderparkplatz oder das Ufer an, das Sie meinen. Ein Klick in Seattle beschreibt Seattle. Ein Klick an der äußeren Küste der Olympic Peninsula beschreibt dieses Pixel, weiter als Modell, weiter ohne Versprechen über Wolken. Die benachbarte Oregon-Seite hat das Outback und die anderen Oregon-Zeilen, wenn Sie den Nordwesten vergleichen.",
+          "Die Cascades beeinflussen das Wetter stärker als dieses Satellitenprodukt. Die Seite zum Klima klarer Nächte ist das historische Werkzeug für Wolken. Sie ist keine Vorhersage für das Wochenende."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Gibt es wirklich keine Parks mit dunklem Himmel in Washington?",
+        "answer": "Dieser Datenstand hat keinen, dessen Koordinaten im Staat liegen. Das ist keine Aussage über die Zukunft und keine Aussage, dass das ländliche Washington hell ist."
+      },
+      {
+        "question": "Warum hat der Staat trotzdem eine Seite?",
+        "answer": "Weil das Lichtmuster real ist und die Karte richtig zentriert werden kann. Eine leere Ausweisungsliste ist Teil der Seite, kein Grund, Einträge zu erfinden."
+      },
+      {
+        "question": "Ist das Washington, D.C.?",
+        "answer": "Nein. Die Ansicht ist der Bundesstaat im pazifischen Nordwesten."
+      },
+      {
+        "question": "Wo sind die nächsten aufgeführten Orte?",
+        "answer": "Auf der Lichtverschmutzungskarte von Oregon. Behandeln Sie sie nicht als Parks in Washington."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Lichtverschmutzungskarte von Oregon" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "Parks, Reservate, Schutzgebiete und Gemeinden mit dunklem Himmel",
+    "metaDescription": "Durchsuchen Sie Parks, Reservate, Schutzgebiete, Gemeinden und urbane Nachthimmelorte mit dunklem Himmel auf einer Weltkarte. Jeder Name verlinkt seine Seite bei DarkSky International.",
+    "h1": "Parks mit dunklem Himmel",
+    "eyebrow": "VERZEICHNIS",
+    "lede": [
+      "Das ist ein Verzeichnis der Parks mit dunklem Himmel und der anderen Ortstypen in unserem Datenstand der öffentlichen Liste von DarkSky International: Parks, Reservate, Schutzgebiete, Gemeinden und urbane Nachthimmelorte. Internationale Parks mit dunklem Himmel und solche in den USA stehen beide in der Liste, wenn ihre Koordinaten in der Kopie sind.",
+      "Die Karte ist die Karte der Parks mit dunklem Himmel. Die Punkte sind der Datenstand. Die Farbe darunter ist Satellitenlicht, keine Zertifizierungsschicht."
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "Was die Kategorien hier bedeuten",
+        "paragraphs": [
+          "Ein Park mit dunklem Himmel, ein Reservat mit dunklem Himmel und ein Schutzgebiet mit dunklem Himmel sind verschiedene Zeilen in der Quellliste. Wir behalten die gespeicherte Kategorie. Eine Gemeinde mit dunklem Himmel ist ein Ort mit Beleuchtungspolitik. Sie kann in einer hellen Metropole liegen. Ein urbaner Nachthimmelort ist eine kleinere Ausweisung in einem beleuchteten Gebiet. Schutzgebiet mit dunklem Himmel und Nachthimmel-Reservat in der Alltagssprache sind in diesem Datensatz keine zusätzlichen Kategorien. Wenn eine Zeile Reservat sagt, ist es ein Reservat. Wenn nicht, benennen wir sie nicht um.",
+          "Eine Suche nach einer Stadt mit dunklem Himmel meint oft eine Gemeinde. Flagstaff ist das klarste Beispiel in dieser Kopie: Gemeinde, Jahr 2001. Kissimmee Prairie Preserve State Park ist die Parkzeile von Florida, Jahr 2016. Fragen zu Parks in Texas und Colorado gehören zu diesen Staatsseiten und zu dieser Liste."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "Was dieses Verzeichnis nicht erfindet",
+        "paragraphs": [
+          "Wir speichern keine Silberstufe, keine Goldstufe und keine andere Stufe. Eine Suche nach einer Silberstufe eines internationalen Parks mit dunklem Himmel muss auf der eigenen Seite der Organisation beantwortet werden. Wir haben auch keine Zeile namens International Dark Sky Discovery Center und beschreiben deshalb keines.",
+          "In meiner Nähe ist kein voraus berechneter Radius. Nutzen Sie Ihren Standort auf der Karte oder suchen Sie einen Ort. Die Liste unten ist innerhalb des Filters alphabetisch, nicht nach Ihrem Haus sortiert. IDA taucht in älteren Texten noch auf. Die Ortslinks, die wir speichern, liegen auf darksky.org.",
+          "Die besten Parks mit dunklem Himmel in den Vereinigten Staaten werden hier nicht gereiht. Eine lange USA-Liste ist keine Ordnung. Klicken Sie den Park an und lesen Sie das modellierte Licht, dann prüfen Sie den Zugang. Nationalpark in einem Namen heißt, dass die Quelle diesen Namen verwendet. Wir prüfen den Landstatus nicht."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Was ist eine Gemeinde mit dunklem Himmel?",
+        "answer": "In diesem Datenstand ist es eine Kategorie für eine Stadt oder einen Bezirk, der für seine Beleuchtungspolitik anerkannt ist. Es ist keine Messung, dass der Nachthimmel dort unberührt ist. Die Zeile von Flagstaff ist das übliche Beispiel."
+      },
+      {
+        "question": "Zeigen Sie internationale Parks mit dunklem Himmel der Silberstufe?",
+        "answer": "Nein. Stufen sind in unserer Kopie kein Feld. Die Ortsseite, die wir verlinken, kann sie erwähnen. Wir raten nicht."
+      },
+      {
+        "question": "Wie finde ich einen Park mit dunklem Himmel in meiner Nähe?",
+        "answer": "Nutzen Sie Ihren Standort oder die Suche auf der Karte und schauen Sie sich die Punkte in dieser Ansicht an. Diese Seite berechnet keinen Fahrradius."
+      },
+      {
+        "question": "Sind alle internationalen Orte mit dunklem Himmel enthalten?",
+        "answer": "Nur die in diesem Offline-Datenstand. Neuere Ausweisungen können fehlen. Der Link in jeder Zeile ist die Quelle für diese Zeile."
+      },
+      {
+        "question": "Ist eine Zone mit dunklem Himmel dasselbe wie ein Park?",
+        "answer": "Wir kartieren kein separates Zonen-Produkt. Die Punkte sind Orte. Die Farbe ist Strahlung."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Parks mit dunklem Himmel in Texas" },
+      { "href": "/light-pollution-map/colorado", "label": "Parks mit dunklem Himmel in Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie und weitere Einträge in Florida" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff und weitere Einträge in Arizona" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "Wo man die Milchstraße sieht",
+    "metaDescription": "Lesen Sie, wann ein dunklerer Himmel, ein niedriger Mond, klares Wetter und die Jahreszeit für die Milchstraße zusammenkommen, und öffnen Sie dann die Lichtverschmutzungskarte für einen Ort.",
+    "h1": "Wo man die Milchstraße sieht",
+    "eyebrow": "RATGEBER",
+    "lede": [
+      "Wo kann man die Milchstraße sehen? Von einem Ort, an dem Himmelsleuchten, Mondlicht und Wolken alle niedrig genug sind, und zu einer Jahreszeit, in der der helle Teil der Galaxis über Ihrem Horizont steht. Es gibt keine einzelne Markierung, die jede Nacht funktioniert.",
+      "Diese Seite ist die Erklärung. Die Karte ist die Abfrage. Eine Sichtbarkeitskarte der Milchstraße im Sinne einer Schicht, die die Galaxis verspricht, zeichnet diese Website nicht."
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "Was gleichzeitig stimmen muss",
+        "paragraphs": [
+          "Sie brauchen einen ausreichend dunklen Himmel, einen niedrigen Mond, eine ausreichend klare Nacht und die Galaxis tatsächlich über dem Horizont. Die Bortle-Klassen 1–3 sind die üblichen Beschreibungen für eine detaillierte Milchstraße. Die Klasse auf dieser Website ist eine angenäherte Umrechnung aus Satellitenlicht. Deshalb ist Klasse 4 bei einem Klick ein Planungshinweis. Es ist kein Versprechen, dass Sie die Galaxis in dieser Nacht sehen.",
+          "Ein bester Ort, um die Milchstraße nahe einer Stadt zu sehen, kann nur heißen: weniger schlecht als die Innenstadt. Vorstadthimmel zeigen oft die hellsten Sterne und verlieren trotzdem das staubige Band. Wenn Sie das Band wollen, planen Sie, wegzufahren."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "Jahreszeit, für mittlere nördliche Breiten",
+        "paragraphs": [
+          "Von einem großen Teil der Vereinigten Staaten und Europas ist das helle Zentrum im Schützen ein Objekt der Sommerabende. Winterabende legen einen schwächeren Abschnitt der Milchstraße über den Kopf, durch die Region des Orion. Frühling und Herbst liegen dazwischen. Die Grafik ist eine Skizze für mittlere nördliche Breiten, kein Kalender für die Südhalbkugel und kein Versprechen für eine wolkige Woche.",
+          "Die Live-Sternkarte auf dieser Website zeigt, wo das Band für ein Datum, eine Uhrzeit und einen Ort steht, die Sie wählen. Nutzen Sie sie für die Frage, ob es über dem Horizont steht. Nutzen Sie die Lichtverschmutzungskarte für die Frage, ob dieser Ort hell ist. Nutzen Sie eine echte Vorhersage für Wolken. Unsere Seite klarer Nächte sagt nur, welche Monate historisch mehr klare Nächte hatten."
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "Fotografien sind ein anderes Problem",
+        "paragraphs": [
+          "Die Milchstraße mit dem Auge zu sehen, ist im Wesentlichen die Liste oben. Sie zu fotografieren, kommt mit Kamera, Stativ und Belichtung dazu. Das Ortsfenster auf der Karte enthält einen vereinfachten Belichtungsrechner. Er ist an einem veröffentlichten Beispiel kalibriert und als Schätzung gekennzeichnet. Er nennt nicht die einzig richtige Verschlusszeit, und diese Seite erfindet keine.",
+          "Ein Aussichtspunkt ist der Ort, den Sie angeklickt haben, plus ein Horizont, den nicht Bäume oder ein Stadion verdecken. Wir führen keine Liste malerischer Parkbuchten."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wo kann ich die Milchstraße in meiner Nähe sehen?",
+        "answer": "Suchen Sie Ihren Ort auf der Karte und schauen Sie nach dunklerem Land, das Sie wirklich erreichen. Prüfen Sie dann Mond und Wolken. In der Nähe ist eine Frage der Reiseplanung, keine Koordinate, die wir im Voraus vergeben."
+      },
+      {
+        "question": "Welche Staaten sind in den USA ein Startpunkt?",
+        "answer": "Die Staatsseiten für Utah, Arizona, Texas, Oregon und die anderen zeigen das Lichtmuster und die ausgewiesenen Orte, die wir tatsächlich haben. Sie garantieren die Galaxis trotzdem nicht."
+      },
+      {
+        "question": "Ist ein Park mit dunklem Himmel automatisch ein Aussichtspunkt für die Milchstraße?",
+        "answer": "Nein. Eine Ausweisung ist kein Wetterbericht, und manche Gemeindeausweisungen liegen in hellen Gebieten."
+      },
+      {
+        "question": "Zeigen Sie eine Sichtbarkeitskarte der Milchstraße?",
+        "answer": "Keine eigene Schicht. Die Dunkelheit ist die Lichtverschmutzungskarte. Die Position am Himmel ist die Sternkarte. Zusammen sind sie immer noch kein Ja für heute Nacht."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "Wann die helle Milchstraße am höchsten steht, mittlere nördliche Breiten",
+      "caption": "Nur eine Skizze. Die Balkenhöhe deutet an, wie günstig die abendliche Sicht auf das helle galaktische Zentrum tendenziell ist. Kein Foto und keine Vorhersage.",
+      "labels": ["Winter", "Frühling", "Sommer", "Herbst"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "Wie ein Nachthimmel ohne Lichtverschmutzung aussieht",
+    "metaDescription": "Sehen Sie, wie sich ein dunklerer Nachthimmel von einem hellen Stadthimmel unterscheidet, und vergleichen Sie dann Orte auf der Lichtverschmutzungskarte.",
+    "h1": "Nachthimmel ohne Lichtverschmutzung",
+    "eyebrow": "RATGEBER",
+    "lede": [
+      "Ein Nachthimmel ohne Lichtverschmutzung ist der Himmel, den man mit einem dunklen Standort meint: die Milchstraße als Struktur, nicht als Andeutung, und weit mehr Sterne, als eine Stadt zeigt. Ein Himmel ohne Lichtverschmutzung im strengen Sinn ist selten. Satellitenkarten sehen fast überall, wo Menschen siedeln, noch etwas Licht.",
+      "Diese Seite sagt in Worten, wie dieser Unterschied aussieht. Sie zeigt kein unechtes Vorher-nachher-Foto."
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "Wie der Himmel aussieht, wenn das Licht zunimmt",
+        "paragraphs": [
+          "Unter einem sehr dunklen Himmel ist die Milchstraße in einer mondlosen Nacht offensichtlich, und der Horizont leuchtet nicht. Ein vorstädtischer Nachthimmel behält meist die hellen Sterne und Planeten und verliert das schwache Band. Ein Stadthimmel behält den Mond, die hellsten Sterne und einen grauen oder orangen Hintergrund. Das sind die visuellen Stufen der Bortle-Skala, von Klasse 1 in Richtung Klasse 9. Die Klasse unserer Karte ist eine vereinfachte Lesart des Satellitenlichts. Sie trifft nicht jedes Mal eine sorgfältige visuelle Schätzung.",
+          "Wie sähe der Nachthimmel ohne Lichtverschmutzung von Ihrem Ort aus? Öffnen Sie die Karte, klicken Sie eine dunklere Fläche an, die Sie erreichen können, und vergleichen Sie die angenäherte Klasse mit einem Klick zu Hause. Das ist ein Modellvergleich, kein Bild eines der beiden Himmel."
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "Keine Lichtverschmutzung und null werden leicht übertrieben",
+        "paragraphs": [
+          "Orte ohne Lichtverschmutzung, Gebiete ohne Lichtverschmutzung und ein Himmel mit null Lichtverschmutzung sind Formulierungen für die dunkelsten Parks. Echtes Null kann dieser Datensatz nicht bescheinigen. Selbst ein dunkler Park kann eine ferne Lichtglocke sehen. Wenig und am wenigsten sind Vergleiche. Nutzen Sie die Karte zum Vergleichen und eine Seite eines ausgewiesenen Orts nur für die Ausweisung.",
+          "Wenig Lichtverschmutzung in meiner Nähe ist dieselbe Aufgabe wie die Suche zum Sternegucken: Starten Sie dort, wo Sie sind, und bewegen Sie sich dann. Der dunkelste Nachthimmel der Erde ist eine andere Frage, und diese Website reiht ihn nicht."
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "Die Leiter ist eine Legende, kein Foto",
+        "paragraphs": [
+          "Die Balken nutzen dieselbe Art diskreter Farben wie der Kartenstil Klassisch, von einer dunklen Klasse zu einer hellen. Sie sind keine Bilder der Lichtverschmutzung und keine Fotos eines unberührten Himmels. Wenn Sie die Klassendefinitionen brauchen: Die Bortle-Skala-Karte hält die geschriebene Skala und die interaktive Karte auf einer URL."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wie sieht der Himmel ohne Lichtverschmutzung aus?",
+        "answer": "In einer mondlosen, klaren Nacht an einem sehr dunklen Standort ist die Milchstraße leicht zu sehen und das Sternfeld dicht. Die meisten Leser haben diesen Himmel nicht zu Hause. Die Karte zeigt, wie sich die modellierte Helligkeit von Ort zu Ort ändert."
+      },
+      {
+        "question": "Wo sind Orte mit der geringsten Lichtverschmutzung in meiner Nähe?",
+        "answer": "Nutzen Sie Ihren Standort auf der Seite zum Sternegucken oder auf der Karte. Wir nennen keine nächste Stadt ohne diesen Punkt."
+      },
+      {
+        "question": "Gibt es eine Karte ohne Lichtverschmutzung?",
+        "answer": "Die Lichtverschmutzungskarte ist das Werkzeug. Dunklere Farben sind weniger modellierte Strahlung. Es gibt keine Schicht, die bescheinigtes Null markiert."
+      },
+      {
+        "question": "Wie unterscheidet sich das von der Bortle-Seite?",
+        "answer": "Die Bortle-Seite ist die Karte Klasse für Klasse. Diese Seite beschreibt in Alltagssprache, was diese Klassen über die Aussicht sagen wollen."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "Schematische Bortle-Stufen von dunkler zu heller",
+      "caption": "Eine Legende, kein Foto eines Himmels. Die Zahlen sind die Bortle-Klassen 1 bis 9. Die Klasse, die die Karte beim Klick zeigt, ist eine Näherung.",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "Was ist Lichtverschmutzung?",
+    "metaDescription": "Lesen Sie, was Lichtverschmutzung ist, einschließlich Himmelsaufhellung, Blendung und Licht, das dorthin fällt, wo es nicht gebraucht wird, und öffnen Sie dann die Karte, um Orte zu vergleichen.",
+    "h1": "Was ist Lichtverschmutzung?",
+    "eyebrow": "RATGEBER",
+    "lede": [
+      "Lichtverschmutzung ist verschwendetes künstliches Licht in der Nacht. Sie hellt den Himmel auf, scheint an Orte, die nicht darum gebeten haben, und macht die Sterne schwerer zu sehen. Himmelsverschmutzung und Lichtkontamination sind dasselbe Thema, wenn die Suche den Nachthimmel meint und nicht Rauch oder Wasser.",
+      "Ein heller Himmel über einer Stadt ist das alltägliche Beispiel. Der Nachthimmel in der Stadt ist meist ein heller Hintergrund plus eine Handvoll Sterne. Das ist die Erfahrung. Die Karte ist die Art, wie diese Website Orte vergleicht. Sie ist kein Fotoalbum."
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "Die üblichen Beispiele",
+        "paragraphs": [
+          "Himmelsaufhellung ist Licht, das in der Luft gestreut wird, die Glocke über einer Stadt. Blendung ist Licht, das so hell ist, dass es die Sicht schneidet. Lichtimmission ist Licht, das auf ein Grundstück oder in ein Fenster fällt. Überfrachtung ist eine Menge heller Schilder. Das sind die Beispiele von Lichtverschmutzung, die diese Seite meint. Die Zeichnung ist ein Schema, kein Bild einer echten Straße.",
+          "Wir veröffentlichen keine Fotos der Lichtverschmutzung, keine Bilder und keine Galerie. Eine Satellitenkarte ist ein Messprodukt, keine Kamera, die auf den Horizont zeigt. Wenn Sie wegen Bildern der Lichtverschmutzung gekommen sind, nutzen Sie die Karte für das Muster und behandeln Sie jedes Foto, das Sie anderswo sehen, als urheberrechtlich geschütztes Bild einer anderen Person."
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "Wie über Lichtverschmutzung gesprochen wird, und was wir rechnen",
+        "paragraphs": [
+          "In der Astronomie beschreibt man einen Himmel manchmal über die Grenzgröße, den schwächsten Stern, den ein Mensch sehen kann. Diese Website rechnet ihr Modell nicht in eine Grenzgröße um. Sie startet bei der NOAA-VIIRS-Strahlung, wendet die vereinfachte logarithmische Abkürzung an, die auf der Seite Über diese Karte und ihre Daten dokumentiert ist, und fasst das dann in eine Bortle-Klasse. Lichtverschmutzung, gemessen über die Grenzgröße, ist eine andere Beobachtung. Geben Sie unsere Klasse nicht so weiter, als wäre sie eine.",
+          "Die Bortle-Skala-Karte ist der Ort, an dem die neun Klassen aufgeschrieben sind. Die Startseite ist die Weltkarte. Ein Jahr, das in eine Suche geschrieben wird, öffnet weiterhin dieses Werkzeug. Die Jahresschicht ist die Zusammensetzung, die auf der Datenseite beschrieben ist. Wir betiteln sie nicht um, damit sie zum Jahr in der Suche passt."
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "Verringerung ist örtlich und konkret",
+        "paragraphs": [
+          "Lichtverschmutzung zu verringern, in dem Rat, den Programme für dunklen Himmel wiederholen, heißt: Licht nach unten richten, weniger davon nutzen und wärmere Lampen wählen, wo eine weiße Lampe nicht nötig ist. Beleuchtung für dunklen Himmel und Leuchten, die dafür als geeignet gelten, sind Formulierungen aus Politik und Produktwelt. Diese Website zertifiziert keine Lampe, keine Ortssatzung und kein Label der Eignung.",
+          "Lichtverschmutzung ganz abzustellen, ist kein Schalter, den diese Karte umlegen kann. Lösungen, die wirken, sind Entscheidungen von Gemeinden und Haushalten. Unsere Aufgabe ist, das Satellitenmuster zu zeigen und die Formulierung kürzer zu halten als die Behauptung."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Was ist Lichtverschmutzung in einem Satz?",
+        "answer": "Künstliches Licht, das den Nachthimmel aufhellt oder über die Aufgabe hinausfällt, für die es angebracht wurde."
+      },
+      {
+        "question": "Ist Himmelsverschmutzung dasselbe wie Luftverschmutzung?",
+        "answer": "Auf dieser Website meint Himmelsverschmutzung künstliches Licht am Nachthimmel. Rauch und Dunst beeinflussen ebenfalls, was Sie sehen, und sie sind nicht diese Karte."
+      },
+      {
+        "question": "Wo sind die Bilder?",
+        "answer": "Wir hosten keine Vergleichsfotos. Das Schema benennt die Arten. Die Karte zeigt das Satellitenmuster."
+      },
+      {
+        "question": "Wie sehe ich die Skala?",
+        "answer": "Öffnen Sie die Bortle-Skala-Karte. Der Klassenratgeber und die interaktive Karte sind dieselbe URL."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "Drei Arten verschwendeten Lichts",
+      "caption": "Schema von Himmelsaufhellung, Blendung und Lichtimmission. Kein Foto und kein Vorher-nachher eines echten Ortes.",
+      "labels": ["Himmelsaufhellung", "Blendung", "Lichtimmission"]
+    },
+    "toolEntry": true
+  }
+}

@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Hoa Kỳ – đèn đêm nước Mỹ",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng trên Hoa Kỳ. Hành lang đô thị và đất nông thôn cho bầu trời khác nhau. Trang bang gồm Texas, California, Colorado và chín bang khác.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Hoa Kỳ",
+    "eyebrow": "HOA KỲ",
+    "lede": [
+      "Đây là bản đồ ô nhiễm ánh sáng Hoa Kỳ: cùng lớp đèn đêm của thế giới, mở trên Hoa Kỳ thay vì cả hành tinh. Tìm bản đồ ô nhiễm ánh sáng Mỹ, bản đồ nước Mỹ ban đêm, hoặc bản đồ bầu trời tối Hoa Kỳ thì vào trang này. Trang chủ vẫn là bản đồ ô nhiễm ánh sáng thế giới.",
+      "Màu tối nghĩa là ánh sáng hướng lên được mô hình hóa thấp hơn trong bản tổng hợp năm của NOAA VIIRS. Một cú bấm cho cấp Bortle gần đúng và một giá trị kiểu SQM. Cả hai số đều không phải số đo bằng máy giơ lên tại chỗ, và cũng không phải dự báo cho đêm nay."
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "Bản đồ đêm Hoa Kỳ thực sự cho thấy gì",
+        "paragraphs": [
+          "Vùng sáng đi theo chỗ có người. Hành lang Đông Bắc, các thành phố Ngũ Đại Hồ, Florida, dải Houston–Dallas–Austin–San Antonio ở Texas, và các đô thị bờ Thái Bình Dương mang phần lớn bức xạ. Miền Tây nội địa và đồng bằng phía bắc trông tối hơn trên cùng một lớp vì ở đó ít đèn hơn, không phải vì một giấy công nhận công viên nói vậy.",
+          "Bản đồ đêm Hoa Kỳ ở mức thu cả nước chỉ là bức tranh để sàng. Nó không cho biết bầu trời phía trên một đầu đường mòn. Hãy phóng to, hoặc mở trang bang, rồi bấm đúng điểm bạn định đứng. Alaska dễ bị bỏ sót khi khung nhìn căn vào 48 bang lục địa; bảng xếp hạng giữ Alaska thành một dòng riêng."
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "Vì sao số trung bình cả nước mô tả một chuyến đi rất kém",
+        "paragraphs": [
+          "Phần lớn diện tích đất Hoa Kỳ không phải trung tâm thành phố. Trung bình theo diện tích sẽ bị kéo về phía đất nông thôn, nên trang này không mở đầu bằng một con số quốc gia. Trang xếp hạng và trang Giới thiệu và dữ liệu giải thích phép đổi đơn giản hóa từ đèn đêm NOAA VIIRS. Phép đổi đó không phải số đọc của máy đo chất lượng bầu trời.",
+          "Nếu muốn một chỗ để đứng, hãy dùng bản đồ bang hoặc danh mục công viên bầu trời tối. Những trang đó liệt kê địa điểm DarkSky International mà chúng tôi có tọa độ, kèm liên kết tới trang từng địa điểm."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Trang này khác bản đồ ô nhiễm ánh sáng thế giới thế nào?",
+        "answer": "Có khác. Trang chủ là bản đồ đèn đêm toàn cầu. Trang này mở trên Hoa Kỳ và liên kết tới các trang bang. Cả hai dùng cùng một lớp vệ tinh."
+      },
+      {
+        "question": "Bản đồ bầu trời tối Hoa Kỳ có hiện công viên đã chứng nhận không?",
+        "answer": "Lớp màu là bức xạ vệ tinh. Địa điểm đã chứng nhận là một lớp chấm riêng, từ bản dữ liệu chúng tôi lưu. Trang danh mục giải thích các loại và những chỗ còn thiếu."
+      },
+      {
+        "question": "Có dùng được như bản đồ ánh sáng Hoa Kỳ cho chuyến đi ngày mai không?",
+        "answer": "Hãy dùng để so sánh các nơi. Mây và Mặt Trăng xem trong bảng địa điểm trên bản đồ đầy đủ sau khi bấm một điểm. Trang đêm quang đãng chỉ là khí hậu lịch sử theo tháng, không phải dự báo đêm nay."
+      },
+      {
+        "question": "Những bang nào có trang riêng?",
+        "answer": "Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio và Washington. Các bang khác vẫn nằm trên bản đồ này; bộ trang này không có trang riêng cho chúng."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Bản đồ ô nhiễm ánh sáng Texas" },
+      { "href": "/light-pollution-map/california", "label": "Bản đồ ô nhiễm ánh sáng California" },
+      { "href": "/light-pollution-map/colorado", "label": "Bản đồ ô nhiễm ánh sáng Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Bản đồ ô nhiễm ánh sáng Florida" },
+      { "href": "/light-pollution-map/utah", "label": "Bản đồ bầu trời tối Utah" },
+      { "href": "/light-pollution-map/oregon", "label": "Bản đồ ô nhiễm ánh sáng Oregon" },
+      { "href": "/light-pollution-map/michigan", "label": "Bản đồ ô nhiễm ánh sáng Michigan" },
+      { "href": "/light-pollution-map/arizona", "label": "Bản đồ bầu trời tối Arizona" },
+      { "href": "/light-pollution-map/minnesota", "label": "Bản đồ ô nhiễm ánh sáng Minnesota" },
+      { "href": "/light-pollution-map/wisconsin", "label": "Bản đồ ô nhiễm ánh sáng Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Bản đồ ô nhiễm ánh sáng Ohio" },
+      { "href": "/light-pollution-map/washington", "label": "Bản đồ ô nhiễm ánh sáng Washington" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Texas và bản đồ bầu trời tối Texas",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Texas. Houston, Dallas, Austin và San Antonio tạo thành dải sáng. Các địa điểm Big Bend và Hill Country được liệt kê kèm liên kết tới trang DarkSky của chúng.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Texas",
+    "eyebrow": "TEXAS",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng Texas này là lớp đèn đêm mở trên Texas. Bản đồ ô nhiễm ánh sáng Texas và bản đồ bầu trời tối Texas là cùng một trang. Bầu trời tối Texas ở đây nghĩa là chỗ lớp vệ tinh tối hơn, không phải một chỉ định pháp lý.",
+      "Bầu trời đêm Texas trong thành phố không phải bầu trời ở Big Bend. Hãy bấm đúng điểm bạn sẽ dùng."
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "Dải sáng, và bầu trời đêm Austin, Texas",
+        "paragraphs": [
+          "Houston, Dallas–Fort Worth, Austin và San Antonio là cụm sáng trên bản đồ này. Bầu trời đêm Austin, Texas phía trên thành phố là bầu trời của một đô thị lớn. Bản dữ liệu của chúng tôi cũng liệt kê các cộng đồng Hill Country — Bee Cave, Dripping Springs, Wimberley Valley, Blanco, Fredericksburg, Horseshoe Bay, Jonestown và Liberty Hill — là cộng đồng bầu trời tối. Đó là ghi một chính sách chiếu sáng. Nó không ghi số đọc máy đo chất lượng bầu trời, và không biến trung tâm Austin thành nơi trời tối.",
+          "Lakewood Village cũng có trong bản dữ liệu, phía bắc khu Dallas. Hãy đọc theo cùng một cách: mở trang địa điểm, rồi bấm bản đồ tại ghim."
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "Tây Texas và các mục ở đồng bằng",
+        "paragraphs": [
+          "Xa hơn về phía tây, lớp này nhìn chung tối hơn. Trong bản dữ liệu này, Big Bend National Park là công viên với năm công nhận 2012, cùng Big Bend Ranch State Park, Black Gap Wildlife Management Area, Devils River State Natural Area — Del Norte Unit, và Greater Big Bend International Dark Sky Reserve. Tên khu dự trữ có chữ international; tọa độ chúng tôi lưu nằm ở Texas. Ranh giới là trang địa điểm, không phải câu này.",
+          "Caprock Canyons State Park và Copper Breaks State Park là các mục ở đồng bằng, không phải Big Bend. Enchanted Rock, South Llano River, Milton Reimers Ranch, UBarU và Lyndon B. Johnson National Historical Park nằm ở Hill Country, gần đèn Austin hơn Big Bend. Khoảng cách quan trọng hơn việc cùng một bang."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Muốn số đọc bầu trời tối Texas thì bấm đâu?",
+        "answer": "Hãy bấm đầu đường mòn hoặc ghim công viên, không phải thành phố gần nhất. Số đọc ở Austin không mô tả Big Bend, và một công nhận cộng đồng không mô tả bầu trời."
+      },
+      {
+        "question": "Big Bend có được chứng nhận trong bản dữ liệu này không?",
+        "answer": "Big Bend National Park được lưu là công viên với năm 2012, và liên kết tới trang địa điểm DarkSky International của nó. Hãy xác nhận tình trạng hiện tại và đường vào ở đó và với National Park Service. Chúng tôi không công bố SQM đã đo cho công viên."
+      },
+      {
+        "question": "Trang này có xếp hạng các thành phố Texas không?",
+        "answer": "Không. Không có trang thành phố và không có điểm thành phố bịa ra. Bản đồ chính là chỗ tra."
+      },
+      {
+        "question": "Trang này có cho biết đêm nay Texas có quang không?",
+        "answer": "Không. Trang đêm quang đãng là khí hậu lịch sử theo tháng. Mây ngắn hạn và Mặt Trăng nằm trong bảng địa điểm sau khi bạn bấm một điểm, và đó vẫn không phải lời bảo đảm."
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng California và bản đồ bầu trời tối",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng California. Các thành phố ven biển từ San Diego tới Bay Area là phía sáng. Death Valley, Joshua Tree và Anza-Borrego được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ ô nhiễm ánh sáng California",
+    "eyebrow": "CALIFORNIA",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng California này mở trên California. Bản đồ bầu trời tối California cũng là cùng góc nhìn này. Các đô thị bờ Thái Bình Dương là phần sáng của bang. Các công viên sa mạc là một cú bấm khác."
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "Đô thị ven biển và sa mạc nội địa",
+        "paragraphs": [
+          "Los Angeles, Bay Area, San Diego và các thành phố Central Valley chiếm phần lớn bức xạ mà góc nhìn cả bang cho thấy. Không thể có số đọc tối chỉ bằng cách lia qua những lòng chảo đó. Bạn phải ra khỏi chúng.",
+          "Trong bản dữ liệu này, các ghim công viên và cộng đồng của California là Anza-Borrego Desert State Park (không lưu năm công nhận), Borrego Springs (cộng đồng, 2009), Death Valley National Park (công viên, 2013), Joshua Tree National Park (công viên, 2017) và Julian (cộng đồng, 2021). Great Basin National Park không nằm trong danh sách này; tọa độ của nó rơi vào Nevada."
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "Cách đọc một ghim",
+        "paragraphs": [
+          "Borrego Springs và Julian là công nhận cộng đồng cạnh các công viên sa mạc. Hồ sơ cộng đồng là một chính sách chiếu sáng. Death Valley và Joshua Tree được lưu là công viên. Anza-Borrego có loại công viên và năm để trống trong bản sao của chúng tôi, nên trang này không bịa một năm.",
+          "Bấm ghim để có cấp gần đúng. Nội quy công viên, đường đóng và phí nằm trên trang của đơn vị quản lý đất, không phải ở đây. Trang bang không tuyên bố một SQM trung bình của California."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vì sao bản đồ bầu trời tối California sáng thế dọc bờ biển?",
+        "answer": "Vì vệ tinh đang thấy các thành phố ven biển. Độ tối trên bản đồ này nằm sâu trong đất liền và ở sa mạc, và chỉ cú bấm đúng điểm mới là một số đọc."
+      },
+      {
+        "question": "Mọi công viên sa mạc đều được liệt kê?",
+        "answer": "Chỉ những nơi có trong bản dữ liệu DarkSky International của chúng tôi. Vắng mặt không chứng minh một công viên không có bầu trời tối. Nó chỉ có nghĩa chúng tôi sẽ không gọi nơi đó là đã được công nhận."
+      },
+      {
+        "question": "Julian hoặc Borrego Springs có bảo đảm bầu trời tối không?",
+        "answer": "Không. Đó là hồ sơ cộng đồng. Hãy dùng bản đồ tại ghim và trang địa điểm được liên kết."
+      },
+      {
+        "question": "Bản đồ thế giới ở đâu?",
+        "answer": "Trang chủ là bản đồ thế giới. Trang này chỉ là khung California."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Bản đồ ô nhiễm ánh sáng Oregon" },
+      { "href": "/light-pollution-map/arizona", "label": "Bản đồ bầu trời tối Arizona" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Colorado và bầu trời đêm Colorado",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Colorado cho bầu trời đêm của bang. Front Range, gồm Denver, là hành lang sáng. Các công viên và thị trấn phía tây được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Colorado",
+    "eyebrow": "COLORADO",
+    "lede": [
+      "Trang này là bản đồ ô nhiễm ánh sáng Colorado, cho một câu hỏi về bầu trời Colorado hoặc bầu trời đêm Colorado mà thực chất là về đèn ngoài trời. Bản đồ bầu trời tối Colorado cũng vào đây. Đây không phải trang thời tiết và không phải bản đồ sao."
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "Front Range là phần sáng của bầu trời Colorado",
+        "paragraphs": [
+          "Denver, Boulder và Colorado Springs nằm trên Front Range, và hành lang đó là xương sống sáng của bang trên lớp này. Bầu trời đêm ở Colorado mà bạn muốn cho dải Ngân Hà thường không phải bầu trời trên trung tâm Denver. Ai tìm nơi ngắm sao quanh Denver nên coi thành phố là điểm xuất phát, rồi bấm một điểm đến về phía tây hoặc trên đồng bằng, và đọc điểm đó.",
+          "Các thị trấn trong bản dữ liệu vẫn có thể là cộng đồng nằm trong hoặc gần vùng có đèn. Breckenridge và Old Snowmass là hồ sơ cộng đồng. Một năm công nhận không phải số đo bầu trời."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Các mục xa Front Range",
+        "paragraphs": [
+          "Bản dữ liệu này gồm Black Canyon of the Gunnison, Curecanti, Great Sand Dunes, Mesa Verde, Florissant Fossil Beds, Browns Canyon, Chimney Rock, Gunnison Gorge và Dinosaur National Monument, cùng các cộng đồng như Westcliffe và Silver Cliff, Crestone, Norwood, Nucla and Naturita, Ridgway và Paonia. Ghim đã lưu của Dinosaur National Monument rơi vào Colorado; bản thân di tích còn kéo sang Utah, nên hãy dùng trang địa điểm để biết bạn đang thăm phía nào.",
+          "Jackson Lake State Park nằm phía đồng bằng của Front Range, gần hành lang hơn các mục phía tây. Đừng coi mọi ghim Colorado tối như nhau. Hãy bấm từng ghim."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Trang này nói gì về bầu trời đêm ở Colorado?",
+        "answer": "Nó hiện ánh sáng ngoài trời từ mô hình, không phải ảnh chụp bầu trời Colorado. Front Range thì sáng. Nhiều ghim công viên đã lưu nằm ở núi và phía nam."
+      },
+      {
+        "question": "Denver có phải thành phố bầu trời tối trong bộ dữ liệu này không?",
+        "answer": "Không. Denver không phải địa điểm đã công nhận trong bản dữ liệu của chúng tôi. Đó là một đô thị sáng trên lớp vệ tinh."
+      },
+      {
+        "question": "Westcliffe và Silver Cliff có giống một công viên hoang dã không?",
+        "answer": "Chúng được lưu là một cộng đồng, năm 2015. Đó là hồ sơ chính sách chiếu sáng. Hãy đọc trang địa điểm trước khi lên kế hoạch một đêm ở đó."
+      },
+      {
+        "question": "Các tìm kiếm ngắm sao Colorado đi đâu?",
+        "answer": "Trang nơi ngắm sao đẹp nhất là tìm kiếm gần bạn, gồm cả câu hỏi Colorado và Denver. Trang này là bản đồ bang mà những câu hỏi đó có thể mở tiếp."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Bản đồ bầu trời tối Utah" },
+      { "href": "/best-places-to-stargaze", "label": "Nơi ngắm sao, gồm Colorado và Denver" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Florida và bầu trời tối Florida",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Florida. Miami, Tampa, Orlando và Jacksonville giữ phần lớn đèn. Kissimmee Prairie và Big Cypress được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Florida",
+    "eyebrow": "FLORIDA",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng Florida này là góc nhìn bầu trời tối Florida của cùng lớp vệ tinh. Bán đảo sáng vì các thành phố chạy dọc cả hai bờ biển và qua hành lang nội địa. Bầu trời tối ở Florida, trên bản đồ này, là một cú bấm cụ thể vào vùng nội địa hoặc khu bảo tồn, không phải tình trạng của cả bang."
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "Bán đảo sáng ở đâu",
+        "paragraphs": [
+          "Miami–Fort Lauderdale, Tampa Bay, Orlando và Jacksonville là các vùng sáng lớn. Những đảo chắn ven biển trông vắng vào ban ngày vẫn có thể nằm trong hào quang đô thị. Đừng đọc mức thu cả bang thành lời kết rằng Florida hoặc tối hẳn hoặc không."
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie và các hồ sơ Florida khác",
+        "paragraphs": [
+          "Bản dữ liệu của chúng tôi có ba địa điểm Florida. Kissimmee Prairie Preserve State Park là công viên, năm 2016. Big Cypress National Preserve là công viên, năm 2016. Groveland là cộng đồng, năm 2023, và nó nằm gần phía Orlando của bang, nên nhãn cộng đồng ở đó không có nghĩa đó là vùng hoang dã.",
+          "Kissimmee Prairie là nơi người ta muốn nói khi nhắc tên bầu trời tối của khu bảo tồn. Chúng tôi lưu loại và năm, rồi liên kết tới trang DarkSky International. Chúng tôi không lưu giờ cổng, lệnh đóng vì đốt có kiểm soát, hay một SQM đã đo. Stephen C. Foster State Park rơi vào Georgia trong phép thử tọa độ này, nên không được liệt kê là Florida."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Florida có phải bang bầu trời tối không?",
+        "answer": "Bản đồ nói không đối với các đô thị lớn, và không tự nói gì về một khu bảo tồn. Hãy mở Kissimmee Prairie hoặc Big Cypress rồi bấm."
+      },
+      {
+        "question": "Bầu trời tối Florida liệt kê những gì?",
+        "answer": "Kissimmee Prairie Preserve State Park, Big Cypress National Preserve, và cộng đồng Groveland. Đó là toàn bộ bộ Florida trong bản dữ liệu này."
+      },
+      {
+        "question": "Cuối tuần này thảo nguyên có quang không?",
+        "answer": "Trang này không nói được. Hãy xem một dự báo trước khi đi. Trang đêm quang đãng của chúng tôi chỉ là tỷ lệ lịch sử của những đêm quang theo tháng."
+      },
+      {
+        "question": "Vì sao bản đồ sáng thế khi thu cả bang?",
+        "answer": "Đèn thành phố phủ một phần lớn của một bán đảo nhỏ. Hãy phóng to trước khi đánh giá một điểm."
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "Bản đồ bầu trời tối Utah và bản đồ ô nhiễm ánh sáng",
+    "metaDescription": "Mở bản đồ bầu trời tối Utah. Wasatch Front là dải sáng. Các công viên hẻm núi, gồm Natural Bridges, được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ bầu trời tối Utah",
+    "eyebrow": "UTAH",
+    "lede": [
+      "Bản đồ bầu trời tối Utah này cũng là bản đồ ô nhiễm ánh sáng Utah. Hai cách gọi là một công cụ. Bắc Utah dọc Wasatch Front là nơi đèn chồng chất. Vùng hẻm núi phía nam và phía đông là nơi phần lớn ghim công viên trong bản dữ liệu của chúng tôi nằm."
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "Wasatch Front và cao nguyên Colorado",
+        "paragraphs": [
+          "Salt Lake City, các cộng đồng phía bắc và phía nam của nó, và Utah Valley là dải sáng. Antelope Island, East Canyon, Jordanelle, Rockport, Steinaker và Timpanogos Cave được lưu trong bản dữ liệu này và nằm gần dải đó hơn các công viên phía nam. Timpanogos Cave được lưu là địa điểm bầu trời đêm đô thị, năm 2020, không phải công viên xa. Snow Canyon được lưu là loại đô thị, năm 2025.",
+          "Một ghim gần đô thị là hồ sơ công nhận. Hãy bấm nó trước khi giả định bầu trời giống một công viên hẻm núi."
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "Công viên hẻm núi trong bản dữ liệu",
+        "paragraphs": [
+          "Natural Bridges National Monument là công viên với năm 2007, năm công viên sớm nhất được lưu cho Utah trong bản sao này. Arches, Bryce Canyon, Canyonlands, Capitol Reef và Zion là công viên với các năm sau đó. Cedar Breaks, Dead Horse Point, Goblin Valley, Goosenecks, Hovenweep, Rainbow Bridge (khu bảo tồn) và Fremont Indian State Park cũng vậy. Ghim của Hovenweep rơi vào Utah; di tích nằm trên đường ranh Colorado, nên hãy kiểm tra bạn đang thăm đơn vị nào.",
+          "Moab, Bluff, Springdale, Torrey, Helper và Castle Valley là cộng đồng. Năm cộng đồng của Moab trong bản dữ liệu này là 2024. Thị trấn nằm cạnh các công viên hẻm núi và cạnh chính đèn của nó. Nhãn không phải số đo bầu trời."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Năm công viên Utah sớm nhất trong bản dữ liệu này là năm nào?",
+        "answer": "Natural Bridges National Monument được lưu là 2007. Đó là một chi tiết trong bản sao danh mục của chúng tôi, không phải một cuộc kiểm tra trực tiếp."
+      },
+      {
+        "question": "Danh sách dài có nghĩa cả bang đều tối không?",
+        "answer": "Không. Wasatch Front thì sáng. Danh sách là các công nhận, và vài mục nằm gần thành phố."
+      },
+      {
+        "question": "Năm để trống có phải lỗi không?",
+        "answer": "Antelope Island không có năm trong bản dữ liệu này. Chúng tôi để trống thay vì điền một năm vào."
+      },
+      {
+        "question": "Kiểm tra đường vào ở đâu?",
+        "answer": "Trên trang DarkSky International được liên kết và đơn vị quản lý đất. Bản đồ này không biết một con đường có mở không."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "Bản đồ bầu trời tối Arizona" },
+      { "href": "/light-pollution-map/colorado", "label": "Bản đồ ô nhiễm ánh sáng Colorado" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Oregon và bầu trời tối Oregon",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Oregon. Thung lũng Willamette là hành lang sáng. Oregon Outback và các công viên sa mạc cao được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Oregon",
+    "eyebrow": "OREGON",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng Oregon này là trang bầu trời tối Oregon. Portland và thung lũng Willamette giữ dải sáng nhất của bang. Phía đông dãy Cascades, lớp này nhìn chung tối hơn, nên các mục sa mạc cao không thể thay cho một số đọc ở Portland."
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "Thung lũng Willamette và sa mạc cao",
+        "paragraphs": [
+          "Portland, Salem và Eugene định hình thung lũng sáng trên góc nhìn cả bang. Một tìm kiếm bầu trời tối Oregon bắt đầu từ Portland cần một điểm đến, không phải màu khi thu nhỏ.",
+          "Trong bản dữ liệu này, các địa điểm là Antelope (cộng đồng, 2024), Cottonwood Canyon State Park (công viên, 2024), Oregon Caves National Monument and Preserve (công viên, 2024), Oregon Outback (khu bảo tồn, 2024), Prineville Reservoir State Park (công viên, 2021) và Sisters (cộng đồng, 2025). Tọa độ của Cottonwood Canyon rơi vào Oregon, không phải Washington."
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Hồ sơ Oregon Outback là gì",
+        "paragraphs": [
+          "Oregon Outback được lưu là khu bảo tồn, không phải công viên và không phải lời hứa rằng mọi mẫu đất phía đông Cascades đều tối như nhau. Sisters là một cộng đồng phía tây ghim của khu bảo tồn đó, gần vùng Bend trên bản đồ hơn. Hãy bấm từng ghim riêng.",
+          "Chúng tôi không công bố SQM đã đo cho bất kỳ nơi nào trong số này, và không mô tả tình trạng đường ở Outback."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bản đồ bầu trời tối Oregon có phải chỉ là Outback không?",
+        "answer": "Bản đồ là cả bang. Outback là một hồ sơ khu bảo tồn. Thung lũng là phần sáng."
+      },
+      {
+        "question": "Vì sao nhiều năm là 2024?",
+        "answer": "Đó là năm công nhận được lưu cho những dòng đó. Không phải ngày quan sát."
+      },
+      {
+        "question": "Sisters có nghĩa thị trấn có bầu trời hoang dã không?",
+        "answer": "Không. Sisters là hồ sơ cộng đồng. Hãy đọc trang địa điểm và bấm bản đồ."
+      },
+      {
+        "question": "Danh sách Oregon này có công viên Washington không?",
+        "answer": "Không. Trang riêng của Washington giải thích rằng bản dữ liệu này không có ghim nào nằm trong bang đó."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "Bản đồ ô nhiễm ánh sáng Washington" },
+      { "href": "/light-pollution-map/california", "label": "Bản đồ ô nhiễm ánh sáng California" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Michigan và bản đồ bầu trời tối Michigan",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Michigan. Detroit và nam Lower Peninsula là vùng sáng. Headlands, Keweenaw, Beaver Island và Dr. T.K. Lawless County Park được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Michigan",
+    "eyebrow": "MICHIGAN",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng Michigan này là bản đồ bầu trời tối Michigan của cùng một lớp. Nam Lower Peninsula, nhất là quanh Detroit, là vùng sáng. Upper Peninsula và mũi tây bắc của Lower Peninsula là nơi phải tìm một cú bấm tối hơn."
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "Các thành phố phía nam không phải Upper Peninsula",
+        "paragraphs": [
+          "Detroit, Ann Arbor, Lansing, Grand Rapids và các hành lang xa lộ phía nam chiếm phần lớn bức xạ. Số đọc ở đó không mô tả Keweenaw.",
+          "Các nơi vùng Chicago như Palos Preserves rơi vào Illinois trong phép thử đa giác, nên không phải mục Michigan dù trên bản đồ vùng chúng nằm gần."
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "Bốn hồ sơ Michigan trong bản dữ liệu này",
+        "paragraphs": [
+          "Headlands là công viên, năm 2011, ở mũi tây bắc của Lower Peninsula. Dr. T.K. Lawless County Park là công viên, năm 2019, ở phía nam. Keweenaw Dark Sky Park là công viên, năm 2022, trên bán đảo Keweenaw. Beaver Island State Wildlife Research Area là khu bảo tồn, năm 2024.",
+          "Bốn hồ sơ không phải một kế hoạch du lịch. Quy tắc ra vào khác nhau, và Beaver Island là một đảo. Trang này không mô tả phà, mùa, hay một bầu trời đã đo."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bản dữ liệu có bao nhiêu địa điểm Michigan?",
+        "answer": "Bốn: Headlands, Dr. T.K. Lawless County Park, Keweenaw Dark Sky Park và Beaver Island State Wildlife Research Area."
+      },
+      {
+        "question": "Headlands có cùng loại với một quy định cộng đồng không?",
+        "answer": "Nó được lưu là công viên. Các thị trấn đô thị phía nam không có trong danh sách Michigan."
+      },
+      {
+        "question": "Trang này có gồm Door County không?",
+        "answer": "Không. Ghim của Newport State Park rơi vào Wisconsin. Nó nằm trên trang Wisconsin."
+      },
+      {
+        "question": "Bản đồ có cho biết Upper Peninsula có quang không?",
+        "answer": "Nó có thể hiện ánh sáng từ mô hình. Mây là bộ dữ liệu khác, và trang đêm quang là lịch sử khí hậu."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Bản đồ ô nhiễm ánh sáng Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Bản đồ ô nhiễm ánh sáng Ohio" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "Bản đồ bầu trời tối Arizona và bản đồ ô nhiễm ánh sáng",
+    "metaDescription": "Mở bản đồ bầu trời tối Arizona. Phoenix và Tucson là các lòng chảo sáng. Flagstaff cùng các công viên hẻm núi và sa mạc được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ bầu trời tối Arizona",
+    "eyebrow": "ARIZONA",
+    "lede": [
+      "Bản đồ bầu trời tối Arizona này là bản đồ ô nhiễm ánh sáng của Arizona. Phoenix và Tucson là các lòng chảo sáng. Cao nguyên Colorado và các sa mạc phía nam là những cú bấm khác. Flagstaff có trong bản dữ liệu với tư cách cộng đồng, không phải lời nhận rằng cả thành phố khớp một công viên hẻm núi."
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "Hồ sơ của Flagstaff, và những gì nó không phải",
+        "paragraphs": [
+          "Flagstaff, Arizona được lưu là cộng đồng bầu trời tối với năm công nhận 2001, năm sớm nhất trên mọi dòng Arizona trong bản sao này. Flagstaff Area National Monuments là một dòng công viên riêng, năm 2016. Người ta tìm Flagstaff như một thành phố bầu trời tối vì hồ sơ cộng đồng đó. Hồ sơ là một công nhận chiếu sáng. Không phải SQM chúng tôi đo ở trung tâm, và không mô tả Phoenix.",
+          "Sedona, Camp Verde, Cottonwood, Big Park / Village of Oak Creek, Fountain Hills, Bisbee và Tubac cũng là cộng đồng. Fountain Hills và Apache Junction nằm trong lòng chảo Phoenix. Dòng của Apache Junction là địa điểm bầu trời đêm đô thị, năm 2026, cho một khu phức hợp của chính quyền. Đó là một điểm nhỏ, không phải một vùng tối."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Các dòng công viên trong bản dữ liệu",
+        "paragraphs": [
+          "Grand Canyon National Park (2016), Grand Canyon-Parashant (2014), Petrified Forest (2018), Chiricahua (2021), Organ Pipe Cactus (2026), Oracle State Park (2014), Kartchner Caverns (2017), Pipe Spring (2021) và Tumacácori (2018) là các dòng công viên. Saguaro National Park được lưu là địa điểm bầu trời đêm đô thị, năm 2023, không phải loại công viên. Chúng tôi hiện đúng loại đã lưu thay vì sửa nó.",
+          "Năm của Organ Pipe trong bản sao này là 2026. Hãy coi mọi năm là một trường trong danh mục, rồi xác nhận trên trang được liên kết trước khi nhắc lại."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Flagstaff có được liệt kê là thành phố bầu trời tối không?",
+        "answer": "Bản dữ liệu liệt kê Flagstaff là cộng đồng bầu trời tối, năm 2001. Thành phố trong một tìm kiếm thường muốn nói loại cộng đồng đó. Chúng tôi không thêm xếp hạng hay một bầu trời đã đo."
+      },
+      {
+        "question": "Vì sao Saguaro không nằm trong loại công viên?",
+        "answer": "Vì bản dữ liệu ghi là đô thị. Trang địa điểm chính thức là chỗ để làm rõ cách gọi."
+      },
+      {
+        "question": "Ghim Grand Canyon có nghĩa cả công viên là một cấp không?",
+        "answer": "Không. Một công viên thì rộng. Hãy bấm đúng điểm ngắm bạn sẽ dùng. Cơ sở South Rim và các điểm xa phía bắc không phải cùng một điểm ảnh."
+      },
+      {
+        "question": "Các mục Phoenix có phải nơi trời tối không?",
+        "answer": "Fountain Hills và Apache Junction là công nhận nằm trong một lòng chảo sáng. Hãy đọc chúng như hồ sơ chính sách."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Bản đồ bầu trời tối Utah" },
+      { "href": "/light-pollution-map/california", "label": "Bản đồ ô nhiễm ánh sáng California" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Minnesota",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Minnesota. Twin Cities là lõi sáng. Boundary Waters và Voyageurs được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Minnesota",
+    "eyebrow": "MINNESOTA",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng Minnesota này mở trên Minnesota. Twin Cities là lõi sáng; Duluth và các thành phố vùng là những đốm sáng nhỏ hơn. Phía bắc là nơi hai hồ sơ đã công nhận trong bản dữ liệu này nằm."
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "Hai hồ sơ phía bắc, và một công viên Canada không phải Minnesota",
+        "paragraphs": [
+          "Boundary Waters Canoe Area Wilderness được lưu là khu bảo tồn, năm 2020. Voyageurs National Park được lưu là công viên, năm 2020. Đó là các dòng Minnesota.",
+          "Quetico Provincial Park có trong bộ dữ liệu rộng hơn, và tọa độ của nó rơi vào Ontario. Nó không phải mục Minnesota. Nếu bạn qua biên giới, đó là một cơ quan công viên khác và một trang khác trong danh mục."
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "Đừng mang số đọc Twin Cities lên phía bắc",
+        "paragraphs": [
+          "Một cú bấm ở Minneapolis hoặc St. Paul mô tả lòng chảo đó. Nó không mô tả một hồ trong Boundary Waters. Vùng hoang dã cũng không phải ánh sáng bằng không chỉ vì nhãn khu bảo tồn. Hãy bấm khu bạn sẽ cắm trại, và nhớ rằng cực quang, mây và Mặt Trăng tách khỏi lớp này."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Có bao nhiêu địa điểm Minnesota được liệt kê?",
+        "answer": "Hai: Boundary Waters Canoe Area Wilderness và Voyageurs National Park."
+      },
+      {
+        "question": "Boundary Waters có phải điểm Bortle 1 đã đo trên trang này không?",
+        "answer": "Không. Chúng tôi không công bố một cấp đã đo cho nó. Bản đồ sẽ cho một giá trị gần đúng tại điểm bạn bấm."
+      },
+      {
+        "question": "Vì sao nhắc Quetico?",
+        "answer": "Vì dễ gộp nó với Boundary Waters, và trong phép thử tọa độ này nó không nằm ở Minnesota."
+      },
+      {
+        "question": "Trang này có số trung bình Minnesota không?",
+        "answer": "Không. Chúng tôi không tính trung bình bang. Bảng quốc gia được tính theo diện tích và được giải thích trên trang Hoa Kỳ."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Bản đồ ô nhiễm ánh sáng Wisconsin" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Wisconsin",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Wisconsin. Milwaukee và Madison là các đô thị sáng. Newport State Park ở Door County được liệt kê kèm trang DarkSky của nó.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Wisconsin",
+    "eyebrow": "WISCONSIN",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng Wisconsin này mở trên Wisconsin. Phía đông nam, quanh Milwaukee, và khu Madison là phía sáng. Phía bắc tối hơn trên lớp vệ tinh, nhưng bản dữ liệu này chỉ có một địa điểm đã công nhận trong bang."
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park là hồ sơ duy nhất trong bang",
+        "paragraphs": [
+          "Newport State Park được lưu là công viên, năm 2017. Tọa độ của nó rơi vào Door County, Wisconsin. Đó là dòng Wisconsin duy nhất. Headlands và Keweenaw nằm ở Michigan. Chúng tôi không mượn chúng để trang này trông đầy hơn.",
+          "Door County không phải Milwaukee. Một đêm dự định cho Newport phải được đọc tại Newport. Quy tắc ra vào của công viên nằm trên trang đơn vị quản lý đất và trang địa điểm được liên kết."
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "Đông nam là bầu trời đô thị",
+        "paragraphs": [
+          "Milwaukee, Racine, Kenosha và Madison là những thành phố sáng bình thường trên lớp này. Các quận nông thôn giữa chúng và Door County không tự động được công nhận và cũng không tự động tối. Hãy bấm đúng quận bạn muốn nói."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vì sao danh sách Wisconsin ngắn thế?",
+        "answer": "Vì bản dữ liệu có một tọa độ Wisconsin. Danh sách ngắn là danh sách thành thật."
+      },
+      {
+        "question": "Door County có tối ở mọi nơi không?",
+        "answer": "Không. Newport là một công viên. Phần còn lại của bán đảo vẫn cần một cú bấm, và đèn thị trấn vẫn tính."
+      },
+      {
+        "question": "Ở đó có thấy dải Ngân Hà không?",
+        "answer": "Trang này không hứa điều đó. Độ tối, mây và Mặt Trăng đều phải thuận. Phần hướng dẫn dải Ngân Hà giải thích sự khác nhau."
+      },
+      {
+        "question": "Danh sách Michigan ở đâu?",
+        "answer": "Trên bản đồ ô nhiễm ánh sáng Michigan, nơi có bốn hồ sơ riêng."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Bản đồ ô nhiễm ánh sáng Michigan" },
+      { "href": "/light-pollution-map/minnesota", "label": "Bản đồ ô nhiễm ánh sáng Minnesota" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Ohio",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Ohio. Cleveland, Columbus và Cincinnati phủ đèn phần lớn bang. Geauga Observatory Park và Fry Family Park được liệt kê kèm trang DarkSky của chúng.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Ohio",
+    "eyebrow": "OHIO",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng Ohio này mở trên một bang có ba đô thị lớn và rất nhiều thị trấn nằm giữa. Cleveland, Columbus và Cincinnati là các mốc sáng. Một tìm kiếm bầu trời tối Ohio thường là tìm một khoảng trống, không phải tìm một bang trống đèn."
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "Ba đô thị và đất nằm giữa",
+        "paragraphs": [
+          "Lớp vệ tinh trên Ohio lốm đốm, không chia thành một nửa hoang dã và một nửa đô thị. Xa lộ liên bang và các thủ phủ quận giữ bức xạ trải ra. Đông nam Ohio thường là phần ít sáng hơn trên góc nhìn cả bang, và ít sáng hơn vẫn là một cú bấm, không phải một cấp chúng tôi gán cho cả vùng."
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "Hai hồ sơ, hai loại khác nhau",
+        "paragraphs": [
+          "Geauga Observatory Park được lưu là công viên, năm 2011, phía đông Cleveland. Fry Family Park được lưu là địa điểm bầu trời đêm đô thị, năm 2021. Một địa điểm bầu trời đêm đô thị có thể là một dự án chiếu sáng tốt bên trong thị trấn. Nó không phải bầu trời xa. Chúng tôi không thêm các đài thiên văn Ohio khác vốn vắng mặt trong bản dữ liệu."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ohio sáng quá thì có đáng mở bản đồ không?",
+        "answer": "Có. Khác biệt giữa trung tâm thành phố và một quận nông thôn vẫn hiện. Chúng chỉ nhỏ hơn khác biệt ở Utah hoặc tây Texas."
+      },
+      {
+        "question": "Những địa điểm nào được liệt kê?",
+        "answer": "Geauga Observatory Park và Fry Family Park. Đó là toàn bộ bộ Ohio trong bản sao này."
+      },
+      {
+        "question": "Có thêm trang thành phố cho Cleveland hoặc Columbus không?",
+        "answer": "Không có trong bộ này. Hãy tìm thành phố trên bản đồ và đọc điểm đó."
+      },
+      {
+        "question": "Năm của Geauga có phải một số đo không?",
+        "answer": "Không. 2011 là năm công nhận được lưu cùng dòng đó."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Bản đồ ô nhiễm ánh sáng Michigan" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "Bản đồ ô nhiễm ánh sáng Washington",
+    "metaDescription": "Mở bản đồ ô nhiễm ánh sáng Washington. Các thành phố Puget Sound là phía sáng. Danh sách này không có địa điểm DarkSky International nào có ghim rơi vào trong bang.",
+    "h1": "Bản đồ ô nhiễm ánh sáng Washington",
+    "eyebrow": "WASHINGTON",
+    "lede": [
+      "Bản đồ ô nhiễm ánh sáng Washington này mở trên bang Washington, không phải Washington, D.C. Seattle, Tacoma và phần còn lại của Puget Sound là phía sáng. Bán đảo Olympic và vùng phía đông dãy Cascades trông tối hơn trên cùng một lớp. Tối hơn không phải một công nhận."
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "Không có ghim đã công nhận nào rơi vào trong bang trong bản dữ liệu này",
+        "paragraphs": [
+          "Chúng tôi đã thử mọi tọa độ địa điểm trong bản sao DarkSky International với các đa giác bang. Không có tọa độ nào rơi vào Washington. Cottonwood Canyon State Park nằm ở Oregon. Chúng tôi sẽ không bịa một công nhận Olympic hay Mount Rainier để lấp chỗ trống.",
+          "Nếu một công nhận được thêm sau khi bản sao này được lưu, nó sẽ vắng ở đây. Hãy dùng tổ chức được liên kết cho bất cứ thứ gì mới hơn, và vẫn dùng bản đồ cho bố cục ánh sáng."
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "Vẫn dùng bản đồ thế nào",
+        "paragraphs": [
+          "Hãy bấm đúng đầu đường mòn hoặc bờ biển bạn muốn nói. Một cú bấm ở Seattle mô tả Seattle. Một cú bấm trên bờ Olympic phía ngoài mô tả điểm ảnh đó, vẫn là mô hình, vẫn không có lời hứa về mây. Trang Oregon bên cạnh có Outback và các dòng Oregon khác nếu bạn đang so vùng Tây Bắc.",
+          "Dãy Cascades ảnh hưởng thời tiết nhiều hơn chúng ảnh hưởng sản phẩm vệ tinh này. Trang khí hậu đêm quang là công cụ mây lịch sử. Nó không phải dự báo cuối tuần."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Thật sự không có công viên bầu trời tối nào ở Washington?",
+        "answer": "Bản dữ liệu này không có mục nào có tọa độ rơi vào bang. Đó không phải lời nhận về tương lai, và cũng không phải lời nhận rằng vùng nông thôn Washington thì sáng."
+      },
+      {
+        "question": "Vì sao bang vẫn có một trang?",
+        "answer": "Vì bố cục ánh sáng là thật và bản đồ có thể được căn đúng. Một danh sách công nhận trống là một phần của trang, không phải lý do để bịa mục."
+      },
+      {
+        "question": "Đây có phải Washington, D.C. không?",
+        "answer": "Không. Góc nhìn là bang Tây Bắc Thái Bình Dương."
+      },
+      {
+        "question": "Các địa điểm được liệt kê gần nhất ở đâu?",
+        "answer": "Trên bản đồ ô nhiễm ánh sáng Oregon. Đừng coi chúng là công viên Washington."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Bản đồ ô nhiễm ánh sáng Oregon" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "Công viên, khu dự trữ, khu bảo tồn và cộng đồng bầu trời tối",
+    "metaDescription": "Xem công viên, khu dự trữ, khu bảo tồn, cộng đồng bầu trời tối và địa điểm bầu trời đêm đô thị trên bản đồ thế giới. Mỗi tên liên kết tới trang DarkSky International của nó.",
+    "h1": "Công viên bầu trời tối",
+    "eyebrow": "DANH MỤC",
+    "lede": [
+      "Đây là danh mục công viên bầu trời tối và các loại địa điểm khác trong bản dữ liệu danh sách công khai của DarkSky International: công viên, khu dự trữ, khu bảo tồn, cộng đồng và địa điểm bầu trời đêm đô thị. Công viên bầu trời tối quốc tế và công viên bầu trời tối Hoa Kỳ đều có trong danh sách khi tọa độ của chúng nằm trong bản sao.",
+      "Bản đồ là bản đồ công viên bầu trời tối. Các chấm là bản dữ liệu. Màu bên dưới là ánh sáng vệ tinh, không phải một lớp chứng nhận."
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "Các loại nghĩa là gì ở đây",
+        "paragraphs": [
+          "Một công viên bầu trời tối, một khu dự trữ bầu trời tối và một khu bảo tồn bầu trời tối là những dòng khác nhau trong danh sách nguồn. Chúng tôi giữ loại đã lưu. Một cộng đồng bầu trời tối là nơi có chính sách chiếu sáng; nó có thể nằm trong một đô thị sáng. Một địa điểm bầu trời đêm đô thị là công nhận nhỏ hơn trong vùng có đèn. Những cách nói thường ngày như khu giữ bầu trời tối hay khu đêm dành riêng không phải loại thêm trong bộ dữ liệu này. Nếu một dòng ghi khu dự trữ, đó là khu dự trữ. Nếu không, chúng tôi không đổi nhãn.",
+          "Một tìm kiếm thành phố bầu trời tối thường muốn nói một cộng đồng. Flagstaff là ví dụ rõ nhất trong bản sao này: cộng đồng, năm 2001. Kissimmee Prairie Preserve State Park là dòng công viên Florida, năm 2016. Câu hỏi về công viên Texas và Colorado thuộc các trang bang đó, cũng như thuộc danh sách này."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "Những gì danh mục này từ chối bịa",
+        "paragraphs": [
+          "Chúng tôi không lưu hạng bạc, hạng vàng, hay bất kỳ hạng nào khác. Một tìm kiếm hạng bạc của công viên bầu trời tối quốc tế phải được trả lời trên trang của chính tổ chức. Chúng tôi cũng không có dòng tên International Dark Sky Discovery Center, nên không mô tả một nơi như vậy.",
+          "Gần tôi không phải một bán kính đã xếp sẵn. Hãy dùng vị trí của bạn trên bản đồ, hoặc tìm một thị trấn. Danh sách bên dưới xếp theo chữ cái trong bộ lọc, không xếp theo nhà bạn. IDA vẫn xuất hiện trong bài viết cũ; các liên kết địa điểm chúng tôi lưu nằm trên darksky.org.",
+          "Công viên bầu trời tối đẹp nhất ở Hoa Kỳ không được xếp hạng ở đây. Một danh sách Hoa Kỳ dài không phải một thứ tự. Hãy bấm công viên và đọc ánh sáng từ mô hình, rồi kiểm tra đường vào. National park trong một tên nghĩa là nguồn đã dùng tên đó. Chúng tôi không thẩm định tình trạng đất."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Cộng đồng bầu trời tối là gì?",
+        "answer": "Trong bản dữ liệu này, đó là loại cho một thị trấn hoặc quận được công nhận vì chính sách chiếu sáng. Không phải số đo rằng bầu trời đêm ở đó còn nguyên sơ. Dòng của Flagstaff là ví dụ người ta thường muốn nói."
+      },
+      {
+        "question": "Các bạn có hiện công viên bầu trời tối quốc tế hạng bạc không?",
+        "answer": "Không. Hạng không phải một trường trong bản sao của chúng tôi. Trang địa điểm chúng tôi liên kết có thể bàn về chúng. Chúng tôi sẽ không đoán."
+      },
+      {
+        "question": "Làm sao tìm công viên bầu trời tối gần tôi?",
+        "answer": "Dùng vị trí của bạn hoặc tìm trên bản đồ và nhìn các chấm quanh góc nhìn đó. Trang này không tính bán kính lái xe."
+      },
+      {
+        "question": "Mọi địa điểm bầu trời tối quốc tế đều được gồm?",
+        "answer": "Chỉ những nơi trong bản dữ liệu ngoại tuyến này. Công nhận mới hơn có thể bị thiếu. Liên kết trên mỗi dòng là nguồn của dòng đó."
+      },
+      {
+        "question": "Vùng bầu trời tối có giống một công viên không?",
+        "answer": "Chúng tôi không vẽ một sản phẩm vùng riêng. Các chấm là địa điểm. Màu là bức xạ."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Công viên bầu trời tối ở Texas" },
+      { "href": "/light-pollution-map/colorado", "label": "Công viên bầu trời tối ở Colorado" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie và các hồ sơ Florida khác" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff và các hồ sơ Arizona khác" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "Xem dải Ngân Hà ở đâu",
+    "metaDescription": "Tìm khi nào bầu trời tối hơn, Mặt Trăng thấp, thời tiết quang và mùa cùng khớp để xem dải Ngân Hà, rồi mở bản đồ ô nhiễm ánh sáng cho một địa điểm.",
+    "h1": "Xem dải Ngân Hà ở đâu",
+    "eyebrow": "HƯỚNG DẪN",
+    "lede": [
+      "Xem dải Ngân Hà ở đâu? Từ một nơi mà hào quang bầu trời, ánh trăng và mây đều đủ thấp, và vào thời điểm trong năm khi phần sáng của thiên hà nằm trên đường chân trời của bạn. Không có một ghim nào dùng được mọi đêm.",
+      "Trang này là phần giải thích. Bản đồ là chỗ tra. Một bản đồ tầm nhìn dải Ngân Hà, theo nghĩa một lớp hứa sẽ thấy thiên hà, không phải thứ trang này vẽ."
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "Những gì phải đúng cùng một lúc",
+        "paragraphs": [
+          "Bạn cần bầu trời đủ tối, Mặt Trăng thấp, đêm đủ quang, và thiên hà thực sự đang ở trên cao. Cấp Bortle 1–3 là những mô tả thường gặp cho một dải Ngân Hà có chi tiết. Cấp của trang này là phép đổi gần đúng từ ánh đèn vệ tinh, nên hãy coi cấp 4 tại một cú bấm là gợi ý khi lên kế hoạch. Đó không phải lời hứa bạn sẽ thấy thiên hà đêm đó.",
+          "Nơi tốt nhất để xem dải Ngân Hà gần một thành phố có thể chỉ nghĩa là đỡ hơn trung tâm. Bầu trời ngoại ô thường hiện những sao sáng nhất mà vẫn mất dải bụi. Nếu muốn thấy dải, hãy tính chuyện di chuyển."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "Mùa, cho vĩ độ trung bình bán cầu Bắc",
+        "paragraphs": [
+          "Từ phần lớn Hoa Kỳ và châu Âu, trung tâm sáng trong chòm Nhân Mã là đối tượng của buổi tối mùa hè. Buổi tối mùa đông đưa một đoạn mờ hơn của dải Ngân Hà lên thiên đỉnh, qua vùng Orion. Xuân và thu nằm giữa hai mùa đó. Sơ đồ là lược đồ cho vĩ độ trung bình bán cầu Bắc, không phải lịch cho Nam bán cầu và không phải lời hứa cho một tuần nhiều mây.",
+          "Bản đồ sao trực tiếp trên trang này cho thấy dải nằm ở đâu theo ngày, giờ và địa điểm bạn chọn. Hãy dùng nó cho câu dải đã lên chưa. Dùng bản đồ ô nhiễm ánh sáng cho câu nơi này có sáng không. Dùng một dự báo thật cho mây. Trang đêm quang của chúng tôi chỉ nói tháng nào trong lịch sử có nhiều đêm quang hơn."
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "Ảnh chụp là một bài toán khác",
+        "paragraphs": [
+          "Xem dải Ngân Hà bằng mắt chủ yếu là danh sách phía trên. Chụp dải Ngân Hà thì thêm máy ảnh, chân máy và phơi sáng. Bảng địa điểm trên bản đồ có một máy tính phơi sáng đã rút gọn. Nó được hiệu chuẩn theo một ví dụ đã công bố và được ghi là ước tính. Nó sẽ không cho bạn tốc độ màn trập đúng duy nhất, và trang này cũng không bịa một con số.",
+          "Một điểm ngắm là chỗ bạn đã bấm, cộng một đường chân trời không bị cây hay một sân vận động che. Chúng tôi không giữ danh sách các điểm dừng cảnh đẹp."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Xem dải Ngân Hà gần tôi ở đâu?",
+        "answer": "Hãy tìm thị trấn của bạn trên bản đồ và tìm đất tối hơn mà bạn thực sự tới được. Rồi kiểm tra Mặt Trăng và mây. Gần tôi là câu hỏi lên kế hoạch chuyến đi, không phải một tọa độ chúng tôi gán trước."
+      },
+      {
+        "question": "Những bang nào là điểm bắt đầu ở Hoa Kỳ?",
+        "answer": "Các trang bang của Utah, Arizona, Texas, Oregon và những bang khác hiện bố cục ánh sáng và các địa điểm đã công nhận mà chúng tôi thực sự có. Chúng vẫn không bảo đảm thiên hà."
+      },
+      {
+        "question": "Một công viên bầu trời tối có tự động là điểm ngắm dải Ngân Hà không?",
+        "answer": "Không. Một công nhận không phải bản tin thời tiết, và một số công nhận cộng đồng nằm ở vùng sáng."
+      },
+      {
+        "question": "Các bạn có hiện bản đồ tầm nhìn dải Ngân Hà không?",
+        "answer": "Không có lớp riêng. Độ tối là bản đồ ô nhiễm ánh sáng. Vị trí trên trời là bản đồ sao. Gộp lại chúng vẫn không phải câu trả lời có cho đêm nay."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "Khi phần dải Ngân Hà sáng lên cao nhất, ở vĩ độ trung bình bán cầu Bắc",
+      "caption": "Chỉ là sơ đồ. Chiều cao cột gợi ý mức thuận lợi khi xem trung tâm thiên hà sáng vào buổi tối. Không phải ảnh chụp và không phải dự báo.",
+      "labels": ["Mùa đông", "Mùa xuân", "Mùa hạ", "Mùa thu"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "Bầu trời đêm không ô nhiễm ánh sáng trông thế nào",
+    "metaDescription": "Xem bầu trời đêm tối hơn khác bầu trời thành phố sáng thế nào, rồi so sánh các nơi trên bản đồ ô nhiễm ánh sáng.",
+    "h1": "Bầu trời đêm không ô nhiễm ánh sáng",
+    "eyebrow": "HƯỚNG DẪN",
+    "lede": [
+      "Bầu trời đêm không ô nhiễm ánh sáng là bầu trời nhà thiên văn muốn nói khi nhắc một nơi trời tối: dải Ngân Hà là một cấu trúc, không phải một gợi ý, và nhiều sao hơn hẳn so với thành phố. Bầu trời hoàn toàn không ô nhiễm ánh sáng theo nghĩa chặt thì hiếm. Bản đồ vệ tinh vẫn thấy một ít ánh sáng gần như ở mọi nơi có người định cư.",
+      "Trang này nói sự khác nhau đó bằng lời. Nó không hiện một ảnh trước-sau giả."
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "Bầu trời trông thế nào khi ánh sáng tăng",
+        "paragraphs": [
+          "Dưới bầu trời rất tối, dải Ngân Hà hiện rõ vào đêm không trăng và đường chân trời không phát sáng. Bầu trời đêm ngoại ô thường giữ các sao sáng và hành tinh, rồi mất dải mờ. Bầu trời thành phố giữ Mặt Trăng, những sao sáng nhất, và một nền xám hoặc cam. Đó là các bậc thị giác của thang Bortle, từ cấp 1 tới cấp 9. Cấp của bản đồ chúng tôi là cách đọc đơn giản hóa từ ánh đèn vệ tinh, nên sẽ không khớp một ước lượng thị giác cẩn thận trong mọi lần.",
+          "Bầu trời đêm trông thế nào nếu không có ô nhiễm ánh sáng từ thị trấn của bạn? Hãy mở bản đồ, bấm một mảng tối hơn mà bạn tới được, rồi so cấp gần đúng với một cú bấm tại nhà. Đó là so sánh mô hình, không phải ảnh của bầu trời nào trong hai nơi."
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "Không ô nhiễm ánh sáng và bằng không rất dễ nói quá",
+        "paragraphs": [
+          "Nơi không ô nhiễm ánh sáng, vùng không ô nhiễm ánh sáng, và bầu trời ô nhiễm ánh sáng bằng không là những cách nói người ta dùng cho các công viên tối nhất. Số không thật không phải điều bộ dữ liệu này chứng nhận được. Ngay một công viên tối vẫn có thể thấy vòm hào quang từ xa. Ít và ít nhất là so sánh. Hãy dùng bản đồ để so sánh, và chỉ dùng trang địa điểm đã công nhận cho chính sự công nhận.",
+          "Ô nhiễm ánh sáng thấp gần tôi là cùng một việc với tìm nơi ngắm sao: bắt đầu từ chỗ bạn đang đứng, rồi di chuyển. Bầu trời đêm tối nhất trên Trái Đất là một câu hỏi khác, và trang này không xếp hạng nó."
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "Thang là chú giải, không phải ảnh",
+        "paragraphs": [
+          "Các thanh dùng cùng kiểu màu rời như kiểu bản đồ Cổ điển, từ một cấp tối tới một cấp sáng. Chúng không phải ảnh ô nhiễm ánh sáng và không phải ảnh bầu trời nguyên sơ. Nếu cần định nghĩa từng cấp, bản đồ thang Bortle giữ thang viết và bản đồ tương tác trên cùng một URL."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bầu trời không ô nhiễm ánh sáng trông thế nào?",
+        "answer": "Vào một đêm không trăng, quang, tại một nơi rất tối, dải Ngân Hà dễ thấy và trường sao dày. Phần lớn người đọc không có bầu trời đó tại nhà. Bản đồ cho thấy độ sáng từ mô hình đổi từ nơi này sang nơi khác thế nào."
+      },
+      {
+        "question": "Những nơi ô nhiễm ánh sáng ít nhất gần tôi ở đâu?",
+        "answer": "Hãy dùng vị trí của bạn trên trang ngắm sao hoặc trên bản đồ. Chúng tôi sẽ không nêu một thị trấn gần nhất khi chưa có điểm đó."
+      },
+      {
+        "question": "Có bản đồ không ô nhiễm ánh sáng không?",
+        "answer": "Bản đồ ô nhiễm ánh sáng chính là công cụ. Màu tối hơn là bức xạ từ mô hình thấp hơn. Không có lớp nào đánh dấu số không đã chứng nhận."
+      },
+      {
+        "question": "Trang này khác trang Bortle thế nào?",
+        "answer": "Trang Bortle là bản đồ theo từng cấp. Trang này là lời thường để nói những cấp đó đang cố mô tả cảnh nhìn."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "Các bậc Bortle sơ đồ, từ tối hơn đến sáng hơn",
+      "caption": "Một chú giải, không phải ảnh của bầu trời nào. Số là cấp Bortle từ 1 đến 9. Cấp của chính bản đồ tại một cú bấm là gần đúng.",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "Ô nhiễm ánh sáng là gì",
+    "metaDescription": "Đọc ô nhiễm ánh sáng là gì, gồm hào quang bầu trời, chói và ánh sáng tràn tới chỗ không cần, rồi mở bản đồ để so sánh các nơi.",
+    "h1": "Ô nhiễm ánh sáng là gì",
+    "eyebrow": "HƯỚNG DẪN",
+    "lede": [
+      "Ô nhiễm ánh sáng là ánh sáng nhân tạo ban đêm bị lãng phí. Nó làm bầu trời sáng hơn, chiếu vào những chỗ không xin ánh sáng đó, và khiến sao khó thấy hơn. Ô nhiễm bầu trời và nhiễm ánh sáng là cùng một chủ đề khi tìm kiếm nói về bầu trời đêm, không phải về khói hay nước.",
+      "Bầu trời bị ô nhiễm trên một thành phố là ví dụ hằng ngày. Bầu trời đêm trong thành phố thường là một nền sáng cộng một nhúm sao. Đó là trải nghiệm. Bản đồ là cách trang này so sánh các nơi. Nó không phải một album ảnh."
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "Những ví dụ thường gặp",
+        "paragraphs": [
+          "Hào quang bầu trời là ánh sáng tán xạ trong không khí, cái vòm trên thành phố. Chói là ánh sáng mạnh đến mức làm giảm khả năng nhìn. Ánh sáng tràn là ánh sáng vượt sang một khu đất hoặc vào một cửa sổ. Sự lộn xộn là một đám biển hiệu sáng. Đó là các ví dụ ô nhiễm ánh sáng mà trang này muốn nói. Hình vẽ là sơ đồ, không phải ảnh một con phố thật.",
+          "Chúng tôi không đăng ảnh ô nhiễm ánh sáng, hình, hay một thư viện ảnh. Bản đồ vệ tinh là một sản phẩm đo, không phải máy ảnh chĩa ra đường chân trời. Nếu bạn tới để tìm hình ô nhiễm ánh sáng, hãy dùng bản đồ cho bố cục và coi mọi ảnh bạn thấy ở nơi khác là ảnh có bản quyền của người khác."
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "Người ta nói về ô nhiễm ánh sáng thế nào, và chúng tôi thực sự tính gì",
+        "paragraphs": [
+          "Nhà thiên văn đôi khi mô tả bầu trời bằng magnitud giới hạn, sao mờ nhất một người còn thấy. Trang này không đổi mô hình của nó thành magnitud giới hạn. Nó bắt đầu từ bức xạ NOAA VIIRS và áp dụng lối tắt logarit đã rút gọn được ghi trên trang Giới thiệu và dữ liệu, rồi xếp giá trị đó vào một cấp Bortle. Ô nhiễm ánh sáng đo bằng magnitud giới hạn là một quan sát khác. Đừng trích cấp của chúng tôi như thể đó là quan sát ấy.",
+          "Bản đồ thang Bortle là nơi chín cấp được viết ra. Trang chủ là bản đồ thế giới. Một năm viết vào ô tìm kiếm vẫn mở công cụ này. Lớp năm là bản tổng hợp được mô tả trên trang dữ liệu. Chúng tôi không đổi tên nó cho khớp năm trong ô tìm kiếm."
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "Giảm ô nhiễm là việc địa phương và cụ thể",
+        "paragraphs": [
+          "Cách giảm ô nhiễm ánh sáng, trong lời khuyên các chương trình bầu trời tối hay nhắc, là hướng đèn xuống, dùng ít hơn, và chọn đèn ấm hơn ở chỗ không bắt buộc đèn trắng. Chiếu sáng bầu trời tối và thiết bị đạt chuẩn bầu trời tối là cách nói về chính sách và sản phẩm. Trang này không chứng nhận một bóng đèn, một quy định của thị trấn, hay một nhãn đạt chuẩn.",
+          "Chấm dứt hoàn toàn ô nhiễm ánh sáng không phải một công tắc bản đồ này bật được. Những cách có tác dụng là quyết định của chính quyền và của từng nhà. Việc của chúng tôi là hiện bố cục vệ tinh, và giữ câu chữ ngắn hơn lời khẳng định."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ô nhiễm ánh sáng là gì trong một câu?",
+        "answer": "Ánh sáng nhân tạo làm sáng bầu trời đêm hoặc tràn ra ngoài việc nó được lắp để làm."
+      },
+      {
+        "question": "Ô nhiễm bầu trời có giống ô nhiễm không khí không?",
+        "answer": "Trên trang này, ô nhiễm bầu trời nghĩa là ánh sáng nhân tạo trên bầu trời đêm. Khói và mù cũng ảnh hưởng thứ bạn thấy, và chúng không phải bản đồ này."
+      },
+      {
+        "question": "Ảnh ở đâu?",
+        "answer": "Chúng tôi không lưu ảnh so sánh. Sơ đồ gọi tên các loại. Bản đồ hiện bố cục vệ tinh."
+      },
+      {
+        "question": "Xem thang ở đâu?",
+        "answer": "Hãy mở bản đồ thang Bortle. Phần giải thích cấp và bản đồ tương tác là cùng một URL."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "Ba kiểu ánh sáng bị lãng phí",
+      "caption": "Sơ đồ hào quang bầu trời, chói và ánh sáng tràn. Không phải ảnh chụp và không phải ảnh trước-sau của một nơi thật.",
+      "labels": ["Hào quang", "Chói", "Ánh sáng tràn"]
+    },
+    "toolEntry": true
+  }
+}

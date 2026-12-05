@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "使用我的位置",
+    "locatingLabel": "定位中…",
+    "geolocationError": "無法取得你的位置",
+    "locationPlaceholder": "搜尋地點…",
+    "searching": "搜尋中…",
+    "noResults": "找不到結果"
+  },
+  "goldenHour": {
+    "navLabel": "黃金時刻",
+    "closeAria": "關閉黃金時刻計算器",
+    "pageTitle": "黃金時刻是什麼時候？",
+    "pageSubtitle": "日出、日落、黃金時刻和藍調時刻，以及光線從哪一邊來。",
+    "backToMap": "← 返回地圖",
+    "dateLabel": "日期",
+    "coordsApprox": "{lat}, {lng} · 大約 UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · 你的本地時間",
+    "sunrise": "日出",
+    "sunset": "日落",
+    "morningBlueHour": "清晨藍調時刻",
+    "morningGoldenHour": "清晨黃金時刻",
+    "eveningGoldenHour": "傍晚黃金時刻",
+    "eveningBlueHour": "傍晚藍調時刻",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "方位角 {azimuth}°",
+    "notApplicable": "這個地點在這一天不會出現",
+    "definitionTitle": "什麼是黃金時刻和藍調時刻？",
+    "definitionBody": "黃金時刻是太陽在地平線 -4° 到 +6° 之間的時段：光線暖、低、有方向。藍調時刻是更深的暮光，太陽在 -6° 到 -4°，天空轉成鈷藍。（定義：NOAA／美國海軍天文台。）",
+    "timezoneNote": "用「我的位置」時，顯示的是你裝置上的本地時間。搜尋其他地點時，時間是依經度粗估的，不是當地真正的時區；在時區或夏令時間的交界附近，最多可能差一個小時。",
+    "compassNorth": "北",
+    "compassEast": "東",
+    "compassSouth": "南",
+    "compassWest": "西"
+  },
+  "bestSpots": {
+    "triggerLabel": "搜尋附近最佳觀星地點",
+    "modalTitle": "搜尋最佳觀星地點",
+    "closeAria": "關閉搜尋設定",
+    "radiusLabel": "搜尋半徑",
+    "maxResultsLabel": "結果上限",
+    "minDistanceLabel": "地點之間的最短距離",
+    "cancel": "取消",
+    "startSearch": "開始搜尋",
+    "searching": "搜尋中…",
+    "searchError": "搜尋失敗，請再試一次",
+    "resultsTitle": "結果（{count}）",
+    "closeResultsAria": "關閉結果",
+    "distanceSqm": "{distance} 公里 · SQM {sqm}",
+    "scoreLabel": "分數 {score}"
+  },
+  "rankings": {
+    "navLabel": "排行榜",
+    "pageTitle": "全球光害排行榜",
+    "pageSubtitle": "依 VIIRS 衛星夜間燈光，按國家和地區比較平均 SQM，以及比最暗的一列亮了多少。",
+    "backToMap": "← 返回地圖",
+    "searchPlaceholder": "搜尋國家或地區…",
+    "columnRank": "排名",
+    "columnCountry": "國家／地區",
+    "columnCode": "代碼",
+    "columnAvgSqm": "平均 SQM",
+    "columnRatio": "倍數",
+    "columnBortleLe4": "Bortle ≤ 4",
+    "columnPixels": "像素",
+    "columnTrend": "趨勢",
+    "trendButtonLabel": "趨勢",
+    "collapseButtonLabel": "收起",
+    "noResults": "沒有符合的結果",
+    "countLabel": "{count} 個國家／地區",
+    "methodologyTitle": "這些數字怎麼來的",
+    "methodologyBody": "平均 SQM 是把每個國家或地區陸地上、逐像素的簡化 SQM 估計（跟本站地圖和位置詳情用的是同一套公式）再取平均，資料來自 VIIRS 年度夜間燈光合成。這不是專業光害圖集用的大氣傳播模型，國界資料也不一定相同，所以差個零點零幾等就當雜訊。倍數是相對這份列表裡最暗的國家或地區，夜空背景亮了多少倍（10^((最暗 − 這一列)/2.5)，也就是星等的標準換算）。「Bortle ≤ 4」是該陸地面積裡，Bortle 4 級或更暗所佔的比例。",
+    "expandTrendAria": "展開 {country} 的年度趨勢",
+    "collapseTrendAria": "收起 {country} 的年度趨勢"
+  },
+  "countryTrend": {
+    "loading": "正在載入年度趨勢…",
+    "error": "這個國家的年度趨勢載入失敗，請稍後再試。",
+    "latestYearLabel": "最新年份",
+    "latestSqmLabel": "最新平均 SQM",
+    "latestRatioLabel": "最新倍數",
+    "bortleLe4Label": "Bortle ≤ 4",
+    "yearSpanLabel": "年份跨度",
+    "latestPixelsLabel": "最新像素數",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "SQM 趨勢，{startYear}–{endYear}",
+    "chartAriaLabel": "按年份顯示平均 SQM 的折線圖",
+    "distributionTitle": "Bortle 1–9 分佈（按面積加權，{year}）",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "這份趨勢是只針對這個國家現算的（上面的表則是全部預先算好）。小國的取樣接近完整解析度；特別大的國家（俄羅斯、加拿大等）為了算得動，會用較粗的網格。請把這些數字看成上面 SQM／Bortle 欄的低精度對照，而不是更權威的來源。"
+  },
+  "aboutData": {
+    "navLabel": "關於與資料",
+    "eyebrow": "透明與資料",
+    "pageTitle": "關於這張地圖與資料來源",
+    "pageSubtitle": "這張光害地圖怎麼做成、數字是什麼意思、資料從哪裡來。",
+    "backToMap": "← 返回地圖",
+    "dataStatusTitle": "目前的資料狀態",
+    "dataStatusBadge": "年度衛星圖層",
+    "dataStatusBody": "這是地圖製作時，透過 Google Earth Engine 能取得的最新一個完整 NOAA VIIRS 年度合成。要換成更新的年份，得改程式碼。這張地圖不會按期自動更新。",
+    "producedTitle": "地圖是怎麼做成的",
+    "producedStep1Title": "01 · 衛星輸入",
+    "producedStep1Body": "NOAA 的 VIIRS 日夜波段年度合成，提供地圖上每個點的原始人造光輻射。",
+    "producedStep2Title": "02 · 天空亮度模型",
+    "producedStep2Body": "一套簡化的對數公式，把輻射換成類似 SQM 的亮度。這是刻意簡化的近似，不是專業光害圖集（例如 Falchi 與 Cinzano 的 World Atlas）用的大氣輻射傳輸模型。",
+    "producedStep3Title": "03 · 給一般讀者的解讀",
+    "producedStep3Body": "SQM 是比較精確的對照數字。Bortle 等級是從這個模型亮度換算出來、常被引用的簡化參考，不是現場觀測。",
+    "limitsTitle": "重要限制",
+    "limitsBody": "實際觀星還要看雲、氣溶膠、積雪、月光、臨時照明、地形和眼前的遮擋。模型數字不是即時的現場測量，也不能保證一定看得到星。計畫行程時，請一併用本站的天氣、月相和晴夜工具；能實地看一眼更好。",
+    "otherFeaturesTitle": "這張地圖上的其他估計",
+    "otherFeaturesBody": "夜間天氣分數、曝光計算器、晴夜氣候統計和方向性天空亮度圖，都是用免費公開資料（Open-Meteo、NOAA）做的簡化估計，不是精確預報或實測。每一項在顯示的地方都會說明自己的近似。",
+    "sourcesTitle": "來源與參考",
+    "sourceViirs": "NOAA VIIRS 年度夜間燈光合成——光害資料的主要輸入。",
+    "sourceBortle": "Bortle Dark-Sky Scale——地圖上分級所參考的公開標準。",
+    "sourceOpenMeteo": "Open-Meteo——免費的天氣預報與歷史檔案介面，供夜間天氣和晴夜功能使用。",
+    "sourceNoaaSwpc": "NOAA 太空天氣預報中心——OVATION 極光模型，供極光機率圖層使用。",
+    "sourceHyg": "HYG 星表（Hipparcos／Yale／Gliese-Jahreiss，CC BY-SA 4.0）——星空圖頁面上約 8,900 顆肉眼可見恆星的位置和星等。",
+    "sourceD3Celestial": "d3-celestial（Olaf Frohn，BSD-3-Clause）——星空圖頁面上的星座連線和雙語星座名。",
+    "sourceAstronomyEngine": "Astronomy Engine（MIT）——星空圖頁面上計算太陽、月亮、行星位置和恆星時的程式庫。",
+    "contactTitle": "意見與聯絡",
+    "contactBody": "歡迎用電子郵件提問、指正或給意見。",
+    "contactEmailLabel": "電郵"
+  },
+  "clearSkyMap": {
+    "pageTitle": "晴夜氣候地圖：歷史晴夜，不是今晚預報",
+    "pageSubtitle": "按月份看歷史上的晴夜。這是氣候紀錄，不是今晚的預報。",
+    "backToMap": "← 返回地圖",
+    "loadingMonths": "正在載入各月的氣候資料…",
+    "bestMonthLabel": "最晴的月份",
+    "worstMonthLabel": "最多雲的月份",
+    "monthStat": "{month} · {percent}%",
+    "chartCaption": "每個曆月裡，夜間大致晴朗的夜晚所佔比例（夜間平均雲量 ≤30%）。依過去 5 年的 Open-Meteo 歷史檔案計算。這是氣候估計，不是某一晚的預報。",
+    "definitionTitle": "怎麼計算的",
+    "definitionBody": "這一頁是歷史晴夜氣候，不是今晚的預報，也不是逐小時雲圖。對每個曆月，取這個地點過去 5 個完整年的夜間雲量來平均，再算出平均雲量在 30% 或以下的夜晚占多少。它用來看出季節規律，不保證某一晚一定晴。"
+  },
+  "siteHeader": {
+    "title": "光害地圖",
+    "subtitle": "世界光害地圖——點選任一處，查看大約的 Bortle 等級。",
+    "languageSwitcherAria": "切換語言",
+    "moreMenuLabel": "更多",
+    "moreMenuAria": "打開更多頁面選單",
+    "otherMapsMenuLabel": "其他地圖",
+    "otherMapsMenuAria": "打開其他地圖選單"
+  },
+  "infoPanel": {
+    "openAria": "打開光害地圖常見問題",
+    "closeAria": "關閉常見問題",
+    "title": "光害地圖常見問題",
+    "intro": "這是世界光害地圖。點選任一地點，查看大約的 Bortle 等級。暗空地圖、Bortle 等級說明和美國各州地圖是另外的頁面。",
+    "qa": [
+      {
+        "question": "這張光害地圖是什麼？怎麼用？",
+        "answer": "這是世界光害地圖，也就是人們說的光污染地圖、lightpollution map，或全球夜間燈光地圖。資料是 NOAA VIIRS 年度夜間燈光。點任一處，看大約的亮度。搜尋詞裡就算寫了年份，打開的仍是這個工具。圖層是「關於與資料」頁所說的年度夜間燈光合成，不會按搜尋詞裡的年份改名。暗空地圖是另外的全球黑暗程度頁面，美國光害地圖是國家範圍的頁面。"
+      },
+      {
+        "question": "什麼是 Bortle 等級？天空亮度（SQM）怎麼看？",
+        "answer": "Bortle 等級（也叫 Bortle class、Bortle rating）把夜空分成 9 級，從 Bortle 1（最暗、銀河清楚）到 Bortle 9（市中心，只剩最亮的星）。它建立在 SQM（天空品質計）之上。SQM 用每平方角秒星等來表示夜空亮度，比等級更細。在地圖上點一下，就能看你那裡大約是 Bortle 幾級，不必自備測光儀。"
+      },
+      {
+        "question": "怎麼找附近光害低、接近沒有光污染的地方？",
+        "answer": "顏色更暗表示模型輻射更低，不是認證公園的圖釘。找附近觀星的地方，請打開「最佳觀星地點」，那是本站自己的搜尋。認證地點列在暗空公園頁，也可以在地圖上顯示成圓點。真正的零光害，這張地圖不能證明。"
+      },
+      {
+        "question": "沒有光害的夜空長什麼樣？光污染怎麼測量、從哪來、怎麼減少？",
+        "answer": "沒有光害的夜空長什麼樣、光污染是什麼意思，寫在各自的說明頁。這張地圖用衛星夜間燈光估計亮度。它不測極限星等，也不提供對比照片。"
+      },
+      {
+        "question": "怎麼用這張地圖計畫觀星、看銀河和天文攝影？",
+        "answer": "用這張地圖比較各地有多亮。看不看得到銀河，還要看月亮、雲和季節，說明在「哪裡能看到銀河」。位置面板裡的曝光計算器是簡化估計，不是唯一正確的快門時間。"
+      },
+      {
+        "question": "能在這張地圖上查流星雨或極光嗎？",
+        "answer": "本站不發布流星雨預報。極光開關是 NOAA 的機率圖層，不是保證你看得到北極光。本站沒有單獨的極光地圖。"
+      },
+      {
+        "question": "有沒有美國各州或城市的光害地圖？",
+        "answer": "有。美國光害地圖連到德克薩斯、加州、科羅拉多、佛羅里達、猶他、奧勒岡（俄勒岡）、密西根（密歇根）、亞利桑那、明尼蘇達、威斯康辛（威斯康星）、俄亥俄和華盛頓。搜尋仍然會把世界地圖飛到紐約或拉斯維加斯這類城市。沒有單獨的城市頁。"
+      }
+    ],
+    "feedbackTitle": "意見",
+    "feedbackAboutLink": "關於與資料",
+    "feedbackEmailLabel": "電郵",
+    "relatedTitle": "相關頁面",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "美國光害地圖"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "Bortle 等級地圖"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "暗空地圖"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "最佳觀星地點"
+      },
+      {
+        "href": "/star-map",
+        "label": "星空圖"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "什麼是光害"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "暗空公園"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "Bortle 等級地圖",
+    "subtitle": "Bortle 等級地圖，同時是等級說明。點一下，估計你所在的等級。",
+    "navLabel": "Bortle 等級地圖",
+    "legend": {
+      "title": "Bortle 等級地圖（VIIRS 衛星資料 · {styleLabel}）",
+      "hint": "點選地圖，查看該點的 Bortle 等級和大約的 SQM"
+    },
+    "infoPanel": {
+      "openAria": "打開 Bortle 等級地圖常見問題",
+      "closeAria": "關閉常見問題",
+      "title": "Bortle 等級地圖常見問題",
+      "intro": "第一次用 Bortle 等級地圖？這裡是需要知道的事。",
+      "modules": [
+        {
+          "title": "這是什麼",
+          "qa": [
+            {
+              "question": "什麼是 Bortle 等級？",
+              "answer": "Bortle 等級（正式名稱是 Bortle dark sky scale）是天文學家 John Bortle 在 2001 年提出的 9 級量表，用來描述一個地方的夜空有多暗、光害有多重，從 1 級（幾乎沒有人為天光）到 9 級（市中心）。"
+            },
+            {
+              "question": "每個 Bortle 等級是什麼意思？",
+              "answer": "Bortle 1 是這套等級裡最暗的一級，Bortle 2 是緊接著的暗空。Bortle 4 是鄉村或遠郊偏亮的一側，銀河變弱，但還沒有消失。5 級和 6 級是郊區。7 到 9 級是城市。這些是原來的目視描述。這張地圖顯示的等級，是衛星燈光的簡化讀數，不是極限星等觀測。"
+            }
+          ]
+        },
+        {
+          "title": "怎麼運作",
+          "qa": [
+            {
+              "question": "我這裡是 Bortle 幾級？",
+              "answer": "搜尋你的城鎮，或直接點地圖。面板會給出該點的大約 Bortle 等級。它回答這個實際問題，但仍然是模型，不是你腳下的儀器讀數。"
+            },
+            {
+              "question": "這張 Bortle 等級地圖是怎麼算出來的？",
+              "answer": "地圖從 NOAA 的 VIIRS 衛星資料出發，量的是從太空看到的人造光輻射。一套簡化的對數公式把輻射換成類似 SQM 的亮度，畫面上的 Bortle 等級再從這個模型值換算而來。這不是現場測量，也不是專業 World Atlas 那種完整的大氣模型。"
+            },
+            {
+              "question": "這張 Bortle 地圖準嗎？",
+              "answer": "它是模型估計，不是精密的科學測量。真正的夜空還要看雲、月光和地形。SQM 是比較細的對照數字。這裡的 Bortle 等級適合出發前快速看一眼，不是保證你當晚會看見什麼。"
+            },
+            {
+              "question": "Bortle 等級和 SQM 有什麼不同？",
+              "answer": "SQM（天空品質計）給出的是 mag/arcsec² 的模型亮度。Bortle 暗空等級把這個值收成 9 個好記的檔。這張地圖是把模型 SQM 換成 Bortle 等級，方便閱讀。"
+            }
+          ]
+        },
+        {
+          "title": "適合誰",
+          "qa": [
+            {
+              "question": "觀星或天文攝影要哪個 Bortle 等級？",
+              "answer": "1 到 4 級最適合看暗弱的深空天體和銀河。5 到 6 級仍然適合看行星、月亮，以及較亮的天文攝影目標。"
+            },
+            {
+              "question": "誰在用這張地圖？",
+              "answer": "要安排觀測行程的業餘天文同好、在找暗空的天文攝影者，以及想知道目的地看不看得到銀河的旅行者和露營的人，出發前都會先看這張 Bortle 地圖。"
+            },
+            {
+              "question": "哪裡能找到附近的暗空？",
+              "answer": "從你的位置向外看這張 Bortle 地圖，找最近的低 Bortle 等級（較暗）區域。公園和鄉村通常改善最明顯。"
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "意見",
+      "feedbackAboutLink": "關於與資料",
+      "feedbackEmailLabel": "電郵",
+      "relatedTitle": "相關頁面",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "世界光害地圖"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "暗空地圖"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "什麼是光害"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "沒有光害的夜空"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "暗空地圖",
+    "subtitle": "比較世界各地的夜空有多暗。各級定義在 Bortle 等級地圖。",
+    "navLabel": "暗空地圖",
+    "legend": {
+      "title": "暗空等級（VIIRS 衛星資料 · {styleLabel}）",
+      "hint": "點選地圖，查看該點的 Bortle 等級和大約的 SQM"
+    },
+    "infoPanel": {
+      "openAria": "打開暗空地圖常見問題",
+      "closeAria": "關閉常見問題",
+      "title": "暗空地圖常見問題",
+      "intro": "這裡說明這張暗空地圖顯示什麼、該怎麼看。",
+      "qa": [
+        {
+          "question": "這張暗空地圖顯示什麼？",
+          "answer": "它顯示的是全球夜空黑暗程度的模型。顏色更暗，表示衛星輻射更低。美國地圖和 Bortle 等級說明是另外的頁面。這不是天氣圖。"
+        },
+        {
+          "question": "什麼是暗空等級？",
+          "answer": "顏色沿用和 Bortle 等級相同的九級思路。逐級說明，包括「我這裡是幾級」，寫在 Bortle 等級地圖上。這一頁是全球對照。"
+        },
+        {
+          "question": "暗空等級怎麼算出來？",
+          "answer": "衛星測到的人造光輻射會換成估計的天空亮度，再對上暗空等級。這是簡化模型，不是精密的現場測量。雲、月光和地形都會讓實際狀況不一樣。"
+        },
+        {
+          "question": "暗空地圖上的顏色是什麼意思？",
+          "answer": "每一段顏色對應暗空等級的一個範圍：黑或綠是 1 到 2 級（最暗），黃和橙是 5 到 6 級（郊區），紅或白是 8 到 9 級（燈光很強的市區）。"
+        },
+        {
+          "question": "觀星要哪個暗空等級？",
+          "answer": "1 到 4 級是這套等級裡較暗的一端，5 到 6 級更亮。這是計畫時的提示，不是保證你看得到銀河。"
+        },
+        {
+          "question": "這張暗空地圖準嗎？",
+          "answer": "這些等級是模型估計，不是站在當地測到的。適合用來比較地點、事先規劃；某一晚實際看不看得到，仍會被當地因素影響。"
+        },
+        {
+          "question": "這張暗空地圖只涵蓋某些國家嗎？",
+          "answer": "不是。暗空地圖涵蓋全球，任何城市、公園或座標都可以查暗空等級。"
+        }
+      ],
+      "feedbackTitle": "意見",
+      "feedbackAboutLink": "關於與資料",
+      "feedbackEmailLabel": "電郵",
+      "relatedTitle": "相關頁面",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "世界光害地圖"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "Bortle 等級地圖"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "美國光害地圖"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "暗空公園"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "最佳觀星地點",
+    "subtitle": "圍繞一個城鎮，或你選的地點，尋找更暗的觀星地點。",
+    "navLabel": "最佳觀星地點",
+    "legend": {
+      "title": "最佳觀星地點（VIIRS 衛星資料 · {styleLabel}）",
+      "hint": "紫色編號標記是演算法推薦的地點；彩色圓點是認證暗空地點。點標記或地圖本身看詳情。"
+    },
+    "infoPanel": {
+      "openAria": "打開最佳觀星地點常見問題",
+      "closeAria": "關閉常見問題",
+      "title": "最佳觀星地點常見問題",
+      "intro": "這裡說明怎麼找附近適合觀星的地方。",
+      "qa": [
+        {
+          "question": "什麼樣的地方適合觀星？",
+          "answer": "適合觀星的地方光害很低，暗空等級通常在 1 到 4 級，地平線開闊，天氣也穩。國家公園、沙漠和遠離城市的鄉村，通常分數較高。"
+        },
+        {
+          "question": "怎麼找附近的觀星地點？",
+          "answer": "在地圖上搜尋你的區域，就會看到附近地點按夜空有多暗排序。就算只是開車離開城市一段路，觀星條件也可能明顯好一截。"
+        },
+        {
+          "question": "哪裡能看到銀河？",
+          "answer": "更暗的地方有幫助，城市通常會把銀河蓋掉，但光暗本身不能保證看得到。銀河說明頁講了季節和月亮。這個搜尋不承諾一定看得見。"
+        },
+        {
+          "question": "普通觀星地和很好的觀星地差在哪？",
+          "answer": "普通的地點只要光害低、天空開闊。很好的地點還要月光少、天氣好，最好有一點高度，減少大氣裡的霾。"
+        },
+        {
+          "question": "科羅拉多或丹佛附近怎麼觀星？",
+          "answer": "丹佛在明亮的 Front Range 山前走廊上。要看全州格局和我們快照裡的地點，請打開科羅拉多光害地圖。這一頁仍然可以圍繞你選的點搜尋，包括丹佛，但結果是模型，不是對今晚的保證。"
+        },
+        {
+          "question": "這是暗空地點搜尋嗎？",
+          "answer": "在地圖上搜尋一個城鎮或一個點，結果是周圍更暗的地方，依夜間燈光模型排序。這個搜尋就在本站上。"
+        },
+        {
+          "question": "它會告訴我今晚晴不晴嗎？只限北半球嗎？",
+          "answer": "不會。今晚的雲不在這一頁。晴夜地圖是歷史晴夜氣候，不是預報。搜尋在南北半球都能用，北半球不是一種特別模式。"
+        }
+      ],
+      "feedbackTitle": "意見",
+      "feedbackAboutLink": "關於與資料",
+      "feedbackEmailLabel": "電郵",
+      "relatedTitle": "相關頁面",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "美國光害地圖"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "科羅拉多光害地圖"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "暗空公園"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "哪裡能看到銀河"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "晴夜氣候"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "搜尋地點…",
+    "searching": "搜尋中…",
+    "noResults": "找不到結果"
+  },
+  "legend": {
+    "title": "光害強度（VIIRS 衛星資料 · {styleLabel}）",
+    "hint": "點選地圖，查看該點的 Bortle 等級和大約的 SQM"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "打開夜空照片亮度分析",
+    "closeAria": "關閉夜空照片亮度分析",
+    "title": "分析夜空照片",
+    "tipZenith": "把相機正對頭頂的天頂",
+    "tipClearSky": "在晴朗的夜晚拍攝",
+    "tipAutoMode": "用預設或自動模式，不要手動長曝",
+    "takePhoto": "拍照",
+    "choosePhoto": "選擇照片",
+    "analyzing": "正在分析照片…",
+    "error": "讀不到這張照片，請換一張。",
+    "estimatedBortleLabel": "估計的 Bortle 等級",
+    "referenceSqmLabel": "參考 SQM",
+    "avgBrightnessLabel": "平均亮度",
+    "visibleStarsLabel": "估計可見星數",
+    "reanalyze": "重新分析",
+    "disclaimer": "只是粗略估計。它讀的是照片在你裝置上的平均像素亮度，沒有任何真實校準（沒有 EXIF、沒有已知參考星、也不是專業測光）。各支手機的自動曝光差很多，請把它當示意，不要當成測量。地圖上依真實衛星資料算出的 Bortle／SQM 可靠得多。",
+    "severity": {
+      "excellent": "極佳",
+      "good": "良好",
+      "moderate": "中等",
+      "high": "偏高",
+      "veryHigh": "很高"
+    }
+  },
+  "moonPhase": {
+    "openAria": "打開月相面板",
+    "closeAria": "關閉月相面板",
+    "title": "月相",
+    "ageDays": "月齡 {n} 天",
+    "illumination": "照亮比例：{n}%",
+    "nextPhases": "接下來的主要月相",
+    "phaseLabels": {
+      "new-moon": "新月",
+      "waxing-crescent": "娥眉月",
+      "first-quarter": "上弦月",
+      "waxing-gibbous": "盈凸月",
+      "full-moon": "滿月",
+      "waning-gibbous": "虧凸月",
+      "last-quarter": "下弦月",
+      "waning-crescent": "殘月"
+    }
+  },
+  "locationHistory": {
+    "openAria": "打開位置紀錄面板",
+    "closeAria": "關閉位置紀錄面板",
+    "title": "位置紀錄",
+    "clear": "清除",
+    "empty": "還沒有紀錄。在地圖上點一個地方開始。",
+    "addToCompareAria": "加入比較",
+    "compareTitle": "比較（由暗到亮）",
+    "darkestBadge": "最暗",
+    "ratioNote": "天空背景倍數是亮度的物理比較，不是曝光時間或訊噪比的預測。",
+    "relativeTime": {
+      "justNow": "剛剛",
+      "minutesAgo": "{n} 分鐘前",
+      "hoursAgo": "{n} 小時前",
+      "daysAgo": "{n} 天前"
+    }
+  },
+  "mapControls": {
+    "openAria": "打開地圖控制",
+    "closeAria": "關閉地圖控制",
+    "title": "地圖控制",
+    "basemapLabel": "底圖",
+    "lightPollutionLayerLabel": "光害圖層（VIIRS 2025）",
+    "weatherOverlayLabel": "天氣疊圖",
+    "darkSkyPlacesLabel": "認證暗空地點",
+    "auroraLabel": "極光機率（NOAA 預報）",
+    "terminatorLabel": "晝夜分界線",
+    "colorStyleLabel": "配色",
+    "opacityLabel": "透明度"
+  },
+  "locationDetail": {
+    "title": "位置詳情",
+    "closeAria": "關閉位置詳情",
+    "loadingPlaceName": "正在查地名…",
+    "unknownPlace": "未知地點",
+    "loading": "載入中…",
+    "errorText": "載入失敗，請再試一次",
+    "retry": "重試",
+    "bortleUnitLabel": "Bortle 等級 · {desc}（大約）",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "肉眼可見恆星大約 {min}–{max} 顆（粗略估計）",
+    "trendLoading": "正在載入趨勢圖…",
+    "weatherLoading": "正在載入天氣…",
+    "clearNightsLoading": "正在載入晴夜氣候…",
+    "clearNightsLabel": "晴夜比例（{month}）",
+    "clearNightsValue": "{percent}%",
+    "clearNightsCaption": "依過去 {years} 年的歷史天氣，{month}裡夜間大致晴朗的比例。這是氣候估計，不是預報。",
+    "viewInStarMap": "在星空圖中看這個地點"
+  },
+  "darkSkyPlace": {
+    "title": "認證暗空地點",
+    "closeAria": "關閉暗空地點詳情",
+    "yearLabel": "指定年份：{year}",
+    "areaLabel": "陸地面積：{area}",
+    "linkText": "在 DarkSky.org 查看 ↗"
+  },
+  "trendChart": {
+    "title": "光害趨勢（{startYear}-{endYear}，SQM 越高越暗）",
+    "ariaLabel": "歷年 SQM 趨勢柱狀圖",
+    "tooltip": "{year}：SQM ≈ {sqm}，Bortle {bortleClass}",
+    "estimatedTooltip": "{year}（估計）：SQM ≈ {sqm}，Bortle {bortleClass}——依趨勢推估，不是衛星資料",
+    "estimatedYearLabel": "{year}（估）",
+    "estimatedCaption": "{year} 是依近年趨勢做的推估——{year} 的衛星合成還沒公布。"
+  },
+  "directionalSkyBrightness": {
+    "title": "方向性天空亮度",
+    "loading": "正在載入方向性天空亮度…",
+    "darkestLabel": "最暗的天區",
+    "brightestLabel": "最亮的光害",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "依附近光源估計各方位的天空輝光。這是簡化模型，不是精密的大氣傳播模擬。"
+  },
+  "weatherSection": {
+    "title": "夜間天氣",
+    "bestNightLabel": "最適合觀測的夜晚",
+    "scoreUnit": "分",
+    "cloudLabel": "雲量 {n}%",
+    "moonLabel": "月光 {n}%",
+    "bestBadge": "最佳 {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n} 公里",
+    "footer": "天氣資料來自 Open-Meteo",
+    "yesterday": "昨天",
+    "today": "今天",
+    "weekdays": [
+      "週日",
+      "週一",
+      "週二",
+      "週三",
+      "週四",
+      "週五",
+      "週六"
+    ],
+    "constraintCloud": "主要限制：雲量",
+    "constraintMoon": "主要限制：月光",
+    "constraintLightPollution": "主要限制：光害",
+    "constraintNone": "條件看起來不錯",
+    "tiers": {
+      "poor": "差",
+      "marginal": "勉強",
+      "fair": "尚可",
+      "good": "良好"
+    }
+  },
+  "exposureCalculator": {
+    "title": "曝光計算器（簡化估計）",
+    "cameraTypeLabel": "相機類型",
+    "focalRatioLabel": "焦比 f/",
+    "recommendedLabel": "建議的單張曝光",
+    "cappedNote": "已封頂在單張最長 {maxSeconds} 秒。暗空下的雜訊預算可以更長，但追蹤精度、衛星軌跡等會讓更長的曝光不切實際。",
+    "footnote": "依 SQM {sqm} 估計天空背景訊號，目標是讀出雜訊佔 {pct}%。這是簡化估計，只供參考，不是精確的曝光建議。",
+    "cameraPresets": {
+      "cooled-cmos": "製冷 CMOS",
+      "uncooled-cmos": "非製冷 CMOS",
+      "dslr": "單反／無反"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "極佳暗空",
+      "2": "典型暗空",
+      "3": "鄉村夜空",
+      "4": "鄉郊交界",
+      "5": "郊區夜空",
+      "6": "較亮的郊區夜空",
+      "7": "郊區與市區交界",
+      "8": "城市夜空",
+      "9": "市中心夜空"
+    },
+    "weatherCodes": {
+      "0": "晴",
+      "1": "大致晴",
+      "2": "局部多雲",
+      "3": "陰",
+      "45": "霧",
+      "48": "霧",
+      "51": "毛毛雨",
+      "53": "毛毛雨",
+      "55": "毛毛雨",
+      "56": "凍雨",
+      "57": "凍雨",
+      "61": "雨",
+      "63": "雨",
+      "65": "大雨",
+      "66": "凍雨",
+      "67": "凍雨",
+      "71": "雪",
+      "73": "雪",
+      "75": "大雪",
+      "77": "雪粒",
+      "80": "陣雨",
+      "81": "陣雨",
+      "82": "大陣雨",
+      "85": "陣雪",
+      "86": "大陣雪",
+      "95": "雷雨",
+      "96": "雷雨夾冰雹",
+      "99": "雷雨夾冰雹"
+    },
+    "unknownWeather": "未知的天氣",
+    "darkSkyCategories": {
+      "park": "暗空公園",
+      "community": "暗空社區",
+      "sanctuary": "暗空保護區",
+      "reserve": "暗空保留區",
+      "urban": "城市夜空地點"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "經典",
+        "description": "色帶清楚"
+      },
+      "soft": {
+        "label": "明亮",
+        "description": "平滑亮度"
+      },
+      "vivid": {
+        "label": "輝光",
+        "description": "天光暈開"
+      },
+      "amber": {
+        "label": "科研",
+        "description": "固定 SQM 刻度"
+      }
+    },
+    "basemaps": {
+      "street": "街道",
+      "dark": "暗色",
+      "satellite": "衛星"
+    },
+    "weatherOverlays": {
+      "none": "無",
+      "clouds": "雲",
+      "rain": "降水"
+    }
+  },
+  "starMap": {
+    "navLabel": "星空圖",
+    "pageTitle": "星空圖",
+    "pageSubtitle": "即時夜空星圖：依你選的時間和地點，顯示恆星、行星、月亮和太陽。",
+    "loadingCanvas": "正在載入夜空…",
+    "dateTimeSectionLabel": "觀測時間",
+    "locationSectionLabel": "觀測地點",
+    "dateLabel": "日期",
+    "timeLabel": "時間",
+    "nowButton": "跳到現在",
+    "liveIndicator": "● 即時",
+    "frozenIndicator": "停在選定的時間",
+    "dragHint": "拖曳或滑動，看看四周",
+    "contextLostMessage": "畫面暫停了（瀏覽器收回了這個頁面的圖形資源，通常是因為分頁在背景或看不見）。回到這個分頁後，多半會自己恢復；如果沒有，重新載入頁面即可。",
+    "speedLabel": "速度",
+    "speedLive": "即時",
+    "speedPaused": "暫停",
+    "speedForwardMinute": "每秒 1 分鐘",
+    "speedForwardHour": "每秒 1 小時",
+    "speedForwardDay": "每秒 1 天",
+    "speedReverseMinute": "倒轉，每秒 1 分鐘",
+    "speedReverseHour": "倒轉，每秒 1 小時",
+    "speedReverseDay": "倒轉，每秒 1 天",
+    "searchPlaceholder": "搜尋天體（行星、恆星、M31…）",
+    "searchNoResults": "找不到符合的天體",
+    "searchAria": "搜尋天體",
+    "fovLabel": "視場 {fov}°",
+    "zoomInAria": "放大",
+    "zoomOutAria": "縮小",
+    "fullscreenEnterAria": "進入全螢幕",
+    "fullscreenExitAria": "離開全螢幕",
+    "fullscreenLabel": "全螢幕",
+    "nightModeLabel": "夜間模式",
+    "atmosphereLabel": "大氣",
+    "azimuthalGridLabel": "地平座標網格",
+    "equatorialGridLabel": "赤道座標網格",
+    "planetNames": {
+      "Sun": "太陽",
+      "Moon": "月球",
+      "Mercury": "水星",
+      "Venus": "金星",
+      "Mars": "火星",
+      "Jupiter": "木星",
+      "Saturn": "土星",
+      "Uranus": "天王星",
+      "Neptune": "海王星"
+    }
+  },
+  "guides": {
+    "backToMap": "回到世界地圖",
+    "openFullMap": "在完整地圖打開這個視角",
+    "mapCaption": "嵌入的地圖用經典色帶和指定地點的圓點。配色、極光、天氣和晝夜分界線在完整地圖上。",
+    "mapPlaceholderTitle": "互動式光害地圖",
+    "mapPlaceholderBody": "這一段進入畫面時會載入地圖，你也可以選擇現在打開。",
+    "mapPlaceholderAction": "載入地圖",
+    "mapHeading": "地圖",
+    "toolEntryTitle": "在地圖上打開一個地點",
+    "toolEntryBody": "搜尋一個地方，世界光害地圖會打開到那裡。這一頁自己不畫亮度圖層。",
+    "placesTitle": "指定地點",
+    "placesBody": "每一列是本站保存的一處 DarkSky International 地點：名稱、類別、年份，以及該地點頁面的連結。沒有年份，是紀錄裡本來就沒有。社區或城市條目是照明政策，不是天空測量。",
+    "noPlaces": "這份名單裡沒有座標落在該州的指定地點。地圖仍會顯示夜間燈光。鄰近的州在下方連結。",
+    "yearLabel": "{year} 年指定",
+    "yearMissing": "紀錄裡沒有年份",
+    "unitedStates": "美國",
+    "officialLink": "DarkSky 紀錄",
+    "directoryFilter": "依名稱篩選",
+    "directoryAll": "全部類別",
+    "directoryEmpty": "沒有地點符合這個篩選。",
+    "faqTitle": "問題",
+    "relatedTitle": "相關頁面",
+    "sourcesTitle": "來源",
+    "sourceViirs": "Google Earth Engine 上的 NOAA VIIRS 年度夜間燈光（V22）",
+    "sourceAbout": "本站如何把輻射值換成大約的 SQM 和 Bortle 等級",
+    "sourceDarkSky": "每個地點連結打開該地點已保存的 DarkSky International 紀錄。本站不加銀級或金級，也不編造開放規則。",
+    "navUs": "美國光害地圖",
+    "navParks": "暗空公園",
+    "navWhat": "什麼是光害",
+    "usStatsTitle": "關於全國平均",
+    "usStatsBody": "這一頁不以一個全國數字開頭。美國大部分土地是鄉村，按面積加權的平均描述的是空地，而不是一座城市或一處營地。排行榜把每個國家的 NOAA VIIRS 夜間燈光做簡化換算再取平均。「關於與資料」頁說明了這個換算。它不是天空品質計的實測讀數。",
+    "stateNames": {
+      "texas": "德克薩斯",
+      "california": "加州",
+      "colorado": "科羅拉多",
+      "florida": "佛羅里達",
+      "utah": "猶他",
+      "oregon": "奧勒岡",
+      "michigan": "密西根",
+      "arizona": "亞利桑那",
+      "minnesota": "明尼蘇達",
+      "wisconsin": "威斯康辛",
+      "ohio": "俄亥俄",
+      "washington": "華盛頓州"
+    }
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "Använd min position",
+    "locatingLabel": "Söker position…",
+    "geolocationError": "Det gick inte att hämta din position",
+    "locationPlaceholder": "Sök en plats…",
+    "searching": "Söker…",
+    "noResults": "Inga träffar"
+  },
+  "goldenHour": {
+    "navLabel": "Gyllene timmen",
+    "closeAria": "Stäng kalkylatorn för gyllene timmen",
+    "pageTitle": "När är gyllene timmen?",
+    "pageSubtitle": "Soluppgång, solnedgång, gyllene timmen och blå timme, och från vilket håll ljuset faller.",
+    "backToMap": "← Tillbaka till kartan",
+    "dateLabel": "Datum",
+    "coordsApprox": "{lat}, {lng} · ungefär UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · din lokala tid",
+    "sunrise": "Soluppgång",
+    "sunset": "Solnedgång",
+    "morningBlueHour": "Blå timme på morgonen",
+    "morningGoldenHour": "Gyllene timmen på morgonen",
+    "eveningGoldenHour": "Gyllene timmen på kvällen",
+    "eveningBlueHour": "Blå timme på kvällen",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "vid {azimuth}°",
+    "notApplicable": "Inträffar inte på den här platsen detta datum",
+    "definitionTitle": "Vad är gyllene timmen och blå timme?",
+    "definitionBody": "Gyllene timmen är när solen står mellan -4° och +6° från horisonten — varmt, lågt och riktat ljus. Blå timme är den djupare skymningen från -6° till -4°, när himlen blir koboltblå. (Definition: NOAA / U.S. Naval Observatory.)",
+    "timezoneNote": "Tiderna använder enhetens lokala tid när du använder din egen position. För en sökt plats uppskattas de från longitud, inte den verkliga tidszonen — de kan slå fel med upp till en timme nära tidszonsgränser eller sommartid.",
+    "compassNorth": "N",
+    "compassEast": "Ö",
+    "compassSouth": "S",
+    "compassWest": "V"
+  },
+  "bestSpots": {
+    "triggerLabel": "Sök bästa stjärnskådningsplatserna i närheten",
+    "modalTitle": "Sök bästa stjärnskådningsplatserna",
+    "closeAria": "Stäng sökinställningar",
+    "radiusLabel": "Sökradie",
+    "maxResultsLabel": "Max antal träffar",
+    "minDistanceLabel": "Minsta avstånd mellan platser",
+    "cancel": "Avbryt",
+    "startSearch": "Starta sökning",
+    "searching": "Söker…",
+    "searchError": "Sökningen misslyckades — försök igen",
+    "resultsTitle": "Resultat ({count})",
+    "closeResultsAria": "Stäng resultat",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "Poäng {score}"
+  },
+  "rankings": {
+    "navLabel": "Ranking",
+    "pageTitle": "Världsrankning av ljusföroreningar",
+    "pageSubtitle": "Genomsnittligt SQM och kvot för ljusförorening per land eller region, baserat på VIIRS-satellitdata.",
+    "backToMap": "← Tillbaka till kartan",
+    "searchPlaceholder": "Sök land eller region…",
+    "columnRank": "Plats",
+    "columnCountry": "Land/region",
+    "columnCode": "Kod",
+    "columnAvgSqm": "Snitt-SQM",
+    "columnRatio": "Kvot",
+    "columnBortleLe4": "Bortle ≤ 4",
+    "columnPixels": "Pixlar",
+    "columnTrend": "Trend",
+    "trendButtonLabel": "Trend",
+    "collapseButtonLabel": "Dölj",
+    "noResults": "Inga träffar",
+    "countLabel": "{count} länder/regioner",
+    "methodologyTitle": "Så här räknas det",
+    "methodologyBody": "Snitt-SQM är medelvärdet av en förenklad SQM-uppskattning per pixel (samma formel som kartan och platsdetaljerna på den här sidan använder) över varje lands eller regions landyta, från den årliga VIIRS-sammansättningen av nattljus — inte samma atmosfäriska spridningsmodell eller exakta gränsdata som en professionell atlas över ljusföroreningar skulle använda, så skillnader på några hundradelar ska ses som brus. Kvoten är hur många gånger ljusare himmelsbakgrunden är jämfört med det mörkaste landet eller regionen i listan (10^((mörkast − detta)/2.5), det vanliga astronomiska magnitudsambandet). \"Bortle ≤ 4\" är andelen av den ytan med Bortle-klass 4 eller mörkare.",
+    "expandTrendAria": "Visa årlig trend för {country}",
+    "collapseTrendAria": "Dölj årlig trend för {country}"
+  },
+  "countryTrend": {
+    "loading": "Läser in årlig trend…",
+    "error": "Det gick inte att läsa in den årliga trenden för det här landet — försök igen senare.",
+    "latestYearLabel": "Senaste året",
+    "latestSqmLabel": "Senaste snitt-SQM",
+    "latestRatioLabel": "Senaste kvoten",
+    "bortleLe4Label": "Bortle ≤ 4",
+    "yearSpanLabel": "Årsspann",
+    "latestPixelsLabel": "Senaste pixlar",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "SQM-trend, {startYear}–{endYear}",
+    "chartAriaLabel": "Linjediagram över genomsnittligt SQM per år",
+    "distributionTitle": "Fördelning Bortle 1–9 (ytviktad, {year})",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "Räknas på begäran bara för det här landet (till skillnad från tabellen ovan, som är förberäknad för alla) — små länder samplas nära full upplösning, mycket stora (Ryssland, Kanada, ...) använder ett grövre rutnät för att hålla tempot, så se siffrorna som ett komplement med lägre precision till SQM- och Bortle-kolumnerna ovan, inte som en mer auktoritativ källa."
+  },
+  "aboutData": {
+    "navLabel": "Om sidan och data",
+    "eyebrow": "ÖPPENHET OCH DATA",
+    "pageTitle": "Om den här kartan och dess data",
+    "pageSubtitle": "Hur kartan över ljusföroreningar är uppbyggd, vad siffrorna betyder och var data kommer ifrån.",
+    "backToMap": "← Tillbaka till kartan",
+    "dataStatusTitle": "Aktuell datastatus",
+    "dataStatusBadge": "ÅRLIGT SATELLITLAGER",
+    "dataStatusBody": "Den senaste kompletta årliga NOAA VIIRS-sammansättningen som fanns via Google Earth Engine när kartan byggdes. Att byta till ett nyare år kräver en ändring i källkoden — kartan uppdateras inte enligt ett schema.",
+    "producedTitle": "Så tas kartan fram",
+    "producedStep1Title": "01 · Satellitunderlag",
+    "producedStep1Body": "NOAA:s årliga sammansättning från VIIRS Day/Night Band ger den råa strålningen från artificiellt ljus för varje punkt på kartan.",
+    "producedStep2Title": "02 · Modell för himlens ljusstyrka",
+    "producedStep2Body": "En förenklad logaritmisk formel omvandlar den strålningen till ett SQM-liknande värde för ljusstyrka. Det är en medvetet förenklad uppskattning — inte den verkliga atmosfäriska strålningstransportmodell som professionella atlaser över ljusföroreningar (till exempel Falchi och Cinzanos World Atlas) använder.",
+    "producedStep3Title": "03 · Tolkning för allmänheten",
+    "producedStep3Body": "SQM är det mer precisa jämförelsevärdet. Bortle-klass är en förenklad, ofta citerad referens som härleds från den modellerade ljusstyrkan — inte en direkt observation i fält.",
+    "limitsTitle": "Viktiga gränser",
+    "limitsBody": "De verkliga observationsförhållandena beror också på moln, aerosoler, snö, månljus, tillfällig belysning, terräng och lokala hinder. Ett modellerat värde ska inte behandlas som en aktuell fältmätning eller en garanti för vad som syns. Vid reseplanering kan du kombinera kartan med väder, månfaser och klara nätter som finns i verktyget och, när det går, en kontroll på plats.",
+    "otherFeaturesTitle": "Andra uppskattningar på kartan",
+    "otherFeaturesBody": "Nattväderbetyget, exponeringskalkylatorn, klimatstatistiken för klara nätter och diagrammet för riktad himmelsljusstyrka är alla tydligt märkta förenklade uppskattningar byggda på fria offentliga data (Open-Meteo, NOAA) — inte precisa prognoser eller mätningar. Var och en förklarar sin egen förenkling där den visas.",
+    "sourcesTitle": "Källor och referenser",
+    "sourceViirs": "NOAA VIIRS årliga sammansättning av nattljus — det primära underlaget för ljusförorening.",
+    "sourceBortle": "Bortle-skalan för mörk himmel — offentlig referens för klassningen som visas på kartan.",
+    "sourceOpenMeteo": "Open-Meteo — fritt väderprognos- och historiskt arkiv-API, driver nattvädret och funktionen för klara nätter.",
+    "sourceNoaaSwpc": "NOAA Space Weather Prediction Center — OVATION-modellen för polarsken, driver lagret för norrskenssannolikhet.",
+    "sourceHyg": "HYG-stjärndatabasen (Hipparcos/Yale/Gliese-Jahreiss, CC BY-SA 4.0) — position och magnitud för de cirka 8 900 stjärnorna synliga för blotta ögat på stjärnkartan.",
+    "sourceD3Celestial": "d3-celestial (Olaf Frohn, BSD-3-Clause) — stjärnbildernas streck och tvåspråkiga namn på stjärnkartan.",
+    "sourceAstronomyEngine": "Astronomy Engine (MIT) — biblioteket som räknar ut solens, månens och planeternas positioner och siderisk tid på stjärnkartan.",
+    "contactTitle": "Synpunkter och kontakt",
+    "contactBody": "Frågor, rättelser och synpunkter tas gärna emot via e-post.",
+    "contactEmailLabel": "E-post"
+  },
+  "clearSkyMap": {
+    "pageTitle": "Karta över klara nätter: historiskt klimat",
+    "pageSubtitle": "Ett klimatarkiv över klara nätter per månad. Inte en prognos för i natt.",
+    "backToMap": "← Tillbaka till kartan",
+    "loadingMonths": "Läser in månatliga klimatdata…",
+    "bestMonthLabel": "Klaraste månaden",
+    "worstMonthLabel": "Molnigaste månaden",
+    "monthStat": "{month} · {percent}%",
+    "chartCaption": "Andel nätter med mestadels klar himmel (genomsnittligt molntäcke på natten ≤30 %) för varje kalendermånad, baserat på de senaste 5 årens historiska arkiv från Open-Meteo — en klimatuppskattning, inte en prognos för en viss natt.",
+    "definitionTitle": "Så här räknas det",
+    "definitionBody": "Den här sidan är ett historiskt klimat för klara nätter, inte en prognos för i natt och inte en molnkarta timme för timme. För varje kalendermånad medelvärdesbildas molntäcket på natten över de senaste 5 hela åren på platsen, och sidan anger andelen nätter med i snitt högst 30 % moln. Den visar säsongsmönster. Den lovar inte en viss natt."
+  },
+  "siteHeader": {
+    "title": "Karta över ljusföroreningar",
+    "subtitle": "Världskarta över ljusföroreningar — klicka var som helst för en ungefärlig Bortle-klass.",
+    "languageSwitcherAria": "Byt språk",
+    "moreMenuLabel": "Mer",
+    "moreMenuAria": "Öppna menyn med fler sidor",
+    "otherMapsMenuLabel": "Andra kartor",
+    "otherMapsMenuAria": "Öppna menyn med andra kartor"
+  },
+  "infoPanel": {
+    "openAria": "Öppna vanliga frågor om kartan över ljusföroreningar",
+    "closeAria": "Stäng vanliga frågor",
+    "title": "Vanliga frågor om kartan över ljusföroreningar",
+    "intro": "Det här är världskartan över ljusföroreningar. Klicka på en plats för en ungefärlig Bortle-klass. Kartor över mörk himmel, guiden till Bortle-klass och delstatskartor för USA är egna sidor.",
+    "qa": [
+      {
+        "question": "Vad är den här kartan över ljusföroreningar och hur fungerar den?",
+        "answer": "Det här är världskartan över ljusföroreningar, alltså det som avses med en karta över ljusföroreningar eller en global karta över nattljus. Den använder NOAA VIIRS årliga nattljus. Klicka på en punkt för en ungefärlig ljusstyrka. En sökning som nämner ett kalenderår öppnar ändå det här verktyget. Lagret är den årliga sammansättningen av nattljus som beskrivs på sidan Om sidan och data, och det byter inte namn för att matcha året i sökningen. Sidan för mörk himmel är den världsvida mörkervyn, och kartan över ljusföroreningar i USA är landsvyn."
+      },
+      {
+        "question": "Vad är Bortle-skalan, och hur mäts himlens ljusstyrka (SQM)?",
+        "answer": "Bortle-skalan (även kallad Bortle-klass) är en niogradig skala från Bortle 1 (den mörkast tänkbara himlen, där Vintergatan syns tydligt) till Bortle 9 (innerstadshimmel där bara de ljusaste stjärnorna syns). Den bygger på SQM (Sky Quality Meter) — ett mer precist mått på himlens kvalitet i magnituder per kvadratbågsekund. Klicka var som helst på kartan för att direkt se ungefär vilken Bortle-klass du befinner dig i, utan en fysisk mätare."
+      },
+      {
+        "question": "Hur hittar jag mörk himmel eller platser utan ljusförorening nära mig?",
+        "answer": "Mörkare färger betyder lägre modellerad strålning, inte nålar för certifierade parker. För stjärnskådning nära dig öppnar du Bästa platserna att titta på stjärnor, som är den här sidans egen sökning. Certifierade platser listas på sidan för parker med mörk himmel och kan visas som prickar. Verkligt noll ljus är inget den här kartan intygar."
+      },
+      {
+        "question": "Hur ser himlen ut utan ljusförorening, och hur mäts, orsakas och minskas ljusförorening?",
+        "answer": "Hur en natthimmel utan ljusförorening ser ut, och vad ljusförorening betyder, förklaras på egna sidor. Kartan uppskattar ljusstyrka från satellitens nattljus. Den mäter inte gränsmagnitud och har inga jämförelsefotografier."
+      },
+      {
+        "question": "Hur kan jag använda kartan för stjärnskådning, Vintergatan och astrofoto?",
+        "answer": "Använd kartan för att jämföra hur ljusa platser är. Om du kan se Vintergatan beror också på månen, moln och årstid, vilket guiden om Vintergatan förklarar. Exponeringskalkylatorn i platspanelen är en förenklad uppskattning, inte en enda korrekt slutartid."
+      },
+      {
+        "question": "Kan jag se meteorregn eller norrsken på den här kartan?",
+        "answer": "Den här sidan publicerar ingen prognos för meteorregn. Norrskensreglaget är ett sannolikhetslager från NOAA, inte en garanti för att du ser norrsken. En egen norrskenskarta ingår inte."
+      },
+      {
+        "question": "Finns kartor över ljusföroreningar för enskilda delstater eller städer i USA?",
+        "answer": "Ja. Kartan över ljusföroreningar i USA länkar till Texas, Kalifornien, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio och Washington. Sökningen flyttar fortfarande världskartan till en stad som New York eller Las Vegas. Det finns ingen separat stadssida."
+      }
+    ],
+    "feedbackTitle": "Synpunkter",
+    "feedbackAboutLink": "Om sidan och data",
+    "feedbackEmailLabel": "E-post",
+    "relatedTitle": "Relaterade sidor",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "Karta över ljusföroreningar i USA"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "Bortle-karta"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "Mörk-himmel-karta"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "Bästa platserna att titta på stjärnor"
+      },
+      {
+        "href": "/star-map",
+        "label": "Stjärnkarta"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "Vad är ljusförorening"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "Parker med mörk himmel"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "Bortle-karta",
+    "subtitle": "Bortle-karta och klassguiden. Klicka för att uppskatta vilken Bortle-klass du befinner dig i.",
+    "navLabel": "Bortle-karta",
+    "legend": {
+      "title": "Bortle-karta (VIIRS-satellitdata · {styleLabel})",
+      "hint": "Klicka på kartan för att se Bortle-klass och ungefärligt SQM-värde för den punkten"
+    },
+    "infoPanel": {
+      "openAria": "Öppna vanliga frågor om Bortle-kartan",
+      "closeAria": "Stäng vanliga frågor",
+      "title": "Vanliga frågor om Bortle-kartan",
+      "intro": "Ny på Bortle-kartan? Det här behöver du veta.",
+      "modules": [
+        {
+          "title": "Vad det är",
+          "qa": [
+            {
+              "question": "Vad är Bortle-skalan?",
+              "answer": "Bortle-skalan (formellt Bortle-skalan för mörk himmel) är en niogradig skala som astronomen John Bortle tog fram 2001 för att beskriva hur mörk eller ljusförorenad natthimlen är på en plats, från klass 1 (orörd) till klass 9 (innerstad)."
+            },
+            {
+              "question": "Vad betyder varje Bortle-klass?",
+              "answer": "Bortle 1 är det mörkaste steget på skalan, och Bortle 2 är steget under en orörd himmel. Bortle 4 är den ljusa kanten av en lantlig eller yttre förortshimmel, där Vintergatan är försvagad men inte borta. Klass 5 och 6 är förort. Klass 7–9 är stadshimmel. Det här är de ursprungliga visuella beskrivningarna. Klassen som kartan visar är en förenklad avläsning av satellitljus, inte en observation av gränsmagnitud."
+            }
+          ]
+        },
+        {
+          "title": "Så fungerar det",
+          "qa": [
+            {
+              "question": "Vilken Bortle-klass är jag i?",
+              "answer": "Sök din ort eller klicka på kartan. Panelen visar en ungefärlig Bortle-klass för den punkten. Den svarar på den praktiska frågan, och den är fortfarande en modell, inte en mätaravläsning vid dina fötter."
+            },
+            {
+              "question": "Hur fungerar Bortle-kartan i praktiken?",
+              "answer": "Kartan utgår från NOAA:s VIIRS-satellitdata, som mäter strålning från artificiellt ljus från rymden. En förenklad logaritmisk formel omvandlar den strålningen till ett SQM-liknande värde, och Bortle-klassen som visas är en förenklad referens härledd från det modellerade värdet — inte en aktuell fältmätning och inte en full atmosfärsmodell som den professionella World Atlas."
+            },
+            {
+              "question": "Är den här Bortle-kartan exakt?",
+              "answer": "Det är en modellerad uppskattning, inte en precis vetenskaplig mätning — den verkliga himlen beror också på moln, månljus och lokal terräng. SQM är det mer precisa jämförelsevärdet, och Bortle-klass här används bäst som en snabb, lättläst referens vid planering, inte som en garanti för vad du får se."
+            },
+            {
+              "question": "Vad är skillnaden mellan Bortle-skalan och SQM?",
+              "answer": "SQM (Sky Quality Meter) ger en modellerad ljusstyrka i mag/bågsek², medan Bortle-skalan för mörk himmel grupperar värdet i 9 enkla kategorier — kartan omvandlar det modellerade SQM-värdet till en Bortle-klass som är lätt att läsa."
+            }
+          ]
+        },
+        {
+          "title": "Vem den är till för",
+          "qa": [
+            {
+              "question": "Vilken Bortle-klass behöver jag för stjärnskådning eller astrofoto?",
+              "answer": "Klass 1–4 är idealisk för svaga djuprymdsobjekt och Vintergatan. Klass 5–6 fungerar fortfarande bra för planeter, månen och ljusa astrofotomål."
+            },
+            {
+              "question": "Vem använder kartan?",
+              "answer": "Amatörastronomer som planerar en observationsresa, astrofotografer som letar platser med mörk himmel och resenärer eller campare som vill veta om de får se Vintergatan på resmålet använder Bortle-kartan innan de åker."
+            },
+            {
+              "question": "Var hittar jag platser med mörk himmel nära mig?",
+              "answer": "Använd Bortle-kartan och sök utåt från din position efter närmaste områden med låg Bortle-klass (mörk himmel) — parker och landsbygd ger oftast den största skillnaden."
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "Synpunkter",
+      "feedbackAboutLink": "Om sidan och data",
+      "feedbackEmailLabel": "E-post",
+      "relatedTitle": "Relaterade sidor",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Världskarta över ljusföroreningar"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "Mörk-himmel-karta"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "Vad är ljusförorening"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "Natthimmel utan ljusförorening"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "Mörk-himmel-karta",
+    "subtitle": "Jämför natthimlens mörker i världen. Klassdefinitionerna finns på Bortle-kartan.",
+    "navLabel": "Mörk-himmel-karta",
+    "legend": {
+      "title": "Skala för mörk himmel (VIIRS-satellitdata · {styleLabel})",
+      "hint": "Klicka på kartan för att se Bortle-klass och ungefärligt SQM-värde för den punkten"
+    },
+    "infoPanel": {
+      "openAria": "Öppna vanliga frågor om kartan över mörk himmel",
+      "closeAria": "Stäng vanliga frågor",
+      "title": "Vanliga frågor om kartan över mörk himmel",
+      "intro": "Det här visar kartan över mörk himmel, och så läser du den.",
+      "qa": [
+        {
+          "question": "Vad visar kartan över mörk himmel?",
+          "answer": "Den visar modellerat mörker på natthimlen i världen. Mörkare färger betyder lägre satellitstrålning. Kartan för USA och guiden till Bortle-klass är egna sidor. Det här är inte en väderkarta."
+        },
+        {
+          "question": "Vad är skalan för mörk himmel?",
+          "answer": "Färgerna följer samma niostegsidé som Bortle-skalan. Förklaringen klass för klass, inklusive vilken Bortle-klass du befinner dig i, finns på Bortle-kartan. Den här sidan är jämförelsen över världen."
+        },
+        {
+          "question": "Hur räknas värdet på skalan för mörk himmel?",
+          "answer": "Satellitdata som mäter strålning från artificiellt ljus omvandlas till ett uppskattat värde för himlens ljusstyrka, som sedan läggs på skalan för mörk himmel. Det är en förenklad modell, inte en precis fältmätning — de verkliga förhållandena varierar med moln, månljus och terräng."
+        },
+        {
+          "question": "Vad betyder de olika färgerna på kartan över mörk himmel?",
+          "answer": "Varje färgband motsvarar ett intervall på skalan för mörk himmel — från svart/grönt (klass 1–2, mörkast himmel) via gult och orange (klass 5–6, förort) till rött/vitt (klass 8–9, kraftigt upplysta stadsområden)."
+        },
+        {
+          "question": "Vilket värde på skalan för mörk himmel räknas som bra för stjärnskådning?",
+          "answer": "Klass 1–4 är den mörkare delen av skalan och klass 5–6 är ljusare. Det är en planeringshint, inte ett löfte om att du får se Vintergatan."
+        },
+        {
+          "question": "Hur träffsäker är kartan över mörk himmel?",
+          "answer": "Värdena är en modellerad uppskattning snarare än en mätning på plats — användbara för att jämföra platser och planera, men lokala faktorer en given natt kan ändra den faktiska sikten."
+        },
+        {
+          "question": "Är kartan över mörk himmel begränsad till vissa länder?",
+          "answer": "Nej — kartan täcker platser i hela världen, så du kan läsa av skalan för mörk himmel för valfri stad, park eller koordinat på jorden."
+        }
+      ],
+      "feedbackTitle": "Synpunkter",
+      "feedbackAboutLink": "Om sidan och data",
+      "feedbackEmailLabel": "E-post",
+      "relatedTitle": "Relaterade sidor",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Världskarta över ljusföroreningar"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "Bortle-karta"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Karta över ljusföroreningar i USA"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Parker med mörk himmel"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "Bästa platserna att titta på stjärnor",
+    "subtitle": "Sök mörkare platser för stjärnskådning runt en ort eller en punkt du väljer.",
+    "navLabel": "Bästa platserna att titta på stjärnor",
+    "legend": {
+      "title": "Bästa stjärnskådningsplatserna (VIIRS-satellitdata · {styleLabel})",
+      "hint": "Lila numrerade markörer är algoritmiskt föreslagna platser. Färgade prickar är certifierade platser med mörk himmel. Klicka på en markör, eller på kartan, för detaljer."
+    },
+    "infoPanel": {
+      "openAria": "Öppna vanliga frågor om bästa platserna att titta på stjärnor",
+      "closeAria": "Stäng vanliga frågor",
+      "title": "Vanliga frågor om bästa platserna att titta på stjärnor",
+      "intro": "Så hittar du de bästa platserna att titta på stjärnor nära dig.",
+      "qa": [
+        {
+          "question": "Vad gör en plats bra för stjärnskådning?",
+          "answer": "De bästa platserna att titta på stjärnor har liten ljusförorening, oftast klass 1–4 på skalan för mörk himmel, tillsammans med fri horisont och stabilt väder — nationalparker, öknar och landsbygd långt från städer får oftast högst."
+        },
+        {
+          "question": "Hur hittar jag stjärnskådningsplatser nära mig?",
+          "answer": "Sök ditt område på kartan för att se närliggande platser rangordnade efter himlens mörker — även en kort bilfärd från en stad kan ge en märkbart bättre plats för stjärnskådning nära dig."
+        },
+        {
+          "question": "Var kan man se Vintergatan?",
+          "answer": "Mörkare platser hjälper, och städer döljer den oftast, men mörker ensamt garanterar inte en sikt. Guiden om Vintergatan tar upp årstid och månen. Den här sökningen lovar ingen observation."
+        },
+        {
+          "question": "Vad är skillnaden mellan en hygglig stjärnskådningsplats och en riktigt bra?",
+          "answer": "En hygglig plats behöver bara låg ljusförorening och öppen himmel. En riktigt bra har dessutom lite månljus, bra väder och en viss höjd, vilket minskar diset i atmosfären."
+        },
+        {
+          "question": "Hur är det med stjärnskådning i Colorado eller runt Denver?",
+          "answer": "Denver ligger på den ljusa Front Range. För delstatens mönster och platserna i vår ögonblicksbild öppnar du kartan över ljusföroreningar i Colorado. Den här sidan kan ändå söka runt en punkt du väljer, även Denver, men resultatet är en modell, inte en garanti för i natt."
+        },
+        {
+          "question": "Är det här en sökning efter mörka platser?",
+          "answer": "Sök en ort eller en punkt på kartan så blir resultaten mörkare platser runt den, rangordnade från nattljusmodellen. Sökningen finns på den här sidan."
+        },
+        {
+          "question": "Säger det här om det är klart i natt, och gäller det bara norra halvklotet?",
+          "answer": "Nej. Molnen i natt hör inte till den här sidan. Kartan över klara nätter är ett historiskt klimat för klara nätter, inte en prognos. Sökningen fungerar på båda halvkloten. Norra halvklotet är inget särskilt läge."
+        }
+      ],
+      "feedbackTitle": "Synpunkter",
+      "feedbackAboutLink": "Om sidan och data",
+      "feedbackEmailLabel": "E-post",
+      "relatedTitle": "Relaterade sidor",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "Karta över ljusföroreningar i USA"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "Karta över ljusföroreningar i Colorado"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Parker med mörk himmel"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "Var du ser Vintergatan"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "Klimat för klara nätter"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "Sök plats…",
+    "searching": "Söker…",
+    "noResults": "Inga träffar"
+  },
+  "legend": {
+    "title": "Intensitet av ljusförorening (VIIRS-satellitdata · {styleLabel})",
+    "hint": "Klicka på kartan för att se Bortle-klass och ungefärligt SQM-värde för den punkten"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "Öppna analys av himmelsfoto",
+    "closeAria": "Stäng analys av himmelsfoto",
+    "title": "Analysera himmelsfoto",
+    "tipZenith": "Rikta kameran rakt upp mot zenit",
+    "tipClearSky": "Ta fotot på natten under klar himmel",
+    "tipAutoMode": "Använd kamerans standard- eller autoläge (ingen manuell lång exponering)",
+    "takePhoto": "Ta foto",
+    "choosePhoto": "Välj foto",
+    "analyzing": "Analyserar foto…",
+    "error": "Det gick inte att läsa det fotot — prova ett annat.",
+    "estimatedBortleLabel": "Uppskattad Bortle-klass",
+    "referenceSqmLabel": "Referens-SQM",
+    "avgBrightnessLabel": "Medelljusstyrka",
+    "visibleStarsLabel": "Uppsk. synliga stjärnor",
+    "reanalyze": "Analysera igen",
+    "disclaimer": "Endast en grov uppskattning — läser fotots genomsnittliga pixelljusstyrka på din enhet, inte kalibrerat mot någon verklig referens (ingen EXIF, ingen känd referensstjärna, ingen professionell fotometri). Kamerans autoexponering varierar mycket mellan telefoner, så se det här som en illustration, inte en mätning — kartans egna Bortle-/SQM-värden (från verkliga satellitdata) är betydligt mer tillförlitliga.",
+    "severity": {
+      "excellent": "Utmärkt",
+      "good": "Bra",
+      "moderate": "Måttlig",
+      "high": "Hög",
+      "veryHigh": "Mycket hög"
+    }
+  },
+  "moonPhase": {
+    "openAria": "Öppna månfaspanelen",
+    "closeAria": "Stäng månfaspanelen",
+    "title": "Månfas",
+    "ageDays": "Ålder {n} dagar",
+    "illumination": "Belysning: {n}%",
+    "nextPhases": "Kommande huvudfaser",
+    "phaseLabels": {
+      "new-moon": "Nymåne",
+      "waxing-crescent": "Tilltagande skära",
+      "first-quarter": "Första kvarteret",
+      "waxing-gibbous": "Tilltagande gibbös",
+      "full-moon": "Fullmåne",
+      "waning-gibbous": "Avtagande gibbös",
+      "last-quarter": "Sista kvarteret",
+      "waning-crescent": "Avtagande skära"
+    }
+  },
+  "locationHistory": {
+    "openAria": "Öppna platshistorik",
+    "closeAria": "Stäng platshistorik",
+    "title": "Platshistorik",
+    "clear": "Rensa",
+    "empty": "Ingen historik ännu — klicka på en punkt på kartan för att börja",
+    "addToCompareAria": "Lägg till i jämförelsen",
+    "compareTitle": "Jämförelse (mörkast till ljusast)",
+    "darkestBadge": "Mörkast",
+    "ratioNote": "Kvoten för himmelsbakgrunden är en fysisk jämförelse av ljusstyrka, inte en förutsägelse av exponeringstid eller signal-brus.",
+    "relativeTime": {
+      "justNow": "Nyss",
+      "minutesAgo": "för {n} min sedan",
+      "hoursAgo": "för {n} tim sedan",
+      "daysAgo": "för {n} d sedan"
+    }
+  },
+  "mapControls": {
+    "openAria": "Öppna kartkontroller",
+    "closeAria": "Stäng kartkontroller",
+    "title": "Kartkontroller",
+    "basemapLabel": "Baskarta",
+    "lightPollutionLayerLabel": "Lager för ljusförorening (VIIRS 2025)",
+    "weatherOverlayLabel": "Väderöverlägg",
+    "darkSkyPlacesLabel": "Certifierade platser med mörk himmel",
+    "auroraLabel": "Norrskenssannolikhet (NOAA-prognos)",
+    "terminatorLabel": "Dag- och nattgräns",
+    "colorStyleLabel": "Färgstil",
+    "opacityLabel": "Opacitet"
+  },
+  "locationDetail": {
+    "title": "Platsdetaljer",
+    "closeAria": "Stäng platsdetaljer",
+    "loadingPlaceName": "Slår upp…",
+    "unknownPlace": "Okänd plats",
+    "loading": "Läser in…",
+    "errorText": "Det gick inte att läsa in — försök igen",
+    "retry": "Försök igen",
+    "bortleUnitLabel": "Bortle-klass · {desc} (ungefärlig)",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "Uppskattat antal stjärnor synliga för blotta ögat: ~{min}–{max} (grov uppskattning)",
+    "trendLoading": "Läser in trenddiagram…",
+    "weatherLoading": "Läser in väder…",
+    "clearNightsLoading": "Läser in klimat för klara nätter…",
+    "clearNightsLabel": "Klara nätter ({month})",
+    "clearNightsValue": "{percent}%",
+    "clearNightsCaption": "Andel nätter i {month} med mestadels klar himmel, baserat på de senaste {years} årens historiska väderdata — en klimatuppskattning, inte en prognos.",
+    "viewInStarMap": "Visa den här platsen på stjärnkartan"
+  },
+  "darkSkyPlace": {
+    "title": "Certifierad plats med mörk himmel",
+    "closeAria": "Stäng detaljer om plats med mörk himmel",
+    "yearLabel": "Utpekad: {year}",
+    "areaLabel": "Landareal: {area}",
+    "linkText": "Visa på DarkSky.org ↗"
+  },
+  "trendChart": {
+    "title": "Trend för ljusförorening ({startYear}-{endYear}, högre SQM = mörkare)",
+    "ariaLabel": "Stapeldiagram över årlig SQM-trend",
+    "tooltip": "{year}: SQM ≈ {sqm}, Bortle {bortleClass}",
+    "estimatedTooltip": "{year} (uppskattat): SQM ≈ {sqm}, Bortle {bortleClass} — trendprojektion, inte satellitdata",
+    "estimatedYearLabel": "{year} (uppsk.)",
+    "estimatedCaption": "{year} är en trendbaserad projektion från de senaste åren — satellitsammansättningen för {year} är inte publicerad ännu."
+  },
+  "directionalSkyBrightness": {
+    "title": "Riktad himmelsljusstyrka",
+    "loading": "Läser in riktad himmelsljusstyrka…",
+    "darkestLabel": "Mörkaste himlen",
+    "brightestLabel": "Ljusaste glöden",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "Uppskattad himmelsglöd efter kompassriktning, baserat på närliggande ljuskällor — en förenklad modell, inte en precis simulering av atmosfärisk spridning."
+  },
+  "weatherSection": {
+    "title": "Nattväder",
+    "bestNightLabel": "Bästa observationsnatten",
+    "scoreUnit": "p",
+    "cloudLabel": "Moln {n}%",
+    "moonLabel": "Måne {n}%",
+    "bestBadge": "Bäst {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n} km",
+    "footer": "Väderdata från Open-Meteo",
+    "yesterday": "Igår",
+    "today": "Idag",
+    "weekdays": [
+      "sön",
+      "mån",
+      "tis",
+      "ons",
+      "tor",
+      "fre",
+      "lör"
+    ],
+    "constraintCloud": "Huvudsaklig begränsning: molntäcke",
+    "constraintMoon": "Huvudsaklig begränsning: månljus",
+    "constraintLightPollution": "Huvudsaklig begränsning: ljusförorening",
+    "constraintNone": "Förhållandena ser bra ut",
+    "tiers": {
+      "poor": "Dålig",
+      "marginal": "På gränsen",
+      "fair": "Måttlig",
+      "good": "Bra"
+    }
+  },
+  "exposureCalculator": {
+    "title": "Exponeringskalkylator (förenklad uppskattning)",
+    "cameraTypeLabel": "Kameratyp",
+    "focalRatioLabel": "Bländartal f/",
+    "recommendedLabel": "Rekommenderad delexponering",
+    "cappedNote": "Begränsad till max {maxSeconds} s delexponering — brusbudgeten under mörk himmel kan tillåta längre, men följningsprecision, satellitspår med mera gör det opraktiskt",
+    "footnote": "Uppskattad signal från himmelsbakgrunden vid SQM {sqm}, med mål att utläsningsbruset står för {pct} % — en förenklad uppskattning endast som referens, inte exakt exponeringsvägledning.",
+    "cameraPresets": {
+      "cooled-cmos": "Kyld CMOS",
+      "uncooled-cmos": "Okyld CMOS",
+      "dslr": "Systemkamera/spegellös"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "Utmärkt mörk himmel",
+      "2": "Typisk mörk himmel",
+      "3": "Landsbygdshimmel",
+      "4": "Övergång landsbygd/förort",
+      "5": "Förortshimmel",
+      "6": "Ljus förortshimmel",
+      "7": "Övergång förort/stad",
+      "8": "Stadshimmel",
+      "9": "Innerstadshimmel"
+    },
+    "weatherCodes": {
+      "0": "Klart",
+      "1": "Mestadels klart",
+      "2": "Delvis molnigt",
+      "3": "Mulet",
+      "45": "Dimma",
+      "48": "Dimma",
+      "51": "Duggregn",
+      "53": "Duggregn",
+      "55": "Duggregn",
+      "56": "Underkylt regn",
+      "57": "Underkylt regn",
+      "61": "Regn",
+      "63": "Regn",
+      "65": "Kraftigt regn",
+      "66": "Underkylt regn",
+      "67": "Underkylt regn",
+      "71": "Snö",
+      "73": "Snö",
+      "75": "Ymnigt snöfall",
+      "77": "Kornsnö",
+      "80": "Skurar",
+      "81": "Skurar",
+      "82": "Kraftiga skurar",
+      "85": "Snöbyar",
+      "86": "Kraftiga snöbyar",
+      "95": "Åskväder",
+      "96": "Åskväder med hagel",
+      "99": "Åskväder med hagel"
+    },
+    "unknownWeather": "Okänt väder",
+    "darkSkyCategories": {
+      "park": "Park med mörk himmel",
+      "community": "Samhälle med mörk himmel",
+      "sanctuary": "Fristad med mörk himmel",
+      "reserve": "Reservat med mörk himmel",
+      "urban": "Stadsnära natthimmelsplats"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "Klassisk",
+        "description": "Tydliga zoner"
+      },
+      "soft": {
+        "label": "Ljus",
+        "description": "Jämn intensitet"
+      },
+      "vivid": {
+        "label": "Skimmer",
+        "description": "Spridning av himmelsglöd"
+      },
+      "amber": {
+        "label": "Vetenskaplig",
+        "description": "Fast SQM-skala"
+      }
+    },
+    "basemaps": {
+      "street": "Gator",
+      "dark": "Mörk",
+      "satellite": "Satellit"
+    },
+    "weatherOverlays": {
+      "none": "Ingen",
+      "clouds": "Moln",
+      "rain": "Nederbörd"
+    }
+  },
+  "starMap": {
+    "navLabel": "Stjärnkarta",
+    "pageTitle": "Stjärnkarta",
+    "pageSubtitle": "En natthimmel i realtid: stjärnor, planeter, månen och solen för valfri tid och plats.",
+    "loadingCanvas": "Läser in natthimlen…",
+    "dateTimeSectionLabel": "Observationstid",
+    "locationSectionLabel": "Observationsplats",
+    "dateLabel": "Datum",
+    "timeLabel": "Tid",
+    "nowButton": "Hoppa till nu",
+    "liveIndicator": "● Direkt",
+    "frozenIndicator": "Pausad vid vald tid",
+    "dragHint": "Dra eller svep för att se dig om",
+    "contextLostMessage": "Renderingen är pausad (webbläsaren tog tillbaka sidans grafikresurser, oftast för att fliken ligger i bakgrunden eller inte syns) -- den återupptas vanligtvis automatiskt när fliken syns igen. Ladda om sidan om den inte gör det.",
+    "speedLabel": "Hastighet",
+    "speedLive": "Direkt",
+    "speedPaused": "Pausad",
+    "speedForwardMinute": "1 min/s",
+    "speedForwardHour": "1 timme/s",
+    "speedForwardDay": "1 dygn/s",
+    "speedReverseMinute": "Bakåt 1 min/s",
+    "speedReverseHour": "Bakåt 1 timme/s",
+    "speedReverseDay": "Bakåt 1 dygn/s",
+    "searchPlaceholder": "Sök himmelsobjekt (planeter/stjärnor/M31…)",
+    "searchNoResults": "Inga matchande objekt",
+    "searchAria": "Sök himmelsobjekt",
+    "fovLabel": "Synfält {fov}°",
+    "zoomInAria": "Zooma in",
+    "zoomOutAria": "Zooma ut",
+    "fullscreenEnterAria": "Helskärm",
+    "fullscreenExitAria": "Lämna helskärm",
+    "fullscreenLabel": "Helskärm",
+    "nightModeLabel": "Nattläge",
+    "atmosphereLabel": "Atmosfär",
+    "azimuthalGridLabel": "Azimutalt rutnät",
+    "equatorialGridLabel": "Ekvatoriellt rutnät",
+    "planetNames": {
+      "Sun": "Solen",
+      "Moon": "Månen",
+      "Mercury": "Merkurius",
+      "Venus": "Venus",
+      "Mars": "Mars",
+      "Jupiter": "Jupiter",
+      "Saturn": "Saturnus",
+      "Uranus": "Uranus",
+      "Neptune": "Neptunus"
+    }
+  },
+  "guides": {
+    "backToMap": "Tillbaka till världskartan",
+    "openFullMap": "Öppna den här vyn på hela kartan",
+    "mapCaption": "Den inbäddade kartan använder de klassiska färgbanden och prickar för utpekade platser. Stil, norrsken, väder och dag-natt-linjen finns på hela kartan.",
+    "mapPlaceholderTitle": "Interaktiv karta över ljusföroreningar",
+    "mapPlaceholderBody": "Kartan laddas när det här avsnittet kommer i bild, eller när du väljer att öppna den.",
+    "mapPlaceholderAction": "Ladda kartan",
+    "mapHeading": "Karta",
+    "toolEntryTitle": "Öppna en plats på kartan",
+    "toolEntryBody": "Sök en plats så öppnas världskartan över ljusföroreningar där. Den här sidan ritar inte ett eget ljusstyrkelager.",
+    "placesTitle": "Utpekade platser",
+    "placesBody": "Varje rad är en DarkSky International-plats som finns med här: namn, kategori, år och en länk till platsens sida. Ett saknat år fanns inte i posten. En post för samhälle eller stad är en belysningspolicy, inte en mätning av himlen.",
+    "noPlaces": "Ingen utpekad plats i den här listan ligger i delstaten. Kartan visar ändå nattljus. Närliggande delstater länkas nedan.",
+    "yearLabel": "Utpekad {year}",
+    "yearMissing": "År saknas i posten",
+    "unitedStates": "USA",
+    "officialLink": "DarkSky-post",
+    "directoryFilter": "Filtrera på namn",
+    "directoryAll": "Alla kategorier",
+    "directoryEmpty": "Inga platser matchar filtret.",
+    "faqTitle": "Frågor",
+    "relatedTitle": "Relaterade sidor",
+    "sourcesTitle": "Källor",
+    "sourceViirs": "NOAA VIIRS årliga nattljus (V22) i Google Earth Engine",
+    "sourceAbout": "Hur den här sidan gör strålning till ungefärligt SQM och Bortle-klass",
+    "sourceDarkSky": "Varje platslänk öppnar den DarkSky International-post som hör till platsen. Sidan lägger inte till silver- eller guldnivåer och hittar inte på tillträdesregler.",
+    "navUs": "Karta över ljusföroreningar i USA",
+    "navParks": "Parker med mörk himmel",
+    "navWhat": "Vad är ljusförorening",
+    "usStatsTitle": "Om ett nationellt medelvärde",
+    "usStatsBody": "Den här sidan leder inte med ett enda nationellt tal. Större delen av USAs yta är landsbygd, så ett ytviktat medel skulle beskriva tom mark mer än en stad eller en campingplats. Rankingsidan medelvärdesbildar en förenklad omräkning av NOAA VIIRS nattljus för varje land. Sidan Om sidan och data förklarar omräkningen. Det är inte en avläsning från en himmelskvalitetsmätare.",
+    "stateNames": {
+      "texas": "Texas",
+      "california": "Kalifornien",
+      "colorado": "Colorado",
+      "florida": "Florida",
+      "utah": "Utah",
+      "oregon": "Oregon",
+      "michigan": "Michigan",
+      "arizona": "Arizona",
+      "minnesota": "Minnesota",
+      "wisconsin": "Wisconsin",
+      "ohio": "Ohio",
+      "washington": "Washington"
+    }
+  }
+}

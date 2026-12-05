@@ -69,13 +69,13 @@ export default function MapControls({
       </button>
 
       {!open && (
-        <span className="pointer-events-none absolute right-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+        <span className="pointer-events-none absolute end-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
           {t("title")}
         </span>
       )}
 
       {open && (
-      <div className="absolute right-0 top-full z-20 mt-2 w-64 rounded-md border border-white/10 bg-zinc-900/90 p-3 text-sm text-zinc-100 shadow-lg backdrop-blur">
+      <div className="absolute end-0 top-full z-20 mt-2 w-64 rounded-md border border-white/10 bg-zinc-900/90 p-3 text-sm text-zinc-100 shadow-lg backdrop-blur">
       <div className="mb-3 flex items-center justify-between">
         <h2 className="font-medium">{t("title")}</h2>
         <button
@@ -115,8 +115,8 @@ export default function MapControls({
           }`}
         >
           <span
-            className={`absolute top-0.5 left-0.5 h-4 w-4 rounded-full bg-white transition-transform ${
-              visible ? "translate-x-4" : "translate-x-0"
+            className={`absolute top-0.5 start-0.5 h-4 w-4 rounded-full bg-white transition-transform ${
+              visible ? "ltr:translate-x-4 rtl:-translate-x-4" : "translate-x-0"
             }`}
           />
         </button>
@@ -149,8 +149,8 @@ export default function MapControls({
           }`}
         >
           <span
-            className={`absolute top-0.5 left-0.5 h-4 w-4 rounded-full bg-white transition-transform ${
-              showDarkSkyPlaces ? "translate-x-4" : "translate-x-0"
+            className={`absolute top-0.5 start-0.5 h-4 w-4 rounded-full bg-white transition-transform ${
+              showDarkSkyPlaces ? "ltr:translate-x-4 rtl:-translate-x-4" : "translate-x-0"
             }`}
           />
         </button>
@@ -181,8 +181,8 @@ export default function MapControls({
           }`}
         >
           <span
-            className={`absolute top-0.5 left-0.5 h-4 w-4 rounded-full bg-white transition-transform ${
-              showAurora ? "translate-x-4" : "translate-x-0"
+            className={`absolute top-0.5 start-0.5 h-4 w-4 rounded-full bg-white transition-transform ${
+              showAurora ? "ltr:translate-x-4 rtl:-translate-x-4" : "translate-x-0"
             }`}
           />
         </button>
@@ -211,8 +211,8 @@ export default function MapControls({
           }`}
         >
           <span
-            className={`absolute top-0.5 left-0.5 h-4 w-4 rounded-full bg-white transition-transform ${
-              showTerminator ? "translate-x-4" : "translate-x-0"
+            className={`absolute top-0.5 start-0.5 h-4 w-4 rounded-full bg-white transition-transform ${
+              showTerminator ? "ltr:translate-x-4 rtl:-translate-x-4" : "translate-x-0"
             }`}
           />
         </button>
@@ -226,7 +226,7 @@ export default function MapControls({
               key={s.id}
               type="button"
               onClick={() => onColorStyleChange(s.id)}
-              className={`rounded border px-2 py-1.5 text-left ${
+              className={`rounded border px-2 py-1.5 text-start ${
                 colorStyle === s.id ? "border-emerald-400 ring-1 ring-emerald-400" : "border-white/10"
               }`}
             >

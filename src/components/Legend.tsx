@@ -18,7 +18,7 @@ export default function Legend({ colorStyle, namespace = "legend" }: LegendProps
   const tColorStyles = useTranslations("dataLabels.colorStyles");
 
   return (
-    <div className="absolute bottom-4 left-4 z-10 w-56 rounded-md border border-white/10 bg-zinc-900/90 px-3 py-2 text-xs text-zinc-100 shadow-lg backdrop-blur">
+    <div className="absolute bottom-4 start-4 z-10 w-56 rounded-md border border-white/10 bg-zinc-900/90 px-3 py-2 text-xs text-zinc-100 shadow-lg backdrop-blur">
       <h2 className="mb-1 font-medium">{t("title", { styleLabel: tColorStyles(`${colorStyle}.label`) })}</h2>
       {style.legendType === "bortle" ? <BortleLegend palette={style.palette} /> : <SqmLegend min={style.min} max={style.max} palette={style.palette} />}
       <div className="mt-2 text-zinc-400">{t("hint")}</div>

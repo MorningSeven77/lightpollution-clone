@@ -1,0 +1,784 @@
+{
+  "locationSearch": {
+    "useMyLocation": "Konumumu kullan",
+    "locatingLabel": "Konum alınıyor…",
+    "geolocationError": "Konumunuz alınamadı",
+    "locationPlaceholder": "Bir yer arayın…",
+    "searching": "Aranıyor…",
+    "noResults": "Sonuç bulunamadı"
+  },
+  "goldenHour": {
+    "navLabel": "Altın saat",
+    "closeAria": "Altın saat hesaplayıcısını kapat",
+    "pageTitle": "Altın saat ne zaman?",
+    "pageSubtitle": "Gün doğumu, gün batımı, altın saat ve mavi saat; ışığın hangi yönden geldiğiyle birlikte.",
+    "backToMap": "← Haritaya dön",
+    "dateLabel": "Tarih",
+    "coordsApprox": "{lat}, {lng} · yaklaşık UTC{offset}",
+    "coordsLocal": "{lat}, {lng} · yerel saatiniz",
+    "sunrise": "Gün doğumu",
+    "sunset": "Gün batımı",
+    "morningBlueHour": "Sabah mavi saati",
+    "morningGoldenHour": "Sabah altın saati",
+    "eveningGoldenHour": "Akşam altın saati",
+    "eveningBlueHour": "Akşam mavi saati",
+    "azimuthRange": "{start}° → {end}°",
+    "azimuthAt": "{azimuth}° yönünde",
+    "notApplicable": "Bu tarihte bu yerde gerçekleşmez",
+    "definitionTitle": "Altın saat ve mavi saat nedir?",
+    "definitionBody": "Altın saat, Güneş’in ufkun -4° ile +6° arasında durduğu zamandır: ışık sıcak, alçak ve yönlüdür. Mavi saat daha derin alacakaranlıktır, -6° ile -4° arasında, gökyüzü kobalt rengine döner. (Tanım: NOAA / ABD Deniz Gözlemevi.)",
+    "timezoneNote": "Kendi konumunuzdayken saatler cihazınızın yerel saatidir. Aranan bir yerde ise saatler gerçek saat diliminden değil boylamdan yaklaşık hesaplanır; saat dilimi veya yaz saati sınırına yakın yerlerde bir saate kadar kayabilir.",
+    "compassNorth": "K",
+    "compassEast": "D",
+    "compassSouth": "G",
+    "compassWest": "B"
+  },
+  "bestSpots": {
+    "triggerLabel": "Yakındaki en iyi yıldız gözlem yerlerini ara",
+    "modalTitle": "En iyi yıldız gözlem yerlerini ara",
+    "closeAria": "Arama ayarlarını kapat",
+    "radiusLabel": "Arama yarıçapı",
+    "maxResultsLabel": "En fazla sonuç",
+    "minDistanceLabel": "Noktalar arası en kısa mesafe",
+    "cancel": "Vazgeç",
+    "startSearch": "Aramayı başlat",
+    "searching": "Aranıyor…",
+    "searchError": "Arama başarısız oldu. Yeniden deneyin",
+    "resultsTitle": "Sonuçlar ({count})",
+    "closeResultsAria": "Sonuçları kapat",
+    "distanceSqm": "{distance} km · SQM {sqm}",
+    "scoreLabel": "Puan {score}"
+  },
+  "rankings": {
+    "navLabel": "Sıralama",
+    "pageTitle": "Dünya ışık kirliliği sıralaması",
+    "pageSubtitle": "Ülke ve bölgelere göre ortalama SQM ve ışık kirliliği oranı, VIIRS uydu verisine dayanır.",
+    "backToMap": "← Haritaya dön",
+    "searchPlaceholder": "Ülke veya bölge ara…",
+    "columnRank": "Sıra",
+    "columnCountry": "Ülke/bölge",
+    "columnCode": "Kod",
+    "columnAvgSqm": "Ort. SQM",
+    "columnRatio": "Oran",
+    "columnBortleLe4": "Bortle ≤ 4",
+    "columnPixels": "Piksel",
+    "columnTrend": "Eğilim",
+    "trendButtonLabel": "Eğilim",
+    "collapseButtonLabel": "Daralt",
+    "noResults": "Eşleşme yok",
+    "countLabel": "{count} ülke/bölge",
+    "methodologyTitle": "Bu nasıl hesaplanır",
+    "methodologyBody": "Ortalama SQM, her ülke veya bölgenin kara alanında piksel piksel yapılan sadeleştirilmiş bir SQM kestiriminin ortalamasıdır. Formül, bu sitenin haritasında ve konum panelinde kullanılan formülle aynıdır; kaynak, yıllık VIIRS gece ışığı bileşimidir. Profesyonel bir ışık kirliliği atlasının atmosfer yayılım modeli ya da sınır verisiyle aynı şey değildir, bu yüzden yüzde birin birkaç katı kadar farkları gürültü sayın. Oran, bu listedeki en karanlık ülke veya bölgeye göre gökyüzü arka planının kaç kat parlak olduğudur (10^((en karanlık − bu)/2.5); gökbilimde kadir ilişkisinin standart hali). “Bortle ≤ 4”, o alanın Bortle sınıfı 4 veya daha karanlık olan payıdır.",
+    "expandTrendAria": "{country} için yıllık eğilimi göster",
+    "collapseTrendAria": "{country} için yıllık eğilimi gizle"
+  },
+  "countryTrend": {
+    "loading": "Yıllık eğilim yükleniyor…",
+    "error": "Bu ülkenin yıllık eğilimi yüklenemedi. Daha sonra yeniden deneyin.",
+    "latestYearLabel": "Son yıl",
+    "latestSqmLabel": "Son ortalama SQM",
+    "latestRatioLabel": "Son oran",
+    "bortleLe4Label": "Bortle ≤ 4",
+    "yearSpanLabel": "Yıl aralığı",
+    "latestPixelsLabel": "Son piksel sayısı",
+    "yearSpanValue": "{startYear}–{endYear}",
+    "chartTitle": "SQM eğilimi, {startYear}–{endYear}",
+    "chartAriaLabel": "Yıla göre ortalama SQM çizgi grafiği",
+    "distributionTitle": "Bortle 1–9 dağılımı (alana göre ağırlıklı, {year})",
+    "bortleClassAbbrev": "B{bortleClass}",
+    "methodologyNote": "Yalnızca bu ülke için istek anında hesaplanır (yukarıdaki tablo hepsi için önceden hesaplanmıştır). Küçük ülkeler çözünürlüğe yakın örneklenir; Rusya ve Kanada gibi çok büyük ülkeler hız için daha seyrek bir ızgara kullanır. Bu sayıları yukarıdaki SQM ve Bortle sütunlarının daha kaba bir tamamlayıcısı olarak okuyun, daha yetkili bir kaynak olarak değil."
+  },
+  "aboutData": {
+    "navLabel": "Hakkında ve veriler",
+    "eyebrow": "ŞEFFAFLIK VE VERİ",
+    "pageTitle": "Bu harita ve verileri hakkında",
+    "pageSubtitle": "Işık kirliliği haritasının nasıl kurulduğu, sayıların ne anlama geldiği ve verinin nereden geldiği.",
+    "backToMap": "← Haritaya dön",
+    "dataStatusTitle": "Güncel veri durumu",
+    "dataStatusBadge": "YILLIK UYDU KATMANI",
+    "dataStatusBody": "Bu harita kurulurken Google Earth Engine üzerinden erişilebilen en güncel tam NOAA VIIRS yıllık bileşimidir. Daha yeni bir yıla geçmek kaynak kodunda değişiklik ister. Harita bir takvime bağlı olarak kendini yenilemez.",
+    "producedTitle": "Harita nasıl üretilir",
+    "producedStep1Title": "01 · Uydu girdisi",
+    "producedStep1Body": "NOAA VIIRS Day/Night Band yıllık bileşimi, haritadaki her nokta için yapay ışık ışımasını ham olarak verir.",
+    "producedStep2Title": "02 · Gökyüzü parlaklığı modeli",
+    "producedStep2Body": "Sadeleştirilmiş bir logaritma formülü bu ışımayı SQM benzeri bir parlaklık değerine çevirir. Bu bilinçli olarak sade bir yaklaşımdır. Falchi ve Cinzano Dünya Atlası gibi profesyonel ışık kirliliği atlaslarının kullandığı gerçek atmosfer ışınım aktarım modeli değildir.",
+    "producedStep3Title": "03 · Herkesin okuyacağı yorum",
+    "producedStep3Body": "Karşılaştırma için daha ince değer SQM’dir. Bortle sınıfı, bu modellenmiş parlaklıktan türetilen, sık anılan sade bir referanstır. Doğrudan arazi gözlemi değildir.",
+    "limitsTitle": "Önemli sınırlar",
+    "limitsBody": "Gerçek gözlem koşulları buluta, aerosollere, kara, ay ışığına, geçici aydınlatmaya, araziye ve yakın engellere de bağlıdır. Modellenmiş bir değer canlı bir saha ölçümü ya da görünürlük garantisi değildir. Gezi planında bu haritayı yerleşik hava, ay evresi ve açık gece araçlarıyla birlikte kullanın; mümkünse yerinde de kontrol edin.",
+    "otherFeaturesTitle": "Bu haritadaki diğer kestirimler",
+    "otherFeaturesBody": "Gece hava puanı, pozlama hesaplayıcısı, açık gece iklim özeti ve yönlere göre gökyüzü parlaklığı grafiği, ücretsiz kamuya açık veriden (Open-Meteo, NOAA) kurulan ve açıkça etiketlenmiş sade kestirimlerdir. Kesin tahmin veya ölçüm değildir. Her biri, gösterildiği yerde kendi yaklaşımını anlatır.",
+    "sourcesTitle": "Kaynaklar",
+    "sourceViirs": "NOAA VIIRS yıllık gece ışığı bileşimi — ışık kirliliği için birincil girdi.",
+    "sourceBortle": "Bortle karanlık gökyüzü ölçeği — haritada gösterilen sınıflandırma için kamuya açık referans.",
+    "sourceOpenMeteo": "Open-Meteo — ücretsiz hava tahmini ve tarihsel arşiv arayüzü; gece havası ve açık gece özelliklerini besler.",
+    "sourceNoaaSwpc": "NOAA Uzay Hava Tahmin Merkezi — OVATION aurora modeli; aurora olasılığı katmanını besler.",
+    "sourceHyg": "HYG yıldız veritabanı (Hipparcos/Yale/Gliese-Jahreiss, CC BY-SA 4.0) — yıldız haritası sayfasındaki yaklaşık 8.900 çıplak göz yıldızının konum ve kadir verisi.",
+    "sourceD3Celestial": "d3-celestial (Olaf Frohn, BSD-3-Clause) — yıldız haritası sayfasındaki takımyıldız çizgileri ve iki dilli adlar.",
+    "sourceAstronomyEngine": "Astronomy Engine (MIT) — yıldız haritası sayfasında Güneş, Ay, gezegen konumlarını ve yıldız zamanını hesaplayan kütüphane.",
+    "contactTitle": "Geri bildirim ve iletişim",
+    "contactBody": "Sorular, düzeltmeler ve görüşler e-posta ile iletilebilir.",
+    "contactEmailLabel": "E-posta"
+  },
+  "clearSkyMap": {
+    "pageTitle": "Açık gece haritası: geçmiş iklim",
+    "pageSubtitle": "Aya göre açık gecelerin iklim kaydı. Bu gece için bir tahmin değildir.",
+    "backToMap": "← Haritaya dön",
+    "loadingMonths": "Aylık iklim verisi yükleniyor…",
+    "bestMonthLabel": "En açık ay",
+    "worstMonthLabel": "En bulutlu ay",
+    "monthStat": "{month} · %{percent}",
+    "chartCaption": "Her takvim ayı için, gece ortalama bulut örtüsü %30 veya altında kalan gecelerin payı. Son 5 yılın Open-Meteo tarihsel arşivine dayanır. Bu bir iklim kestirimidir, belirli bir gece için tahmin değildir.",
+    "definitionTitle": "Bu nasıl hesaplanır",
+    "definitionBody": "Bu sayfa açık gecelerin geçmiş iklimidir. Bu gece için bir tahmin değildir ve saatlik bir bulut haritası da değildir. Her takvim ayı için bu konumda son 5 tam yılın gece bulut örtüsü ortalanır; ortalama bulut örtüsü %30 veya altında kalan gecelerin payı verilir. Mevsim düzenini elemek içindir. Belirli bir geceyi vaat etmez."
+  },
+  "siteHeader": {
+    "title": "Işık kirliliği haritası",
+    "subtitle": "Dünya ışık kirliliği haritası — yaklaşık Bortle sınıfı için istediğiniz yere tıklayın.",
+    "languageSwitcherAria": "Dili değiştir",
+    "moreMenuLabel": "Daha fazla",
+    "moreMenuAria": "Diğer sayfalar menüsünü aç",
+    "otherMapsMenuLabel": "Diğer haritalar",
+    "otherMapsMenuAria": "Diğer haritalar menüsünü aç"
+  },
+  "infoPanel": {
+    "openAria": "Işık kirliliği haritası SSS’ini aç",
+    "closeAria": "SSS’i kapat",
+    "title": "Işık kirliliği haritası SSS",
+    "intro": "Bu, dünya ışık kirliliği haritasıdır. Yaklaşık Bortle sınıfı için bir yere tıklayın. Karanlık gökyüzü haritaları, Bortle sınıfı rehberi ve ABD eyalet haritaları ayrı sayfalardadır.",
+    "qa": [
+      {
+        "question": "Bu ışık kirliliği haritası nedir, nasıl çalışır?",
+        "answer": "Bu, dünya ışık kirliliği haritasıdır. Gece ışıklarının dünya haritası da denir. NOAA VIIRS yıllık gece ışıklarını kullanır. Yaklaşık bir parlaklık okuması için herhangi bir noktaya tıklayın. Arama bir takvim yılı içerse de açılan araç budur. Katman, Hakkında ve veriler sayfasında anlatılan yıllık gece ışığı bileşimidir; aramadaki yıla göre yeniden adlandırılmaz. Ayrı karanlık gökyüzü haritası sayfası dünya genelindeki karanlık görünümüdür. ABD ışık kirliliği haritası ise ülke görünümüdür."
+      },
+      {
+        "question": "Bortle ölçeği nedir, gökyüzü parlaklığı (SQM) nasıl ölçülür?",
+        "answer": "Bortle ölçeği (Bortle sınıfı da denir) 9 basamaklı bir ölçektir. Bortle 1 olabilecek en karanlık gökyüzüdür, Samanyolu açıkça seçilir. Bortle 9 kent merkezidir, yalnızca en parlak yıldızlar görünür. Ölçek, SQM (Sky Quality Meter) okumalarının üzerine kuruludur: yay saniyesinin karesi başına kadir cinsinden daha ince bir gökyüzü kalitesi ölçüsü. Fiziksel bir karanlık ölçere gerek kalmadan hangi Bortle sınıfında olduğunuzu görmek için haritada bir yere tıklayın. Haritadaki sınıf yaklaşık bir modeldir."
+      },
+      {
+        "question": "Yakınımda karanlık gökyüzünü veya ışıksız yerleri nasıl bulurum?",
+        "answer": "Daha koyu renkler, modellenmiş ışımanın daha düşük olduğu yerlerdir; sertifikalı park iğneleri değildir. Yakınınızda yıldız gözlemi için En iyi yıldız gözlem yerleri sayfasını açın; arama bu sitededir. Sertifikalı yerler karanlık gökyüzü parkları sayfasında listelenir ve nokta olarak gösterilebilir. Gerçek sıfır ışığı bu harita onaylamaz."
+      },
+      {
+        "question": "Işık kirliliği olmayan gökyüzü nasıl görünür; ışık kirliliği nasıl ölçülür, neden olur, nasıl azalır?",
+        "answer": "Işık kirliliği olmayan gece gökyüzünün nasıl göründüğü ve ışık kirliliğinin ne anlama geldiği kendi sayfalarında anlatılır. Bu harita parlaklığı uydu gece ışıklarından kestirir. Sınır kadirini ölçmez ve karşılaştırma fotoğrafı barındırmaz."
+      },
+      {
+        "question": "Bu haritayı yıldız gözlemi, Samanyolu ve astrofotoğraf için nasıl kullanırım?",
+        "answer": "Haritayı yerlerin ne kadar parlak olduğunu karşılaştırmak için kullanın. Samanyolu’nu görüp göremeyeceğiniz Ay’a, buluta ve mevsime de bağlıdır; bunu Samanyolu rehberi anlatır. Konum panelindeki pozlama hesaplayıcısı sade bir kestirimdir, tek doğru enstantane değildir."
+      },
+      {
+        "question": "Bu haritada meteor yağmuru veya aurora görünürlüğüne bakabilir miyim?",
+        "answer": "Bu site meteor yağmuru tahmini yayımlamaz. Aurora denetimi bir NOAA olasılık katmanıdır; kuzey ışıklarını göreceğinizin garantisi değildir. Ayrı bir aurora haritası bu sitenin parçası değildir."
+      },
+      {
+        "question": "Belirli ABD eyaletleri veya kentleri için ışık kirliliği haritanız var mı?",
+        "answer": "Evet. ABD ışık kirliliği haritası Teksas, Kaliforniya, Kolorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio ve Washington sayfalarına bağlanır. Arama, dünya haritasını New York veya Las Vegas gibi bir kente yine uçurur. Ayrı bir kent sayfası yoktur."
+      }
+    ],
+    "feedbackTitle": "Geri bildirim",
+    "feedbackAboutLink": "Hakkında ve veriler",
+    "feedbackEmailLabel": "E-posta",
+    "relatedTitle": "İlgili sayfalar",
+    "relatedLinks": [
+      {
+        "href": "/us-light-pollution-map",
+        "label": "ABD ışık kirliliği haritası"
+      },
+      {
+        "href": "/bortle-scale-map",
+        "label": "Bortle ölçeği haritası"
+      },
+      {
+        "href": "/dark-sky-map",
+        "label": "Karanlık gökyüzü haritası"
+      },
+      {
+        "href": "/best-places-to-stargaze",
+        "label": "En iyi yıldız gözlem yerleri"
+      },
+      {
+        "href": "/star-map",
+        "label": "Yıldız haritası"
+      },
+      {
+        "href": "/what-is-light-pollution",
+        "label": "Işık kirliliği nedir"
+      },
+      {
+        "href": "/dark-sky-parks",
+        "label": "Karanlık gökyüzü parkları"
+      }
+    ]
+  },
+  "bortleScaleMap": {
+    "title": "Bortle ölçeği haritası",
+    "subtitle": "Bortle ölçeği haritası ve sınıf rehberi. Hangi Bortle sınıfında olduğunuza dair tahmini görmek için tıklayın.",
+    "navLabel": "Bortle ölçeği haritası",
+    "legend": {
+      "title": "Bortle ölçeği haritası (VIIRS uydu verisi · {styleLabel})",
+      "hint": "O noktanın Bortle sınıfını ve yaklaşık SQM değerini görmek için haritaya tıklayın"
+    },
+    "infoPanel": {
+      "openAria": "Bortle ölçeği haritası SSS’ini aç",
+      "closeAria": "SSS’i kapat",
+      "title": "Bortle ölçeği haritası SSS",
+      "intro": "Bortle ölçeği haritasına yeni misiniz? Bilmeniz gerekenler burada.",
+      "modules": [
+        {
+          "title": "Nedir",
+          "qa": [
+            {
+              "question": "Bortle ölçeği nedir?",
+              "answer": "Bortle ölçeği (resmi adıyla Bortle karanlık gökyüzü ölçeği), gökbilimci John Bortle’ın 2001’de gece gökyüzünün bir yerde ne kadar karanlık ya da ışıkla kirli olduğunu derecelendirmek için kurduğu 9 basamaklı ölçektir. Sınıf 1 el değmemiş gökyüzü, sınıf 9 kent merkezidir."
+            },
+            {
+              "question": "Her Bortle sınıfı ne anlama gelir?",
+              "answer": "Bortle 1 bu ölçekteki en karanlık basamaktır. Bortle 2, el değmemiş gökyüzünün bir altıdır. Bortle 4, kırsal veya dış banliyö gökyüzünün parlak kenarıdır; Samanyolu zayıflar ama kaybolmaz. Sınıf 5 ve 6 banliyö gökyüzüdür. Sınıf 7–9 kent gökyüzüdür. Bunlar özgün görsel tariflerdir. Bu haritanın gösterdiği sınıf, uydu ışığının sade bir okumasıdır; sınır kadiri gözlemi değildir."
+            }
+          ]
+        },
+        {
+          "title": "Nasıl çalışır",
+          "qa": [
+            {
+              "question": "Hangi Bortle sınıfındayım?",
+              "answer": "Kasabanızı arayın veya haritaya tıklayın. Panel o nokta için yaklaşık bir Bortle sınıfı gösterir. Pratik soruyu yanıtlar; yine de ayaklarınızın dibindeki bir ölçüm cihazı okuması değil, bir modeldir."
+            },
+            {
+              "question": "Bu Bortle ölçeği haritası gerçekte nasıl çalışır?",
+              "answer": "Harita, uzaydan yapay ışık ışımasını ölçen NOAA VIIRS uydu verisiyle başlar. Sade bir logaritma formülü bu ışımayı SQM benzeri bir parlaklığa çevirir. Gösterilen Bortle sınıfı, bu modellenmiş değerden türetilen sade bir referanstır. Canlı bir saha ölçümü değildir ve profesyonel Dünya Atlası gibi tam bir atmosfer modeli de değildir."
+            },
+            {
+              "question": "Bu Bortle haritası kesin midir?",
+              "answer": "Kesin bir bilimsel ölçüm değil, modellenmiş bir kestirimdir. Gerçek gökyüzü buluta, ay ışığına ve yerel araziye de bağlıdır. Karşılaştırma için daha ince değer SQM’dir. Buradaki Bortle sınıfı plan için hızlı okunan bir referanstır; ne göreceğinizin garantisi değildir."
+            },
+            {
+              "question": "Bortle ölçeği ile SQM arasındaki fark nedir?",
+              "answer": "SQM (Sky Quality Meter) mag/arcsec² cinsinden modellenmiş bir parlaklık okuması verir. Bortle karanlık gökyüzü ölçeği bu değeri 9 sade sınıfa ayırır. Bu harita, kolay okunsun diye modellenmiş SQM değerini bir Bortle sınıfına çevirir."
+            }
+          ]
+        },
+        {
+          "title": "Kimler için",
+          "qa": [
+            {
+              "question": "Yıldız gözlemi veya astrofotoğraf için hangi Bortle sınıfı gerekir?",
+              "answer": "Sönük derin gökyüzü cisimleri ve Samanyolu için sınıf 1–4 elverişlidir. Sınıf 5–6 gezegenler, Ay ve parlak astrofotoğraf hedefleri için hâlâ işe yarar."
+            },
+            {
+              "question": "Bu haritayı kim kullanır?",
+              "answer": "Gözlem gezisi planlayan amatör gökbilimciler, karanlık gökyüzü arayan astrofotoğrafçılar ve varacakları yerde Samanyolu’nu görüp göremeyeceğini merak eden gezginler bu Bortle haritasına yola çıkmadan bakar."
+            },
+            {
+              "question": "Yakınımda karanlık gökyüzü yerlerini nerede bulurum?",
+              "answer": "Bortle haritasında bulunduğunuz yerden dışarı doğru tarayın; düşük Bortle sınıfı (karanlık gökyüzü) en yakın nerede görünüyor bakın. Parklar ve kırsal bölgeler genellikle en belirgin iyileşmeyi verir."
+            }
+          ]
+        }
+      ],
+      "feedbackTitle": "Geri bildirim",
+      "feedbackAboutLink": "Hakkında ve veriler",
+      "feedbackEmailLabel": "E-posta",
+      "relatedTitle": "İlgili sayfalar",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Dünya ışık kirliliği haritası"
+        },
+        {
+          "href": "/dark-sky-map",
+          "label": "Karanlık gökyüzü haritası"
+        },
+        {
+          "href": "/what-is-light-pollution",
+          "label": "Işık kirliliği nedir"
+        },
+        {
+          "href": "/night-sky-without-light-pollution",
+          "label": "Işık kirliliği olmayan gece gökyüzü"
+        }
+      ]
+    }
+  },
+  "darkSkyMap": {
+    "title": "Karanlık gökyüzü haritası",
+    "subtitle": "Dünyada gece gökyüzünün karanlığını karşılaştırın. Sınıf tanımları Bortle ölçeği haritasındadır.",
+    "navLabel": "Karanlık gökyüzü haritası",
+    "legend": {
+      "title": "Karanlık gökyüzü ölçeği (VIIRS uydu verisi · {styleLabel})",
+      "hint": "O noktanın Bortle sınıfını ve yaklaşık SQM değerini görmek için haritaya tıklayın"
+    },
+    "infoPanel": {
+      "openAria": "Karanlık gökyüzü haritası SSS’ini aç",
+      "closeAria": "SSS’i kapat",
+      "title": "Karanlık gökyüzü haritası SSS",
+      "intro": "Bu karanlık gökyüzü haritasının ne gösterdiği ve nasıl okunacağı burada.",
+      "qa": [
+        {
+          "question": "Bu karanlık gökyüzü haritası ne gösterir?",
+          "answer": "Dünya genelinde modellenmiş gece gökyüzü karanlığını gösterir. Daha koyu renkler daha düşük uydu ışıması demektir. Amerika Birleşik Devletleri haritası ve Bortle sınıfı rehberi ayrı sayfalardır. Bu bir hava haritası değildir."
+        },
+        {
+          "question": "Karanlık gökyüzü ölçeği nedir?",
+          "answer": "Renkler, Bortle ölçeğiyle aynı dokuz basamak fikrini izler. Sınıf sınıf açıklama, hangi Bortle sınıfında olduğunuz dahil, Bortle ölçeği haritasındadır. Bu sayfa dünya genelindeki karşılaştırmadır."
+        },
+        {
+          "question": "Karanlık gökyüzü ölçeği puanı nasıl hesaplanır?",
+          "answer": "Yapay ışık ışımasını ölçen uydu verisi, tahmini bir gökyüzü parlaklığına çevrilir ve karanlık gökyüzü ölçeğine yerleştirilir. Sade bir modeldir, kesin bir saha ölçümü değildir. Gerçek koşullar bulut, ay ışığı ve araziyle değişir."
+        },
+        {
+          "question": "Karanlık gökyüzü haritasındaki renkler ne anlama gelir?",
+          "answer": "Her renk kuşağı karanlık gökyüzü ölçeğinde bir aralığa denk gelir: siyah ve yeşil (sınıf 1–2, en karanlık gökyüzü), sarı ve turuncu (sınıf 5–6, banliyö), kırmızı ve beyaz (sınıf 8–9, yoğun aydınlatılmış kent)."
+        },
+        {
+          "question": "Yıldız gözlemi için hangi karanlık gökyüzü puanı iyi sayılır?",
+          "answer": "Sınıf 1–4 ölçeğin karanlık ucudur, sınıf 5–6 daha parlaktır. Bu bir plan ipucudur; Samanyolu’nu göreceğinizin sözü değildir."
+        },
+        {
+          "question": "Bu karanlık gökyüzü haritası ne kadar güvenilir?",
+          "answer": "Puanlar yerinde ölçüm değil, modellenmiş kestirimdir. Yerleri karşılaştırmak ve önceden planlamak için işe yarar; belirli bir gecede yerel etkenler gerçek görünürlüğü kaydırabilir."
+        },
+        {
+          "question": "Bu karanlık gökyüzü haritası yalnızca bazı ülkelerle mi sınırlı?",
+          "answer": "Hayır. Harita dünya genelini kapsar. Herhangi bir kent, park veya koordinat için karanlık gökyüzü ölçeği puanına bakabilirsiniz."
+        }
+      ],
+      "feedbackTitle": "Geri bildirim",
+      "feedbackAboutLink": "Hakkında ve veriler",
+      "feedbackEmailLabel": "E-posta",
+      "relatedTitle": "İlgili sayfalar",
+      "relatedLinks": [
+        {
+          "href": "/",
+          "label": "Dünya ışık kirliliği haritası"
+        },
+        {
+          "href": "/bortle-scale-map",
+          "label": "Bortle ölçeği haritası"
+        },
+        {
+          "href": "/us-light-pollution-map",
+          "label": "ABD ışık kirliliği haritası"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Karanlık gökyüzü parkları"
+        }
+      ]
+    }
+  },
+  "bestPlacesToStargaze": {
+    "title": "En iyi yıldız gözlem yerleri",
+    "subtitle": "Bir kasaba veya seçtiğiniz bir nokta çevresinde daha karanlık yıldız gözlem yerleri arayın.",
+    "navLabel": "En iyi yıldız gözlem yerleri",
+    "legend": {
+      "title": "En iyi yıldız gözlem noktaları (VIIRS uydu verisi · {styleLabel})",
+      "hint": "Mor numaralı işaretler algoritmanın önerdiği noktalardır; renkli noktalar sertifikalı karanlık gökyüzü yerleridir. Ayrıntı için bir işarete veya haritanın kendisine tıklayın."
+    },
+    "infoPanel": {
+      "openAria": "En iyi yıldız gözlem yerleri SSS’ini aç",
+      "closeAria": "SSS’i kapat",
+      "title": "En iyi yıldız gözlem yerleri SSS",
+      "intro": "Yakınınızdaki en iyi yıldız gözlem yerlerini nasıl bulacağınız burada.",
+      "qa": [
+        {
+          "question": "Bir yeri yıldız gözlemi için iyi yapan nedir?",
+          "answer": "En iyi yıldız gözlem yerlerinde ışık kirliliği azdır; karanlık gökyüzü ölçeğinde genellikle sınıf 1–4. Açık bir ufuk ve kararlı hava da gerekir. Kentlerden uzak milli parklar, çöller ve kırsal alanlar çoğu zaman en yüksek puanı alır."
+        },
+        {
+          "question": "Yakınımdaki yıldız gözlem noktalarını nasıl bulurum?",
+          "answer": "Haritada bölgenizi arayın; yakın yerler gökyüzü karanlığına göre sıralanır. Kentten kısa bir yol bile sizi yıldız gözlemi için belirgin biçimde daha iyi bir yere götürebilir."
+        },
+        {
+          "question": "Samanyolu nerede görünür?",
+          "answer": "Daha karanlık yerler yardımcı olur, kentler genellikle Samanyolu’nu gizler; ama karanlık tek başına görüş garantisi değildir. Samanyolu rehberi mevsimi ve Ay’ı anlatır. Bu arama bir görüş sözü vermez."
+        },
+        {
+          "question": "İdare eder bir gözlem yeri ile çok iyi bir yer arasındaki fark nedir?",
+          "answer": "İdare eder bir yerde ışık kirliliği düşük ve gökyüzü açıktır. Çok iyi bir yerde ay ışığı da azdır, hava elverişlidir ve biraz yükseklik atmosfer pusunu azaltır."
+        },
+        {
+          "question": "Kolorado’da veya Denver çevresinde yıldız gözlemi ne durumda?",
+          "answer": "Denver, parlak Front Range üzerindedir. Eyaletin deseni ve bu kopyadaki yerler için Kolorado ışık kirliliği haritasını açın. Bu sayfa, Denver dahil seçtiğiniz bir nokta çevresinde yine arama yapabilir; sonuç bir modeldir, bu gece için garanti değildir."
+        },
+        {
+          "question": "Bu bir karanlık yer bulucu mu?",
+          "answer": "Haritada bir kasaba veya nokta arayın. Sonuçlar, gece ışığı modeline göre o çevredeki daha karanlık yerlerdir. Arama bu sitede durur."
+        },
+        {
+          "question": "Bu gece açık mı söyler, yalnızca kuzey yarımküre için mi?",
+          "answer": "Hayır. Bu gecenin bulutları bu sayfada değildir. Açık gece haritası, açık gecelerin geçmiş iklimidir; bir tahmin değildir. Arama her iki yarımkürede çalışır. Kuzey yarımküre ayrı bir kip değildir."
+        }
+      ],
+      "feedbackTitle": "Geri bildirim",
+      "feedbackAboutLink": "Hakkında ve veriler",
+      "feedbackEmailLabel": "E-posta",
+      "relatedTitle": "İlgili sayfalar",
+      "relatedLinks": [
+        {
+          "href": "/us-light-pollution-map",
+          "label": "ABD ışık kirliliği haritası"
+        },
+        {
+          "href": "/light-pollution-map/colorado",
+          "label": "Kolorado ışık kirliliği haritası"
+        },
+        {
+          "href": "/dark-sky-parks",
+          "label": "Karanlık gökyüzü parkları"
+        },
+        {
+          "href": "/where-to-see-the-milky-way",
+          "label": "Samanyolu nerede görünür"
+        },
+        {
+          "href": "/clear-sky-map",
+          "label": "Açık gece iklimi"
+        }
+      ]
+    }
+  },
+  "searchBar": {
+    "placeholder": "Yer ara…",
+    "searching": "Aranıyor…",
+    "noResults": "Sonuç bulunamadı"
+  },
+  "legend": {
+    "title": "Işık kirliliği yoğunluğu (VIIRS uydu verisi · {styleLabel})",
+    "hint": "O noktanın Bortle sınıfını ve yaklaşık SQM değerini görmek için haritaya tıklayın"
+  },
+  "skyPhotoAnalyzer": {
+    "openAria": "Gökyüzü fotoğrafı parlaklık çözümleyicisini aç",
+    "closeAria": "Gökyüzü fotoğrafı parlaklık çözümleyicisini kapat",
+    "title": "Gökyüzü fotoğrafını incele",
+    "tipZenith": "Kamerayı dümdüz başuca çevirin",
+    "tipClearSky": "Fotoğrafı gece, açık gökyüzünde çekin",
+    "tipAutoMode": "Varsayılan veya otomatik kamera kipini kullanın (elle uzun poz yok)",
+    "takePhoto": "Fotoğraf çek",
+    "choosePhoto": "Fotoğraf seç",
+    "analyzing": "Fotoğraf inceleniyor…",
+    "error": "Bu fotoğraf okunamadı. Başka bir tane deneyin.",
+    "estimatedBortleLabel": "Tahmini Bortle sınıfı",
+    "referenceSqmLabel": "Referans SQM",
+    "avgBrightnessLabel": "Ortalama parlaklık",
+    "visibleStarsLabel": "Tahmini görünür yıldız",
+    "reanalyze": "Yeniden incele",
+    "disclaimer": "Yalnızca kaba bir kestirim. Fotoğrafın ortalama piksel parlaklığını cihazınızda okur; gerçek bir referansa kalibre edilmemiştir (EXIF yok, bilinen bir referans yıldız yok, profesyonel fotometri yok). Otomatik pozlama telefonlar arasında çok değişir. Bunu bir ölçüm değil, fikir veren bir örnek sayın. Haritanın kendi Bortle ve SQM değerleri gerçek uydu verisinden gelir ve çok daha güvenilirdir.",
+    "severity": {
+      "excellent": "Mükemmel",
+      "good": "İyi",
+      "moderate": "Orta",
+      "high": "Yüksek",
+      "veryHigh": "Çok yüksek"
+    }
+  },
+  "moonPhase": {
+    "openAria": "Ay evresi panelini aç",
+    "closeAria": "Ay evresi panelini kapat",
+    "title": "Ay evresi",
+    "ageDays": "{n} günlük",
+    "illumination": "Aydınlanma: %{n}",
+    "nextPhases": "Sıradaki ana evreler",
+    "phaseLabels": {
+      "new-moon": "Yeniay",
+      "waxing-crescent": "Büyüyen hilal",
+      "first-quarter": "İlk dördün",
+      "waxing-gibbous": "Büyüyen şişkin ay",
+      "full-moon": "Dolunay",
+      "waning-gibbous": "Küçülen şişkin ay",
+      "last-quarter": "Son dördün",
+      "waning-crescent": "Küçülen hilal"
+    }
+  },
+  "locationHistory": {
+    "openAria": "Konum geçmişi panelini aç",
+    "closeAria": "Konum geçmişi panelini kapat",
+    "title": "Konum geçmişi",
+    "clear": "Temizle",
+    "empty": "Henüz geçmiş yok. Başlamak için haritada bir noktaya tıklayın",
+    "addToCompareAria": "Karşılaştırmaya ekle",
+    "compareTitle": "Karşılaştırma (en karanlıktan en parlağa)",
+    "darkestBadge": "En karanlık",
+    "ratioNote": "Gökyüzü arka planı oranı fiziksel bir parlaklık karşılaştırmasıdır; poz süresi veya sinyal-gürültü tahmini değildir.",
+    "relativeTime": {
+      "justNow": "Az önce",
+      "minutesAgo": "{n} dk önce",
+      "hoursAgo": "{n} sa önce",
+      "daysAgo": "{n} gün önce"
+    }
+  },
+  "mapControls": {
+    "openAria": "Harita denetimlerini aç",
+    "closeAria": "Harita denetimlerini kapat",
+    "title": "Harita denetimleri",
+    "basemapLabel": "Altlık",
+    "lightPollutionLayerLabel": "Işık kirliliği katmanı (VIIRS 2025)",
+    "weatherOverlayLabel": "Hava katmanı",
+    "darkSkyPlacesLabel": "Sertifikalı karanlık gökyüzü yerleri",
+    "auroraLabel": "Aurora olasılığı (NOAA tahmini)",
+    "terminatorLabel": "Gece-gündüz sınırı",
+    "colorStyleLabel": "Renk biçemi",
+    "opacityLabel": "Saydamlık"
+  },
+  "locationDetail": {
+    "title": "Konum ayrıntıları",
+    "closeAria": "Konum ayrıntılarını kapat",
+    "loadingPlaceName": "Yer adı aranıyor…",
+    "unknownPlace": "Bilinmeyen yer",
+    "loading": "Yükleniyor…",
+    "errorText": "Yüklenemedi. Yeniden deneyin",
+    "retry": "Yeniden dene",
+    "bortleUnitLabel": "Bortle sınıfı · {desc} (yaklaşık)",
+    "sqmLabel": "SQM ≈ {n} mag/arcsec²",
+    "starEstimate": "Çıplak gözle görülen yıldız tahmini: ~{min}-{max} (kaba tahmin)",
+    "trendLoading": "Eğilim grafiği yükleniyor…",
+    "weatherLoading": "Hava yükleniyor…",
+    "clearNightsLoading": "Açık gece iklimi yükleniyor…",
+    "clearNightsLabel": "Açık geceler ({month})",
+    "clearNightsValue": "%{percent}",
+    "clearNightsCaption": "{month} içinde çoğunlukla açık geçen gecelerin payı; son {years} yılın tarihsel hava verisine dayanır. Bu bir iklim kestirimidir, hava tahmini değildir.",
+    "viewInStarMap": "Bu konumu yıldız haritasında gör"
+  },
+  "darkSkyPlace": {
+    "title": "Sertifikalı karanlık gökyüzü yeri",
+    "closeAria": "Karanlık gökyüzü yeri ayrıntılarını kapat",
+    "yearLabel": "Belirlenme: {year}",
+    "areaLabel": "Kara alanı: {area}",
+    "linkText": "DarkSky.org üzerinde gör ↗"
+  },
+  "trendChart": {
+    "title": "Işık kirliliği eğilimi ({startYear}-{endYear}, yüksek SQM = daha karanlık)",
+    "ariaLabel": "Yıllık SQM eğilimi çubuk grafiği",
+    "tooltip": "{year}: SQM ≈ {sqm}, Bortle {bortleClass}",
+    "estimatedTooltip": "{year} (tahmini): SQM ≈ {sqm}, Bortle {bortleClass} — eğilim uzantısı, uydu verisi değil",
+    "estimatedYearLabel": "{year} (tahmini)",
+    "estimatedCaption": "{year}, yakın yılların eğiliminden türetilmiş bir uzantıdır. {year} için uydu bileşimi henüz yayımlanmamıştır."
+  },
+  "directionalSkyBrightness": {
+    "title": "Yönlere göre gökyüzü parlaklığı",
+    "loading": "Yönlere göre gökyüzü parlaklığı yükleniyor…",
+    "darkestLabel": "En karanlık gökyüzü",
+    "brightestLabel": "En parlak ışıma",
+    "directionStat": "{compass} {azimuth}° · SQM {sqm}",
+    "caption": "Yakın ışık kaynaklarına göre pusula yönünde tahmini gök parıltısı. Sade bir modeldir, kesin bir atmosfer yayılım benzetimi değildir."
+  },
+  "weatherSection": {
+    "title": "Gece havası",
+    "bestNightLabel": "En iyi gözlem gecesi",
+    "scoreUnit": "puan",
+    "cloudLabel": "Bulut %{n}",
+    "moonLabel": "Ay %{n}",
+    "bestBadge": "En iyi {score}",
+    "scoreWithTier": "{score} {tierLabel}",
+    "visibilityKm": "👁 {n} km",
+    "footer": "Hava verisi: Open-Meteo",
+    "yesterday": "Dün",
+    "today": "Bugün",
+    "weekdays": [
+      "Paz",
+      "Pzt",
+      "Sal",
+      "Çar",
+      "Per",
+      "Cum",
+      "Cmt"
+    ],
+    "constraintCloud": "Asıl sınır: bulutluluk",
+    "constraintMoon": "Asıl sınır: ay ışığı",
+    "constraintLightPollution": "Asıl sınır: ışık kirliliği",
+    "constraintNone": "Koşullar elverişli görünüyor",
+    "tiers": {
+      "poor": "Zayıf",
+      "marginal": "Sınırda",
+      "fair": "Orta",
+      "good": "İyi"
+    }
+  },
+  "exposureCalculator": {
+    "title": "Pozlama hesaplayıcısı (sade kestirim)",
+    "cameraTypeLabel": "Kamera türü",
+    "focalRatioLabel": "Odak oranı f/",
+    "recommendedLabel": "Önerilen tek kare süresi",
+    "cappedNote": "Tek kare üst sınırı {maxSeconds} sn ile sınırlandı. Karanlık gökyüzü gürültü bütçesi daha uzun süreye izin verebilir; takip hassasiyeti ve uydu izleri bunu pratik olmaktan çıkarır",
+    "footnote": "SQM {sqm} değerinden kestirilen gökyüzü arka plan sinyali; okuma gürültüsünün %{pct} payı hedeflenir. Yalnızca başvuru için sade bir kestirimdir, kesin pozlama rehberi değildir.",
+    "cameraPresets": {
+      "cooled-cmos": "Soğutmalı CMOS",
+      "uncooled-cmos": "Soğutmasız CMOS",
+      "dslr": "DSLR/aynasız"
+    }
+  },
+  "dataLabels": {
+    "bortleDescriptions": {
+      "1": "Mükemmel karanlık gökyüzü",
+      "2": "Tipik karanlık gökyüzü",
+      "3": "Kırsal gökyüzü",
+      "4": "Kırsal/banliyö geçişi",
+      "5": "Banliyö gökyüzü",
+      "6": "Parlak banliyö gökyüzü",
+      "7": "Banliyö/kent geçişi",
+      "8": "Kent gökyüzü",
+      "9": "Kent merkezi gökyüzü"
+    },
+    "weatherCodes": {
+      "0": "Açık",
+      "1": "Çoğunlukla açık",
+      "2": "Parçalı bulutlu",
+      "3": "Kapalı",
+      "45": "Sis",
+      "48": "Sis",
+      "51": "Çisenti",
+      "53": "Çisenti",
+      "55": "Çisenti",
+      "56": "Dondurucu yağmur",
+      "57": "Dondurucu yağmur",
+      "61": "Yağmur",
+      "63": "Yağmur",
+      "65": "Şiddetli yağmur",
+      "66": "Dondurucu yağmur",
+      "67": "Dondurucu yağmur",
+      "71": "Kar",
+      "73": "Kar",
+      "75": "Yoğun kar",
+      "77": "Kar tanecikleri",
+      "80": "Sağanak",
+      "81": "Sağanak",
+      "82": "Şiddetli sağanak",
+      "85": "Kar sağanağı",
+      "86": "Şiddetli kar sağanağı",
+      "95": "Gök gürültülü fırtına",
+      "96": "Dolulu gök gürültülü fırtına",
+      "99": "Dolulu gök gürültülü fırtına"
+    },
+    "unknownWeather": "Bilinmeyen hava",
+    "darkSkyCategories": {
+      "park": "Karanlık Gökyüzü Parkı",
+      "community": "Karanlık Gökyüzü Topluluğu",
+      "sanctuary": "Karanlık Gökyüzü Sığınağı",
+      "reserve": "Karanlık Gökyüzü Rezervi",
+      "urban": "Kentsel Gece Gökyüzü Yeri"
+    },
+    "colorStyles": {
+      "classic": {
+        "label": "Klasik",
+        "description": "Net kuşaklar"
+      },
+      "soft": {
+        "label": "Parlak",
+        "description": "Yumuşak yoğunluk"
+      },
+      "vivid": {
+        "label": "Parıltı",
+        "description": "Gök parıltısının yayılımı"
+      },
+      "amber": {
+        "label": "Bilimsel",
+        "description": "Sabit SQM ölçeği"
+      }
+    },
+    "basemaps": {
+      "street": "Sokaklar",
+      "dark": "Koyu",
+      "satellite": "Uydu"
+    },
+    "weatherOverlays": {
+      "none": "Yok",
+      "clouds": "Bulutlar",
+      "rain": "Yağış"
+    }
+  },
+  "starMap": {
+    "navLabel": "Yıldız haritası",
+    "pageTitle": "Yıldız haritası",
+    "pageSubtitle": "Canlı bir gece gökyüzü haritası: seçtiğiniz zaman ve yer için yıldızlar, gezegenler, Ay ve Güneş.",
+    "loadingCanvas": "Gece gökyüzü yükleniyor…",
+    "dateTimeSectionLabel": "Gözlem zamanı",
+    "locationSectionLabel": "Gözlem yeri",
+    "dateLabel": "Tarih",
+    "timeLabel": "Saat",
+    "nowButton": "Şimdiye atla",
+    "liveIndicator": "● Canlı",
+    "frozenIndicator": "Seçilen saatte duraklatıldı",
+    "dragHint": "Etrafınıza bakmak için sürükleyin",
+    "contextLostMessage": "Çizim durdu. Tarayıcı bu sayfanın grafik kaynağını geri aldı; bu çoğu zaman sekme arkada veya görünmez olduğunda olur. Sekme yeniden görünür olunca genellikle kendiliğinden sürer. Sürmezse sayfayı yenileyin.",
+    "speedLabel": "Hız",
+    "speedLive": "Canlı",
+    "speedPaused": "Duraklatıldı",
+    "speedForwardMinute": "1 dk/sn",
+    "speedForwardHour": "1 saat/sn",
+    "speedForwardDay": "1 gün/sn",
+    "speedReverseMinute": "Geri 1 dk/sn",
+    "speedReverseHour": "Geri 1 saat/sn",
+    "speedReverseDay": "Geri 1 gün/sn",
+    "searchPlaceholder": "Gökyüzü cismi ara (gezegen, yıldız, M31…)",
+    "searchNoResults": "Eşleşen cisim yok",
+    "searchAria": "Gökyüzü cismi ara",
+    "fovLabel": "Görüş alanı {fov}°",
+    "zoomInAria": "Yakınlaştır",
+    "zoomOutAria": "Uzaklaştır",
+    "fullscreenEnterAria": "Tam ekrana geç",
+    "fullscreenExitAria": "Tam ekrandan çık",
+    "fullscreenLabel": "Tam ekran",
+    "nightModeLabel": "Gece modu",
+    "atmosphereLabel": "Atmosfer",
+    "azimuthalGridLabel": "Azimut ızgarası",
+    "equatorialGridLabel": "Ekvator ızgarası",
+    "planetNames": {
+      "Sun": "Güneş",
+      "Moon": "Ay",
+      "Mercury": "Merkür",
+      "Venus": "Venüs",
+      "Mars": "Mars",
+      "Jupiter": "Jüpiter",
+      "Saturn": "Satürn",
+      "Uranus": "Uranüs",
+      "Neptune": "Neptün"
+    }
+  },
+  "guides": {
+    "backToMap": "Dünya haritasına dön",
+    "openFullMap": "Bu görünümü tam haritada aç",
+    "mapCaption": "Gömülü harita klasik renk kuşaklarını ve belirlenmiş yer noktalarını kullanır. Biçem, aurora, hava ve gece-gündüz çizgisi tam haritadadır.",
+    "mapPlaceholderTitle": "Etkileşimli ışık kirliliği haritası",
+    "mapPlaceholderBody": "Harita, bu bölüm görünüme gelince veya açmayı seçince yüklenir.",
+    "mapPlaceholderAction": "Haritayı yükle",
+    "mapHeading": "Harita",
+    "toolEntryTitle": "Haritada bir yer açın",
+    "toolEntryBody": "Bir yer arayın; dünya ışık kirliliği haritası orada açılır. Bu sayfa kendi parlaklık katmanını çizmez.",
+    "placesTitle": "Belirlenmiş yerler",
+    "placesBody": "Her satır, bu sitede tutulan bir DarkSky International yeridir: ad, kategori, yıl ve o yerin sayfasına bağlantı. Eksik yıl kayıtta yoktu. Topluluk veya kentsel liste bir aydınlatma politikasıdır, gökyüzü ölçümü değildir.",
+    "noPlaces": "Bu listede eyaletin içine düşen belirlenmiş yer yok. Harita yine de gece ışıklarını gösterir. Komşu eyaletler aşağıda bağlıdır.",
+    "yearLabel": "{year} yılında belirlendi",
+    "yearMissing": "Yıl kayıtta yok",
+    "unitedStates": "Amerika Birleşik Devletleri",
+    "officialLink": "DarkSky kaydı",
+    "directoryFilter": "Ada göre süz",
+    "directoryAll": "Tüm kategoriler",
+    "directoryEmpty": "Bu süzgece uyan yer yok.",
+    "faqTitle": "Sorular",
+    "relatedTitle": "İlgili sayfalar",
+    "sourcesTitle": "Kaynaklar",
+    "sourceViirs": "Google Earth Engine üzerindeki NOAA VIIRS yıllık gece ışıkları (V22)",
+    "sourceAbout": "Bu sitenin ışımayı yaklaşık SQM ve Bortle sınıfına nasıl çevirdiği",
+    "sourceDarkSky": "Her yer bağlantısı, o yerle birlikte saklanan DarkSky International kaydını açar. Bu site gümüş veya altın kademe eklemez ve erişim kuralı uydurmaz.",
+    "navUs": "ABD ışık kirliliği haritası",
+    "navParks": "Karanlık gökyüzü parkları",
+    "navWhat": "Işık kirliliği nedir",
+    "usStatsTitle": "Ulusal bir ortalama hakkında",
+    "usStatsBody": "Bu sayfa tek bir ulusal sayıyla açılmaz. ABD topraklarının çoğu kırsaldır; alana göre ağırlıklı bir ortalama kenti veya kamp yerini değil boş araziyi anlatır. Sıralama sayfası, her ülke için NOAA VIIRS gece ışıklarının sadeleştirilmiş dönüşümünü ortalar. Hakkında ve veriler sayfası bu dönüşümü anlatır. Bu bir gökyüzü kalitesi ölçer okuması değildir.",
+    "stateNames": {
+      "texas": "Teksas",
+      "california": "Kaliforniya",
+      "colorado": "Kolorado",
+      "florida": "Florida",
+      "utah": "Utah",
+      "oregon": "Oregon",
+      "michigan": "Michigan",
+      "arizona": "Arizona",
+      "minnesota": "Minnesota",
+      "wisconsin": "Wisconsin",
+      "ohio": "Ohio",
+      "washington": "Washington"
+    }
+  }
+}

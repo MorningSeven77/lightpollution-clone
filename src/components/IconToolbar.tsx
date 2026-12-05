@@ -47,7 +47,7 @@ function ToolbarIconButton({
       >
         {children}
       </button>
-      <span className="pointer-events-none absolute right-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+      <span className="pointer-events-none absolute end-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
         {tooltip}
       </span>
     </div>
@@ -71,7 +71,7 @@ function GoldenHourButton({ open, onOpenChange }: { open: boolean; onOpenChange:
       </button>
 
       {!open && (
-        <span className="pointer-events-none absolute right-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+        <span className="pointer-events-none absolute end-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
           {t("navLabel")}
         </span>
       )}
@@ -80,7 +80,7 @@ function GoldenHourButton({ open, onOpenChange }: { open: boolean; onOpenChange:
         // Bounded popup, not a full-page takeover — wide enough for the
         // compass + time cards side by side, capped height with its own
         // scroll so it never grows past the viewport.
-        <div className="absolute right-0 top-full z-20 mt-2 max-h-[80vh] w-[min(90vw,32rem)] overflow-y-auto rounded-md border border-white/10 bg-zinc-900/95 p-3 text-sm text-zinc-100 shadow-lg backdrop-blur">
+        <div className="absolute end-0 top-full z-20 mt-2 max-h-[80vh] w-[min(90vw,32rem)] overflow-y-auto rounded-md border border-white/10 bg-zinc-900/95 p-3 text-sm text-zinc-100 shadow-lg backdrop-blur">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="font-medium">{t("navLabel")}</h2>
             <button
@@ -153,7 +153,7 @@ export default function IconToolbar({
   const makeOpenChangeHandler = (id: Exclude<ActivePopup, null>) => (open: boolean) => setActivePopup(open ? id : null);
 
   return (
-    <div className="absolute right-4 top-4 z-10 flex items-center gap-2">
+    <div className="absolute end-4 top-4 z-10 flex items-center gap-2">
       <ToolbarIconButton
         onClick={() => onShowDarkSkyPlacesChange(!showDarkSkyPlaces)}
         active={showDarkSkyPlaces}

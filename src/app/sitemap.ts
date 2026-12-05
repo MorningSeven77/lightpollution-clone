@@ -1,11 +1,10 @@
 import type { MetadataRoute } from "next";
+import { routing } from "@/i18n/routing";
+import { isPreviewDeployment } from "@/lib/indexing";
+import { localizedUrl } from "@/lib/structuredData";
 
-const SITE_URL = "https://www.lightpollutionmap.io";
-
-// One entry per page *concept*, not per locale — each entry's `alternates`
-// tells Google the en/zh versions are translations of each other rather than
-// duplicate content, matching the hreflang pairing already set up in
-// src/app/[locale]/layout.tsx's generateMetadata.
+// One entry per page concept. `alternates.languages` pairs every translated
+// URL, including x-default on the unprefixed English page.
 const PAGES = [
   "",
   "/golden-hour",
@@ -36,14 +35,20 @@ const PAGES = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return PAGES.map((path) => ({
-    url: `${SITE_URL}${path}`,
-    lastModified: new Date(),
-    alternates: {
-      languages: {
-        en: `${SITE_URL}${path}`,
-        zh: `${SITE_URL}/zh${path}`,
-      },
-    },
-  }));
+  // Preview hosts must not advertise URLs. Production keeps the full list.
+  if (isPreviewDeployment()) return [];
+
+  return PAGES.map((path) => {
+    const languages: Record<string, string> = {
+      "x-default": localizedUrl(routing.defaultLocale, path),
+    };
+    for (const locale of routing.locales) {
+      languages[locale] = localizedUrl(locale, path);
+    }
+    return {
+      url: localizedUrl(routing.defaultLocale, path),
+      lastModified: new Date(),
+      alternates: { languages },
+    };
+  });
 }

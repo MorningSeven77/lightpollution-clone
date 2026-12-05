@@ -31,6 +31,7 @@ function loadTs(rel) {
   const localRequire = (spec) => {
     if (spec.startsWith("@/")) {
       const base = path.join(root, "src", spec.slice(2));
+      if (base.endsWith(".json")) return require(base);
       for (const ext of [".ts", ".tsx", ".json"]) {
         try {
           readFileSync(base + ext);
@@ -63,23 +64,46 @@ function words(copy, locale) {
     ...copy.faq.flatMap((item) => [item.question, item.answer]),
   ];
   const text = chunks.join(" ");
-  if (locale === "zh") {
-    const cjk = text.match(/[\u3400-\u9fff]/g);
-    return cjk ? cjk.length : 0;
+  if (locale === "zh" || locale === "zh-Hant" || locale === "ja" || locale === "th") {
+    const letters = text.match(/[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff]/g);
+    return letters ? letters.length : 0;
   }
   return text.split(/\s+/).filter(Boolean).length;
 }
 
-const en = loadTs("src/content/guides/en.ts").enGuides;
-const zh = loadTs("src/content/guides/zh.ts").zhGuides;
+const { getGuide } = loadTs("src/content/guides/catalog.ts");
+const locales = loadTs("src/i18n/locales.ts").locales;
+const en = Object.fromEntries(expectedSlugs().map((slug) => [slug, getGuide("en", slug)]));
+const zh = Object.fromEntries(expectedSlugs().map((slug) => [slug, getGuide("zh", slug)]));
+
+function expectedSlugs() {
+  return [
+    "us",
+    "texas",
+    "california",
+    "colorado",
+    "florida",
+    "utah",
+    "oregon",
+    "michigan",
+    "arizona",
+    "minnesota",
+    "wisconsin",
+    "ohio",
+    "washington",
+    "parks",
+    "milky-way",
+    "night-sky",
+    "what-is",
+  ];
+}
 const { US_PLACE_IDS, STATE_PLACE_IDS } = loadTs("src/content/guides/placeIndex.ts");
 const places = require(path.join(root, "src/data/darkSkyPlaces.json"));
 const placeIds = new Set(places.map((place) => place.id));
 const sitemap = readFileSync(path.join(root, "src/app/sitemap.ts"), "utf8");
-const messages = {
-  en: JSON.parse(readFileSync(path.join(root, "messages/en.json"), "utf8")),
-  zh: JSON.parse(readFileSync(path.join(root, "messages/zh.json"), "utf8")),
-};
+const messages = Object.fromEntries(
+  locales.map((locale) => [locale, JSON.parse(readFileSync(path.join(root, "messages", `${locale}.json`), "utf8"))]),
+);
 
 const expected = [
   "us",
@@ -110,17 +134,25 @@ if (JSON.stringify(Object.keys(zh)) !== JSON.stringify(expected)) {
 
 for (const slug of expected) {
   const a = en[slug];
-  const b = zh[slug];
   const aIds = a.sections.map((section) => section.id).join(",");
-  const bIds = b.sections.map((section) => section.id).join(",");
-  if (aIds !== bIds) fail(`${slug} section ids differ: ${aIds} vs ${bIds}`);
   if (words(a, "en") < 100) fail(`${slug} en words ${words(a, "en")}`);
-  if (words(b, "zh") < 100) fail(`${slug} zh chars ${words(b, "zh")}`);
   if (!a.metaTitle || !a.metaDescription || !a.h1) fail(`${slug} en meta incomplete`);
-  if (!b.metaTitle || !b.metaDescription || !b.h1) fail(`${slug} zh meta incomplete`);
-  if (a.h1 === b.h1) fail(`${slug} Chinese H1 is the English H1`);
   if (slug === "washington" && STATE_PLACE_IDS.washington.length !== 0) {
     fail("washington place list is not empty");
+  }
+  for (const locale of locales) {
+    if (locale === "en") continue;
+    const copy = getGuide(locale, slug);
+    const ids = copy.sections.map((section) => section.id).join(",");
+    if (ids !== aIds) fail(`${locale} ${slug} section ids ${ids}`);
+    if (copy.faq.length !== a.faq.length) fail(`${locale} ${slug} faq count`);
+    if ((copy.lede || []).length !== a.lede.length) fail(`${locale} ${slug} lede count`);
+    const minimum = locale === "zh" || locale === "zh-Hant" || locale === "ja" || locale === "th" ? 100 : 80;
+    if (words(copy, locale) < minimum) fail(`${locale} ${slug} length ${words(copy, locale)}`);
+    if (!copy.metaTitle || !copy.metaDescription || !copy.h1) fail(`${locale} ${slug} meta incomplete`);
+    if (copy.h1 === a.h1) fail(`${locale} ${slug} H1 is still English`);
+    if (Boolean(a.toolEntry) !== Boolean(copy.toolEntry)) fail(`${locale} ${slug} toolEntry`);
+    if ((a.diagram?.kind || "") !== (copy.diagram?.kind || "")) fail(`${locale} ${slug} diagram`);
   }
 }
 
@@ -170,8 +202,10 @@ for (const token of forbidden) {
 }
 
 const guideKeys = Object.keys(messages.en.guides);
-for (const key of guideKeys) {
-  if (!(key in messages.zh.guides)) fail(`zh guides missing ${key}`);
+for (const locale of locales) {
+  for (const key of guideKeys) {
+    if (!(key in messages[locale].guides)) fail(`${locale} guides missing ${key}`);
+  }
 }
 if (JSON.stringify(Object.keys(messages.en.guides.stateNames)) !== JSON.stringify(Object.keys(STATE_PLACE_IDS))) {
   fail("stateNames keys do not match state ids");

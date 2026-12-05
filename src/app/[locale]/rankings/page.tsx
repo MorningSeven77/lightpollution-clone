@@ -1,11 +1,12 @@
 "use client";
 
 import { Fragment, useMemo, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import SiteHeader from "@/components/SiteHeader";
 import CountryTrendPanel from "@/components/CountryTrendPanel";
 import { COUNTRY_LIGHT_POLLUTION } from "@/lib/countryRankings";
+import { countrySearchText, fold, localizedCountryName } from "@/lib/countryNames";
 import { computeSkyBackgroundRatio } from "@/lib/locationHistory";
 import type { CountryTrendResponse } from "@/app/api/country-trend/route";
 
@@ -16,6 +17,7 @@ type TrendCacheEntry = { status: "loading" } | { status: "error" } | { status: "
 export default function RankingsPage() {
   const t = useTranslations("rankings");
   const tCountryTrend = useTranslations("countryTrend");
+  const locale = useLocale();
   const [query, setQuery] = useState("");
   const [sortKey, setSortKey] = useState<SortKey>("avgSqm");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
@@ -54,22 +56,21 @@ export default function RankingsPage() {
       ratio: computeSkyBackgroundRatio(darkestSqm, c.avgSqm),
     }));
 
-    const filtered = query.trim()
-      ? withRatio.filter(
-          (c) =>
-            c.name.toLowerCase().includes(query.trim().toLowerCase()) ||
-            c.code.toLowerCase().includes(query.trim().toLowerCase())
-        )
+    const q = fold(query.trim(), locale);
+    const filtered = q
+      ? withRatio.filter((c) => countrySearchText(c.name, c.code, locale).includes(q))
       : withRatio;
 
     const sorted = [...filtered].sort((a, b) => {
       const cmp =
-        sortKey === "name" ? a.name.localeCompare(b.name) : a[sortKey] - b[sortKey];
+        sortKey === "name"
+          ? localizedCountryName(a.name, locale).localeCompare(localizedCountryName(b.name, locale), locale)
+          : a[sortKey] - b[sortKey];
       return sortDirection === "asc" ? cmp : -cmp;
     });
 
     return sorted;
-  }, [darkestSqm, query, sortKey, sortDirection]);
+  }, [darkestSqm, locale, query, sortKey, sortDirection]);
 
   const toggleSort = (key: SortKey) => {
     if (key === sortKey) {
@@ -119,11 +120,11 @@ export default function RankingsPage() {
             <table className="w-full min-w-[640px] text-sm">
               <thead>
                 <tr className="border-b border-white/10 bg-zinc-900/80 text-xs text-zinc-400">
-                  <th className="px-3 py-2 text-left font-medium">{t("columnRank")}</th>
+                  <th className="px-3 py-2 text-start font-medium">{t("columnRank")}</th>
                   {columns.map((col) => (
                     <th
                       key={col.key}
-                      className={`px-3 py-2 font-medium ${col.align === "right" ? "text-right" : "text-left"}`}
+                      className={`px-3 py-2 font-medium ${col.align === "right" ? "text-end" : "text-start"}`}
                     >
                       <button
                         type="button"
@@ -135,7 +136,7 @@ export default function RankingsPage() {
                       </button>
                     </th>
                   ))}
-                  <th className="px-3 py-2 text-right font-medium">{t("columnTrend")}</th>
+                  <th className="px-3 py-2 text-end font-medium">{t("columnTrend")}</th>
                 </tr>
               </thead>
               <tbody>
@@ -154,21 +155,21 @@ export default function RankingsPage() {
                         <tr className="border-b border-white/5 last:border-b-0 hover:bg-white/5">
                           <td className="px-3 py-2 text-zinc-500">{i + 1}</td>
                           <td className="px-3 py-2">
-                            <span>{row.name}</span>{" "}
+                            <span>{localizedCountryName(row.name, locale)}</span>{" "}
                             <span className="text-xs text-zinc-500">{row.code}</span>
                           </td>
-                          <td className="px-3 py-2 text-right tabular-nums">{row.avgSqm.toFixed(2)}</td>
-                          <td className="px-3 py-2 text-right tabular-nums">{row.ratio.toFixed(1)}×</td>
-                          <td className="px-3 py-2 text-right tabular-nums">{row.bortleLe4Percent.toFixed(1)}%</td>
-                          <td className="px-3 py-2 text-right tabular-nums text-zinc-500">
+                          <td className="px-3 py-2 text-end tabular-nums">{row.avgSqm.toFixed(2)}</td>
+                          <td className="px-3 py-2 text-end tabular-nums">{row.ratio.toFixed(1)}×</td>
+                          <td className="px-3 py-2 text-end tabular-nums">{row.bortleLe4Percent.toFixed(1)}%</td>
+                          <td className="px-3 py-2 text-end tabular-nums text-zinc-500">
                             {row.pixelCount.toLocaleString()}
                           </td>
-                          <td className="px-3 py-2 text-right">
+                          <td className="px-3 py-2 text-end">
                             <button
                               type="button"
                               onClick={() => toggleExpand(row.name)}
                               aria-expanded={isExpanded}
-                              aria-label={t(isExpanded ? "collapseTrendAria" : "expandTrendAria", { country: row.name })}
+                              aria-label={t(isExpanded ? "collapseTrendAria" : "expandTrendAria", { country: localizedCountryName(row.name, locale) })}
                               className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-medium transition-colors ${
                                 isExpanded
                                   ? "border-white/20 bg-white/10 text-zinc-100"

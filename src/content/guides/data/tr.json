@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "ABD ışık kirliliği haritası – Amerika Birleşik Devletleri gece ışıkları",
+    "metaDescription": "Işık kirliliği haritasını Amerika Birleşik Devletleri üzerinde açın. Kent koridorları ile kırsal arazi farklı gökyüzleri gösterir. Eyalet sayfaları Teksas, Kaliforniya, Kolorado ve dokuz eyaleti daha kapsar.",
+    "h1": "ABD ışık kirliliği haritası",
+    "eyebrow": "ABD",
+    "lede": [
+      "Bu, ABD ışık kirliliği haritasıdır: aynı dünya gece ışığı katmanı, gezegenin tamamı yerine Amerika Birleşik Devletleri üzerinde açılır. ABD’nin gece haritası ya da ABD karanlık gökyüzü haritası arayan kişi buradadır. Ana sayfa dünya ışık kirliliği haritası olarak kalır.",
+      "Koyu renkler, NOAA VIIRS yıllık bileşiminde yukarı yönlü modellenmiş ışığın daha az olduğu yerleri gösterir. Bir tıklama yaklaşık bir Bortle sınıfı ve SQM biçiminde bir değer verir. İki sayı da o noktada tutulan bir ölçüm cihazı değildir ve bu gece için bir hava tahmini de değildir."
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "Amerika Birleşik Devletleri gece haritası aslında ne gösterir",
+        "paragraphs": [
+          "Parlak alanlar insanı izler. Kuzeydoğu koridoru, Büyük Göller kentleri, Florida, Teksas’ta Houston–Dallas–Austin–San Antonio kuşağı ve Pasifik kıyısı metropolleri ışımanın çoğunu taşır. İç Batı ve kuzey ovaları aynı katmanda daha karanlık görünür; çünkü orada ışık daha azdır, bir park unvanı öyle dediği için değil.",
+          "Ulusal yakınlaştırmada ABD gece haritası bir eleme görüntüsüdür. Bir patika başındaki gökyüzünü söylemez. Yakınlaşın ya da bir eyalet sayfası açın ve duracağınız noktaya tıklayın. Görünüm kıta ABD’sine ortalandığında Alaska kolayca gözden kaçar; sıralama tablosu onu kendi satırında tutar."
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "Ulusal bir ortalama neden bir ziyareti anlatmaz",
+        "paragraphs": [
+          "Amerika Birleşik Devletleri’nin kara alanının çoğu bir kent merkezi değildir. Alana göre ağırlıklı bir ortalama kırsal araziye çekilirdi; bu sayfa bu yüzden tek bir ulusal sayıyla açılmaz. Sıralama sayfası ve Hakkında ve veriler sayfası, NOAA VIIRS gece ışıklarından yapılan sadeleştirilmiş dönüşümü anlatır. O dönüşüm bir gökyüzü kalitesi ölçer okuması değildir.",
+          "Durulacak bir yer arıyorsanız bir eyalet haritası veya karanlık gökyüzü parkları dizinini kullanın. Bu sayfalar, koordinatını tuttuğumuz DarkSky International yerlerini listeler ve her birinin kendi sayfasına bağlanır."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bu, dünya ışık kirliliği haritasından farklı mı?",
+        "answer": "Evet. Ana sayfa küresel gece ışığı haritasıdır. Bu sayfa Amerika Birleşik Devletleri üzerinde açılır ve eyalet sayfalarına bağlanır. İkisi de aynı uydu katmanını kullanır."
+      },
+      {
+        "question": "ABD karanlık gökyüzü haritası sertifikalı parkları gösterir mi?",
+        "answer": "Renkli katman uydu ışımasıdır. Sertifikalı yerler, kopyamızdan gelen ayrı bir nokta katmanıdır. Dizin sayfası kategorileri ve boşlukları anlatır."
+      },
+      {
+        "question": "Bunu yarınki bir gezi için ABD ışık haritası olarak kullanabilir miyim?",
+        "answer": "Yerleri karşılaştırmak için kullanın. Bulutu ve Ay’ı tam haritadaki konum panelinden kontrol edin. Açık gece sayfasını yalnızca tarihsel aylık iklim olarak kullanın; bu gece için bir tahmin değildir."
+      },
+      {
+        "question": "Hangi eyaletlerin kendi sayfası var?",
+        "answer": "Teksas, Kaliforniya, Kolorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio ve Washington. Diğer eyaletler bu haritada durur; bu sette ayrı sayfaları yoktur."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Teksas ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/california", "label": "Kaliforniya ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/colorado", "label": "Kolorado ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/florida", "label": "Florida ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/utah", "label": "Utah karanlık gökyüzü haritası" },
+      { "href": "/light-pollution-map/oregon", "label": "Oregon ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/michigan", "label": "Michigan ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/arizona", "label": "Arizona karanlık gökyüzü haritası" },
+      { "href": "/light-pollution-map/minnesota", "label": "Minnesota ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/wisconsin", "label": "Wisconsin ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/ohio", "label": "Ohio ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/washington", "label": "Washington ışık kirliliği haritası" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "Teksas ışık kirliliği haritası ve Teksas karanlık gökyüzü haritası",
+    "metaDescription": "Teksas ışık kirliliği haritasını açın. Houston, Dallas, Austin ve San Antonio parlak kuşağı oluşturur. Big Bend ve Hill Country yerleri, DarkSky sayfalarına bağlantılarla listelenir.",
+    "h1": "Teksas ışık kirliliği haritası",
+    "eyebrow": "TEKSAS",
+    "lede": [
+      "Bu Teksas ışık kirliliği haritası, gece ışığı katmanının Teksas üzerinde açılmış halidir. Teksas karanlık gökyüzü haritası da aynı sayfadır. Burada karanlık gökyüzü, uydu katmanının daha koyu olduğu yer demektir; yasal bir unvan değildir.",
+      "Kentte göreceğiniz Teksas gece gökyüzü, Big Bend’deki gökyüzü değildir. Gerçekten kullanacağınız noktaya tıklayın."
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "Parlak kuşak ve Austin gece gökyüzü",
+        "paragraphs": [
+          "Houston, Dallas–Fort Worth, Austin ve San Antonio bu haritadaki parlak kümedir. Kentin üzerindeki Austin gece gökyüzü büyük bir metropol gökyüzüdür. Kopyamız Hill Country topluluklarını da listeler: Bee Cave, Dripping Springs, Wimberley Valley, Blanco, Fredericksburg, Horseshoe Bay, Jonestown ve Liberty Hill, Karanlık Gökyüzü Topluluğu olarak. Bu bir aydınlatma politikası kaydıdır. Gökyüzü kalitesi ölçer okuması değildir ve Austin kent merkezini karanlık bir yer yapmaz.",
+          "Lakewood Village de kopyadadır, Dallas bölgesinin kuzeyinde. Aynı şekilde okuyun: yer sayfasını açın, sonra iğnenin olduğu yerde haritaya tıklayın."
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "Batı Teksas ve ova kayıtları",
+        "paragraphs": [
+          "Daha batıda katman genel olarak daha karanlıktır. Bu kopyada Big Bend National Park, belirleme yılı 2012 olan bir parktır; yanında Big Bend Ranch State Park, Black Gap Wildlife Management Area, Devils River State Natural Area — Del Norte Unit ve Greater Big Bend International Dark Sky Reserve vardır. Rezervin adında uluslararası yazar. Sakladığımız koordinat Teksas’a düşer. Sınır bu cümle değil, yer sayfasıdır.",
+          "Caprock Canyons State Park ve Copper Breaks State Park ova kayıtlarıdır, Big Bend değildir. Enchanted Rock, South Llano River, Milton Reimers Ranch, UBarU ve Lyndon B. Johnson National Historical Park Hill Country’dedir; Austin ışıklarına Big Bend’den daha yakındır. Aynı eyaleti paylaşmaktan çok mesafe önemlidir."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Teksas karanlık gökyüzü okuması için nereye tıklamalıyım?",
+        "answer": "En yakın kente değil, patika başına veya park iğnesine tıklayın. Austin’deki bir okuma Big Bend’i anlatmaz; bir topluluk unvanı da gökyüzünü anlatmaz."
+      },
+      {
+        "question": "Big Bend bu kopyada sertifikalı mı?",
+        "answer": "Big Bend National Park, yılı 2012 olan bir park olarak saklanır ve bağlantı DarkSky International yer sayfasına gider. Güncel durumu ve erişimi orada ve Milli Park Servisi’nde doğrulayın. Park için ölçülmüş bir SQM yayımlamayız."
+      },
+      {
+        "question": "Bu sayfa Teksas kentlerini sıralar mı?",
+        "answer": "Hayır. Kent sayfası yoktur ve uydurulmuş bir kent puanı da yoktur. Bakılacak yer haritadır."
+      },
+      {
+        "question": "Bu gece Teksas’ta açık olup olmadığını söyler mi?",
+        "answer": "Hayır. Açık gece sayfası tarihsel aylık iklimdir. Kısa vadeli bulut ve Ay bilgisi, bir noktaya tıkladıktan sonra konum panelindedir ve o da garanti değildir."
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "Kaliforniya ışık kirliliği haritası ve karanlık gökyüzü haritası",
+    "metaDescription": "Kaliforniya ışık kirliliği haritasını açın. San Diego’dan Körfez Bölgesi’ne kıyı kentleri parlak taraftır. Death Valley, Joshua Tree ve Anza-Borrego, DarkSky sayfalarıyla listelenir.",
+    "h1": "Kaliforniya ışık kirliliği haritası",
+    "eyebrow": "KALİFORNİYA",
+    "lede": [
+      "Bu Kaliforniya ışık kirliliği haritası Kaliforniya üzerinde açılır. Kaliforniya karanlık gökyüzü haritası da aynı görünümdür. Pasifik kıyısı metropolleri eyaletin parlak kısmıdır. Çöl parkları başka bir tıklamadır."
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "Kıyı metropolleri ve iç kesim çölleri",
+        "paragraphs": [
+          "Los Angeles, Körfez Bölgesi, San Diego ve Central Valley kentleri, eyalet görünümündeki ışımanın çoğunu oluşturur. Bu havzaların üzerinde gezinerek karanlık bir okuma çıkmaz. Onlardan ayrılmak gerekir.",
+          "Bu kopyadaki Kaliforniya park ve topluluk iğneleri şunlardır: Anza-Borrego Desert State Park (saklanan belirleme yılı yok), Borrego Springs (topluluk, 2009), Death Valley National Park (park, 2013), Joshua Tree National Park (park, 2017) ve Julian (topluluk, 2021). Great Basin National Park bu listede değildir; koordinatı Nevada’ya düşer."
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "Bir iğne nasıl okunur",
+        "paragraphs": [
+          "Borrego Springs ve Julian, çöl parklarının yanındaki topluluk unvanlarıdır. Topluluk kaydı bir aydınlatma politikasıdır. Death Valley ve Joshua Tree park olarak saklanır. Anza-Borrego’nun kopyamızda park kategorisi vardır, yılı boştur; bu sayfa bir yıl uydurmaz.",
+          "Yaklaşık sınıf için iğneye tıklayın. Park kuralları, yol kapanışları ve ücretler arazi yöneticisinin sitesindedir, burada değil. Eyalet sayfası bir Kaliforniya ortalama SQM’i iddia etmez."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kaliforniya karanlık gökyüzü haritası kıyı boyunca neden bu kadar parlak?",
+        "answer": "Çünkü uydu kıyı kentlerini görüyor. Bu haritada karanlık iç kesimde ve çöllerdedir; okuma ancak gerçek noktaya tıklanınca okumadır."
+      },
+      {
+        "question": "Her çöl parkı listede mi?",
+        "answer": "Yalnızca DarkSky International kopyamızda bulunan yerler. Yokluk, bir parkın karanlık gökyüzü olmadığı anlamına gelmez. Belirlenmiş diye adlandırmayacağımız anlamına gelir."
+      },
+      {
+        "question": "Julian veya Borrego Springs karanlık bir gökyüzü garantiler mi?",
+        "answer": "Hayır. Bunlar topluluk kayıtlarıdır. İğnedeki haritayı ve bağlı yer sayfasını kullanın."
+      },
+      {
+        "question": "Dünya haritası nerede?",
+        "answer": "Ana sayfa dünya haritasıdır. Bu sayfa yalnızca Kaliforniya çerçevesidir."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Oregon ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/arizona", "label": "Arizona karanlık gökyüzü haritası" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "Kolorado ışık kirliliği haritası ve Kolorado gece gökyüzü",
+    "metaDescription": "Eyaletin gece gökyüzü için Kolorado ışık kirliliği haritasını açın. Denver dahil Front Range parlak koridordur. Batıdaki parklar ve kasabalar DarkSky sayfalarıyla listelenir.",
+    "h1": "Kolorado ışık kirliliği haritası",
+    "eyebrow": "KOLORADO",
+    "lede": [
+      "Bu sayfa Kolorado ışık kirliliği haritasıdır; dış aydınlatmayı soran bir Kolorado gökyüzü araması buraya gelir. Kolorado karanlık gökyüzü haritası da burada açılır. Hava sayfası değildir ve yıldız haritası da değildir."
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "Front Range, Kolorado gökyüzünün parlak kısmıdır",
+        "paragraphs": [
+          "Denver, Boulder ve Colorado Springs Front Range üzerindedir ve bu koridor, katmanda eyaletin parlak omurgasıdır. Samanyolu için istediğiniz bir Kolorado gece gökyüzü genellikle Denver kent merkezinin gökyüzü değildir. Denver çevresinde yıldız gözlemi arayan kişi kenti başlangıç saysın, batıya veya ovalara bir varış noktasına tıklasın ve o noktayı okusun.",
+          "Kopyadaki kasabalar yine de aydınlatılmış alanların içinde veya yakınında topluluk olabilir. Breckenridge ve Old Snowmass topluluk kayıtlarıdır. Belirleme yılı bir gökyüzü ölçümü değildir."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Front Range’den uzaktaki kayıtlar",
+        "paragraphs": [
+          "Bu kopyada Black Canyon of the Gunnison, Curecanti, Great Sand Dunes, Mesa Verde, Florissant Fossil Beds, Browns Canyon, Chimney Rock, Gunnison Gorge ve Dinosaur National Monument vardır; ayrıca Westcliffe ve Silver Cliff, Crestone, Norwood, Nucla and Naturita, Ridgway ve Paonia gibi topluluklar. Dinosaur National Monument’ın saklanan iğnesi Kolorado’ya düşer; anıtın kendisi Utah’a da uzanır, hangi tarafta olduğunuz için yer sayfasını kullanın.",
+          "Jackson Lake State Park, Front Range’in ova tarafındadır; batıdaki kayıtlardan çok koridora yakındır. Her Kolorado iğnesini aynı karanlıkta saymayın. Her birine ayrı tıklayın."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bu, Kolorado’daki gece gökyüzü hakkında ne söyler?",
+        "answer": "Kolorado gökyüzünün fotoğrafını değil, modellenmiş dış ışığı gösterir. Front Range parlaktır. Saklanan park iğnelerinin çoğu dağlarda ve güneyde durur."
+      },
+      {
+        "question": "Denver bu veri kümesinde karanlık gökyüzü kenti mi?",
+        "answer": "Hayır. Denver kopyamızda belirlenmiş bir yer değildir. Uydu katmanında parlak bir metropoldür."
+      },
+      {
+        "question": "Westcliffe ve Silver Cliff bir yaban parkıyla aynı şey mi?",
+        "answer": "Topluluk olarak saklanırlar, yıl 2015. Bu bir aydınlatma politikası kaydıdır. Orada bir gece planlamadan önce yer sayfasını okuyun."
+      },
+      {
+        "question": "Kolorado yıldız gözlemi aramaları nereye gider?",
+        "answer": "En iyi yerler sayfası, Kolorado ve Denver aramaları dahil, yakınımdaki aramadır. Bu sayfa, o aramaların ardından açılabilecek eyalet haritasıdır."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Utah karanlık gökyüzü haritası" },
+      { "href": "/best-places-to-stargaze", "label": "Kolorado ve Denver dahil yıldız gözlem noktaları" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "Florida ışık kirliliği haritası ve Florida karanlık gökyüzü",
+    "metaDescription": "Florida ışık kirliliği haritasını açın. Işıkların çoğu Miami, Tampa, Orlando ve Jacksonville’dedir. Kissimmee Prairie ve Big Cypress, DarkSky sayfalarıyla listelenir.",
+    "h1": "Florida ışık kirliliği haritası",
+    "eyebrow": "FLORIDA",
+    "lede": [
+      "Bu Florida ışık kirliliği haritası, aynı uydu katmanının Florida karanlık gökyüzü görünümüdür. Yarımada parlaktır; çünkü kentler iki kıyı boyunca ve iç koridordan iner. Bu haritada Florida’da karanlık bir gökyüzü, belirli bir iç kesim veya koruma alanı tıklamasıdır; eyalet geneli bir durum değildir."
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "Yarımadanın parlak olduğu yer",
+        "paragraphs": [
+          "Miami–Fort Lauderdale, Tampa Bay, Orlando ve Jacksonville büyük parlak alanlardır. Gündüz boş görünen kıyı adaları yine de bir metropol parıltısının içinde durabilir. Eyalet yakınlaştırmasını “Florida ya karanlıktır ya değildir” diye okumayın."
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie ve diğer Florida kayıtları",
+        "paragraphs": [
+          "Kopyamızda üç Florida yeri vardır. Kissimmee Prairie Preserve State Park bir parktır, yıl 2016. Big Cypress National Preserve bir parktır, yıl 2016. Groveland bir topluluktur, yıl 2023, ve eyaletin Orlando tarafına yakındır; oradaki bir topluluk etiketi yaban doğa iddiası değildir.",
+          "Kissimmee Prairie, koruma alanının karanlık gökyüzü adıyla kastedilen yerdir. Kategoriyi ve yılı saklarız, DarkSky International sayfasına bağlarız. Kapı saatlerini, yangın kapanışlarını veya ölçülmüş bir SQM’i saklamayız. Stephen C. Foster State Park bu koordinat testinde Georgia’dadır; Florida diye listelenmez."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Florida bir karanlık gökyüzü eyaleti mi?",
+        "answer": "Harita büyük metropoller için hayır der; bir koruma alanı hakkında otomatik bir şey söylemez. Kissimmee Prairie veya Big Cypress’i açın ve tıklayın."
+      },
+      {
+        "question": "Florida karanlık gökyüzü için neler listelenir?",
+        "answer": "Kissimmee Prairie Preserve State Park, Big Cypress National Preserve ve Groveland topluluğu. Bu kopyadaki Florida kümesinin tamamı budur."
+      },
+      {
+        "question": "Çayır bu hafta sonu açık olacak mı?",
+        "answer": "Bu sayfa bunu söyleyemez. Yola çıkmadan bir tahmin kullanın. Bizim açık gece sayfamız yalnızca aya göre açık gecelerin tarihsel payıdır."
+      },
+      {
+        "question": "Eyalet yakınlaştırmasında harita neden bu kadar parlak?",
+        "answer": "Kent ışığı küçük bir yarımadanın büyük payını kaplar. Bir noktayı yargılamadan önce yakınlaşın."
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "Utah karanlık gökyüzü haritası ve ışık kirliliği haritası",
+    "metaDescription": "Utah karanlık gökyüzü haritasını açın. Wasatch Front parlak kuşaktır. Natural Bridges dahil kanyon parkları DarkSky sayfalarıyla listelenir.",
+    "h1": "Utah karanlık gökyüzü haritası",
+    "eyebrow": "UTAH",
+    "lede": [
+      "Bu Utah karanlık gökyüzü haritası aynı zamanda Utah ışık kirliliği haritasıdır. İki ifade tek araçtır. Kuzey Utah’ta Wasatch Front boyunca ışıklar yığılır. Kopyamızdaki park iğnelerinin çoğu güney ve doğu kanyon ülkesinde durur."
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "Wasatch Front ve Colorado Platosu",
+        "paragraphs": [
+          "Salt Lake City, onun kuzey ve güneyindeki yerleşimler ve Utah Valley parlak kuşaktır. Antelope Island, East Canyon, Jordanelle, Rockport, Steinaker ve Timpanogos Cave bu kopyada saklanır ve güneydeki parklardan çok o kuşağa yakındır. Timpanogos Cave uzak bir park olarak değil, kentsel gece gökyüzü yeri olarak saklanır, yıl 2020. Snow Canyon kentsel olarak saklanır, yıl 2025.",
+          "Bir metropolün yakınındaki iğne bir unvan kaydıdır. Gökyüzünün bir kanyon parkıyla aynı olduğunu varsaymadan önce ona tıklayın."
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "Kopyadaki kanyon parkları",
+        "paragraphs": [
+          "Natural Bridges National Monument, yılı 2007 olan bir parktır; bu kopyada Utah için saklanan en erken park yılı budur. Arches, Bryce Canyon, Canyonlands, Capitol Reef ve Zion daha sonraki yıllara sahip parklardır. Cedar Breaks, Dead Horse Point, Goblin Valley, Goosenecks, Hovenweep, Rainbow Bridge (sığınak) ve Fremont Indian State Park da öyledir. Hovenweep’in iğnesi Utah’a düşer; anıt Kolorado sınırındadır, hangi birimi ziyaret ettiğinizi kontrol edin.",
+          "Moab, Bluff, Springdale, Torrey, Helper ve Castle Valley topluluklardır. Bu kopyada Moab’ın topluluk yılı 2024’tür. Kasaba kanyon parklarının yanında ve kendi ışıklarının yanındadır. Etiket bir gökyüzü ölçümü değildir."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bu kopyada Utah için en eski park yılı hangisi?",
+        "answer": "Natural Bridges National Monument 2007 olarak saklanır. Bu, dizinin kopyamız hakkındaki bir olgudur; canlı bir denetim değildir."
+      },
+      {
+        "question": "Uzun bir liste tüm eyaletin karanlık olduğu anlamına mı gelir?",
+        "answer": "Hayır. Wasatch Front parlaktır. Liste unvanlardır ve birkaçı kentlere yakındır."
+      },
+      {
+        "question": "Boş bir yıl hata mıdır?",
+        "answer": "Antelope Island’ın bu kopyada yılı yoktur. Bir yıl doldurmak yerine boş bırakırız."
+      },
+      {
+        "question": "Erişimi nerede kontrol ederim?",
+        "answer": "Bağlı DarkSky International sayfasında ve arazi yöneticisinde. Bu harita bir yolun açık olup olmadığını bilmez."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "Arizona karanlık gökyüzü haritası" },
+      { "href": "/light-pollution-map/colorado", "label": "Kolorado ışık kirliliği haritası" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "Oregon ışık kirliliği haritası ve Oregon karanlık gökyüzü",
+    "metaDescription": "Oregon ışık kirliliği haritasını açın. Willamette Valley parlak koridordur. Oregon Outback ve yüksek çöl parkları DarkSky sayfalarıyla listelenir.",
+    "h1": "Oregon ışık kirliliği haritası",
+    "eyebrow": "OREGON",
+    "lede": [
+      "Bu Oregon ışık kirliliği haritası, Oregon karanlık gökyüzü sayfasıdır. Portland ve Willamette Valley eyaletin en parlak kuşağını tutar. Cascade Dağları’nın doğusunda katman genel olarak daha karanlıktır; yüksek çöl kayıtları bu yüzden bir Portland okumasıyla değiştirilemez."
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "Willamette Valley ve yüksek çöl",
+        "paragraphs": [
+          "Portland, Salem ve Eugene, eyalet görünümünde parlak vadiyi belirler. Portland’dan başlayan bir Oregon karanlık gökyüzü araması bir varış noktası ister, uzaklaştırılmış bir renk değil.",
+          "Bu kopyadaki yerler şunlardır: Antelope (topluluk, 2024), Cottonwood Canyon State Park (park, 2024), Oregon Caves National Monument and Preserve (park, 2024), Oregon Outback (sığınak, 2024), Prineville Reservoir State Park (park, 2021) ve Sisters (topluluk, 2025). Cottonwood Canyon’ın koordinatı Washington’da değil, Oregon’dadır."
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Oregon Outback kaydı nedir",
+        "paragraphs": [
+          "Oregon Outback bir sığınak olarak saklanır; park olarak değil ve Cascade Dağları’nın doğusundaki her dönümün aynı karanlıkta olduğu sözü olarak da değil. Sisters, bu sığınağın iğnesinin batısında, haritanın Bend bölgesine daha yakın bir topluluktur. Her iğneye ayrı tıklayın.",
+          "Bunların hiçbiri için ölçülmüş bir SQM yayımlamayız ve Outback’teki yol durumunu da anlatmayız."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Oregon karanlık gökyüzü haritası yalnızca Outback mi?",
+        "answer": "Harita tüm eyalettir. Outback tek bir sığınak kaydıdır. Vadi parlak kısımdır."
+      },
+      {
+        "question": "Birkaç yıl neden 2024?",
+        "answer": "O satırlar için saklanan belirleme yılı budur. Bir gözlem tarihi değildir."
+      },
+      {
+        "question": "Sisters, kasabanın yaban bir gökyüzü olduğu anlamına mı gelir?",
+        "answer": "Hayır. Sisters bir topluluk kaydıdır. Yer sayfasını okuyun ve haritaya tıklayın."
+      },
+      {
+        "question": "Bu Oregon listesinde bir Washington parkı var mı?",
+        "answer": "Hayır. Washington’un kendi sayfası, bu kopyada o eyaletin içinde iğne olmadığını anlatır."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "Washington ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/california", "label": "Kaliforniya ışık kirliliği haritası" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "Michigan ışık kirliliği haritası ve Michigan karanlık gökyüzü haritası",
+    "metaDescription": "Michigan ışık kirliliği haritasını açın. Detroit ve güney Aşağı Yarımada parlak bölgedir. Headlands, Keweenaw, Beaver Island ve Dr. T.K. Lawless County Park, DarkSky sayfalarıyla listelenir.",
+    "h1": "Michigan ışık kirliliği haritası",
+    "eyebrow": "MICHIGAN",
+    "lede": [
+      "Bu Michigan ışık kirliliği haritası, aynı katman için Michigan karanlık gökyüzü haritasıdır. Güney Aşağı Yarımada, özellikle Detroit çevresi, parlak bölgedir. Daha karanlık bir tıklama için Yukarı Yarımada’ya ve Aşağı Yarımada’nın kuzeybatı ucuna bakmak gerekir."
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "Güney kentleri Yukarı Yarımada değildir",
+        "paragraphs": [
+          "Detroit, Ann Arbor, Lansing, Grand Rapids ve güneydeki eyaletler arası koridorlar ışımayı belirler. Oradaki bir okuma Keweenaw’ı anlatmaz.",
+          "Palos Preserves gibi Chicago çevresi yerler poligon testinde Illinois’e düşer; bölgesel haritada yakın olsalar da Michigan kaydı değildir."
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "Bu kopyadaki dört Michigan kaydı",
+        "paragraphs": [
+          "Headlands bir parktır, yıl 2011, Aşağı Yarımada’nın kuzeybatı ucundadır. Dr. T.K. Lawless County Park bir parktır, yıl 2019, güneyde. Keweenaw Dark Sky Park bir parktır, yıl 2022, Keweenaw Yarımadası’ndadır. Beaver Island State Wildlife Research Area bir sığınaktır, yıl 2024.",
+          "Dört kayıt bir gezi planı değildir. Erişim kuralları farklıdır ve Beaver Island bir adadır. Bu sayfa feribotları, mevsimleri veya ölçülmüş bir gökyüzünü anlatmaz."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kopyada kaç Michigan yeri var?",
+        "answer": "Dört: Headlands, Dr. T.K. Lawless County Park, Keweenaw Dark Sky Park ve Beaver Island State Wildlife Research Area."
+      },
+      {
+        "question": "Headlands bir topluluk yönetmeliğiyle aynı tür yer midir?",
+        "answer": "Park olarak saklanır. Güneydeki metropol kasabaları Michigan listesinde hiç yoktur."
+      },
+      {
+        "question": "Door County buna dahil mi?",
+        "answer": "Hayır. Newport State Park’ın iğnesi Wisconsin’e düşer. Wisconsin sayfasındadır."
+      },
+      {
+        "question": "Harita Yukarı Yarımada’nın açık olup olmadığını söyler mi?",
+        "answer": "Modellenmiş ışığı gösterebilir. Bulut başka bir veri kümesidir; açık gece sayfası iklim geçmişidir."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Wisconsin ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/ohio", "label": "Ohio ışık kirliliği haritası" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "Arizona karanlık gökyüzü haritası ve ışık kirliliği haritası",
+    "metaDescription": "Arizona karanlık gökyüzü haritasını açın. Phoenix ve Tucson parlak havzalardır. Flagstaff ile kanyon ve çöl parkları DarkSky sayfalarıyla listelenir.",
+    "h1": "Arizona karanlık gökyüzü haritası",
+    "eyebrow": "ARIZONA",
+    "lede": [
+      "Bu Arizona karanlık gökyüzü haritası, Arizona için ışık kirliliği haritasıdır. Phoenix ve Tucson parlak havzalardır. Colorado Platosu ve güney çöller başka tıklamalardır. Flagstaff kopyada bir topluluk olarak durur; tüm kentin bir kanyon parkıyla aynı olduğu iddiası olarak değil."
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "Flagstaff kaydı ve olmadığı şey",
+        "paragraphs": [
+          "Flagstaff, Arizona, belirleme yılı 2001 olan bir Karanlık Gökyüzü Topluluğu olarak saklanır; bu kopyadaki herhangi bir Arizona satırının en erken yılı budur. Flagstaff Area National Monuments ayrı bir park satırıdır, yıl 2016. İnsanlar Flagstaff’ı o topluluk kaydı yüzünden karanlık gökyüzü kenti diye arar. Kayıt bir aydınlatma unvanıdır. Kent merkezinde ölçtüğümüz bir SQM değildir ve Phoenix’i anlatmaz.",
+          "Sedona, Camp Verde, Cottonwood, Big Park / Village of Oak Creek, Fountain Hills, Bisbee ve Tubac da topluluklardır. Fountain Hills ve Apache Junction, Phoenix havzasındadır. Apache Junction satırı, bir belediye kompleksi için kentsel gece gökyüzü yeridir, yıl 2026. Bu küçük bir alandır, karanlık bir bölge değildir."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Kopyadaki park satırları",
+        "paragraphs": [
+          "Grand Canyon National Park (2016), Grand Canyon-Parashant (2014), Petrified Forest (2018), Chiricahua (2021), Organ Pipe Cactus (2026), Oracle State Park (2014), Kartchner Caverns (2017), Pipe Spring (2021) ve Tumacácori (2018) park satırlarıdır. Saguaro National Park park kategorisi olarak değil, kentsel gece gökyüzü yeri olarak saklanır, yıl 2023. Saklanan kategoriyi “düzeltmek” yerine gösteririz.",
+          "Bu kopyada Organ Pipe’ın yılı 2026’dır. Her yılı bir dizin alanı olarak görün, tekrarlamadan önce bağlı sayfada doğrulayın."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Flagstaff karanlık gökyüzü kenti olarak listeleniyor mu?",
+        "answer": "Kopya Flagstaff’ı Karanlık Gökyüzü Topluluğu olarak listeler, yıl 2001. Bir aramadaki “kent” genellikle bu topluluk kategorisini kasteder. Bir sıralama veya ölçülmüş bir gökyüzü eklemeyiz."
+      },
+      {
+        "question": "Saguaro neden park kategorisinde değil?",
+        "answer": "Çünkü kopya kentsel diyor. İfadeyi netleştirecek yer resmi yer sayfasıdır."
+      },
+      {
+        "question": "Grand Canyon iğnesi tüm parkın tek sınıf olduğu anlamına mı gelir?",
+        "answer": "Hayır. Bir park büyüktür. Kullanacağınız seyir noktasına tıklayın. South Rim tesisleri ile uzak kuzey tarafındaki noktalar aynı piksel değildir."
+      },
+      {
+        "question": "Phoenix kayıtları karanlık yerler midir?",
+        "answer": "Fountain Hills ve Apache Junction, parlak bir havzanın içindeki unvanlardır. Onları politika kaydı olarak okuyun."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Utah karanlık gökyüzü haritası" },
+      { "href": "/light-pollution-map/california", "label": "Kaliforniya ışık kirliliği haritası" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "Minnesota ışık kirliliği haritası",
+    "metaDescription": "Minnesota ışık kirliliği haritasını açın. Twin Cities parlak çekirdektir. Boundary Waters ve Voyageurs, DarkSky sayfalarıyla listelenir.",
+    "h1": "Minnesota ışık kirliliği haritası",
+    "eyebrow": "MINNESOTA",
+    "lede": [
+      "Bu Minnesota ışık kirliliği haritası Minnesota üzerinde açılır. Twin Cities parlak çekirdektir; Duluth ve bölge kentleri daha küçük parlak lekelerdir. Bu kopyadaki iki belirlenmiş kayıt kuzeyde durur."
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "İki kuzey kaydı ve Minnesota olmayan bir Kanada parkı",
+        "paragraphs": [
+          "Boundary Waters Canoe Area Wilderness bir sığınak olarak saklanır, yıl 2020. Voyageurs National Park bir park olarak saklanır, yıl 2020. Minnesota satırları bunlardır.",
+          "Quetico Provincial Park daha geniş veri kümesindedir ve koordinatı Ontario’ya düşer. Minnesota kaydı değildir. Sınırı geçiyorsanız bu başka bir park otoritesi ve dizinde başka bir sayfadır."
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "Bir Twin Cities okumasını kuzeye taşımayın",
+        "paragraphs": [
+          "Minneapolis veya St. Paul’daki bir tıklama o havzayı anlatır. Boundary Waters’taki bir gölü anlatmaz. Yaban alan da bir sığınak etiketi sayesinde “sıfır ışık” değildir. Kamp kuracağınız alana tıklayın; aurora, bulut ve Ay’ın bu katmandan ayrı olduğunu unutmayın."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kaç Minnesota yeri listelenir?",
+        "answer": "İki: Boundary Waters Canoe Area Wilderness ve Voyageurs National Park."
+      },
+      {
+        "question": "Boundary Waters bu sayfada ölçülmüş bir Bortle 1 yeri midir?",
+        "answer": "Hayır. Onun için ölçülmüş bir sınıf yayımlamayız. Harita, tıkladığınız noktada yaklaşık bir değer verir."
+      },
+      {
+        "question": "Quetico neden anılıyor?",
+        "answer": "Çünkü Boundary Waters ile birlikte düşünülmesi kolaydır ve bu koordinat testinde Minnesota’da değildir."
+      },
+      {
+        "question": "Bu sayfada bir Minnesota ortalaması var mı?",
+        "answer": "Hayır. Bir eyalet ortalaması hesaplamadık. Ulusal tablo alana göre ağırlıklıdır ve ABD sayfasında anlatılır."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Wisconsin ışık kirliliği haritası" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "Wisconsin ışık kirliliği haritası",
+    "metaDescription": "Wisconsin ışık kirliliği haritasını açın. Milwaukee ve Madison parlak metropollerdir. Door County’deki Newport State Park, DarkSky sayfasıyla listelenir.",
+    "h1": "Wisconsin ışık kirliliği haritası",
+    "eyebrow": "WISCONSIN",
+    "lede": [
+      "Bu Wisconsin ışık kirliliği haritası Wisconsin üzerinde açılır. Güneydoğu, Milwaukee çevresi ve Madison bölgesi parlak taraftır. Kuzey, uydu katmanında daha karanlıktır; ama bu kopyada eyalette yalnızca bir belirlenmiş yer vardır."
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park eyalet içindeki tek kayıttır",
+        "paragraphs": [
+          "Newport State Park bir park olarak saklanır, yıl 2017. Koordinatı Door County, Wisconsin’e düşer. Tek Wisconsin satırı budur. Headlands ve Keweenaw Michigan’dadır. Bu sayfayı dolu göstermek için onları ödünç almayız.",
+          "Door County, Milwaukee değildir. Newport için planlanan bir gece Newport’ta okunmalıdır. Parkın erişim kuralları arazi yöneticisinin sitesinde ve bağlı yer sayfasındadır."
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "Güneydoğu bir metropol gökyüzüdür",
+        "paragraphs": [
+          "Milwaukee, Racine, Kenosha ve Madison bu katmanda sıradan parlak kentlerdir. Onlarla Door County arasındaki kırsal ilçeler kendiliğinden belirlenmiş değildir ve kendiliğinden karanlık da değildir. Kastettiğiniz ilçeye tıklayın."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wisconsin listesi neden bu kadar kısa?",
+        "answer": "Çünkü kopyada bir Wisconsin koordinatı vardır. Kısa liste dürüst listedir."
+      },
+      {
+        "question": "Door County her yerde karanlık mı?",
+        "answer": "Hayır. Newport bir parktır. Yarımadanın geri kalanı yine bir tıklama ister ve kasaba ışıkları yine sayılır."
+      },
+      {
+        "question": "Orada Samanyolu görülebilir mi?",
+        "answer": "Bu sayfa bunu vaat etmez. Karanlık, bulut ve Ay’ın bir araya gelmesi gerekir. Samanyolu rehberi farkı anlatır."
+      },
+      {
+        "question": "Michigan listesi nerede?",
+        "answer": "Kendi dört kaydı olan Michigan ışık kirliliği haritasında."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Michigan ışık kirliliği haritası" },
+      { "href": "/light-pollution-map/minnesota", "label": "Minnesota ışık kirliliği haritası" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "Ohio ışık kirliliği haritası",
+    "metaDescription": "Ohio ışık kirliliği haritasını açın. Cleveland, Columbus ve Cincinnati eyaletin çoğunu ışıkla kaplar. Geauga Observatory Park ve Fry Family Park, DarkSky sayfalarıyla listelenir.",
+    "h1": "Ohio ışık kirliliği haritası",
+    "eyebrow": "OHIO",
+    "lede": [
+      "Bu Ohio ışık kirliliği haritası, üç büyük metropolü ve aralarında bir sürü kasabası olan bir eyalet üzerinde açılır. Cleveland, Columbus ve Cincinnati parlak çıpalardır. Bir Ohio karanlık gökyüzü araması genellikle boş bir eyalet değil, bir cep aramasıdır."
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "Üç metropol ve aralarındaki arazi",
+        "paragraphs": [
+          "Ohio üzerindeki uydu katmanı, bir yaban yarı ile bir kent yarısına ayrılmaktan çok alacalıdır. Eyaletler arası yollar ve ilçe merkezleri ışımayı yayılı tutar. Güneydoğu Ohio, eyalet görünümünün çoğu zaman daha az parlak kısmıdır; “daha az parlak” yine bir tıklamadır, bir bölgeye verdiğimiz bir sınıf değildir."
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "İki kayıt, farklı kategoriler",
+        "paragraphs": [
+          "Geauga Observatory Park bir park olarak saklanır, yıl 2011, Cleveland’ın doğusunda. Fry Family Park bir kentsel gece gökyüzü yeri olarak saklanır, yıl 2021. Kentsel bir gece gökyüzü yeri, bir kasabanın içindeki iyi bir aydınlatma işi olabilir. Uzak bir gökyüzü değildir. Kopyada olmayan başka Ohio gözlemevleri eklemeyiz."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ohio haritayı açmaya değmeyecek kadar parlak mı?",
+        "answer": "Hayır. Bir kent merkezi ile bir kırsal ilçe arasındaki fark yine görünür. Yalnızca Utah veya batı Teksas’taki farklardan daha küçüktür."
+      },
+      {
+        "question": "Hangi yerler listelenir?",
+        "answer": "Geauga Observatory Park ve Fry Family Park. Bu kopyadaki Ohio kümesinin tamamı budur."
+      },
+      {
+        "question": "Cleveland veya Columbus için bir kent sayfası ekleyecek misiniz?",
+        "answer": "Bu sette değil. Kenti haritada arayın ve noktayı okuyun."
+      },
+      {
+        "question": "Geauga’nın yılı bir ölçüm mü?",
+        "answer": "Hayır. 2011, satırla birlikte saklanan belirleme yılıdır."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Michigan ışık kirliliği haritası" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "Washington ışık kirliliği haritası",
+    "metaDescription": "Washington ışık kirliliği haritasını açın. Puget Sound kentleri parlak taraftır. Bu listede iğnesi eyaletin içine düşen bir DarkSky International yeri yoktur.",
+    "h1": "Washington ışık kirliliği haritası",
+    "eyebrow": "WASHINGTON",
+    "lede": [
+      "Bu Washington ışık kirliliği haritası Washington eyaleti üzerinde açılır, Washington, D.C. üzerinde değil. Seattle, Tacoma ve Puget Sound’un geri kalanı parlak taraftır. Olympic Yarımadası ve Cascade Dağları’nın doğusundaki ülke aynı katmanda daha karanlık görünür. Daha karanlık bir unvan değildir."
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "Bu kopyada eyaletin içine düşen belirlenmiş iğne yok",
+        "paragraphs": [
+          "DarkSky International kopyamızdaki her yer koordinatını eyalet poligonlarına karşı denedik. Hiçbiri Washington’a düşmez. Cottonwood Canyon State Park Oregon’dadır. Boşluğu doldurmak için bir Olympic veya Mount Rainier unvanı uydurmayız.",
+          "Bu kopya kaydedildikten sonra bir unvan eklendiyse burada eksik kalır. Daha yenisi için bağlı kuruluşa bakın; ışık deseni için ise her durumda haritayı kullanın."
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "Harita yine nasıl kullanılır",
+        "paragraphs": [
+          "Kastettiğiniz patika başına veya kıyıya tıklayın. Bir Seattle tıklaması Seattle’ı anlatır. Olympic dış kıyısındaki bir tıklama o pikseli anlatır; yine bir model olarak, bulut hakkında bir söz olmadan. Kuzeybatı’yı karşılaştırıyorsanız yandaki Oregon sayfasında Outback ve diğer Oregon satırları vardır.",
+          "Cascade Dağları havayı, bu uydu ürününü etkilediğinden daha çok etkiler. Açık gece iklim sayfası tarihsel bulut aracıdır. Bir hafta sonu tahmini değildir."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Washington’da gerçekten karanlık gökyüzü parkı yok mu?",
+        "answer": "Bu kopyada koordinatı eyalete düşen yoktur. Bu gelecek hakkında bir iddia değildir ve kırsal Washington’un parlak olduğu iddiası da değildir."
+      },
+      {
+        "question": "Eyaletin yine de bir sayfası neden var?",
+        "answer": "Çünkü ışık deseni gerçektir ve harita doğru ortalanabilir. Boş bir unvan listesi sayfanın parçasıdır, kayıt uydurmak için gerekçe değildir."
+      },
+      {
+        "question": "Bu Washington, D.C. mi?",
+        "answer": "Hayır. Görünüm Pasifik Kuzeybatısı eyaletidir."
+      },
+      {
+        "question": "Listelenen en yakın yerler nerede?",
+        "answer": "Oregon ışık kirliliği haritasında. Onları Washington parkı saymayın."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Oregon ışık kirliliği haritası" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "Karanlık gökyüzü parkları, rezervler, sığınaklar ve topluluklar",
+    "metaDescription": "Karanlık gökyüzü parklarını, rezervleri, sığınakları, toplulukları ve kentsel gece gökyüzü yerlerini bir dünya haritasında gezinin. Her ad kendi DarkSky International sayfasına bağlanır.",
+    "h1": "Karanlık gökyüzü parkları",
+    "eyebrow": "DİZİN",
+    "lede": [
+      "Bu, karanlık gökyüzü parklarının ve DarkSky International kamuya açık listesinin kopyamızdaki diğer yer türlerinin dizinidir: parklar, rezervler, sığınaklar, topluluklar ve kentsel gece gökyüzü yerleri. Koordinatları kopyada olan uluslararası karanlık gökyüzü parkları ve ABD karanlık gökyüzü parkları listenin içindedir.",
+      "Harita, karanlık gökyüzü parkı haritasıdır. Noktalar kopyadır. Altlarındaki renk uydu ışığıdır, bir sertifika katmanı değildir."
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "Kategoriler burada ne anlama gelir",
+        "paragraphs": [
+          "Bir karanlık gökyüzü parkı, bir karanlık gökyüzü rezervi ve bir karanlık gökyüzü sığınağı kaynak listesinde farklı satırlardır. Saklanan kategoriyi koruruz. Karanlık gökyüzü topluluğu, aydınlatma politikası olan bir yerdir; parlak bir metropolün içinde durabilir. Kentsel gece gökyüzü yeri daha küçük, aydınlatılmış alan unvanıdır. Günlük dildeki “karanlık gökyüzü koruma alanı” ve “gece gökyüzü rezervi” bu veri kümesinde ek kategori değildir. Satır rezerv diyorsa rezervdir. Demiyorsa yeniden etiketlemeyiz.",
+          "Karanlık gökyüzü kenti araması çoğu zaman bir topluluk demektir. Bu kopyadaki en açık örnek Flagstaff’tır: topluluk, yıl 2001. Kissimmee Prairie Preserve State Park, Florida park satırıdır, yıl 2016. Teksas ve Kolorado park soruları hem o eyalet sayfalarına hem bu listeye aittir."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "Bu dizinin uydurmayı reddettiği şeyler",
+        "paragraphs": [
+          "Gümüş kademe, altın kademe veya başka bir kademe saklamayız. Uluslararası karanlık gökyüzü parkı gümüş kademesi araması, kuruluşun kendi sayfasında yanıtlanmalıdır. International Dark Sky Discovery Center adında bir satırımız da yoktur; bu yüzden birini anlatmayız.",
+          "“Yakınımda” önceden sıralanmış bir yarıçap değildir. Haritada konumunuzu kullanın veya bir kasaba arayın. Aşağıdaki liste süzgeç içinde alfabetiktir, evinize göre sıralı değildir. IDA eski yazılarda hâlâ geçer; sakladığımız yer bağlantıları darksky.org üzerindedir.",
+          "Amerika Birleşik Devletleri’ndeki en iyi karanlık gökyüzü parkları burada sıralanmaz. Uzun bir ABD listesi bir sıralama değildir. Parka tıklayın, modellenmiş ışığı okuyun, sonra erişimi kontrol edin. Bir addaki milli park, kaynağın o adı kullandığı anlamına gelir. Arazi statüsünü denetlemeyiz."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Karanlık gökyüzü topluluğu nedir?",
+        "answer": "Bu kopyada, aydınlatma politikasıyla tanınan bir kasaba veya ilçe kategorisidir. Oradaki gece gökyüzünün el değmemiş olduğunun ölçümü değildir. İnsanların genellikle kastettiği örnek Flagstaff satırıdır."
+      },
+      {
+        "question": "Gümüş kademeli uluslararası karanlık gökyüzü parklarını gösteriyor musunuz?",
+        "answer": "Hayır. Kademeler kopyamızda bir alan değildir. Bağladığımız yer sayfası onları tartışabilir. Tahmin etmeyiz."
+      },
+      {
+        "question": "Yakınımda bir karanlık gökyüzü parkını nasıl bulurum?",
+        "answer": "Konumunuzu kullanın veya haritada arayın ve o görünümün çevresindeki noktalara bakın. Bu sayfa bir sürüş yarıçapı hesaplamaz."
+      },
+      {
+        "question": "Tüm uluslararası karanlık gökyüzü yerleri dahil mi?",
+        "answer": "Yalnızca bu çevrimdışı kopyadakiler. Daha yeni unvanlar eksik olabilir. Her satırdaki bağlantı o satırın kaynağıdır."
+      },
+      {
+        "question": "Karanlık gökyüzü bölgesi bir parkla aynı şey midir?",
+        "answer": "Ayrı bir “bölge” ürünü haritalamayız. Noktalar yerlerdir. Renk ışıma miktarıdır."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Teksas’taki karanlık gökyüzü parkları" },
+      { "href": "/light-pollution-map/colorado", "label": "Kolorado’daki karanlık gökyüzü parkları" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie ve diğer Florida kayıtları" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff ve diğer Arizona kayıtları" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "Samanyolu nerede görünür",
+    "metaDescription": "Daha karanlık bir gökyüzü, alçak bir Ay, açık hava ve mevsim Samanyolu için ne zaman bir araya gelir öğrenin; sonra bir yer için ışık kirliliği haritasını açın.",
+    "h1": "Samanyolu nerede görünür",
+    "eyebrow": "REHBER",
+    "lede": [
+      "Samanyolu nerede görünür? Gök parıltısının, ay ışığının ve bulutun yeterince düşük olduğu bir yerden ve gökadanın parlak kısmının ufkunuzun üzerinde olduğu bir mevsimde. Her gece işe yarayan tek bir iğne yoktur.",
+      "Bu sayfa açıklamadır. Harita bakılacak yerdir. Gökadayı vaat eden bir katman anlamında bir Samanyolu görünürlük haritası bu sitenin çizdiği bir şey değildir."
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "Aynı anda doğru olması gerekenler",
+        "paragraphs": [
+          "Yeterince karanlık bir gökyüzü, alçak bir Ay, yeterince açık bir gece ve gerçekten yukarıda olan gökada gerekir. Ayrıntılı bir Samanyolu için alışılmış tarifler Bortle sınıfı 1–3’tür. Bu sitenin sınıfı uydu ışığından yaklaşık bir dönüşümdür; bir tıklamadaki “sınıf 4”ü plan ipucu sayın. O gece gökadayı göreceğinizin sözü değildir.",
+          "Bir kente yakın en iyi Samanyolu yeri çoğu zaman yalnızca “kent merkezinden daha az kötü” demektir. Banliyö gökyüzü genellikle en parlak yıldızları gösterir ve tozlu kuşağı yine kaybeder. Kuşağı istiyorsanız yer değiştirmeyi planlayın."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "Mevsim, orta kuzey enlemleri için",
+        "paragraphs": [
+          "Amerika Birleşik Devletleri ve Avrupa’nın büyük bölümünden, Yay’daki parlak merkez bir yaz akşamı cismidir. Kış akşamları Samanyolu’nun daha sönük bir uzantısını, Orion bölgesinden geçerek başucunuza getirir. İlkbahar ve sonbahar bunların arasındadır. Çizim orta kuzey enlemleri için bir şemadır; Güney Yarımküre takvimi değildir ve bulutlu bir haftanın sözü de değildir.",
+          "Bu sitedeki canlı yıldız haritası, seçtiğiniz tarih, saat ve yer için kuşağın nerede olduğunu gösterir. “Yukarıda mı?” için onu kullanın. “Bu yer parlak mı?” için ışık kirliliği haritasını kullanın. Bulut için gerçek bir tahmin kullanın. Açık gece sayfamız yalnızca hangi aylarda tarihsel olarak daha çok açık gece olduğunu söyler."
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "Fotoğraf ayrı bir iştir",
+        "paragraphs": [
+          "Samanyolu’nu gözle nasıl göreceğiniz büyük ölçüde yukarıdaki listedir. Samanyolu’nu fotoğraflamak bir kamera, bir üçayak ve poz ekler. Haritadaki konum panelinde sadeleştirilmiş bir pozlama hesaplayıcısı vardır. Yayımlanmış bir örneğe göre kalibre edilmiştir ve kestirim diye etiketlenmiştir. Tek doğru enstantaneyi söylemez; bu sayfa da bir tane uydurmaz.",
+          "Bir bakış noktası, tıkladığınız yerdir, artı ağaç veya stadyumla kapanmamış bir ufuk. Manzaralı cep listesi tutmayız."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Yakınımda Samanyolu nerede görünür?",
+        "answer": "Kasabanızı haritada arayın ve gerçekten ulaşabileceğiniz daha karanlık araziye bakın. Sonra Ay’ı ve bulutu kontrol edin. Yakınımda bir gezi planı sorusudur; önceden atayabileceğimiz bir koordinat değildir."
+      },
+      {
+        "question": "ABD’de hangi eyaletler bir başlangıç noktasıdır?",
+        "answer": "Utah, Arizona, Teksas, Oregon ve diğerlerinin eyalet sayfaları ışık desenini ve gerçekten elimizde olan belirlenmiş yerleri gösterir. Gökadayı yine garanti etmezler."
+      },
+      {
+        "question": "Bir karanlık gökyüzü parkı kendiliğinden Samanyolu bakış noktası mıdır?",
+        "answer": "Hayır. Bir unvan hava raporu değildir ve bazı topluluk unvanları parlak bölgelerdedir."
+      },
+      {
+        "question": "Bir Samanyolu görünürlük haritası gösteriyor musunuz?",
+        "answer": "Ayrı bir katman yok. Karanlık, ışık kirliliği haritasıdır. Gökyüzündeki konum, yıldız haritasıdır. İkisi birlikte yine bu gece için bir evet değildir."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "Parlak Samanyolu orta kuzey enlemlerinde ne zaman en yüksekte",
+      "caption": "Yalnızca şema. Çubuk yüksekliği, parlak gökada merkezini akşam görmenin ne kadar elverişli olmaya eğilimli olduğunu önerir. Bir fotoğraf değildir ve bir tahmin de değildir.",
+      "labels": ["Kış", "İlkbahar", "Yaz", "Sonbahar"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "Işık kirliliği olmayan gece gökyüzü nasıl görünür",
+    "metaDescription": "Daha karanlık bir gece gökyüzünün parlak bir kent gökyüzünden nasıl ayrıldığını görün, sonra yerleri ışık kirliliği haritasında karşılaştırın.",
+    "h1": "Işık kirliliği olmayan gece gökyüzü",
+    "eyebrow": "REHBER",
+    "lede": [
+      "Işık kirliliği olmayan bir gece gökyüzü, gökbilimcilerin karanlık yer derken kastettiği gökyüzüdür: Samanyolu bir ima olarak değil yapı olarak, ve bir kentin gösterdiğinden çok daha fazla yıldız. Katı anlamda ışık kirliliği olmayan bir gökyüzü seyrektir. Uydu haritaları, insanların yerleştiği neredeyse her yerde bir miktar ışık görür.",
+      "Bu sayfa o farkın sözle nasıl göründüğünü söyler. Sahte bir önce-sonra fotoğrafı göstermez."
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "Işık arttıkça gökyüzü nasıl görünür",
+        "paragraphs": [
+          "Çok karanlık bir gökyüzünde, aysız bir gecede Samanyolu belirgindir ve ufuk parlamaz. Bir banliyö gece gökyüzü genellikle parlak yıldızları ve gezegenleri tutar, sönük kuşağı kaybeder. Bir kent gökyüzü Ay’ı, en parlak yıldızları ve gri ya da turuncu bir arka planı tutar. Bunlar Bortle ölçeğinin sınıf 1’den sınıf 9’a görsel basamaklarıdır. Haritamızın sınıfı uydu ışığının sade bir okumasıdır; her seferinde dikkatli bir görsel tahminle örtüşmez.",
+          "Kasabanızdan ışık kirliliği olmasaydı gece gökyüzü nasıl görünürdü? Haritayı açın, ulaşabileceğiniz daha koyu bir lekeye tıklayın ve yaklaşık sınıfı evdeki bir tıklamayla karşılaştırın. Bu bir model karşılaştırmasıdır, iki gökyüzünün de resmi değildir."
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "“Işık kirliliği yok” ve “sıfır” kolay abartılır",
+        "paragraphs": [
+          "Işık kirliliği olmayan yerler, ışık kirliliği olmayan alanlar ve sıfır ışık kirliliği gökyüzü, insanların en karanlık parklar için kullandığı ifadelerdir. Gerçek sıfır, bu veri kümesinin onaylayabileceği bir şey değildir. Karanlık bir park bile uzakta bir gök parıltısı kubbesi görebilir. “Az” ve “en az” karşılaştırmalıdır. Karşılaştırmak için haritayı kullanın; belirlenmiş yer sayfasını yalnızca unvan için kullanın.",
+          "Yakınımda düşük ışık kirliliği, yıldız gözlemi aramasıyla aynı iştir: olduğunuz yerden başlayın, sonra yer değiştirin. Yeryüzündeki en karanlık gece gökyüzü başka bir sorudur ve bu site onu sıralamaz."
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "Merdiven bir lejanttır, fotoğraf değil",
+        "paragraphs": [
+          "Çubuklar, Klasik harita biçemiyle aynı türden ayrık renkleri kullanır; karanlık bir sınıftan parlak bir sınıfa. Işık kirliliğinin görüntüleri değildir ve el değmemiş bir gökyüzünün fotoğrafları da değildir. Sınıf tanımları gerekiyorsa Bortle ölçeği haritası yazılı ölçeği ve etkileşimli haritayı tek bir adreste tutar."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Işık kirliliği olmayan gökyüzü nasıl görünür?",
+        "answer": "Çok karanlık bir yerde, aysız ve açık bir gecede Samanyolu kolayca görünür ve yıldız alanı yoğundur. Çoğu okurun evinde bu gökyüzü yoktur. Harita, modellenmiş parlaklığın yerden yere nasıl değiştiğini gösterir."
+      },
+      {
+        "question": "Yakınımda ışık kirliliğinin en az olduğu yerler nerede?",
+        "answer": "Yıldız gözlemi sayfasında veya haritada konumunuzu kullanın. O nokta olmadan en yakın kasabayı adlandırmayız."
+      },
+      {
+        "question": "Işık kirliliği olmayan bir harita var mı?",
+        "answer": "Araç, ışık kirliliği haritasıdır. Daha koyu renkler daha az modellenmiş ışıma demektir. Onaylı sıfırı işaretleyen bir katman yoktur."
+      },
+      {
+        "question": "Bu, Bortle sayfasından nasıl farklı?",
+        "answer": "Bortle sayfası sınıf sınıf haritadır. Bu sayfa, o sınıfların manzara hakkında söylemeye çalıştığı şeyin sade dille tarifidir."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "Karanlıktan aydınlığa şematik Bortle basamakları",
+      "caption": "Bir lejant, herhangi bir gökyüzünün fotoğrafı değil. Sayılar Bortle sınıfları 1’den 9’a kadardır. Haritanın bir tıklamadaki kendi sınıfı bir yaklaşımdır.",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "Işık kirliliği nedir?",
+    "metaDescription": "Işık kirliliğinin ne olduğunu okuyun: gök parıltısı, kamaşma ve istenmeyen yere taşan ışık. Sonra yerleri karşılaştırmak için haritayı açın.",
+    "h1": "Işık kirliliği nedir?",
+    "eyebrow": "REHBER",
+    "lede": [
+      "Işık kirliliği, gece boşa giden yapay ışıktır. Gökyüzünü aydınlatır, istemeyen yerlere vurur ve yıldızları görmeyi zorlaştırır. Arama gece gökyüzü hakkındaysa, duman veya su değilse, gökyüzü kirliliği ve ışık bulaşması aynı konudur.",
+      "Bir kentin üzerindeki kirli gökyüzü gündelik örnektir. Kentteki gece gökyüzü genellikle parlak bir arka plan artı bir avuç yıldızdır. Deneyim budur. Harita, bu sitenin yerleri karşılaştırma yoludur. Bir fotoğraf albümü değildir."
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "Alışılmış örnekler",
+        "paragraphs": [
+          "Gök parıltısı, havada saçılan ışıktır; kentin üzerindeki kubbe. Kamaşma, görmeyi kesecek kadar parlak ışıktır. Işık taşması, bir mülkeye veya pencereye geçen ışıktır. Karmaşa, parlak tabelaların kalabalığıdır. Bu sayfanın kastettiği ışık kirliliği örnekleri bunlardır. Çizim bir şemadır, gerçek bir sokağın resmi değildir.",
+          "Işık kirliliği fotoğrafları, resimler veya bir galeri yayımlamayız. Bir uydu haritası bir ölçüm ürünüdür, ufka tutulmuş bir kamera değildir. Işık kirliliği görselleri için geldiyseniz desen için haritayı kullanın; başka yerde gördüğünüz bir fotoğrafı başkasının telifli resmi sayın."
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "Işık kirliliği nasıl konuşulur ve bizim gerçekte ne hesapladığımız",
+        "paragraphs": [
+          "Gökbilimciler bir gökyüzünü bazen sınır kadiriyle anlatır: bir kişinin görebildiği en sönük yıldız. Bu site modelini bir sınır kadirine çevirmez. NOAA VIIRS ışımasından başlar, Hakkında ve veriler sayfasında belgelenen sade logaritma kestirmesini uygular, sonra bunu bir Bortle sınıfına koyar. Sınır kadiriyle ölçülen ışık kirliliği başka bir gözlemdir. Sınıfımızı öyleymiş gibi alıntılamayın.",
+          "Dokuz sınıfın yazıldığı yer Bortle ölçeği haritasıdır. Ana sayfa dünya haritasıdır. Aramaya yazılan bir yıl yine bu aracı açar. Yıllık katman, veri sayfasında anlatılan bileşimdir. Onu aramadaki yıla göre yeniden adlandırmayız."
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "Azaltma yerel ve somuttur",
+        "paragraphs": [
+          "Karanlık gökyüzü programlarının tekrarladığı öğütte ışık kirliliğini azaltmak, ışığı aşağı yöneltmek, daha azını kullanmak ve beyaz bir lambanın gerekmediği yerde daha sıcak lambalar seçmek demektir. Karanlık gökyüzü aydınlatması ve karanlık gökyüzüne uygun armatürler politika ve ürün ifadeleridir. Bu site bir lambayı, bir kent yönetmeliğini veya “uygun” etiketini onaylamaz.",
+          "Işık kirliliğini tümüyle durdurmak, bu haritanın çevirebileceği bir anahtar değildir. İşe yarayan çözümler belediye ve hane kararlarıdır. Bizim işimiz uydu desenini göstermek ve ifadeyi iddiadan kısa tutmaktır."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Işık kirliliği tek cümlede nedir?",
+        "answer": "Gece gökyüzünü aydınlatan veya kurulduğu işin dışına taşan yapay ışık."
+      },
+      {
+        "question": "Gökyüzü kirliliği hava kirliliğiyle aynı şey midir?",
+        "answer": "Bu sitede gökyüzü kirliliği, gece gökyüzündeki yapay ışık demektir. Duman ve pus da ne gördüğünüzü etkiler ve onlar bu harita değildir."
+      },
+      {
+        "question": "Resimler nerede?",
+        "answer": "Karşılaştırma fotoğrafı barındırmayız. Şema türleri adlandırır. Harita uydu desenini gösterir."
+      },
+      {
+        "question": "Ölçeği nasıl görürüm?",
+        "answer": "Bortle ölçeği haritasını açın. Sınıf rehberi ve etkileşimli harita aynı adrestedir."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "Boşa giden ışığın üç biçimi",
+      "caption": "Gök parıltısı, kamaşma ve ışık taşmasının şematik çizimi. Bir fotoğraf değildir ve herhangi bir gerçek yerin önce-sonrası da değildir.",
+      "labels": ["Gök parıltısı", "Kamaşma", "Işık taşması"]
+    },
+    "toolEntry": true
+  }
+}

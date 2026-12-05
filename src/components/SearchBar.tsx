@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 export type GeocodeResult = {
   displayName: string;
@@ -20,6 +20,7 @@ export default function SearchBar({
   const [open, setOpen] = useState(false);
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const t = useTranslations("searchBar");
+  const locale = useLocale();
 
   useEffect(() => {
     const trimmed = query.trim();
@@ -29,7 +30,7 @@ export default function SearchBar({
     debounceRef.current = setTimeout(async () => {
       setLoading(true);
       try {
-        const res = await fetch(`/api/geocode?q=${encodeURIComponent(trimmed)}`);
+        const res = await fetch(`/api/geocode?q=${encodeURIComponent(trimmed)}&lang=${encodeURIComponent(locale)}`);
         const data: GeocodeResult[] = await res.json();
         setResults(data);
         setOpen(true);
@@ -43,10 +44,10 @@ export default function SearchBar({
     return () => {
       if (debounceRef.current) clearTimeout(debounceRef.current);
     };
-  }, [query]);
+  }, [query, locale]);
 
   return (
-    <div className="absolute left-4 top-4 z-10 w-full max-w-xs">
+    <div className="absolute start-4 top-4 z-10 w-full max-w-xs">
       <input
         value={query}
         onChange={(e) => {
@@ -72,7 +73,7 @@ export default function SearchBar({
               <li key={`${r.lat}-${r.lng}-${i}`}>
                 <button
                   type="button"
-                  className="block w-full px-3 py-2 text-left hover:bg-zinc-800"
+                  className="block w-full px-3 py-2 text-start hover:bg-zinc-800"
                   onClick={() => {
                     onSelect(r);
                     setQuery(r.displayName);

@@ -98,7 +98,7 @@ export default function SkyPhotoAnalyzer({ open, onOpenChange }: SkyPhotoAnalyze
       </button>
 
       {!open && (
-        <span className="pointer-events-none absolute right-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+        <span className="pointer-events-none absolute end-0 top-full z-20 mt-2 whitespace-nowrap rounded bg-zinc-800 px-2 py-1 text-xs text-zinc-100 opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
           {t("title")}
         </span>
       )}

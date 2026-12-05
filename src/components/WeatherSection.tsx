@@ -115,7 +115,7 @@ export default function WeatherSection({ days, bortleClass, sqm }: WeatherSectio
         })}
       </div>
 
-      <div className="mt-1 text-right text-[10px] text-zinc-500">{t("footer")}</div>
+      <div className="mt-1 text-end text-[10px] text-zinc-500">{t("footer")}</div>
     </div>
   );
 }

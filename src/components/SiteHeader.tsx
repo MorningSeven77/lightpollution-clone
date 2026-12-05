@@ -4,9 +4,7 @@ import { Suspense, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { usePathname, useRouter, Link } from "@/i18n/navigation";
-import { Language, LANGUAGE_META } from "@/lib/i18n/language";
-
-const LANGUAGE_ORDER: Language[] = ["zh", "en"];
+import { Language, LANGUAGE_META, LANGUAGE_ORDER } from "@/lib/i18n/language";
 
 function LanguageSwitcher() {
   const t = useTranslations("siteHeader");
@@ -49,7 +47,7 @@ function LanguageSwitcher() {
       {open && (
         <>
           <div className="fixed inset-0 z-30" onClick={() => setOpen(false)} />
-          <div className="absolute right-0 top-full z-40 mt-1 w-32 overflow-hidden rounded-md border border-white/10 bg-zinc-900 text-xs text-zinc-100 shadow-lg">
+          <div className="absolute end-0 top-full z-40 mt-1 max-h-80 w-64 overflow-y-auto rounded-md border border-white/10 bg-zinc-900 text-xs text-zinc-100 shadow-lg">
             {LANGUAGE_ORDER.map((id) => {
               const meta = LANGUAGE_META[id];
               return (
@@ -57,7 +55,7 @@ function LanguageSwitcher() {
                   key={id}
                   type="button"
                   onClick={() => switchTo(id)}
-                  className="flex w-full items-center gap-2 px-3 py-2 text-left hover:bg-zinc-800"
+                  className="flex w-full items-center gap-2 px-3 py-2 text-start hover:bg-zinc-800"
                 >
                   <span>{meta.flag}</span>
                   <span className="flex-1">{meta.label}</span>
@@ -107,13 +105,13 @@ function MorePagesMenu() {
       {open && (
         <>
           <div className="fixed inset-0 z-30" onClick={() => setOpen(false)} />
-          <div className="absolute right-0 top-full z-40 mt-1 w-64 overflow-hidden rounded-md border border-white/10 bg-zinc-900 text-xs text-zinc-100 shadow-lg">
+          <div className="absolute end-0 top-full z-40 mt-1 w-64 overflow-hidden rounded-md border border-white/10 bg-zinc-900 text-xs text-zinc-100 shadow-lg">
             {items.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="flex w-full items-center gap-2 px-3 py-2 text-left hover:bg-zinc-800"
+                className="flex w-full items-center gap-2 px-3 py-2 text-start hover:bg-zinc-800"
               >
                 <span>{item.icon}</span>
                 <span className="flex-1">{item.label}</span>
@@ -173,13 +171,13 @@ function OtherMapsMenu({ currentMapPage }: { currentMapPage?: MapFamilyPageId })
       {open && (
         <>
           <div className="fixed inset-0 z-30" onClick={() => setOpen(false)} />
-          <div className="absolute right-0 top-full z-40 mt-1 w-64 overflow-hidden rounded-md border border-white/10 bg-zinc-900 text-xs text-zinc-100 shadow-lg">
+          <div className="absolute end-0 top-full z-40 mt-1 w-64 overflow-hidden rounded-md border border-white/10 bg-zinc-900 text-xs text-zinc-100 shadow-lg">
             {items.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="flex w-full items-center gap-2 px-3 py-2 text-left hover:bg-zinc-800"
+                className="flex w-full items-center gap-2 px-3 py-2 text-start hover:bg-zinc-800"
               >
                 <span>{item.icon}</span>
                 <span className="flex-1">{labelByNamespace[item.namespace]}</span>

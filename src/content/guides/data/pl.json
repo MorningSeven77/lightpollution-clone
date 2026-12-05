@@ -1,0 +1,879 @@
+{
+  "us": {
+    "metaTitle": "Mapa zanieczyszczenia światłem USA – nocne światła Stanów Zjednoczonych",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem na Stanach Zjednoczonych. Korytarze miast i tereny wiejskie pokazują różne niebo. Strony stanów obejmują Teksas, Kalifornię, Kolorado i dziewięć innych stanów.",
+    "h1": "Mapa zanieczyszczenia światłem USA",
+    "eyebrow": "STANY ZJEDNOCZONE",
+    "lede": [
+      "To jest mapa zanieczyszczenia światłem USA: ta sama światowa warstwa nocnych świateł, otwarta na Stanach Zjednoczonych zamiast na całej planecie. Wyszukiwanie mapy zanieczyszczenia światłem USA, mapy USA w nocy albo mapy ciemnego nieba USA należy tutaj. Strona główna pozostaje światową mapą zanieczyszczenia światłem.",
+      "Ciemniejsze kolory oznaczają mniej modelowanego światła skierowanego w górę w rocznym złożeniu NOAA VIIRS. Kliknięcie daje przybliżoną klasę skali Bortle’a i wartość w stylu SQM. Żadna z tych liczb nie jest odczytem miernika przyłożonego w tym punkcie i żadna nie jest prognozą na tę noc."
+    ],
+    "sections": [
+      {
+        "id": "pattern",
+        "heading": "Co naprawdę pokazuje nocna mapa Stanów Zjednoczonych",
+        "paragraphs": [
+          "Jasne obszary idą za ludźmi. Korytarz północno-wschodni, miasta Wielkich Jezior, Floryda, pas Houston–Dallas–Austin–San Antonio w Teksasie i metropolie wybrzeża Pacyfiku niosą większość radiancji. Wnętrze Zachodu i północne równiny wyglądają na tej samej warstwie ciemniej, bo jest tam mniej świateł, a nie dlatego, że tak mówi status parku.",
+          "Nocna mapa USA w skali kraju to obraz do wstępnego przeglądu. Nie powie, jakie jest niebo nad początkiem szlaku. Przybliż albo otwórz stronę stanu i kliknij punkt, na którym naprawdę staniesz. Alaskę łatwo pominąć, gdy widok jest wyśrodkowany na 48 stanach kontynentalnych; tabela rankingu zostawia ją jako osobny wiersz."
+        ]
+      },
+      {
+        "id": "average",
+        "heading": "Dlaczego średnia krajowa słabo opisuje wizytę",
+        "paragraphs": [
+          "Większość powierzchni Stanów Zjednoczonych to nie śródmieście. Średnia ważona powierzchnią byłaby ściągnięta w stronę terenów wiejskich, więc ta strona nie zaczyna od jednej liczby krajowej. Strona rankingu i strona O stronie i danych wyjaśniają uproszczone przeliczenie nocnych świateł NOAA VIIRS. To przeliczenie nie jest odczytem miernika jakości nieba.",
+          "Jeśli chcesz miejsce, w którym staniesz, użyj mapy stanu albo katalogu parków ciemnego nieba. Te strony wymieniają miejsca DarkSky International, których współrzędne mamy, z linkiem do strony każdego miejsca."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czy to coś innego niż światowa mapa zanieczyszczenia światłem?",
+        "answer": "Tak. Strona główna to globalna mapa nocnych świateł. Ta strona otwiera się na Stanach Zjednoczonych i linkuje do stron stanów. Obie używają tej samej warstwy satelitarnej."
+      },
+      {
+        "question": "Czy mapa ciemnego nieba USA pokazuje certyfikowane parki?",
+        "answer": "Kolorowa warstwa to radiancja satelitarna. Miejsca certyfikowane to osobna warstwa kropek z naszej kopii. Strona katalogu wyjaśnia kategorie i luki."
+      },
+      {
+        "question": "Czy mogę użyć tego jako mapy świateł Stanów Zjednoczonych na jutrzejszą podróż?",
+        "answer": "Użyj jej do porównania miejsc. Chmury i Księżyc sprawdź w panelu miejsca na pełnej mapie, a strony pogodnych nocy używaj tylko jako historycznego klimatu miesięcznego, nie jako prognozy na tę noc."
+      },
+      {
+        "question": "Które stany mają własne strony?",
+        "answer": "Teksas, Kalifornia, Kolorado, Floryda, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio i Waszyngton. Pozostałe stany nadal są na tej mapie; w tym zestawie nie mają osobnej strony."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Mapa zanieczyszczenia światłem Teksasu" },
+      { "href": "/light-pollution-map/california", "label": "Mapa zanieczyszczenia światłem Kalifornii" },
+      { "href": "/light-pollution-map/colorado", "label": "Mapa zanieczyszczenia światłem Kolorado" },
+      { "href": "/light-pollution-map/florida", "label": "Mapa zanieczyszczenia światłem Florydy" },
+      { "href": "/light-pollution-map/utah", "label": "Mapa ciemnego nieba Utah" },
+      { "href": "/light-pollution-map/oregon", "label": "Mapa zanieczyszczenia światłem Oregonu" },
+      { "href": "/light-pollution-map/michigan", "label": "Mapa zanieczyszczenia światłem Michigan" },
+      { "href": "/light-pollution-map/arizona", "label": "Mapa ciemnego nieba Arizony" },
+      { "href": "/light-pollution-map/minnesota", "label": "Mapa zanieczyszczenia światłem Minnesoty" },
+      { "href": "/light-pollution-map/wisconsin", "label": "Mapa zanieczyszczenia światłem Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Mapa zanieczyszczenia światłem Ohio" },
+      { "href": "/light-pollution-map/washington", "label": "Mapa zanieczyszczenia światłem Waszyngtonu" }
+    ]
+  },
+  "texas": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Teksasu i mapa ciemnego nieba Teksasu",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Teksasu. Houston, Dallas, Austin i San Antonio tworzą jasny pas. Miejsca Big Bend i Hill Country są wymienione z linkami do ich stron DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Teksasu",
+    "eyebrow": "TEKSAS",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Teksasu to warstwa nocnych świateł otwarta na Teksasie. Mapa ciemnego nieba Teksasu to ta sama strona. Ciemne niebo Teksasu oznacza tu „gdzie warstwa satelitarna jest ciemniejsza”, a nie oznaczenie prawne.",
+      "Nocne niebo Teksasu w mieście to nie niebo w Big Bend. Kliknij punkt, z którego naprawdę skorzystasz."
+    ],
+    "sections": [
+      {
+        "id": "corridor",
+        "heading": "Jasny pas i nocne niebo Austin w Teksasie",
+        "paragraphs": [
+          "Houston, Dallas–Fort Worth, Austin i San Antonio to jasne skupisko na tej mapie. Nocne niebo nad miastem Austin w Teksasie to niebo wielkiej metropolii. Nasza kopia wymienia też społeczności Hill Country — Bee Cave, Dripping Springs, Wimberley Valley, Blanco, Fredericksburg, Horseshoe Bay, Jonestown i Liberty Hill — jako społeczności ciemnego nieba. To zapis polityki oświetleniowej. To nie zapis odczytu miernika jakości nieba i nie czyni śródmieścia Austin ciemnym miejscem.",
+          "Lakewood Village też jest w kopii, po północnej stronie obszaru Dallas. Traktuj je tak samo: otwórz stronę miejsca, a potem kliknij mapę przy pinezce."
+        ]
+      },
+      {
+        "id": "west",
+        "heading": "Zachodni Teksas i wpisy z równin",
+        "paragraphs": [
+          "Dalej na zachód warstwa jest na ogół ciemniejsza. W tej kopii Big Bend National Park to park z rokiem wyznaczenia 2012, obok Big Bend Ranch State Park, Black Gap Wildlife Management Area, Devils River State Natural Area — Del Norte Unit oraz Greater Big Bend International Dark Sky Reserve. Nazwa rezerwatu mówi, że jest międzynarodowy; współrzędna, którą przechowujemy, leży w Teksasie. Granicą jest strona miejsca, nie to zdanie.",
+          "Caprock Canyons State Park i Copper Breaks State Park to wpisy z równin, nie Big Bend. Enchanted Rock, South Llano River, Milton Reimers Ranch, UBarU i Lyndon B. Johnson National Historical Park leżą w Hill Country, bliżej świateł Austin niż Big Bend. Odległość znaczy więcej niż wspólny stan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Gdzie kliknąć, żeby odczytać ciemne niebo Teksasu?",
+        "answer": "Kliknij początek szlaku albo pinezkę parku, nie najbliższe miasto. Odczyt w Austin nie opisuje Big Bend, a wyznaczenie społeczności nie opisuje nieba."
+      },
+      {
+        "question": "Czy Big Bend jest certyfikowany w tej kopii?",
+        "answer": "Big Bend National Park jest zapisany jako park z rokiem 2012, a link prowadzi do strony miejsca DarkSky International. Aktualny status i dostęp potwierdź tam oraz w National Park Service. Nie publikujemy zmierzonego SQM dla tego parku."
+      },
+      {
+        "question": "Czy ta strona szereguje miasta Teksasu?",
+        "answer": "Nie. Nie ma strony miasta ani zmyślonego wyniku miasta. Mapa jest miejscem odczytu."
+      },
+      {
+        "question": "Czy to powie, czy dziś w Teksasie jest pogodnie?",
+        "answer": "Nie. Strona pogodnych nocy to historyczny klimat miesięczny. Krótkoterminowe informacje o chmurach i Księżycu są w panelu miejsca po kliknięciu punktu i nadal nie są gwarancją."
+      }
+    ],
+    "related": []
+  },
+  "california": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Kalifornii i mapa ciemnego nieba",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Kalifornii. Miasta wybrzeża od San Diego po Bay Area to jasna strona. Death Valley, Joshua Tree i Anza-Borrego są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Kalifornii",
+    "eyebrow": "KALIFORNIA",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Kalifornii otwiera się na Kalifornii. Mapa ciemnego nieba Kalifornii to ten sam widok. Metropolie wybrzeża Pacyfiku to jasna część stanu. Parki pustynne to inne kliknięcie."
+    ],
+    "sections": [
+      {
+        "id": "coast",
+        "heading": "Metropolie wybrzeża a pustynie w głębi lądu",
+        "paragraphs": [
+          "Los Angeles, Bay Area, San Diego i miasta Central Valley odpowiadają za większość radiancji, którą widać w widoku całego stanu. Ciemny odczyt nie pojawi się od przesuwania po tych kotlinach. Trzeba z nich wyjechać.",
+          "W tej kopii pinezki parków i społeczności Kalifornii to Anza-Borrego Desert State Park (brak zapisanego roku wyznaczenia), Borrego Springs (społeczność, 2009), Death Valley National Park (park, 2013), Joshua Tree National Park (park, 2017) i Julian (społeczność, 2021). Great Basin National Park nie jest na tej liście; jego współrzędna leży w Nevadzie."
+        ]
+      },
+      {
+        "id": "use",
+        "heading": "Jak czytać pinezkę",
+        "paragraphs": [
+          "Borrego Springs i Julian to wyznaczenia społeczności obok parków pustynnych. Rekord społeczności to polityka oświetleniowa. Death Valley i Joshua Tree są zapisane jako parki. Anza-Borrego ma kategorię parku i pusty rok w naszej kopii, więc ta strona go nie wymyśla.",
+          "Kliknij pinezkę, aby dostać przybliżoną klasę. Zasady parku, zamknięcia dróg i opłaty są na stronie zarządcy terenu, nie tutaj. Strona stanu nie podaje średniego SQM Kalifornii."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dlaczego mapa ciemnego nieba Kalifornii jest tak jasna wzdłuż wybrzeża?",
+        "answer": "Bo satelita widzi miasta wybrzeża. Ciemność na tej mapie jest w głębi lądu i na pustyniach, a odczytem jest tylko kliknięcie w rzeczywistym punkcie."
+      },
+      {
+        "question": "Czy każdy park pustynny jest wymieniony?",
+        "answer": "Tylko miejsca obecne w naszej kopii DarkSky International. Brak nie jest dowodem, że park nie ma ciemnego nieba. Znaczy, że nie nazwiemy go wyznaczonym."
+      },
+      {
+        "question": "Czy Julian albo Borrego Springs gwarantują ciemne niebo?",
+        "answer": "Nie. To rekordy społeczności. Użyj mapy przy pinezce i powiązanej strony miejsca."
+      },
+      {
+        "question": "Gdzie jest mapa świata?",
+        "answer": "Strona główna to mapa świata. Ta strona to tylko kadr Kalifornii."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Mapa zanieczyszczenia światłem Oregonu" },
+      { "href": "/light-pollution-map/arizona", "label": "Mapa ciemnego nieba Arizony" }
+    ]
+  },
+  "colorado": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Kolorado i nocne niebo Kolorado",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Kolorado dla nocnego nieba stanu. Front Range, w tym Denver, to jasny korytarz. Zachodnie parki i miasta są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Kolorado",
+    "eyebrow": "KOLORADO",
+    "lede": [
+      "Ta strona to mapa zanieczyszczenia światłem Kolorado, dla zapytania o niebo Kolorado albo nocne niebo Kolorado, które naprawdę dotyczy oświetlenia na zewnątrz. Ciemne niebo Kolorado i mapa ciemnego nieba Kolorado też prowadzą tutaj. To nie jest strona pogody ani mapa gwiazd."
+    ],
+    "sections": [
+      {
+        "id": "front-range",
+        "heading": "Front Range to jasna część nieba Kolorado",
+        "paragraphs": [
+          "Denver, Boulder i Colorado Springs leżą na Front Range i ten korytarz jest jasnym kręgosłupem stanu na tej warstwie. Nocne niebo w Kolorado, którego chcesz do Drogi Mlecznej, zwykle nie jest niebem nad śródmieściem Denver. Osoby szukające miejsc do oglądania gwiazd wokół Denver powinny traktować miasto jako punkt startu i kliknąć cel na zachód albo na równinach, a potem odczytać ten punkt.",
+          "Miasta w kopii nadal mogą być społecznościami wewnątrz albo blisko oświetlonych obszarów. Breckenridge i Old Snowmass to rekordy społeczności. Rok wyznaczenia nie jest pomiarem nieba."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Wpisy z dala od Front Range",
+        "paragraphs": [
+          "Ta kopia obejmuje Black Canyon of the Gunnison, Curecanti, Great Sand Dunes, Mesa Verde, Florissant Fossil Beds, Browns Canyon, Chimney Rock, Gunnison Gorge i Dinosaur National Monument oraz społeczności takie jak Westcliffe i Silver Cliff, Crestone, Norwood, Nucla and Naturita, Ridgway i Paonia. Zapisana pinezka Dinosaur National Monument leży w Kolorado; sam pomnik sięga też do Utah, więc użyj strony miejsca, żeby ustalić, którą stronę odwiedzasz.",
+          "Jackson Lake State Park jest po stronie równin Front Range, bliżej korytarza niż wpisy zachodnie. Nie traktuj każdej pinezki Kolorado jako równie ciemnej. Kliknij każdą."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Co to mówi o nocnym niebie w Kolorado?",
+        "answer": "Pokazuje modelowane światło na zewnątrz, nie fotografię nieba Kolorado. Front Range jest jasny. Wiele zapisanych pinezek parków jest w górach i na południu."
+      },
+      {
+        "question": "Czy Denver jest miastem ciemnego nieba w tym zestawie danych?",
+        "answer": "Nie. Denver nie jest miejscem wyznaczonym w naszej kopii. To jasna metropolia na warstwie satelitarnej."
+      },
+      {
+        "question": "Czy Westcliffe i Silver Cliff są tym samym co park dzikiej przyrody?",
+        "answer": "Są zapisane jako społeczność, rok 2015. To rekord polityki oświetleniowej. Przeczytaj stronę miejsca, zanim zaplanujesz tam noc."
+      },
+      {
+        "question": "Dokąd trafiają wyszukiwania miejsc do oglądania gwiazd w Kolorado?",
+        "answer": "Strona najlepszych miejsc to wyszukiwanie w pobliżu, także dla zapytań o Kolorado i Denver. Ta strona to mapa stanu, którą te zapytania mogą otworzyć w następnym kroku."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Mapa ciemnego nieba Utah" },
+      { "href": "/best-places-to-stargaze", "label": "Miejsca do oglądania gwiazd, w tym Kolorado i Denver" }
+    ]
+  },
+  "florida": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Florydy i ciemne niebo Florydy",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Florydy. Miami, Tampa, Orlando i Jacksonville skupiają większość świateł. Kissimmee Prairie i Big Cypress są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Florydy",
+    "eyebrow": "FLORYDA",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Florydy to widok ciemnego nieba Florydy na tej samej warstwie satelitarnej. Półwysep jest jasny, bo miasta ciągną się wzdłuż obu wybrzeży i przez korytarz w głębi lądu. Ciemne niebo na Florydzie, na tej mapie, to konkretne kliknięcie w głębi lądu albo w obszarze chronionym, a nie cecha całego stanu."
+    ],
+    "sections": [
+      {
+        "id": "peninsula",
+        "heading": "Gdzie półwysep jest jasny",
+        "paragraphs": [
+          "Miami–Fort Lauderdale, Tampa Bay, Orlando i Jacksonville to duże jasne obszary. Wyspy barierowe, które za dnia wyglądają na puste, nadal mogą leżeć w łunie metropolii. Nie czytaj powiększenia całego stanu jako „Floryda albo jest ciemna, albo nie”."
+        ]
+      },
+      {
+        "id": "kissimmee",
+        "heading": "Kissimmee Prairie i pozostałe rekordy Florydy",
+        "paragraphs": [
+          "Nasza kopia ma trzy miejsca na Florydzie. Kissimmee Prairie Preserve State Park to park, rok 2016. Big Cypress National Preserve to park, rok 2016. Groveland to społeczność, rok 2023, i leży po stronie Orlando, więc etykieta społeczności nie jest tam twierdzeniem o dziczy.",
+          "Kissimmee Prairie to miejsce, o które chodzi ludziom przy nazwie ciemnego nieba tego obszaru chronionego. Zapisujemy kategorię i rok i linkujemy do strony DarkSky International. Nie zapisujemy godzin bram, zamknięć z powodu wypalania ani zmierzonego SQM. Stephen C. Foster State Park w tym teście współrzędnych leży w Georgii, więc nie jest wymieniony jako Floryda."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czy Floryda jest stanem ciemnego nieba?",
+        "answer": "Mapa mówi nie dla wielkich metropolii i nie mówi nic automatycznie o obszarze chronionym. Otwórz Kissimmee Prairie albo Big Cypress i kliknij."
+      },
+      {
+        "question": "Co jest wymienione dla ciemnego nieba Florydy?",
+        "answer": "Kissimmee Prairie Preserve State Park, Big Cypress National Preserve i społeczność Groveland. To cały zestaw Florydy w tej kopii."
+      },
+      {
+        "question": "Czy preria będzie pogodna w ten weekend?",
+        "answer": "Ta strona nie potrafi tego powiedzieć. Przed podróżą użyj prognozy. Nasza strona pogodnych nocy to tylko historyczny udział pogodnych nocy według miesiąca."
+      },
+      {
+        "question": "Dlaczego mapa jest tak jasna przy powiększeniu całego stanu?",
+        "answer": "Światło miast pokrywa dużą część niewielkiego półwyspu. Przybliż, zanim ocenisz punkt."
+      }
+    ],
+    "related": []
+  },
+  "utah": {
+    "metaTitle": "Mapa ciemnego nieba Utah i mapa zanieczyszczenia światłem",
+    "metaDescription": "Otwórz mapę ciemnego nieba Utah. Wasatch Front to jasny pas. Parki kanionów, w tym Natural Bridges, są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa ciemnego nieba Utah",
+    "eyebrow": "UTAH",
+    "lede": [
+      "Ta mapa ciemnego nieba Utah jest też mapą zanieczyszczenia światłem Utah. Oba sformułowania to jedno narzędzie. Północne Utah wzdłuż Wasatch Front to miejsce, gdzie światła się gromadzą. Południowy i wschodni kraj kanionów to miejsce, gdzie leży większość pinezek parków w naszej kopii."
+    ],
+    "sections": [
+      {
+        "id": "wasatch",
+        "heading": "Wasatch Front a płaskowyż Kolorado",
+        "paragraphs": [
+          "Salt Lake City, społeczności na północ i południe od niego oraz Utah Valley to jasny pas. Antelope Island, East Canyon, Jordanelle, Rockport, Steinaker i Timpanogos Cave są w tej kopii i leżą bliżej tego pasa niż parki południowe. Timpanogos Cave jest zapisany jako miejskie miejsce nocnego nieba, rok 2020, a nie jako odległy park. Snow Canyon jest zapisany jako miejski, rok 2025.",
+          "Pinezka blisko metropolii to rekord wyznaczenia. Kliknij ją, zanim założysz, że niebo odpowiada parkowi kanionu."
+        ]
+      },
+      {
+        "id": "canyons",
+        "heading": "Parki kanionów w kopii",
+        "paragraphs": [
+          "Natural Bridges National Monument to park z rokiem 2007, najwcześniejszy rok parku zapisany dla Utah w tej kopii. Arches, Bryce Canyon, Canyonlands, Capitol Reef i Zion to parki z późniejszymi latami. Tak samo Cedar Breaks, Dead Horse Point, Goblin Valley, Goosenecks, Hovenweep, Rainbow Bridge (sanktuarium) i Fremont Indian State Park. Pinezka Hovenweep leży w Utah; pomnik jest przy granicy z Kolorado, więc sprawdź, którą jednostkę odwiedzasz.",
+          "Moab, Bluff, Springdale, Torrey, Helper i Castle Valley to społeczności. Rok społeczności Moab w tej kopii to 2024. Miasto leży obok parków kanionów i obok własnych świateł. Etykieta nie jest pomiarem nieba."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Jaki jest najstarszy rok parku Utah w tej kopii?",
+        "answer": "Natural Bridges National Monument jest zapisany jako 2007. To fakt o naszej kopii katalogu, nie bieżący audyt."
+      },
+      {
+        "question": "Czy długa lista znaczy, że cały stan jest ciemny?",
+        "answer": "Nie. Wasatch Front jest jasny. Lista to wyznaczenia i kilka z nich jest blisko miast."
+      },
+      {
+        "question": "Czy pusty rok to błąd?",
+        "answer": "Antelope Island nie ma roku w tej kopii. Zostawiamy puste pole zamiast je uzupełniać."
+      },
+      {
+        "question": "Gdzie sprawdzić dostęp?",
+        "answer": "Na powiązanej stronie DarkSky International i u zarządcy terenu. Ta mapa nie wie, czy droga jest otwarta."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/arizona", "label": "Mapa ciemnego nieba Arizony" },
+      { "href": "/light-pollution-map/colorado", "label": "Mapa zanieczyszczenia światłem Kolorado" }
+    ]
+  },
+  "oregon": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Oregonu i ciemne niebo Oregonu",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Oregonu. Dolina Willamette to jasny korytarz. Oregon Outback i parki wysokiej pustyni są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Oregonu",
+    "eyebrow": "OREGON",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Oregonu to strona ciemnego nieba Oregonu. Portland i dolina Willamette trzymają najjaśniejszy pas stanu. Na wschód od Gór Kaskadowych warstwa jest na ogół ciemniejsza, dlatego wpisy wysokiej pustyni nie są wymienne z odczytem z Portland."
+    ],
+    "sections": [
+      {
+        "id": "valley",
+        "heading": "Dolina Willamette i wysoka pustynia",
+        "paragraphs": [
+          "Portland, Salem i Eugene wyznaczają jasną dolinę w widoku całego stanu. Wyszukiwanie ciemnego nieba Oregonu, które zaczyna się w Portland, potrzebuje celu, a nie koloru po oddaleniu.",
+          "W tej kopii miejsca to Antelope (społeczność, 2024), Cottonwood Canyon State Park (park, 2024), Oregon Caves National Monument and Preserve (park, 2024), Oregon Outback (sanktuarium, 2024), Prineville Reservoir State Park (park, 2021) i Sisters (społeczność, 2025). Współrzędna Cottonwood Canyon leży w Oregonie, nie w Waszyngtonie."
+        ]
+      },
+      {
+        "id": "outback",
+        "heading": "Czym jest rekord Oregon Outback",
+        "paragraphs": [
+          "Oregon Outback jest zapisany jako sanktuarium, nie jako park i nie jako obietnica, że każdy fragment terenu na wschód od Gór Kaskadowych jest równie ciemny. Sisters to społeczność na zachód od pinezki tego sanktuarium, bliżej regionu Bend na mapie. Kliknij każdą pinezkę osobno.",
+          "Nie publikujemy zmierzonego SQM dla żadnego z nich i nie opisujemy stanu dróg w Outback."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czy mapa ciemnego nieba Oregonu to tylko Outback?",
+        "answer": "Mapa to cały stan. Outback to jeden rekord sanktuarium. Dolina to jasna część."
+      },
+      {
+        "question": "Dlaczego kilka lat to 2024?",
+        "answer": "To rok wyznaczenia zapisany przy tych wierszach. To nie data obserwacji."
+      },
+      {
+        "question": "Czy Sisters znaczy, że miasto ma niebo dziczy?",
+        "answer": "Nie. Sisters to rekord społeczności. Przeczytaj stronę miejsca i kliknij mapę."
+      },
+      {
+        "question": "Czy na tej liście Oregonu jest park Waszyngtonu?",
+        "answer": "Nie. Własna strona Waszyngtonu wyjaśnia, że ta kopia nie ma pinezki wewnątrz tego stanu."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/washington", "label": "Mapa zanieczyszczenia światłem Waszyngtonu" },
+      { "href": "/light-pollution-map/california", "label": "Mapa zanieczyszczenia światłem Kalifornii" }
+    ]
+  },
+  "michigan": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Michigan i mapa ciemnego nieba Michigan",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Michigan. Detroit i południe Dolnego Półwyspu to jasny obszar. Headlands, Keweenaw, Beaver Island i Dr. T.K. Lawless County Park są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Michigan",
+    "eyebrow": "MICHIGAN",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Michigan to mapa ciemnego nieba Michigan dla tej samej warstwy. Południe Dolnego Półwyspu, zwłaszcza wokół Detroit, to jasny region. Górny Półwysep i północno-zachodni czubek Dolnego Półwyspu to miejsca, gdzie trzeba szukać ciemniejszego kliknięcia."
+    ],
+    "sections": [
+      {
+        "id": "south",
+        "heading": "Południowe miasta to nie Górny Półwysep",
+        "paragraphs": [
+          "Detroit, Ann Arbor, Lansing, Grand Rapids i południowe korytarze autostrad dominują w radiancji. Odczyt tam nie opisuje Keweenaw.",
+          "Miejsca z obszaru Chicago, takie jak Palos Preserves, w teście wielokąta wypadają w Illinois, więc nie są wpisami Michigan, choć na mapie regionalnej leżą blisko."
+        ]
+      },
+      {
+        "id": "pins",
+        "heading": "Cztery rekordy Michigan w tej kopii",
+        "paragraphs": [
+          "Headlands to park, rok 2011, na północno-zachodnim czubku Dolnego Półwyspu. Dr. T.K. Lawless County Park to park, rok 2019, na południu. Keweenaw Dark Sky Park to park, rok 2022, na półwyspie Keweenaw. Beaver Island State Wildlife Research Area to sanktuarium, rok 2024.",
+          "Cztery rekordy to nie plan wycieczki. Zasady dostępu się różnią, a Beaver Island to wyspa. Ta strona nie opisuje promów, sezonów ani zmierzonego nieba."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ile miejsc Michigan jest w kopii?",
+        "answer": "Cztery: Headlands, Dr. T.K. Lawless County Park, Keweenaw Dark Sky Park i Beaver Island State Wildlife Research Area."
+      },
+      {
+        "question": "Czy Headlands jest tym samym rodzajem miejsca co rozporządzenie społeczności?",
+        "answer": "Jest zapisany jako park. Południowe miasta metropolii w ogóle nie są na liście Michigan."
+      },
+      {
+        "question": "Czy to obejmuje Door County?",
+        "answer": "Nie. Pinezka Newport State Park leży w Wisconsin. Jest na stronie Wisconsin."
+      },
+      {
+        "question": "Czy mapa powie, czy na Górnym Półwyspie jest pogodnie?",
+        "answer": "Może pokazać modelowane światło. Chmury to inny zestaw danych, a strona pogodnych nocy to historia klimatu."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Mapa zanieczyszczenia światłem Wisconsin" },
+      { "href": "/light-pollution-map/ohio", "label": "Mapa zanieczyszczenia światłem Ohio" }
+    ]
+  },
+  "arizona": {
+    "metaTitle": "Mapa ciemnego nieba Arizony i mapa zanieczyszczenia światłem",
+    "metaDescription": "Otwórz mapę ciemnego nieba Arizony. Phoenix i Tucson to jasne kotliny. Flagstaff oraz parki kanionów i pustyni są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa ciemnego nieba Arizony",
+    "eyebrow": "ARIZONA",
+    "lede": [
+      "Ta mapa ciemnego nieba Arizony to mapa zanieczyszczenia światłem Arizony. Phoenix i Tucson to jasne kotliny. Płaskowyż Kolorado i południowe pustynie to inne kliknięcia. Flagstaff jest w kopii jako społeczność, a nie jako twierdzenie, że całe miasto odpowiada parkowi kanionu."
+    ],
+    "sections": [
+      {
+        "id": "flagstaff",
+        "heading": "Rekord Flagstaff i czym nie jest",
+        "paragraphs": [
+          "Flagstaff w Arizonie jest zapisany jako społeczność ciemnego nieba z rokiem wyznaczenia 2001, najwcześniejszym rokiem w dowolnym wierszu Arizony w tej kopii. Flagstaff Area National Monuments to osobny wiersz parku, rok 2016. Ludzie szukają Flagstaff jako miasta ciemnego nieba z powodu tego rekordu społeczności. Rekord to wyznaczenie oświetleniowe. To nie SQM, które zmierzyliśmy w śródmieściu, i nie opisuje Phoenix.",
+          "Sedona, Camp Verde, Cottonwood, Big Park / Village of Oak Creek, Fountain Hills, Bisbee i Tubac też są społecznościami. Fountain Hills i Apache Junction leżą w kotlinie Phoenix. Wiersz Apache Junction to miejskie miejsce nocnego nieba, rok 2026, dla kompleksu miejskiego. To mały obiekt, nie ciemny region."
+        ]
+      },
+      {
+        "id": "parks",
+        "heading": "Wiersze parków w kopii",
+        "paragraphs": [
+          "Grand Canyon National Park (2016), Grand Canyon-Parashant (2014), Petrified Forest (2018), Chiricahua (2021), Organ Pipe Cactus (2026), Oracle State Park (2014), Kartchner Caverns (2017), Pipe Spring (2021) i Tumacácori (2018) to wiersze parków. Saguaro National Park jest zapisany jako miejskie miejsce nocnego nieba, rok 2023, a nie jako kategoria parku. Pokazujemy zapisaną kategorię zamiast ją „poprawiać”.",
+          "Rok Organ Pipe w tej kopii to 2026. Traktuj każdy rok jako pole katalogu, a potem potwierdź go na powiązanej stronie, zanim go powtórzysz."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czy Flagstaff jest wymieniony jako miasto ciemnego nieba?",
+        "answer": "Kopia wymienia Flagstaff jako społeczność ciemnego nieba, rok 2001. „Miasto” w wyszukiwaniu zwykle oznacza tę kategorię społeczności. Nie dodajemy rankingu ani zmierzonego nieba."
+      },
+      {
+        "question": "Dlaczego Saguaro nie jest w kategorii parku?",
+        "answer": "Bo kopia mówi, że to miejsce miejskie. Oficjalna strona miejsca jest miejscem, gdzie rozstrzyga się brzmienie."
+      },
+      {
+        "question": "Czy pinezka Grand Canyon znaczy, że cały park ma jedną klasę?",
+        "answer": "Nie. Park jest duży. Kliknij punkt widokowy, z którego skorzystasz. Obiekty na South Rim i odległe punkty po stronie północnej to nie ten sam piksel."
+      },
+      {
+        "question": "Czy wpisy z Phoenix to ciemne miejsca?",
+        "answer": "Fountain Hills i Apache Junction to wyznaczenia wewnątrz jasnej kotliny. Czytaj je jako rekordy polityki."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/utah", "label": "Mapa ciemnego nieba Utah" },
+      { "href": "/light-pollution-map/california", "label": "Mapa zanieczyszczenia światłem Kalifornii" }
+    ]
+  },
+  "minnesota": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Minnesoty",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Minnesoty. Twin Cities to jasny rdzeń. Boundary Waters i Voyageurs są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Minnesoty",
+    "eyebrow": "MINNESOTA",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Minnesoty otwiera się na Minnesocie. Twin Cities to jasny rdzeń; Duluth i miasta regionalne to mniejsze jasne plamy. Północ to miejsce, gdzie leżą dwa rekordy wyznaczone w tej kopii."
+    ],
+    "sections": [
+      {
+        "id": "north",
+        "heading": "Dwa rekordy północne i jeden kanadyjski park, który nie jest Minnesotą",
+        "paragraphs": [
+          "Boundary Waters Canoe Area Wilderness jest zapisany jako sanktuarium, rok 2020. Voyageurs National Park jest zapisany jako park, rok 2020. To wiersze Minnesoty.",
+          "Quetico Provincial Park jest w szerszym zestawie danych, a jego współrzędna leży w Ontario. To nie wpis Minnesoty. Jeśli przekraczasz granicę, to inny zarządca parku i inna strona w katalogu."
+        ]
+      },
+      {
+        "id": "cities",
+        "heading": "Nie przenoś odczytu z Twin Cities na północ",
+        "paragraphs": [
+          "Kliknięcie w Minneapolis albo St. Paul opisuje tę kotlinę. Nie opisuje jeziora w Boundary Waters. Dzicz też nie jest „zerowym światłem” dzięki etykiecie sanktuarium. Kliknij obszar, na którym będziesz biwakować, i pamiętaj, że zorza, chmury i Księżyc są osobne od tej warstwy."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ile miejsc Minnesoty jest wymienionych?",
+        "answer": "Dwa: Boundary Waters Canoe Area Wilderness i Voyageurs National Park."
+      },
+      {
+        "question": "Czy Boundary Waters to na tej stronie zmierzone miejsce klasy Bortle’a 1?",
+        "answer": "Nie. Nie publikujemy dla niego zmierzonej klasy. Mapa poda przybliżoną wartość w punkcie, który klikniesz."
+      },
+      {
+        "question": "Po co wspominać Quetico?",
+        "answer": "Bo łatwo połączyć je z Boundary Waters, a w tym teście współrzędnych nie leży w Minnesocie."
+      },
+      {
+        "question": "Czy ta strona podaje średnią Minnesoty?",
+        "answer": "Nie. Nie obliczyliśmy średniej stanu. Tabela krajowa jest ważona powierzchnią i jest wyjaśniona na stronie USA."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/wisconsin", "label": "Mapa zanieczyszczenia światłem Wisconsin" }
+    ]
+  },
+  "wisconsin": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Wisconsin",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Wisconsin. Milwaukee i Madison to jasne metropolie. Newport State Park w Door County jest wymieniony ze swoją stroną DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Wisconsin",
+    "eyebrow": "WISCONSIN",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Wisconsin otwiera się na Wisconsin. Południowy wschód, wokół Milwaukee, i obszar Madison to jasna strona. Północ jest ciemniejsza na warstwie satelitarnej, ale ta kopia zawiera tylko jedno miejsce wyznaczone w stanie."
+    ],
+    "sections": [
+      {
+        "id": "newport",
+        "heading": "Newport State Park to jedyny rekord w stanie",
+        "paragraphs": [
+          "Newport State Park jest zapisany jako park, rok 2017. Jego współrzędna leży w Door County w Wisconsin. To jedyny wiersz Wisconsin. Headlands i Keweenaw są w Michigan. Nie pożyczamy ich, żeby ta strona wyglądała pełniej.",
+          "Door County to nie Milwaukee. Noc planowaną w Newport trzeba odczytać w Newport. Zasady dostępu do parku są na stronie zarządcy terenu i na powiązanej stronie miejsca."
+        ]
+      },
+      {
+        "id": "south",
+        "heading": "Południowy wschód to niebo metropolii",
+        "paragraphs": [
+          "Milwaukee, Racine, Kenosha i Madison to zwykłe jasne miasta na tej warstwie. Hrabstwa wiejskie między nimi a Door County nie są automatycznie wyznaczone i nie są automatycznie ciemne. Kliknij hrabstwo, o które ci chodzi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dlaczego lista Wisconsin jest tak krótka?",
+        "answer": "Bo kopia ma jedną współrzędną Wisconsin. Krótka lista jest uczciwą listą."
+      },
+      {
+        "question": "Czy Door County jest ciemne wszędzie?",
+        "answer": "Nie. Newport to jeden park. Reszta półwyspu nadal wymaga kliknięcia, a światła miasteczek nadal się liczą."
+      },
+      {
+        "question": "Czy zobaczę tam Drogę Mleczną?",
+        "answer": "Ta strona tego nie obiecuje. Ciemność, chmury i Księżyc muszą współgrać. Przewodnik o Drodze Mlecznej wyjaśnia różnicę."
+      },
+      {
+        "question": "Gdzie jest lista Michigan?",
+        "answer": "Na mapie zanieczyszczenia światłem Michigan, która ma własne cztery rekordy."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Mapa zanieczyszczenia światłem Michigan" },
+      { "href": "/light-pollution-map/minnesota", "label": "Mapa zanieczyszczenia światłem Minnesoty" }
+    ]
+  },
+  "ohio": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Ohio",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Ohio. Cleveland, Columbus i Cincinnati pokrywają światłem większość stanu. Geauga Observatory Park i Fry Family Park są wymienione ze swoimi stronami DarkSky.",
+    "h1": "Mapa zanieczyszczenia światłem Ohio",
+    "eyebrow": "OHIO",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Ohio otwiera się na stanie z trzema dużymi metropoliami i wieloma miastami między nimi. Cleveland, Columbus i Cincinnati to jasne kotwice. Wyszukiwanie ciemnego nieba w Ohio to zwykle szukanie enklawy, a nie pustego stanu."
+    ],
+    "sections": [
+      {
+        "id": "metros",
+        "heading": "Trzy metropolie i ziemia między nimi",
+        "paragraphs": [
+          "Warstwa satelitarna nad Ohio jest plamista, a nie podzielona na jedną dziką połowę i jedną miejską. Autostrady i siedziby hrabstw rozprowadzają radiancję. Południowo-wschodnie Ohio jest często mniej jasną częścią widoku całego stanu, a „mniej jasne” nadal jest kliknięciem, nie klasą, którą przypisujemy regionowi."
+        ]
+      },
+      {
+        "id": "two",
+        "heading": "Dwa rekordy, różne kategorie",
+        "paragraphs": [
+          "Geauga Observatory Park jest zapisany jako park, rok 2011, na wschód od Cleveland. Fry Family Park jest zapisany jako miejskie miejsce nocnego nieba, rok 2021. Miejskie miejsce nocnego nieba może być dobrym projektem oświetleniowym wewnątrz miasta. To nie odległe niebo. Nie dodajemy innych obserwatoriów Ohio, których nie ma w kopii."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czy Ohio jest za jasne, żeby w ogóle otwierać mapę?",
+        "answer": "Nie. Różnice między śródmieściem a hrabstwem wiejskim nadal widać. Są tylko mniejsze niż różnice w Utah albo w zachodnim Teksasie."
+      },
+      {
+        "question": "Jakie miejsca są wymienione?",
+        "answer": "Geauga Observatory Park i Fry Family Park. To pełny zestaw Ohio w tej kopii."
+      },
+      {
+        "question": "Czy dodacie stronę miasta dla Cleveland albo Columbus?",
+        "answer": "Nie w tym zestawie. Wyszukaj miasto na mapie i odczytaj punkt."
+      },
+      {
+        "question": "Czy rok Geauga to pomiar?",
+        "answer": "Nie. 2011 to rok wyznaczenia zapisany przy wierszu."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/michigan", "label": "Mapa zanieczyszczenia światłem Michigan" }
+    ]
+  },
+  "washington": {
+    "metaTitle": "Mapa zanieczyszczenia światłem Waszyngtonu",
+    "metaDescription": "Otwórz mapę zanieczyszczenia światłem Waszyngtonu. Miasta Puget Sound to jasna strona. Ta lista nie ma miejsca DarkSky International, którego pinezka leży wewnątrz stanu.",
+    "h1": "Mapa zanieczyszczenia światłem Waszyngtonu",
+    "eyebrow": "WASZYNGTON",
+    "lede": [
+      "Ta mapa zanieczyszczenia światłem Waszyngtonu otwiera się na stanie Waszyngton, nie na Waszyngtonie, D.C. Seattle, Tacoma i reszta Puget Sound to jasna strona. Półwysep Olympic i kraj na wschód od Gór Kaskadowych wyglądają ciemniej na tej samej warstwie. Ciemniej nie znaczy wyznaczenie."
+    ],
+    "sections": [
+      {
+        "id": "gap",
+        "heading": "W tej kopii żadna pinezka wyznaczenia nie leży wewnątrz stanu",
+        "paragraphs": [
+          "Sprawdziliśmy każdą współrzędną miejsca w naszej kopii DarkSky International względem wielokątów stanów. Żadna nie leży w Waszyngtonie. Cottonwood Canyon State Park jest w Oregonie. Nie wymyślimy wyznaczenia Olympic albo Mount Rainier, żeby wypełnić lukę.",
+          "Jeśli wyznaczenie dodano po zapisaniu tej kopii, tutaj go zabraknie. Dla wszystkiego nowszego użyj powiązanej organizacji, a mapy używaj do wzorca światła niezależnie od tego."
+        ]
+      },
+      {
+        "id": "pattern",
+        "heading": "Jak i tak użyć mapy",
+        "paragraphs": [
+          "Kliknij początek szlaku albo brzeg, o który ci chodzi. Kliknięcie w Seattle opisuje Seattle. Kliknięcie na zewnętrznym wybrzeżu Olympic opisuje ten piksel, nadal jako model, nadal bez obietnicy co do chmur. Sąsiednia strona Oregonu ma Outback i pozostałe wiersze Oregonu, jeśli porównujesz Północny Zachód.",
+          "Góry Kaskadowe wpływają na pogodę bardziej niż na ten produkt satelitarny. Strona klimatu pogodnych nocy to historyczne narzędzie chmur. To nie prognoza na weekend."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czy naprawdę nie ma parków ciemnego nieba w Waszyngtonie?",
+        "answer": "Ta kopia nie ma żadnego, którego współrzędne leżą w stanie. To nie twierdzenie o przyszłości i nie twierdzenie, że wiejski Waszyngton jest jasny."
+      },
+      {
+        "question": "Dlaczego stan nadal ma stronę?",
+        "answer": "Bo wzorzec światła jest prawdziwy i mapę można wyśrodkować poprawnie. Pusta lista wyznaczeń jest częścią strony, a nie powodem, żeby zmyślać wpisy."
+      },
+      {
+        "question": "Czy to Waszyngton, D.C.?",
+        "answer": "Nie. Widok to stan na północno-zachodnim Pacyfiku."
+      },
+      {
+        "question": "Gdzie są najbliższe wymienione miejsca?",
+        "answer": "Na mapie zanieczyszczenia światłem Oregonu. Nie traktuj ich jako parków Waszyngtonu."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/oregon", "label": "Mapa zanieczyszczenia światłem Oregonu" }
+    ]
+  },
+  "parks": {
+    "metaTitle": "Parki, rezerwaty, sanktuaria i społeczności ciemnego nieba",
+    "metaDescription": "Przeglądaj parki ciemnego nieba, rezerwaty, sanktuaria, społeczności i miejskie miejsca nocnego nieba na mapie świata. Każda nazwa linkuje do swojej strony DarkSky International.",
+    "h1": "Parki ciemnego nieba",
+    "eyebrow": "KATALOG",
+    "lede": [
+      "To katalog parków ciemnego nieba i pozostałych typów miejsc w naszej kopii publicznej listy DarkSky International: parki, rezerwaty, sanktuaria, społeczności i miejskie miejsca nocnego nieba. Międzynarodowe parki ciemnego nieba i parki ciemnego nieba USA są na liście, gdy ich współrzędne są w kopii.",
+      "Mapa to mapa parków ciemnego nieba. Kropki to kopia. Kolor pod nimi to światło satelitarne, nie warstwa certyfikacji."
+    ],
+    "sections": [
+      {
+        "id": "categories",
+        "heading": "Co znaczą tu kategorie",
+        "paragraphs": [
+          "Park ciemnego nieba, rezerwat ciemnego nieba i sanktuarium ciemnego nieba to różne wiersze na liście źródłowej. Zachowujemy zapisaną kategorię. Społeczność ciemnego nieba to miejsce z polityką oświetleniową; może leżeć w jasnej metropolii. Miejskie miejsce nocnego nieba to mniejsze wyznaczenie w obszarze oświetlonym. „Rezerwat ciemnego nieba” i „rezerwat nocnego nieba” w zwykłej mowie nie są dodatkowymi kategoriami w tym zestawie danych. Jeśli wiersz mówi rezerwat, to rezerwat. Jeśli nie, nie zmieniamy etykiety.",
+          "Wyszukiwanie miasta ciemnego nieba często oznacza społeczność. Flagstaff to najczytelniejszy przykład w tej kopii: społeczność, rok 2001. Kissimmee Prairie Preserve State Park to wiersz parku Florydy, rok 2016. Pytania o parki Teksasu i Kolorado należą do stron tych stanów oraz do tej listy."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "Czego ten katalog nie wymyśla",
+        "paragraphs": [
+          "Nie zapisujemy poziomu srebrnego, złotego ani żadnego innego poziomu. Wyszukiwanie srebrnego poziomu międzynarodowego parku ciemnego nieba trzeba rozstrzygnąć na własnej stronie organizacji. Nie mamy też wiersza o nazwie International Dark Sky Discovery Center, więc go nie opisujemy.",
+          "„Blisko mnie” nie jest wstępnie uszeregowanym promieniem. Użyj swojej lokalizacji na mapie albo wyszukaj miasto. Lista poniżej jest alfabetyczna w ramach filtra, nie posortowana względem Twojego domu. IDA nadal pojawia się w starszych tekstach; linki miejsc, które zapisujemy, są na darksky.org.",
+          "Najlepsze parki ciemnego nieba w Stanach Zjednoczonych nie są tu szeregowane. Długa lista USA nie jest kolejnością. Kliknij park i odczytaj modelowane światło, a potem sprawdź dostęp. Park narodowy w nazwie znaczy, że źródło użyło tej nazwy. Nie audytujemy statusu terenu."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czym jest społeczność ciemnego nieba?",
+        "answer": "W tej kopii to kategoria miasta albo dzielnicy uznanej za politykę oświetleniową. To nie pomiar, że nocne niebo jest tam dziewicze. Wiersz Flagstaff to zwykły przykład, o który chodzi ludziom."
+      },
+      {
+        "question": "Czy pokazujecie międzynarodowe parki ciemnego nieba poziomu srebrnego?",
+        "answer": "Nie. Poziomy nie są polem w naszej kopii. Strona miejsca, do której linkujemy, może o nich mówić. Nie będziemy zgadywać."
+      },
+      {
+        "question": "Jak znaleźć park ciemnego nieba blisko mnie?",
+        "answer": "Użyj swojej lokalizacji albo wyszukaj na mapie i popatrz na kropki wokół tego widoku. Ta strona nie liczy promienia dojazdu."
+      },
+      {
+        "question": "Czy wszystkie międzynarodowe miejsca ciemnego nieba są uwzględnione?",
+        "answer": "Tylko te z tej kopii offline. Nowsze wyznaczenia mogą brakować. Link w każdym wierszu jest źródłem tego wiersza."
+      },
+      {
+        "question": "Czy strefa ciemnego nieba to to samo co park?",
+        "answer": "Nie mapujemy osobnego produktu „strefy”. Kropki to miejsca. Kolor to radiancja."
+      }
+    ],
+    "related": [
+      { "href": "/light-pollution-map/texas", "label": "Parki ciemnego nieba w Teksasie" },
+      { "href": "/light-pollution-map/colorado", "label": "Parki ciemnego nieba w Kolorado" },
+      { "href": "/light-pollution-map/florida", "label": "Kissimmee Prairie i inne rekordy Florydy" },
+      { "href": "/light-pollution-map/arizona", "label": "Flagstaff i inne rekordy Arizony" }
+    ]
+  },
+  "milky-way": {
+    "metaTitle": "Gdzie zobaczyć Drogę Mleczną",
+    "metaDescription": "Dowiedz się, kiedy ciemniejsze niebo, niski Księżyc, pogodna aura i pora roku zbiegają się dla Drogi Mlecznej, a potem otwórz mapę zanieczyszczenia światłem dla miejsca.",
+    "h1": "Gdzie zobaczyć Drogę Mleczną",
+    "eyebrow": "PRZEWODNIK",
+    "lede": [
+      "Gdzie można zobaczyć Drogę Mleczną? Z miejsca, gdzie poświata nieba, światło Księżyca i chmury są wystarczająco niskie, i o porze roku, gdy jasna część galaktyki jest nad horyzontem. Nie ma jednej pinezki, która działa każdej nocy.",
+      "Ta strona to wyjaśnienie. Mapa to odczyt. Mapa widoczności Drogi Mlecznej, w sensie warstwy, która obiecuje galaktykę, nie jest czymś, co ta strona rysuje."
+    ],
+    "sections": [
+      {
+        "id": "need",
+        "heading": "Co musi być prawdziwe jednocześnie",
+        "paragraphs": [
+          "Potrzebujesz wystarczająco ciemnego nieba, niskiego Księżyca, wystarczająco pogodnej nocy i galaktyki naprawdę nad horyzontem. Klasy Bortle’a 1–3 to zwykłe opisy szczegółowej Drogi Mlecznej. Klasa na tej stronie to przybliżone przeliczenie ze światła satelitarnego, więc „klasę 4” przy kliknięciu traktuj jako wskazówkę do planowania. To nie obietnica, że tej nocy zobaczysz galaktykę.",
+          "Najlepsze miejsce do oglądania Drogi Mlecznej blisko miasta może znaczyć tylko „mniej złe niż śródmieście”. Niebo podmiejskie często pokazuje najjaśniejsze gwiazdy i nadal gubi pyliste pasmo. Jeśli chcesz pasmo, zaplanuj wyjazd."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "Pora roku, dla średnich szerokości północnych",
+        "paragraphs": [
+          "Z dużej części Stanów Zjednoczonych i Europy jasne centrum w Strzelcu jest obiektem letnich wieczorów. Zimowe wieczory stawiają nad głową słabszy odcinek Drogi Mlecznej, przez rejon Oriona. Wiosna i jesień leżą pomiędzy. Diagram jest schematem dla średnich szerokości północnych, nie kalendarzem dla półkuli południowej i nie obietnicą na pochmurny tydzień.",
+          "Mapa nieba na żywo na tej stronie pokazuje, gdzie jest pasmo dla wybranej daty, czasu i miejsca. Użyj jej do pytania „czy jest nad horyzontem?”. Mapy zanieczyszczenia światłem użyj do pytania „czy to miejsce jest jasne?”. Do chmur użyj prawdziwej prognozy. Nasza strona pogodnych nocy mówi tylko, które miesiące historycznie miały więcej pogodnych nocy."
+        ]
+      },
+      {
+        "id": "photo",
+        "heading": "Fotografie to inny problem",
+        "paragraphs": [
+          "Jak zobaczyć Drogę Mleczną okiem, to głównie lista powyżej. Jak sfotografować Drogę Mleczną, dodaje aparat, statyw i ekspozycję. Panel miejsca na mapie zawiera uproszczony kalkulator ekspozycji. Jest skalibrowany względem jednego opublikowanego przykładu i oznaczony jako oszacowanie. Nie poda jedynego poprawnego czasu otwarcia migawki, a ta strona go nie wymyśli.",
+          "Punkt widokowy to miejsce, które kliknąłeś, plus horyzont niezasłonięty drzewami albo stadionem. Nie prowadzimy listy malowniczych zatoczek."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Gdzie zobaczyć Drogę Mleczną blisko mnie?",
+        "answer": "Wyszukaj swoje miasto na mapie i poszukaj ciemniejszego terenu, do którego naprawdę dojedziesz. Potem sprawdź Księżyc i chmury. „Blisko mnie” to pytanie o plan podróży, nie współrzędna, którą możemy przypisać z góry."
+      },
+      {
+        "question": "Które stany są punktem startu w USA?",
+        "answer": "Strony stanów Utah, Arizony, Teksasu, Oregonu i pozostałych pokazują wzorzec światła i miejsca wyznaczone, które naprawdę mamy. Nadal nie gwarantują galaktyki."
+      },
+      {
+        "question": "Czy park ciemnego nieba automatycznie jest punktem widokowym na Drogę Mleczną?",
+        "answer": "Nie. Wyznaczenie nie jest komunikatem pogodowym, a niektóre wyznaczenia społeczności są w jasnych obszarach."
+      },
+      {
+        "question": "Czy pokazujecie mapę widoczności Drogi Mlecznej?",
+        "answer": "Nie ma osobnej warstwy. Ciemność to mapa zanieczyszczenia światłem. Położenie na niebie to mapa nieba. Razem nadal nie są odpowiedzią „tak” na tę noc."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "season",
+      "title": "Kiedy jasna Droga Mleczna jest najwyżej, średnie szerokości północne",
+      "caption": "Tylko schemat. Wysokość słupka sugeruje, jak sprzyjające bywa wieczorne oglądanie jasnego centrum galaktyki. To nie fotografia i nie prognoza.",
+      "labels": ["Zima", "Wiosna", "Lato", "Jesień"]
+    },
+    "toolEntry": true
+  },
+  "night-sky": {
+    "metaTitle": "Jak wygląda nocne niebo bez zanieczyszczenia światłem",
+    "metaDescription": "Zobacz, czym ciemniejsze nocne niebo różni się od jasnego nieba miasta, a potem porównaj miejsca na mapie zanieczyszczenia światłem.",
+    "h1": "Nocne niebo bez zanieczyszczenia światłem",
+    "eyebrow": "PRZEWODNIK",
+    "lede": [
+      "Nocne niebo bez zanieczyszczenia światłem to niebo, które astronomowie nazywają ciemnym miejscem: Droga Mleczna jako struktura, nie domysł, i znacznie więcej gwiazd, niż pokazuje miasto. Niebo bez zanieczyszczenia światłem w ścisłym sensie jest rzadkie. Mapy satelitarne nadal widzą trochę światła prawie wszędzie tam, gdzie osiedlili się ludzie.",
+      "Ta strona mówi słowami, jak wygląda ta różnica. Nie pokazuje fałszywego zdjęcia przed i po."
+    ],
+    "sections": [
+      {
+        "id": "looks",
+        "heading": "Jak wygląda niebo, gdy światła przybywa",
+        "paragraphs": [
+          "Pod bardzo ciemnym niebem Droga Mleczna jest oczywista w bezksiężycową noc, a horyzont nie świeci. Podmiejskie nocne niebo zwykle zachowuje jasne gwiazdy i planety i gubi słabe pasmo. Niebo miasta zachowuje Księżyc, najjaśniejsze gwiazdy i szare albo pomarańczowe tło. To wizualne stopnie skali Bortle’a, od klasy 1 ku klasie 9. Klasa na naszej mapie to uproszczony odczyt światła satelitarnego, więc nie za każdym razem zgodzi się ze staranną oceną wzrokową.",
+          "Jak wyglądałoby nocne niebo bez zanieczyszczenia światłem z Twojego miasta? Otwórz mapę, kliknij ciemniejszy płat, do którego dojedziesz, i porównaj przybliżoną klasę z kliknięciem w domu. To porównanie modelu, nie obraz żadnego z tych nieb."
+        ]
+      },
+      {
+        "id": "zero",
+        "heading": "„Brak zanieczyszczenia światłem” i „zero” łatwo przesadzić",
+        "paragraphs": [
+          "Miejsca bez zanieczyszczenia światłem, obszary bez zanieczyszczenia światłem i niebo o zerowym zanieczyszczeniu światłem to sformułowania, których ludzie używają dla najciemniejszych parków. Prawdziwego zera ten zestaw danych nie może poświadczyć. Nawet ciemny park może widzieć odległą kopułę poświaty. „Mało” i „najmniej” są porównawcze. Użyj mapy do porównania, a strony miejsca wyznaczonego tylko do wyznaczenia.",
+          "Niskie zanieczyszczenie światłem blisko mnie to to samo zadanie co wyszukiwanie miejsc do oglądania gwiazd: zacznij od tego, gdzie jesteś, a potem się przenieś. Najciemniejsze nocne niebo na Ziemi to inne pytanie i ta strona go nie szereguje."
+        ]
+      },
+      {
+        "id": "ladder",
+        "heading": "Drabina to legenda, nie zdjęcie",
+        "paragraphs": [
+          "Słupki używają tego samego rodzaju dyskretnych kolorów co klasyczny styl mapy, od ciemnej klasy ku jasnej. To nie obrazy zanieczyszczenia światłem i nie zdjęcia dziewiczego nieba. Jeśli potrzebujesz definicji klas, mapa skali Bortle’a trzyma opisaną skalę i interaktywną mapę pod jednym adresem."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Jak wygląda niebo bez zanieczyszczenia światłem?",
+        "answer": "W bezksiężycową, pogodną noc w bardzo ciemnym miejscu Droga Mleczna jest łatwa do zobaczenia, a pole gwiazd jest gęste. Większość czytelników nie ma takiego nieba w domu. Mapa pokazuje, jak modelowana jasność zmienia się od miejsca do miejsca."
+      },
+      {
+        "question": "Gdzie są miejsca z najmniejszym zanieczyszczeniem światłem blisko mnie?",
+        "answer": "Użyj swojej lokalizacji na stronie oglądania gwiazd albo na mapie. Nie nazwiemy najbliższego miasta bez tego punktu."
+      },
+      {
+        "question": "Czy jest mapa braku zanieczyszczenia światłem?",
+        "answer": "Narzędziem jest mapa zanieczyszczenia światłem. Ciemniejsze kolory to mniejsza modelowana radiancja. Nie ma warstwy, która oznacza poświadczone zero."
+      },
+      {
+        "question": "Czym to się różni od strony Bortle’a?",
+        "answer": "Strona Bortle’a to mapa klasa po klasie. Ta strona to opis zwykłym językiem tego, co te klasy próbują powiedzieć o widoku."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "ladder",
+      "title": "Schematyczne stopnie Bortle’a od ciemniejszego do jaśniejszego",
+      "caption": "Legenda, nie fotografia żadnego nieba. Liczby to klasy Bortle’a od 1 do 9. Własna klasa mapy przy kliknięciu jest przybliżeniem.",
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "toolEntry": true
+  },
+  "what-is": {
+    "metaTitle": "Czym jest zanieczyszczenie światłem?",
+    "metaDescription": "Przeczytaj, czym jest zanieczyszczenie światłem, w tym poświatę nieba, olśnienie i światło, które wpada tam, gdzie nie jest chciane, a potem otwórz mapę, żeby porównać miejsca.",
+    "h1": "Czym jest zanieczyszczenie światłem?",
+    "eyebrow": "PRZEWODNIK",
+    "lede": [
+      "Zanieczyszczenie światłem to zmarnowane sztuczne światło w nocy. Rozjaśnia niebo, świeci w miejsca, które o nie nie prosiły, i utrudnia zobaczenie gwiazd. Zanieczyszczenie nieba i skażenie światłem to ten sam temat, gdy wyszukiwanie dotyczy nocnego nieba, a nie dymu albo wody.",
+      "Zanieczyszczone niebo nad miastem to codzienny przykład. Nocne niebo w mieście to zwykle jasne tło plus garść gwiazd. To jest doświadczenie. Mapa to sposób, w jaki ta strona porównuje miejsca. To nie album fotografii."
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "heading": "Zwykłe przykłady",
+        "paragraphs": [
+          "Poświata nieba to światło rozproszone w powietrzu, kopuła nad miastem. Olśnienie to światło tak jasne, że ogranicza zdolność widzenia. Wtargnięcie światła to światło, które przechodzi na posesję albo do okna. Natłok to tłum jasnych szyldów. To przykłady zanieczyszczenia światłem, o które chodzi na tej stronie. Rysunek jest schematem, nie zdjęciem prawdziwej ulicy.",
+          "Nie publikujemy zdjęć zanieczyszczenia światłem, obrazów ani galerii. Mapa satelitarna to produkt pomiarowy, nie aparat skierowany na horyzont. Jeśli przyszedłeś po obrazy zanieczyszczenia światłem, użyj mapy do wzorca, a każde zdjęcie zobaczone gdzie indziej traktuj jako czyjś utwór chroniony prawem autorskim."
+        ]
+      },
+      {
+        "id": "measure",
+        "heading": "Jak mówi się o zanieczyszczeniu światłem i co naprawdę liczymy",
+        "paragraphs": [
+          "Astronomowie czasem opisują niebo przez jasność graniczną, najsłabszą gwiazdę, którą osoba może zobaczyć. Ta strona nie przelicza swojego modelu na jasność graniczną. Zaczyna od radiancji NOAA VIIRS i stosuje uproszczony skrót logarytmiczny opisany na stronie O stronie i danych, a potem grupuje to w klasę Bortle’a. Zanieczyszczenie światłem mierzone jasnością graniczną to inna obserwacja. Nie cytuj naszej klasy tak, jakby nią była.",
+          "Mapa skali Bortle’a to miejsce, gdzie zapisane jest dziewięć klas. Strona główna to mapa świata. Rok wpisany w wyszukiwanie nadal otwiera to narzędzie. Warstwa roczna to złożenie opisane na stronie danych. Nie zmieniamy jej tytułu, żeby pasował do roku w wyszukiwaniu."
+        ]
+      },
+      {
+        "id": "reduce",
+        "heading": "Ograniczanie jest lokalne i konkretne",
+        "paragraphs": [
+          "Jak zmniejszyć zanieczyszczenie światłem, w radach, które powtarzają programy ciemnego nieba, znaczy kierować światło w dół, używać go mniej i wybierać cieplejsze lampy tam, gdzie biała lampa nie jest potrzebna. Oświetlenie ciemnego nieba i oprawy zgodne z ciemnym niebem to sformułowania polityki i produktów. Ta strona nie certyfikuje lampy, rozporządzenia miasta ani etykiety „zgodne”.",
+          "Jak całkowicie zatrzymać zanieczyszczenie światłem, to nie przełącznik, który ta mapa może przestawić. Rozwiązania, które działają, to decyzje gmin i gospodarstw domowych. Naszym zadaniem jest pokazać wzorzec satelitarny i trzymać sformułowanie krótsze niż twierdzenie."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Czym jest zanieczyszczenie światłem w jednym zdaniu?",
+        "answer": "Sztuczne światło, które rozjaśnia nocne niebo albo wychodzi poza zadanie, do którego je zainstalowano."
+      },
+      {
+        "question": "Czy zanieczyszczenie nieba to to samo co zanieczyszczenie powietrza?",
+        "answer": "Na tej stronie zanieczyszczenie nieba znaczy sztuczne światło na nocnym niebie. Dym i zamglenie też wpływają na to, co widać, i nie są tą mapą."
+      },
+      {
+        "question": "Gdzie są zdjęcia?",
+        "answer": "Nie hostujemy zdjęć porównawczych. Schemat nazywa typy. Mapa pokazuje wzorzec satelitarny."
+      },
+      {
+        "question": "Jak zobaczyć skalę?",
+        "answer": "Otwórz mapę skali Bortle’a. Opis klas i interaktywna mapa to ten sam adres."
+      }
+    ],
+    "related": [],
+    "diagram": {
+      "kind": "types",
+      "title": "Trzy rodzaje zmarnowanego światła",
+      "caption": "Schemat poświaty nieba, olśnienia i wtargnięcia światła. To nie fotografia i nie porównanie przed i po żadnego prawdziwego miejsca.",
+      "labels": ["Poświata nieba", "Olśnienie", "Wtargnięcie światła"]
+    },
+    "toolEntry": true
+  }
+}
