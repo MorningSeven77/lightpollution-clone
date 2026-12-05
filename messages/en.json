@@ -380,7 +380,7 @@
       "openAria": "Open Best Places to Stargaze FAQ",
       "closeAria": "Close FAQ",
       "title": "Best Places to Stargaze FAQ",
-      "intro": "Here's how to find the best places to stargaze near you.",
+      "intro": "Here's how to find the best places to stargaze near you. A search for dark-sky camping or campgrounds near you uses this same map and the park pins, not a booking list.",
       "qa": [
         {
           "question": "What makes a location good for stargazing?",
@@ -409,6 +409,10 @@
         {
           "question": "Does this tell me if tonight is clear, and is it only the northern hemisphere?",
           "answer": "No. Tonight's clouds are not this page. The clear sky map is a historical clear-night climate, not a forecast. The search works in both hemispheres; the northern hemisphere is not a special mode."
+        },
+        {
+          "question": "Can this find dark-sky camping or campgrounds near me?",
+          "answer": "It can show darker modeled skies and designated-place dots around a town or a point you choose. That is a map and park-directory search. It is not a campground inventory, it does not list pads or availability, and it does not take a reservation. Camping rules stay with the land manager."
         }
       ],
       "feedbackTitle": "Feedback",
@@ -778,7 +782,12 @@
       "minnesota": "Minnesota",
       "wisconsin": "Wisconsin",
       "ohio": "Ohio",
-      "washington": "Washington"
+      "washington": "Washington",
+      "missouri": "Missouri",
+      "arkansas": "Arkansas",
+      "montana": "Montana",
+      "wyoming": "Wyoming",
+      "west-virginia": "West Virginia"
     }
   }
 }
