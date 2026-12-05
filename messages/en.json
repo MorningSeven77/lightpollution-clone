@@ -173,7 +173,7 @@
       },
       {
         "question": "Do you have light pollution maps for specific US states or cities?",
-        "answer": "Yes. The US light pollution map links to Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, and Washington. Search still flies the world map to a city such as New York or Las Vegas. There is no separate city page."
+        "answer": "Yes. The US light pollution map links to Texas, California, Colorado, Florida, Utah, Oregon, Michigan, Arizona, Minnesota, Wisconsin, Ohio, Washington, Oklahoma, Virginia, New Mexico, Idaho, and Maine. Search still flies the world map to a city such as New York or Las Vegas. There is no separate city page."
       }
     ],
     "feedbackTitle": "Feedback",
@@ -256,6 +256,10 @@
             {
               "question": "What's the difference between Bortle scale and SQM?",
               "answer": "SQM (Sky Quality Meter) gives a modeled brightness reading in mag/arcsec², while the bortle dark sky scale groups that value into 9 simple categories — this map converts the modeled SQM value into a Bortle class for easy reading."
+            },
+            {
+              "question": "What is the closest Bortle 1 to me?",
+              "answer": "Search your town on this map, or click near you and then click farther out. The panel shows an approximate class for that point from annual satellite night lights. This site does not publish a ranked list of the closest Bortle 1 places. A dark color is not a certificate that the sky is Class 1."
             }
           ]
         },
@@ -778,7 +782,12 @@
       "minnesota": "Minnesota",
       "wisconsin": "Wisconsin",
       "ohio": "Ohio",
-      "washington": "Washington"
+      "washington": "Washington",
+      "oklahoma": "Oklahoma",
+      "virginia": "Virginia",
+      "new-mexico": "New Mexico",
+      "idaho": "Idaho",
+      "maine": "Maine"
     }
   }
 }
