@@ -69,6 +69,18 @@ export default function AboutDataPage() {
           </ul>
         </section>
 
+        <section className="mt-8" id="faq">
+          <h2 className="mb-3 text-sm font-medium text-zinc-300">{t("faqTitle")}</h2>
+          <div className="space-y-4">
+            {(t.raw("faq") as { question: string; answer: string }[]).map((item) => (
+              <div key={item.question}>
+                <h3 className="text-sm font-medium text-zinc-200">{item.question}</h3>
+                <p className="mt-1 text-xs leading-relaxed text-zinc-400">{item.answer}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <section className="mt-8 rounded-lg border border-white/10 bg-zinc-900/50 p-4">
           <h2 className="mb-1 text-sm font-medium text-zinc-200">{t("contactTitle")}</h2>
           <p className="text-xs leading-relaxed text-zinc-400">{t("contactBody")}</p>
