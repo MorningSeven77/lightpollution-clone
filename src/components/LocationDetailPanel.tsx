@@ -17,6 +17,7 @@ import ExposureCalculator from "@/components/ExposureCalculator";
 import BestSpotsPanel from "@/components/BestSpotsPanel";
 import { addLocationHistoryEntry } from "@/lib/locationHistory";
 import type { RankedSpot } from "@/lib/bestSpots";
+import { fetchJsonWithRetry, isAbortError } from "@/lib/fetchRetry";
 
 export type LocationDetailPanelProps = {
   location: SelectedLocation | null;
@@ -90,15 +91,24 @@ function LocationDetailPanelContent({
   // this effect (mount -> cleanup -> mount again) cancels the first fetch
   // instead of leaving two real in-flight requests racing each other — the
   // slower one failing could otherwise clobber a perfectly good result.
+  // Ignore the abort whenever the signal is already aborted, not only when
+  // the rejection is a DOMException named AbortError: a plain Error or a
+  // TypeError from a cancelled fetch would otherwise land in status "error"
+  // and paint "查询失败，请重试" over a result that was on its way.
   const fetchPointValue = useCallback((lat: number, lng: number, signal: AbortSignal) => {
-    fetch(`/api/point-value?lat=${lat}&lng=${lng}`, { signal })
-      .then(async (res) => {
-        if (!res.ok) throw new Error("point-value request failed");
-        const data = (await res.json()) as { bortleClass: number; sqm: number };
+    // One extra try for a transient 502/504. The route itself also retries
+    // once, so a cold Earth Engine call or a just-expired token usually
+    // recovers before this surfaces the error state.
+    fetchJsonWithRetry<{ bortleClass: number; sqm: number }>(`/api/point-value?lat=${lat}&lng=${lng}`, signal, {
+      attempts: 2,
+      retryDelayMs: () => 500,
+    })
+      .then((data) => {
+        if (signal.aborted) return;
         setPointValue({ status: "done", bortleClass: data.bortleClass, sqm: data.sqm });
       })
       .catch((err) => {
-        if (err instanceof DOMException && err.name === "AbortError") return;
+        if (isAbortError(err, signal)) return;
         setPointValue({ status: "error" });
       });
   }, []);
@@ -108,10 +118,11 @@ function LocationDetailPanelContent({
       .then(async (res) => {
         if (!res.ok) throw new Error("reverse-geocode request failed");
         const data = (await res.json()) as { displayName: string | null };
+        if (signal.aborted) return;
         setPlaceName({ status: "done", name: data.displayName });
       })
       .catch((err) => {
-        if (err instanceof DOMException && err.name === "AbortError") return;
+        if (isAbortError(err, signal)) return;
         setPlaceName({ status: "error" });
       });
   }, []);
@@ -121,10 +132,11 @@ function LocationDetailPanelContent({
       .then(async (res) => {
         if (!res.ok) throw new Error("trend request failed");
         const data = (await res.json()) as { points: TrendPoint[] };
+        if (signal.aborted) return;
         setTrend({ status: "done", points: data.points });
       })
       .catch((err) => {
-        if (err instanceof DOMException && err.name === "AbortError") return;
+        if (isAbortError(err, signal)) return;
         setTrend({ status: "error" });
       });
   }, []);
@@ -134,10 +146,11 @@ function LocationDetailPanelContent({
       .then(async (res) => {
         if (!res.ok) throw new Error("weather request failed");
         const data = (await res.json()) as { days: WeatherDay[] };
+        if (signal.aborted) return;
         setWeather({ status: "done", days: data.days });
       })
       .catch((err) => {
-        if (err instanceof DOMException && err.name === "AbortError") return;
+        if (isAbortError(err, signal)) return;
         setWeather({ status: "error" });
       });
   }, []);
@@ -147,10 +160,11 @@ function LocationDetailPanelContent({
       .then(async (res) => {
         if (!res.ok) throw new Error("clear-nights request failed");
         const data = (await res.json()) as { month: number; yearsSampled: number; percentClear: number | null };
+        if (signal.aborted) return;
         setClearNights({ status: "done", ...data });
       })
       .catch((err) => {
-        if (err instanceof DOMException && err.name === "AbortError") return;
+        if (isAbortError(err, signal)) return;
         setClearNights({ status: "error" });
       });
   }, []);
@@ -164,16 +178,21 @@ function LocationDetailPanelContent({
           darkest: DirectionalBrightnessPoint;
           brightest: DirectionalBrightnessPoint;
         };
+        if (signal.aborted) return;
         setDirectionalBrightness({ status: "done", ...data });
       })
       .catch((err) => {
-        if (err instanceof DOMException && err.name === "AbortError") return;
+        if (isAbortError(err, signal)) return;
         setDirectionalBrightness({ status: "error" });
       });
   }, []);
 
   useEffect(() => {
     const controller = new AbortController();
+    // Keyed on the coordinates, not the location object. The panel already
+    // remounts when lat/lng change; a new object with the same numbers
+    // (a repeated setState of the same point) must not abort the in-flight
+    // point-value fetch and turn it into an error.
     fetchPointValue(location.lat, location.lng, controller.signal);
     fetchPlaceName(location.lat, location.lng, controller.signal);
     fetchTrend(location.lat, location.lng, controller.signal);
@@ -181,7 +200,16 @@ function LocationDetailPanelContent({
     fetchClearNights(location.lat, location.lng, controller.signal);
     fetchDirectionalBrightness(location.lat, location.lng, controller.signal);
     return () => controller.abort();
-  }, [location, fetchPointValue, fetchPlaceName, fetchTrend, fetchWeather, fetchClearNights, fetchDirectionalBrightness]);
+  }, [
+    location.lat,
+    location.lng,
+    fetchPointValue,
+    fetchPlaceName,
+    fetchTrend,
+    fetchWeather,
+    fetchClearNights,
+    fetchDirectionalBrightness,
+  ]);
 
   // Records one history entry per selected point, once both the Bortle/SQM
   // value and place name have settled (name may still end up null/unknown —
